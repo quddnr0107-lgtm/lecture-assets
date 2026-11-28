@@ -66,27 +66,7 @@
     ]
   },
   "state": {
-    "active_run": {
-      "id": "dr-20261129-012929-retry",
-      "status": "rendering",
-      "started_at": "2026-11-29T01:29:29+09:00",
-      "lease_expires_at": "2026-11-29T03:29:29+09:00",
-      "claimed_lessons": [
-        "DR-014",
-        "DR-015",
-        "DR-018"
-      ],
-      "claimed_production_jobs": [
-        "DR-014-D06-script-002833-precision",
-        "DR-015-D01-script-002833-precision",
-        "DR-015-D02-script-002833-precision",
-        "DR-018-D05-script-002833-precision",
-        "DR-018-D01-script-002833-precision"
-      ],
-      "coordinator": "single_writer",
-      "workers": 3,
-      "checkpoint": "source_blobs_rechecked_retry_after_failed_lease"
-    },
+    "active_run": null,
     "last_successful_run": {
       "id": "dr-20261129-002833-visual",
       "status": "visual_checkpoint_completed",
@@ -131,7 +111,7 @@
       "visual_review": "3 rendered PNGs visually checked: no clipping or overlap"
     },
     "production_jobs_queued": 0,
-    "production_jobs_qa": 0,
+    "production_jobs_qa": 5,
     "production_jobs_completed": 171,
     "production_jobs_running": 5,
     "full_audit": {
@@ -13412,11 +13392,31 @@
           ]
         }
       ],
-      "status": "running",
-      "claimed_by": "dr-20261129-012929-retry",
-      "claimed_at": "2026-11-29T01:29:29+09:00",
-      "lease_expires_at": "2026-11-29T03:29:29+09:00",
-      "completed_at": null
+      "status": "qa",
+      "claimed_by": null,
+      "claimed_at": null,
+      "lease_expires_at": null,
+      "completed_at": null,
+      "outputs": [
+        {
+          "path": "defense-directives/lesson-014/diagrams/DR-014-D06-editorial-v1.svg",
+          "bytes": 4521,
+          "sha256": "c3b53088394878557949bdf92622ed6867edbc8ae6310caf2065bd49c3fd6b31"
+        },
+        {
+          "path": "defense-directives/lesson-014/diagrams/DR-014-D06-editorial-v1.png",
+          "bytes": 102100,
+          "sha256": "2ba529dbffeaf8f55e0aeca8d6f1e54a85b2a0ae22fe29a46a4548041159a289"
+        },
+        {
+          "path": "defense-directives/lesson-014/diagrams/DR-014-D06-editorial-v1.webp",
+          "bytes": 32710,
+          "sha256": "e6b12221bb088d1c98896771cfb6186daf0b6da0ef04fefece6dbbf2053384c0"
+        }
+      ],
+      "layout_errors": [],
+      "png_webp_pixel_equal": true,
+      "visual_review": "pending"
     },
     {
       "id": "DR-015-D01-script-002833-precision",
@@ -13454,11 +13454,31 @@
           ]
         }
       ],
-      "status": "running",
-      "claimed_by": "dr-20261129-012929-retry",
-      "claimed_at": "2026-11-29T01:29:29+09:00",
-      "lease_expires_at": "2026-11-29T03:29:29+09:00",
-      "completed_at": null
+      "status": "qa",
+      "claimed_by": null,
+      "claimed_at": null,
+      "lease_expires_at": null,
+      "completed_at": null,
+      "outputs": [
+        {
+          "path": "defense-directives/lesson-015/diagrams/DR-015-D01-editorial-v1.svg",
+          "bytes": 6458,
+          "sha256": "9e399a8485526a3f561bbc588bf4688bdb4a163b458f41e76835968ae6cb32f3"
+        },
+        {
+          "path": "defense-directives/lesson-015/diagrams/DR-015-D01-editorial-v1.png",
+          "bytes": 203412,
+          "sha256": "b576eca0911457cadace249e703a061d003a1ff1ad89ccd1fabffe3a3b6b7d18"
+        },
+        {
+          "path": "defense-directives/lesson-015/diagrams/DR-015-D01-editorial-v1.webp",
+          "bytes": 61628,
+          "sha256": "7328caafed9686d5d2b2c2c2f95e408d4ae4d283826c92b96ff83dffe67a7b23"
+        }
+      ],
+      "layout_errors": [],
+      "png_webp_pixel_equal": true,
+      "visual_review": "pending"
     },
     {
       "id": "DR-015-D02-script-002833-precision",
@@ -13494,11 +13514,31 @@
           ]
         }
       ],
-      "status": "running",
-      "claimed_by": "dr-20261129-012929-retry",
-      "claimed_at": "2026-11-29T01:29:29+09:00",
-      "lease_expires_at": "2026-11-29T03:29:29+09:00",
-      "completed_at": null
+      "status": "qa",
+      "claimed_by": null,
+      "claimed_at": null,
+      "lease_expires_at": null,
+      "completed_at": null,
+      "outputs": [
+        {
+          "path": "defense-directives/lesson-015/diagrams/DR-015-D02-editorial-v1.svg",
+          "bytes": 6467,
+          "sha256": "b1e6471672b7ac0555d1468ba5f1669d56b3a0fe03a8831746ed0e3e162a57a0"
+        },
+        {
+          "path": "defense-directives/lesson-015/diagrams/DR-015-D02-editorial-v1.png",
+          "bytes": 204443,
+          "sha256": "15475a9de32b3c611a0171c74057a8f40f571fecdcfd2f788189cddae47594b8"
+        },
+        {
+          "path": "defense-directives/lesson-015/diagrams/DR-015-D02-editorial-v1.webp",
+          "bytes": 61714,
+          "sha256": "86efa25a8ff756a2dd550d0daa46d4fd5a9d780cd13136f3e6675552d111ef2f"
+        }
+      ],
+      "layout_errors": [],
+      "png_webp_pixel_equal": true,
+      "visual_review": "pending"
     },
     {
       "id": "DR-018-D05-script-002833-precision",
@@ -13526,11 +13566,31 @@
           ]
         }
       ],
-      "status": "running",
-      "claimed_by": "dr-20261129-012929-retry",
-      "claimed_at": "2026-11-29T01:29:29+09:00",
-      "lease_expires_at": "2026-11-29T03:29:29+09:00",
-      "completed_at": null
+      "status": "qa",
+      "claimed_by": null,
+      "claimed_at": null,
+      "lease_expires_at": null,
+      "completed_at": null,
+      "outputs": [
+        {
+          "path": "defense-directives/lesson-018/diagrams/DR-018-D05-editorial-v1.svg",
+          "bytes": 5955,
+          "sha256": "8fb8f56c088701840d780441a78f55984e9c1d703d8d4b782d9992cfe6551000"
+        },
+        {
+          "path": "defense-directives/lesson-018/diagrams/DR-018-D05-editorial-v1.png",
+          "bytes": 126658,
+          "sha256": "d15b62d744305158b591be28a92f9fcd481b332ee2a2d3b1ed23dee9a1de0af9"
+        },
+        {
+          "path": "defense-directives/lesson-018/diagrams/DR-018-D05-editorial-v1.webp",
+          "bytes": 38138,
+          "sha256": "c78b334347c8e91243940e6761c58c0ad6da02a22beaa3276a3b4ce61f7ecab5"
+        }
+      ],
+      "layout_errors": [],
+      "png_webp_pixel_equal": true,
+      "visual_review": "pending"
     },
     {
       "id": "DR-018-D01-script-002833-precision",
@@ -13567,11 +13627,31 @@
           ]
         }
       ],
-      "status": "running",
-      "claimed_by": "dr-20261129-012929-retry",
-      "claimed_at": "2026-11-29T01:29:29+09:00",
-      "lease_expires_at": "2026-11-29T03:29:29+09:00",
-      "completed_at": null
+      "status": "qa",
+      "claimed_by": null,
+      "claimed_at": null,
+      "lease_expires_at": null,
+      "completed_at": null,
+      "outputs": [
+        {
+          "path": "defense-directives/lesson-018/diagrams/DR-018-D01-editorial-v1.svg",
+          "bytes": 6157,
+          "sha256": "778fac5c0aad89dc74250d3815ff284eb517e977178a177ccaa0c3fc90b233b3"
+        },
+        {
+          "path": "defense-directives/lesson-018/diagrams/DR-018-D01-editorial-v1.png",
+          "bytes": 160796,
+          "sha256": "ef0b99f7e0194ec256c41528b6df3d85e6c1f76f615ca6a3efb1740429c3824e"
+        },
+        {
+          "path": "defense-directives/lesson-018/diagrams/DR-018-D01-editorial-v1.webp",
+          "bytes": 48636,
+          "sha256": "85c6877cd66bb5bff555ceadc11e2986cd4afb0aac87e1d609efeb9390c7baa2"
+        }
+      ],
+      "layout_errors": [],
+      "png_webp_pixel_equal": true,
+      "visual_review": "pending"
     }
   ],
   "runs": [
@@ -14510,6 +14590,20 @@
       ],
       "source_blobs_verified": true,
       "existing_assets_preserved": true
+    },
+    {
+      "id": "dr-20261129-012929-retry",
+      "status": "rendered_pending_visual_qa",
+      "new_diagrams": 0,
+      "revised_diagrams": 5,
+      "completed_reviews": 0,
+      "diagram_ids": [
+        "DR-014-D06",
+        "DR-015-D01",
+        "DR-015-D02",
+        "DR-018-D05",
+        "DR-018-D01"
+      ]
     }
   ],
   "exam": {
