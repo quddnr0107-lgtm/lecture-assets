@@ -6938,7 +6938,7 @@
         "items": [
           {
             "label": "제1호가목 · 대상",
-            "text": "예하 관련 군부대·지역 및 직장예비군부대·직장예비군이 설치된 직장",
+            "text": "동원·예비군업무 관장 예하 군부대,\n지역·직장예비군부대 및 직장예비군 설치 직장",
             "bold": false
           },
           {
@@ -7003,9 +7003,12 @@
         "source_git_blob": "921e712e1bb6fdbae70781e05e94d9eadf3cda7a",
         "source_sha256": "2859de9ae6aad672b3b66e81d770b1b203a3b0610e60069ddf6b7f86b8b5da22",
         "lines": [
+          15,
           27,
+          37,
           43,
-          57
+          57,
+          125
         ]
       }
     },
@@ -7237,12 +7240,12 @@
         "items": [
           {
             "label": "제2호가목1)다)",
-            "text": "거주불명 고발시기는 등록결과를 접수한 때이다.",
+            "text": "거주불명 등록 의뢰 후 등록결과를 접수한 때",
             "bold": false
           },
           {
             "label": "제2호가목2) · 30일",
-            "text": "위반 발생 시 별지 제6호서식에 증거자료 첨부, 30일 이내 관리대대장에게 제출·보고",
+            "text": "예비군법 위반 발생 시 별지 제6호서식에 증거자료 첨부, 30일 이내 관리대대장에게 제출·보고",
             "bold": true
           },
           {
@@ -7254,7 +7257,7 @@
       },
       "right": {
         "title": "고발 이전 전출",
-        "subtitle": "현 소속 부대에 서류 이송",
+        "subtitle": "타 지역 전출 시 현 소속 부대에 서류 이송",
         "items": [
           {
             "label": "제2호가목3) · 이송",
@@ -7298,9 +7301,15 @@
         "source_git_blob": "a1521e1cac7e9d2455b2bdd134e3516bee0d8f18",
         "source_sha256": "70c9b5a008b701e2f526395aa198aa483e30be4df39fd6d3a55be9dfdf2cb522",
         "lines": [
+          91,
+          103,
           107,
           119,
-          193
+          123,
+          135,
+          187,
+          193,
+          194
         ]
       }
     },
@@ -10759,7 +10768,7 @@
         "items": [
           {
             "label": "관련 조항",
-            "text": "제13조제4항의 별도 기준 적용",
+            "text": "간부 및 공군 병: 제13조제4항 적용",
             "bold": false
           },
           {
@@ -10787,9 +10796,6 @@
         "source_git_blob": "3f7d287b41bcd46c67b630f6190db29fcdaa959f",
         "source_sha256": "bb42502a69465eaf13d277e43078bfe024b10b77533fcd4a33b16ebeffc7d4e0",
         "lines": [
-          91,
-          93,
-          97,
           101,
           105,
           106,
@@ -10797,10 +10803,6 @@
           118,
           120,
           122,
-          148,
-          156,
-          216,
-          217,
           218
         ]
       }
@@ -11093,6 +11095,66 @@
           202
         ]
       }
+    },
+    {
+      "lessonId": "DR-056",
+      "articleKey": "2-12",
+      "title": "훈련 안전관리의 통제 책임",
+      "subtitle": "통제 책임과 현장 안전관리의 주체를 구분한다.",
+      "layout": "equal",
+      "left": {
+        "title": "총괄 통제",
+        "subtitle": "제1항제2호나목",
+        "items": [
+          {
+            "label": "총괄",
+            "text": "중앙통제관이 전체 통제",
+            "bold": true
+          },
+          {
+            "label": "현장",
+            "text": "좌·우선통제관은 중앙통제관의 통제를 받음",
+            "bold": false
+          }
+        ]
+      },
+      "right": {
+        "title": "현장 안전관리",
+        "subtitle": "제1항제2호다목",
+        "items": [
+          {
+            "label": "사수통제원",
+            "text": "중앙통제관의 지시에 따라 사수 통제",
+            "bold": false
+          },
+          {
+            "label": "편성 예외",
+            "text": "현역 편성 곤란 시 훈련부대장 판단 하 예비전력관리 업무담당자 편성 가능",
+            "bold": true
+          }
+        ]
+      },
+      "sourceArticle": "교육훈련 훈령 제12조",
+      "sourceClauses": [
+        "제1항제2호나목",
+        "제1항제2호다목"
+      ],
+      "note": "훈련 안전관리는 중앙통제관의 통제 아래 이루어진다.",
+      "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000286712#J12-0:0",
+      "sourceVersion": "국방부훈령 제3216호",
+      "effectiveDate": "2026-10-14",
+      "scriptRef": "DR-056",
+      "scriptEvidence": {
+        "source_git_blob": "3f7d287b41bcd46c67b630f6190db29fcdaa959f",
+        "source_sha256": "bb42502a69465eaf13d277e43078bfe024b10b77533fcd4a33b16ebeffc7d4e0",
+        "lines": [
+          162,
+          166,
+          170,
+          180
+        ]
+      },
+      "evidence": []
     },
     {
       "lessonId": "DR-057",
