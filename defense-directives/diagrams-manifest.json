@@ -17,7 +17,7 @@
   "coverage": {
     "expected_lessons": 78,
     "included_lessons": 78,
-    "diagrams": 245,
+    "diagrams": 246,
     "missing_lessons": []
   },
   "law_versions": [
@@ -226,14 +226,15 @@
     {
       "id": "DR-014",
       "title": "예비군 조직·편성과 운영에 관한 훈령 제14조, 편성방법",
-      "diagram_count": 6,
+      "diagram_count": 7,
       "diagram_ids": [
         "DR-014-D01",
         "DR-014-D02",
         "DR-014-D03",
         "DR-014-D04",
         "DR-014-D05",
-        "DR-014-D06"
+        "DR-014-D06",
+        "DR-014-D07"
       ],
       "path": "defense-directives/lesson-014/diagrams/",
       "script_ref": "DR-014"
@@ -3738,6 +3739,53 @@
       }
     },
     {
+      "id": "DR-014-D07",
+      "lecture_id": "DR-014",
+      "lesson_number": 14,
+      "title": "직장 대대와 대학 편성 형태",
+      "article": "조직·편성 훈령 제14조",
+      "article_key": "1-14",
+      "source_clauses": [
+        "제1항제1호",
+        "별표 11",
+        "제3항제4호",
+        "별표 13"
+      ],
+      "source_url": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000268674#J14-0:0",
+      "source_version": "국방부훈령 제3104호",
+      "effective_date": "2025-11-14",
+      "note": "대대는 직장의 장이 직장여건을 고려해 선택. 인접대학 통합 시 별도 제대 편성.",
+      "width": 1600,
+      "height": 1120,
+      "body_font_size": 36,
+      "files": {
+        "svg": {
+          "path": "defense-directives/lesson-014/diagrams/DR-014-D07-editorial-v1.svg",
+          "bytes": 5264,
+          "sha256": "c4bbf3ae8fa28773e1ba02678a4e9df88eab00744d10bd29d4cb1085dd831f80"
+        },
+        "png": {
+          "path": "defense-directives/lesson-014/diagrams/DR-014-D07-editorial-v1.png",
+          "bytes": 133455,
+          "sha256": "90187990a846b71e299477cfb8553ed0293d062072e28bb6e0ac6beddddeaeb9"
+        },
+        "webp": {
+          "path": "defense-directives/lesson-014/diagrams/DR-014-D07-editorial-v1.webp",
+          "bytes": 39986,
+          "sha256": "f65b7abe4cc515c5980e9d72f975089566e9faf7ed4f9a84ada0380c8eb339a8"
+        }
+      },
+      "script_ref": "DR-014",
+      "script_evidence": {
+        "source_git_blob": "c49c3344fd9e3891e3e308f07443495f59321c3b",
+        "source_sha256": "08368482fce9b32c5649b356fc4aaa7cc4e690e99169958dff79b02aafc97130",
+        "lines": [
+          39,
+          181
+        ]
+      }
+    },
+    {
       "id": "DR-015-D01",
       "lecture_id": "DR-015",
       "lesson_number": 15,
@@ -3815,18 +3863,18 @@
       "files": {
         "svg": {
           "path": "defense-directives/lesson-015/diagrams/DR-015-D02-editorial-v1.svg",
-          "bytes": 6467,
-          "sha256": "b1e6471672b7ac0555d1468ba5f1669d56b3a0fe03a8831746ed0e3e162a57a0"
+          "bytes": 7042,
+          "sha256": "509520bc33485bfb9c77930374d07987007b1e8ce4630533f3103cdcf3a97bdc"
         },
         "png": {
           "path": "defense-directives/lesson-015/diagrams/DR-015-D02-editorial-v1.png",
-          "bytes": 204443,
-          "sha256": "15475a9de32b3c611a0171c74057a8f40f571fecdcfd2f788189cddae47594b8"
+          "bytes": 228827,
+          "sha256": "d5cf5f921081623b0f84abd270e6e2b8bef183bff076f7b20447e4abd77bdbd7"
         },
         "webp": {
           "path": "defense-directives/lesson-015/diagrams/DR-015-D02-editorial-v1.webp",
-          "bytes": 61714,
-          "sha256": "86efa25a8ff756a2dd550d0daa46d4fd5a9d780cd13136f3e6675552d111ef2f"
+          "bytes": 69300,
+          "sha256": "f12d2f8e78db6d4c69143355032a1e96dd436d4a5dfa1fd913d40a1b22b040d0"
         }
       },
       "script_ref": "DR-015",
@@ -3835,6 +3883,7 @@
         "source_sha256": "e588ffa01bba7dd52550f285830c868b81a9faa6a29d0791d97d915bb0cd0d9d",
         "lines": [
           119,
+          121,
           123,
           127,
           133,
@@ -3843,6 +3892,8 @@
           157,
           163,
           173,
+          185,
+          187,
           226,
           227,
           228,
@@ -4117,18 +4168,18 @@
       "files": {
         "svg": {
           "path": "defense-directives/lesson-018/diagrams/DR-018-D01-editorial-v1.svg",
-          "bytes": 6157,
-          "sha256": "778fac5c0aad89dc74250d3815ff284eb517e977178a177ccaa0c3fc90b233b3"
+          "bytes": 6171,
+          "sha256": "7f6cdc12d0f6c5c9fac0aafe87afe46499ce5f202d833308760c9a74436ec537"
         },
         "png": {
           "path": "defense-directives/lesson-018/diagrams/DR-018-D01-editorial-v1.png",
-          "bytes": 160796,
-          "sha256": "ef0b99f7e0194ec256c41528b6df3d85e6c1f76f615ca6a3efb1740429c3824e"
+          "bytes": 163579,
+          "sha256": "8c5963c72b67239c6b00e65b7e3aa7c267952e0025bd269927cd55225014d869"
         },
         "webp": {
           "path": "defense-directives/lesson-018/diagrams/DR-018-D01-editorial-v1.webp",
-          "bytes": 48636,
-          "sha256": "85c6877cd66bb5bff555ceadc11e2986cd4afb0aac87e1d609efeb9390c7baa2"
+          "bytes": 50062,
+          "sha256": "6ca02e77ac99ab050c40e29a35beae1d303aa528d031e2c2fbbc53ae52e58a63"
         }
       },
       "script_ref": "DR-018",
@@ -4319,25 +4370,25 @@
       "source_url": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000268674#J18-0:0",
       "source_version": "국방부훈령 제3104호",
       "effective_date": "2025-11-14",
-      "note": "장구류는 지자체·직장 예산 범위에서 추가 지원 가능.",
+      "note": "동원 시 필요 차량은 지자체 조례·통합방위 지원본부 예규 등에 반영·사용. 장구류는 지자체·직장 예산 범위 내 추가 지원.",
       "width": 1600,
       "height": 1120,
       "body_font_size": 36,
       "files": {
         "svg": {
           "path": "defense-directives/lesson-018/diagrams/DR-018-D05-editorial-v1.svg",
-          "bytes": 5955,
-          "sha256": "8fb8f56c088701840d780441a78f55984e9c1d703d8d4b782d9992cfe6551000"
+          "bytes": 6048,
+          "sha256": "0c4c8012d648ef093679c185d894fed4e28ed878ef9ff5cee329449e7d370c20"
         },
         "png": {
           "path": "defense-directives/lesson-018/diagrams/DR-018-D05-editorial-v1.png",
-          "bytes": 126658,
-          "sha256": "d15b62d744305158b591be28a92f9fcd481b332ee2a2d3b1ed23dee9a1de0af9"
+          "bytes": 137847,
+          "sha256": "2fda0478d63e8f28d561ddb3ff14e0437e72f1978828c19d96d39a9ab16aff1c"
         },
         "webp": {
           "path": "defense-directives/lesson-018/diagrams/DR-018-D05-editorial-v1.webp",
-          "bytes": 38138,
-          "sha256": "c78b334347c8e91243940e6761c58c0ad6da02a22beaa3276a3b4ce61f7ecab5"
+          "bytes": 41716,
+          "sha256": "5118c23cbc9d02dc8e9db7a7575f4ea63073f0dcfe7408ec2aecfe81c884403b"
         }
       },
       "script_ref": "DR-018",

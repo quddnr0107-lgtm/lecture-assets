@@ -66,26 +66,7 @@
     ]
   },
   "state": {
-    "active_run": {
-      "id": "dr-20261129-022638-script",
-      "status": "rendering",
-      "started_at": "2026-11-29T02:26:38+09:00",
-      "lease_expires_at": "2026-11-29T04:26:38+09:00",
-      "claimed_lessons": [
-        "DR-014",
-        "DR-015",
-        "DR-018"
-      ],
-      "claimed_production_jobs": [
-        "DR-014-D07-script-022638-coverage",
-        "DR-015-D02-script-022638-coverage",
-        "DR-018-D01-script-022638-coverage",
-        "DR-018-D05-script-022638-coverage"
-      ],
-      "coordinator": "single_writer",
-      "workers": 3,
-      "checkpoint": "5 previous visual QA passed; four script-based new/revision sources prepared"
-    },
+    "active_run": null,
     "last_successful_run": {
       "id": "dr-20261129-022638-visual",
       "status": "visual_checkpoint_completed",
@@ -109,7 +90,7 @@
     "coverage_reviews_queued": 25,
     "coverage_reviews_completed": 53,
     "confirmed_production_jobs": 176,
-    "diagrams_added_after_baseline": 55,
+    "diagrams_added_after_baseline": 56,
     "diagrams_revised_after_baseline": 97,
     "script_bindings_verified": 78,
     "last_correction": {
@@ -124,7 +105,7 @@
       "visual_review": "3 rendered PNGs visually checked: no clipping or overlap"
     },
     "production_jobs_queued": 0,
-    "production_jobs_qa": 0,
+    "production_jobs_qa": 4,
     "production_jobs_completed": 176,
     "production_jobs_running": 4,
     "full_audit": {
@@ -1260,14 +1241,15 @@
       "title": "예비군 조직·편성과 운영에 관한 훈령 제14조, 편성방법",
       "priority": 21,
       "status": "queued",
-      "existing_diagram_count": 6,
+      "existing_diagram_count": 7,
       "existing_diagram_ids": [
         "DR-014-D01",
         "DR-014-D02",
         "DR-014-D03",
         "DR-014-D04",
         "DR-014-D05",
-        "DR-014-D06"
+        "DR-014-D06",
+        "DR-014-D07"
       ],
       "article_keys": [
         "1-14"
@@ -13709,11 +13691,31 @@
           ]
         }
       ],
-      "status": "running",
-      "claimed_by": "dr-20261129-022638-script",
-      "claimed_at": "2026-11-29T02:26:38+09:00",
-      "lease_expires_at": "2026-11-29T04:26:38+09:00",
-      "completed_at": null
+      "status": "qa",
+      "claimed_by": null,
+      "claimed_at": null,
+      "lease_expires_at": null,
+      "completed_at": null,
+      "outputs": [
+        {
+          "path": "defense-directives/lesson-014/diagrams/DR-014-D07-editorial-v1.svg",
+          "bytes": 5264,
+          "sha256": "c4bbf3ae8fa28773e1ba02678a4e9df88eab00744d10bd29d4cb1085dd831f80"
+        },
+        {
+          "path": "defense-directives/lesson-014/diagrams/DR-014-D07-editorial-v1.png",
+          "bytes": 133455,
+          "sha256": "90187990a846b71e299477cfb8553ed0293d062072e28bb6e0ac6beddddeaeb9"
+        },
+        {
+          "path": "defense-directives/lesson-014/diagrams/DR-014-D07-editorial-v1.webp",
+          "bytes": 39986,
+          "sha256": "f65b7abe4cc515c5980e9d72f975089566e9faf7ed4f9a84ada0380c8eb339a8"
+        }
+      ],
+      "layout_errors": [],
+      "png_webp_pixel_equal": true,
+      "visual_review": "pending"
     },
     {
       "id": "DR-015-D02-script-022638-coverage",
@@ -13752,11 +13754,31 @@
           ]
         }
       ],
-      "status": "running",
-      "claimed_by": "dr-20261129-022638-script",
-      "claimed_at": "2026-11-29T02:26:38+09:00",
-      "lease_expires_at": "2026-11-29T04:26:38+09:00",
-      "completed_at": null
+      "status": "qa",
+      "claimed_by": null,
+      "claimed_at": null,
+      "lease_expires_at": null,
+      "completed_at": null,
+      "outputs": [
+        {
+          "path": "defense-directives/lesson-015/diagrams/DR-015-D02-editorial-v1.svg",
+          "bytes": 7042,
+          "sha256": "509520bc33485bfb9c77930374d07987007b1e8ce4630533f3103cdcf3a97bdc"
+        },
+        {
+          "path": "defense-directives/lesson-015/diagrams/DR-015-D02-editorial-v1.png",
+          "bytes": 228827,
+          "sha256": "d5cf5f921081623b0f84abd270e6e2b8bef183bff076f7b20447e4abd77bdbd7"
+        },
+        {
+          "path": "defense-directives/lesson-015/diagrams/DR-015-D02-editorial-v1.webp",
+          "bytes": 69300,
+          "sha256": "f12d2f8e78db6d4c69143355032a1e96dd436d4a5dfa1fd913d40a1b22b040d0"
+        }
+      ],
+      "layout_errors": [],
+      "png_webp_pixel_equal": true,
+      "visual_review": "pending"
     },
     {
       "id": "DR-018-D01-script-022638-coverage",
@@ -13793,11 +13815,31 @@
           ]
         }
       ],
-      "status": "running",
-      "claimed_by": "dr-20261129-022638-script",
-      "claimed_at": "2026-11-29T02:26:38+09:00",
-      "lease_expires_at": "2026-11-29T04:26:38+09:00",
-      "completed_at": null
+      "status": "qa",
+      "claimed_by": null,
+      "claimed_at": null,
+      "lease_expires_at": null,
+      "completed_at": null,
+      "outputs": [
+        {
+          "path": "defense-directives/lesson-018/diagrams/DR-018-D01-editorial-v1.svg",
+          "bytes": 6171,
+          "sha256": "7f6cdc12d0f6c5c9fac0aafe87afe46499ce5f202d833308760c9a74436ec537"
+        },
+        {
+          "path": "defense-directives/lesson-018/diagrams/DR-018-D01-editorial-v1.png",
+          "bytes": 163579,
+          "sha256": "8c5963c72b67239c6b00e65b7e3aa7c267952e0025bd269927cd55225014d869"
+        },
+        {
+          "path": "defense-directives/lesson-018/diagrams/DR-018-D01-editorial-v1.webp",
+          "bytes": 50062,
+          "sha256": "6ca02e77ac99ab050c40e29a35beae1d303aa528d031e2c2fbbc53ae52e58a63"
+        }
+      ],
+      "layout_errors": [],
+      "png_webp_pixel_equal": true,
+      "visual_review": "pending"
     },
     {
       "id": "DR-018-D05-script-022638-coverage",
@@ -13825,11 +13867,31 @@
           ]
         }
       ],
-      "status": "running",
-      "claimed_by": "dr-20261129-022638-script",
-      "claimed_at": "2026-11-29T02:26:38+09:00",
-      "lease_expires_at": "2026-11-29T04:26:38+09:00",
-      "completed_at": null
+      "status": "qa",
+      "claimed_by": null,
+      "claimed_at": null,
+      "lease_expires_at": null,
+      "completed_at": null,
+      "outputs": [
+        {
+          "path": "defense-directives/lesson-018/diagrams/DR-018-D05-editorial-v1.svg",
+          "bytes": 6048,
+          "sha256": "0c4c8012d648ef093679c185d894fed4e28ed878ef9ff5cee329449e7d370c20"
+        },
+        {
+          "path": "defense-directives/lesson-018/diagrams/DR-018-D05-editorial-v1.png",
+          "bytes": 137847,
+          "sha256": "2fda0478d63e8f28d561ddb3ff14e0437e72f1978828c19d96d39a9ab16aff1c"
+        },
+        {
+          "path": "defense-directives/lesson-018/diagrams/DR-018-D05-editorial-v1.webp",
+          "bytes": 41716,
+          "sha256": "5118c23cbc9d02dc8e9db7a7575f4ea63073f0dcfe7408ec2aecfe81c884403b"
+        }
+      ],
+      "layout_errors": [],
+      "png_webp_pixel_equal": true,
+      "visual_review": "pending"
     }
   ],
   "runs": [
@@ -14819,6 +14881,19 @@
       ],
       "source_blobs_verified": true,
       "existing_assets_preserved": true
+    },
+    {
+      "id": "dr-20261129-022638-script",
+      "status": "rendered_pending_visual_qa",
+      "new_diagrams": 1,
+      "revised_diagrams": 3,
+      "completed_reviews": 0,
+      "diagram_ids": [
+        "DR-014-D07",
+        "DR-015-D02",
+        "DR-018-D01",
+        "DR-018-D05"
+      ]
     }
   ],
   "exam": {
