@@ -3,7 +3,7 @@
   "subject": "defense-directives",
   "subject_name": "훈령",
   "created_at": "2026-11-27T10:25:00+09:00",
-  "updated_at": "2026-11-29T01:29:29+09:00",
+  "updated_at": "2026-11-29T02:26:38+09:00",
   "purpose": "제80회 기존 강의 스크립트 78편에 도식을 맞추고, 스크립트에 있는 학습 목적 중 필요한 내용만 보강한다.",
   "baseline": {
     "status": "files_completed",
@@ -66,38 +66,51 @@
     ]
   },
   "state": {
-    "active_run": null,
+    "active_run": {
+      "id": "dr-20261129-022638-script",
+      "status": "rendering",
+      "started_at": "2026-11-29T02:26:38+09:00",
+      "lease_expires_at": "2026-11-29T04:26:38+09:00",
+      "claimed_lessons": [
+        "DR-014",
+        "DR-015",
+        "DR-018"
+      ],
+      "claimed_production_jobs": [
+        "DR-014-D07-script-022638-coverage",
+        "DR-015-D02-script-022638-coverage",
+        "DR-018-D01-script-022638-coverage",
+        "DR-018-D05-script-022638-coverage"
+      ],
+      "coordinator": "single_writer",
+      "workers": 3,
+      "checkpoint": "5 previous visual QA passed; four script-based new/revision sources prepared"
+    },
     "last_successful_run": {
-      "id": "dr-20261129-002833-visual",
+      "id": "dr-20261129-022638-visual",
       "status": "visual_checkpoint_completed",
-      "started_at": "2026-11-29T00:28:33+09:00",
-      "new_diagrams_confirmed": 5,
-      "revised_diagrams_confirmed": 6,
-      "final_targeted_passed": 7,
+      "started_at": "2026-11-29T02:26:38+09:00",
+      "new_diagrams_confirmed": 0,
+      "revised_diagrams_confirmed": 5,
+      "final_targeted_passed": 5,
       "completed_reviews": 0,
       "visual_reviewed": [
-        "DR-014-D04",
-        "DR-014-D05",
         "DR-014-D06",
-        "DR-014-D02",
         "DR-015-D01",
         "DR-015-D02",
-        "DR-015-D03",
-        "DR-018-D04",
         "DR-018-D05",
-        "DR-018-D02",
-        "DR-018-D03"
+        "DR-018-D01"
       ],
-      "asset_commit": "29347a029cc35b0dc01a802b44d0ce31175aec42",
+      "asset_commit": "261a3426747a573ecbfaacab194925be3b1bd962",
       "remaining_reviews": 25,
-      "review_record": "defense-directives/diagrams/reviews/dr-20261129-002833-visual.json"
+      "review_record": "defense-directives/diagrams/reviews/dr-20261129-022638-visual.json"
     },
     "coverage_reviews_total": 78,
     "coverage_reviews_queued": 25,
     "coverage_reviews_completed": 53,
-    "confirmed_production_jobs": 171,
+    "confirmed_production_jobs": 176,
     "diagrams_added_after_baseline": 55,
-    "diagrams_revised_after_baseline": 92,
+    "diagrams_revised_after_baseline": 97,
     "script_bindings_verified": 78,
     "last_correction": {
       "updated_at": "2026-11-27T11:59:19+09:00",
@@ -111,9 +124,9 @@
       "visual_review": "3 rendered PNGs visually checked: no clipping or overlap"
     },
     "production_jobs_queued": 0,
-    "production_jobs_qa": 5,
-    "production_jobs_completed": 171,
-    "production_jobs_running": 5,
+    "production_jobs_qa": 0,
+    "production_jobs_completed": 176,
+    "production_jobs_running": 4,
     "full_audit": {
       "id": "dr-full-audit-20261128",
       "status": "in_progress",
@@ -1269,18 +1282,21 @@
       "lease_expires_at": null,
       "completed_at": null,
       "result": {
-        "scope": "기존 제80회 스크립트와 구조화 도식 대조; 확인된 보강·수정 원본 작성",
+        "scope": "기존 원고와 구조화 도식 비교, 수정 도식의 지정 구간 실물 WebP 검수 완료; 추가 발견 항목 제작 요청",
         "full_review_completed": false,
         "source_git_blob": "c49c3344fd9e3891e3e308f07443495f59321c3b",
         "source_sha256": "08368482fce9b32c5649b356fc4aaa7cc4e690e99169958dff79b02aafc97130",
         "pending_production_job_ids": [
-          "DR-014-D06-script-002833-precision"
+          "DR-014-D07-script-022638-coverage"
         ],
-        "visual_qa": "11장 실물 WebP 검수 완료, 표현 보완 및 전체 대조 미종결",
-        "review_record": "defense-directives/diagrams/reviews/dr-20261129-002833-visual.json"
+        "visual_qa": "이번 수정 지정 구간 통과; 추가 보강은 렌더링 및 실물 확인 전",
+        "review_record": "defense-directives/diagrams/reviews/dr-20261129-022638-visual.json"
       },
       "script_ref": "DR-014",
-      "script_sha256": "08368482fce9b32c5649b356fc4aaa7cc4e690e99169958dff79b02aafc97130"
+      "script_sha256": "08368482fce9b32c5649b356fc4aaa7cc4e690e99169958dff79b02aafc97130",
+      "confirmed_production_job_ids": [
+        "DR-014-D06-script-002833-precision"
+      ]
     },
     {
       "id": "DR-015-coverage-review-v1",
@@ -1308,19 +1324,22 @@
       "lease_expires_at": null,
       "completed_at": null,
       "result": {
-        "scope": "기존 제80회 스크립트와 구조화 도식 대조; 확인된 보강·수정 원본 작성",
+        "scope": "기존 원고와 구조화 도식 비교, 수정 도식의 지정 구간 실물 WebP 검수 완료; 추가 발견 항목 제작 요청",
         "full_review_completed": false,
         "source_git_blob": "8edbfb4426dcfed074e5f58dedbb7695b10ef1cb",
         "source_sha256": "e588ffa01bba7dd52550f285830c868b81a9faa6a29d0791d97d915bb0cd0d9d",
         "pending_production_job_ids": [
-          "DR-015-D01-script-002833-precision",
-          "DR-015-D02-script-002833-precision"
+          "DR-015-D02-script-022638-coverage"
         ],
-        "visual_qa": "11장 실물 WebP 검수 완료, 표현 보완 및 전체 대조 미종결",
-        "review_record": "defense-directives/diagrams/reviews/dr-20261129-002833-visual.json"
+        "visual_qa": "이번 수정 지정 구간 통과; 추가 보강은 렌더링 및 실물 확인 전",
+        "review_record": "defense-directives/diagrams/reviews/dr-20261129-022638-visual.json"
       },
       "script_ref": "DR-015",
-      "script_sha256": "e588ffa01bba7dd52550f285830c868b81a9faa6a29d0791d97d915bb0cd0d9d"
+      "script_sha256": "e588ffa01bba7dd52550f285830c868b81a9faa6a29d0791d97d915bb0cd0d9d",
+      "confirmed_production_job_ids": [
+        "DR-015-D01-script-002833-precision",
+        "DR-015-D02-script-002833-precision"
+      ]
     },
     {
       "id": "DR-017-coverage-review-v1",
@@ -1400,19 +1419,23 @@
       "lease_expires_at": null,
       "completed_at": null,
       "result": {
-        "scope": "기존 제80회 스크립트와 구조화 도식 대조; 확인된 보강·수정 원본 작성",
+        "scope": "기존 원고와 구조화 도식 비교, 수정 도식의 지정 구간 실물 WebP 검수 완료; 추가 발견 항목 제작 요청",
         "full_review_completed": false,
         "source_git_blob": "a83b462a3a2e3570930b5dcf7251dd2a0e49ab2a",
         "source_sha256": "aef46cdbba0ce737e55bff52cc507e2baed173d0f585c9528a44879090e1c022",
         "pending_production_job_ids": [
-          "DR-018-D05-script-002833-precision",
-          "DR-018-D01-script-002833-precision"
+          "DR-018-D01-script-022638-coverage",
+          "DR-018-D05-script-022638-coverage"
         ],
-        "visual_qa": "11장 실물 WebP 검수 완료, 표현 보완 및 전체 대조 미종결",
-        "review_record": "defense-directives/diagrams/reviews/dr-20261129-002833-visual.json"
+        "visual_qa": "이번 수정 지정 구간 통과; 추가 보강은 렌더링 및 실물 확인 전",
+        "review_record": "defense-directives/diagrams/reviews/dr-20261129-022638-visual.json"
       },
       "script_ref": "DR-018",
-      "script_sha256": "aef46cdbba0ce737e55bff52cc507e2baed173d0f585c9528a44879090e1c022"
+      "script_sha256": "aef46cdbba0ce737e55bff52cc507e2baed173d0f585c9528a44879090e1c022",
+      "confirmed_production_job_ids": [
+        "DR-018-D05-script-002833-precision",
+        "DR-018-D01-script-002833-precision"
+      ]
     },
     {
       "id": "DR-019-coverage-review-v1",
@@ -13392,11 +13415,11 @@
           ]
         }
       ],
-      "status": "qa",
+      "status": "completed",
       "claimed_by": null,
       "claimed_at": null,
       "lease_expires_at": null,
-      "completed_at": null,
+      "completed_at": "2026-11-29T02:26:38+09:00",
       "outputs": [
         {
           "path": "defense-directives/lesson-014/diagrams/DR-014-D06-editorial-v1.svg",
@@ -13416,7 +13439,9 @@
       ],
       "layout_errors": [],
       "png_webp_pixel_equal": true,
-      "visual_review": "pending"
+      "visual_review": "Published WebP viewed; no clipping, overlap or missing characters; targeted script scope matched. Render workflow recorded 1600×1120 and PNG/WebP pixel equality; manifest output hashes match.",
+      "render_commit": "261a3426747a573ecbfaacab194925be3b1bd962",
+      "webp_git_blob": "6cd65aa5cfd3801b4aac6fd262bc5a9c0ceee9b1"
     },
     {
       "id": "DR-015-D01-script-002833-precision",
@@ -13454,11 +13479,11 @@
           ]
         }
       ],
-      "status": "qa",
+      "status": "completed",
       "claimed_by": null,
       "claimed_at": null,
       "lease_expires_at": null,
-      "completed_at": null,
+      "completed_at": "2026-11-29T02:26:38+09:00",
       "outputs": [
         {
           "path": "defense-directives/lesson-015/diagrams/DR-015-D01-editorial-v1.svg",
@@ -13478,7 +13503,9 @@
       ],
       "layout_errors": [],
       "png_webp_pixel_equal": true,
-      "visual_review": "pending"
+      "visual_review": "Published WebP viewed; no clipping, overlap or missing characters; targeted script scope matched. Render workflow recorded 1600×1120 and PNG/WebP pixel equality; manifest output hashes match.",
+      "render_commit": "261a3426747a573ecbfaacab194925be3b1bd962",
+      "webp_git_blob": "e41ffdc4c2499e9ef6b70717afa5f7ad8d2a0536"
     },
     {
       "id": "DR-015-D02-script-002833-precision",
@@ -13514,11 +13541,11 @@
           ]
         }
       ],
-      "status": "qa",
+      "status": "completed",
       "claimed_by": null,
       "claimed_at": null,
       "lease_expires_at": null,
-      "completed_at": null,
+      "completed_at": "2026-11-29T02:26:38+09:00",
       "outputs": [
         {
           "path": "defense-directives/lesson-015/diagrams/DR-015-D02-editorial-v1.svg",
@@ -13538,7 +13565,9 @@
       ],
       "layout_errors": [],
       "png_webp_pixel_equal": true,
-      "visual_review": "pending"
+      "visual_review": "Published WebP viewed; no clipping, overlap or missing characters; targeted script scope matched. Render workflow recorded 1600×1120 and PNG/WebP pixel equality; manifest output hashes match.",
+      "render_commit": "261a3426747a573ecbfaacab194925be3b1bd962",
+      "webp_git_blob": "ca19001092daf8ab51adc267c54ef3a0dbe26c1d"
     },
     {
       "id": "DR-018-D05-script-002833-precision",
@@ -13566,11 +13595,11 @@
           ]
         }
       ],
-      "status": "qa",
+      "status": "completed",
       "claimed_by": null,
       "claimed_at": null,
       "lease_expires_at": null,
-      "completed_at": null,
+      "completed_at": "2026-11-29T02:26:38+09:00",
       "outputs": [
         {
           "path": "defense-directives/lesson-018/diagrams/DR-018-D05-editorial-v1.svg",
@@ -13590,7 +13619,9 @@
       ],
       "layout_errors": [],
       "png_webp_pixel_equal": true,
-      "visual_review": "pending"
+      "visual_review": "Published WebP viewed; no clipping, overlap or missing characters; targeted script scope matched. Render workflow recorded 1600×1120 and PNG/WebP pixel equality; manifest output hashes match.",
+      "render_commit": "261a3426747a573ecbfaacab194925be3b1bd962",
+      "webp_git_blob": "5396f7c658d718bf091e8ed2a2f95737dd2e795e"
     },
     {
       "id": "DR-018-D01-script-002833-precision",
@@ -13627,11 +13658,11 @@
           ]
         }
       ],
-      "status": "qa",
+      "status": "completed",
       "claimed_by": null,
       "claimed_at": null,
       "lease_expires_at": null,
-      "completed_at": null,
+      "completed_at": "2026-11-29T02:26:38+09:00",
       "outputs": [
         {
           "path": "defense-directives/lesson-018/diagrams/DR-018-D01-editorial-v1.svg",
@@ -13651,7 +13682,154 @@
       ],
       "layout_errors": [],
       "png_webp_pixel_equal": true,
-      "visual_review": "pending"
+      "visual_review": "Published WebP viewed; no clipping, overlap or missing characters; targeted script scope matched. Render workflow recorded 1600×1120 and PNG/WebP pixel equality; manifest output hashes match.",
+      "render_commit": "261a3426747a573ecbfaacab194925be3b1bd962",
+      "webp_git_blob": "7f4ea6dbfaa5bf07e03939a364b38159cb67a384"
+    },
+    {
+      "id": "DR-014-D07-script-022638-coverage",
+      "lesson_id": "DR-014",
+      "type": "script_coverage_gap",
+      "target_diagram_id": null,
+      "diagram_id": "DR-014-D07",
+      "learning_objective": "별표 11 대대 두 편성안과 별표 13 대학 형태별 편성 비교",
+      "script_ref": "DR-014",
+      "script_section": "39,181",
+      "script_sha256": "08368482fce9b32c5649b356fc4aaa7cc4e690e99169958dff79b02aafc97130",
+      "design_version": "editorial-v1",
+      "deduplication_key": "DR-014|08368482fce9b32c5649b356fc4aaa7cc4e690e99169958dff79b02aafc97130|39,181|별표 11 대대 두 편성안과 별표 13 대학 형태별 편성 비교|editorial-v1",
+      "evidence": [
+        {
+          "source_path": "docs/merged-lectures/훈령/본훈_1-14.txt",
+          "source_git_blob": "c49c3344fd9e3891e3e308f07443495f59321c3b",
+          "source_sha256": "08368482fce9b32c5649b356fc4aaa7cc4e690e99169958dff79b02aafc97130",
+          "line_numbers": [
+            39,
+            181
+          ]
+        }
+      ],
+      "status": "running",
+      "claimed_by": "dr-20261129-022638-script",
+      "claimed_at": "2026-11-29T02:26:38+09:00",
+      "lease_expires_at": "2026-11-29T04:26:38+09:00",
+      "completed_at": null
+    },
+    {
+      "id": "DR-015-D02-script-022638-coverage",
+      "lesson_id": "DR-015",
+      "type": "script_alignment_revision",
+      "target_diagram_id": "DR-015-D02",
+      "diagram_id": "DR-015-D02",
+      "learning_objective": "군의 해체 요구 사유 예시 1년·6개월과 직장 신청 조건 구분",
+      "script_ref": "DR-015",
+      "script_section": "119,121,123,127,143,147,157,163,185,187",
+      "script_sha256": "e588ffa01bba7dd52550f285830c868b81a9faa6a29d0791d97d915bb0cd0d9d",
+      "design_version": "editorial-v1",
+      "deduplication_key": "DR-015|e588ffa01bba7dd52550f285830c868b81a9faa6a29d0791d97d915bb0cd0d9d|119,121,123,127,143,147,157,163,185,187|군의 해체 요구 사유 예시 1년·6개월과 직장 신청 조건 구분|editorial-v1",
+      "evidence": [
+        {
+          "source_path": "docs/merged-lectures/훈령/본훈_1-15.txt",
+          "source_git_blob": "8edbfb4426dcfed074e5f58dedbb7695b10ef1cb",
+          "source_sha256": "e588ffa01bba7dd52550f285830c868b81a9faa6a29d0791d97d915bb0cd0d9d",
+          "line_numbers": [
+            119,
+            121,
+            123,
+            127,
+            133,
+            143,
+            147,
+            157,
+            163,
+            173,
+            185,
+            187,
+            226,
+            227,
+            228,
+            229
+          ]
+        }
+      ],
+      "status": "running",
+      "claimed_by": "dr-20261129-022638-script",
+      "claimed_at": "2026-11-29T02:26:38+09:00",
+      "lease_expires_at": "2026-11-29T04:26:38+09:00",
+      "completed_at": null
+    },
+    {
+      "id": "DR-018-D01-script-022638-coverage",
+      "lesson_id": "DR-018",
+      "type": "script_alignment_revision",
+      "target_diagram_id": "DR-018-D01",
+      "diagram_id": "DR-018-D01",
+      "learning_objective": "1개 소대 이상 편성 가능이라는 임의규정 표현 명시",
+      "script_ref": "DR-018",
+      "script_section": "21,29,219",
+      "script_sha256": "aef46cdbba0ce737e55bff52cc507e2baed173d0f585c9528a44879090e1c022",
+      "design_version": "editorial-v1",
+      "deduplication_key": "DR-018|aef46cdbba0ce737e55bff52cc507e2baed173d0f585c9528a44879090e1c022|21,29,219|1개 소대 이상 편성 가능이라는 임의규정 표현 명시|editorial-v1",
+      "evidence": [
+        {
+          "source_path": "docs/merged-lectures/훈령/본훈_1-18.txt",
+          "source_git_blob": "a83b462a3a2e3570930b5dcf7251dd2a0e49ab2a",
+          "source_sha256": "aef46cdbba0ce737e55bff52cc507e2baed173d0f585c9528a44879090e1c022",
+          "line_numbers": [
+            21,
+            29,
+            71,
+            73,
+            77,
+            81,
+            85,
+            87,
+            95,
+            97,
+            113,
+            219,
+            222,
+            223
+          ]
+        }
+      ],
+      "status": "running",
+      "claimed_by": "dr-20261129-022638-script",
+      "claimed_at": "2026-11-29T02:26:38+09:00",
+      "lease_expires_at": "2026-11-29T04:26:38+09:00",
+      "completed_at": null
+    },
+    {
+      "id": "DR-018-D05-script-022638-coverage",
+      "lesson_id": "DR-018",
+      "type": "script_alignment_revision",
+      "target_diagram_id": "DR-018-D05",
+      "diagram_id": "DR-018-D05",
+      "learning_objective": "별표 14 차량 사용의 근거와 장구류 지원 조건 구별",
+      "script_ref": "DR-018",
+      "script_section": "55,57,59",
+      "script_sha256": "aef46cdbba0ce737e55bff52cc507e2baed173d0f585c9528a44879090e1c022",
+      "design_version": "editorial-v1",
+      "deduplication_key": "DR-018|aef46cdbba0ce737e55bff52cc507e2baed173d0f585c9528a44879090e1c022|55,57,59|별표 14 차량 사용의 근거와 장구류 지원 조건 구별|editorial-v1",
+      "evidence": [
+        {
+          "source_path": "docs/merged-lectures/훈령/본훈_1-18.txt",
+          "source_git_blob": "a83b462a3a2e3570930b5dcf7251dd2a0e49ab2a",
+          "source_sha256": "aef46cdbba0ce737e55bff52cc507e2baed173d0f585c9528a44879090e1c022",
+          "line_numbers": [
+            55,
+            57,
+            59,
+            81,
+            230
+          ]
+        }
+      ],
+      "status": "running",
+      "claimed_by": "dr-20261129-022638-script",
+      "claimed_at": "2026-11-29T02:26:38+09:00",
+      "lease_expires_at": "2026-11-29T04:26:38+09:00",
+      "completed_at": null
     }
   ],
   "runs": [
@@ -14604,6 +14782,43 @@
         "DR-018-D05",
         "DR-018-D01"
       ]
+    },
+    {
+      "id": "dr-20261129-022638-visual",
+      "status": "visual_checkpoint_completed",
+      "started_at": "2026-11-29T02:26:38+09:00",
+      "new_diagrams_confirmed": 0,
+      "revised_diagrams_confirmed": 5,
+      "final_targeted_passed": 5,
+      "completed_reviews": 0,
+      "visual_reviewed": [
+        "DR-014-D06",
+        "DR-015-D01",
+        "DR-015-D02",
+        "DR-018-D05",
+        "DR-018-D01"
+      ],
+      "asset_commit": "261a3426747a573ecbfaacab194925be3b1bd962",
+      "remaining_reviews": 25,
+      "review_record": "defense-directives/diagrams/reviews/dr-20261129-022638-visual.json"
+    },
+    {
+      "id": "dr-20261129-022638-script",
+      "status": "rendering_requested",
+      "started_at": "2026-11-29T02:26:38+09:00",
+      "lesson_ids": [
+        "DR-014",
+        "DR-015",
+        "DR-018"
+      ],
+      "diagram_ids": [
+        "DR-014-D07",
+        "DR-015-D02",
+        "DR-018-D01",
+        "DR-018-D05"
+      ],
+      "source_blobs_verified": true,
+      "existing_assets_preserved": true
     }
   ],
   "exam": {
