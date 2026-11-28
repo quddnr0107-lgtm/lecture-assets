@@ -3,7 +3,7 @@
   "subject": "defense-directives",
   "subject_name": "훈령",
   "created_at": "2026-11-27T10:25:00+09:00",
-  "updated_at": "2026-11-28T21:22:15+09:00",
+  "updated_at": "2026-11-28T22:24:43+09:00",
   "purpose": "제80회 기존 강의 스크립트 78편에 도식을 맞추고, 스크립트에 있는 학습 목적 중 필요한 내용만 보강한다.",
   "baseline": {
     "status": "files_completed",
@@ -68,42 +68,25 @@
   "state": {
     "active_run": null,
     "last_successful_run": {
-      "id": "dr-20261128-212215-visual",
+      "id": "dr-20261128-222443-visual",
       "status": "visual_checkpoint_completed",
-      "started_at": "2026-11-28T21:22:15+09:00",
-      "new_diagrams_confirmed": 1,
-      "revised_diagrams_confirmed": 9,
+      "started_at": "2026-11-28T22:24:43+09:00",
+      "new_diagrams_confirmed": 0,
+      "revised_diagrams_confirmed": 1,
       "completed_reviews": 1,
       "visual_reviewed": [
-        "DR-005-D03",
-        "DR-005-D04",
-        "DR-005-D06",
-        "DR-054-D03",
-        "DR-056-D02",
-        "DR-056-D03",
-        "DR-056-D04",
-        "DR-056-D06",
-        "DR-071-D01",
-        "DR-071-D02",
-        "DR-071-D03",
-        "DR-071-D04",
-        "DR-071-D05",
-        "DR-054-D01",
-        "DR-054-D02",
-        "DR-054-D04",
-        "DR-054-D05",
-        "DR-054-D06"
+        "DR-071-D02"
       ],
-      "asset_commit": "9795f10809bf6682953a6bc1a62fd58f7535ab5c",
-      "remaining_reviews": 26,
-      "review_record": "defense-directives/diagrams/reviews/dr-20261128-212215-visual.json"
+      "asset_commit": "ccd8ae021ec14551677ef9943640f72869ea3b09",
+      "remaining_reviews": 25,
+      "review_record": "defense-directives/diagrams/reviews/dr-20261128-222443-visual.json"
     },
     "coverage_reviews_total": 78,
-    "coverage_reviews_queued": 26,
-    "coverage_reviews_completed": 52,
-    "confirmed_production_jobs": 159,
+    "coverage_reviews_queued": 25,
+    "coverage_reviews_completed": 53,
+    "confirmed_production_jobs": 160,
     "diagrams_added_after_baseline": 50,
-    "diagrams_revised_after_baseline": 91,
+    "diagrams_revised_after_baseline": 92,
     "script_bindings_verified": 78,
     "last_correction": {
       "updated_at": "2026-11-27T11:59:19+09:00",
@@ -117,9 +100,9 @@
       "visual_review": "3 rendered PNGs visually checked: no clipping or overlap"
     },
     "production_jobs_queued": 0,
-    "production_jobs_qa": 1,
-    "production_jobs_completed": 159,
-    "production_jobs_running": 1,
+    "production_jobs_qa": 0,
+    "production_jobs_completed": 160,
+    "production_jobs_running": 0,
     "full_audit": {
       "id": "dr-full-audit-20261128",
       "status": "in_progress",
@@ -1106,7 +1089,7 @@
       "lesson_id": "DR-071",
       "title": "예비군 교육훈련 훈령 제27조, 훈련시설 및 예산",
       "priority": 18,
-      "status": "queued",
+      "status": "completed",
       "existing_diagram_count": 5,
       "existing_diagram_ids": [
         "DR-071-D01",
@@ -1122,33 +1105,41 @@
         "국방부훈령 제3216호"
       ],
       "output_directory": "defense-directives/lesson-071/diagrams/",
-      "input_fingerprint": null,
+      "input_fingerprint": {
+        "script_sha256": "8300580714187ba1f9e36b4c4b605c06d9570acf1ad072b5de787a5558a46b2c",
+        "existing_svg_sha256": [
+          "48fcef554046564a74e2ac9e1e4e88825fbff3c260b0d7f691ae0112828aabf4",
+          "2340d7425c3b57373b1e5fcfe9c9ca246bad3bfbbcf7325df5b1e625c7a49144",
+          "f3dac70c4161edd99c5ac9e88cd01a6d07a06975a46d8ad8d7caa09aecaeeb54",
+          "56dc59a4f425a765dea3820c6219af2af99d2229836650be51276dbdb8913ff6",
+          "8360cba7058ac60f0bba629c1cf7060a8d3b767df41265c7bec3408d059ca9e2"
+        ],
+        "design_version": "editorial-v1"
+      },
       "claimed_by": null,
       "claimed_at": null,
       "lease_expires_at": null,
-      "completed_at": null,
+      "completed_at": "2026-11-28T22:24:43+09:00",
       "result": {
-        "full_review_completed": false,
+        "full_review_completed": true,
         "scope": "원고 전문 1–171행, D01–D05 전체 대조 및 실물 확인",
         "source_git_blob": "869c8d8eb80efbba19eb02e9a719f65395751f42",
         "source_sha256": "8300580714187ba1f9e36b4c4b605c06d9570acf1ad072b5de787a5558a46b2c",
-        "visual_qa": "이번 보강 도식 지정 구간 실물 검수 통과",
-        "pending_production_job_ids": [
-          "DR-071-D02-script-212215-actor"
-        ],
-        "visual_review_commit": "9795f10809bf6682953a6bc1a62fd58f7535ab5c",
-        "uncovered_required_learning_objectives": [
-          "69·73·77·85·87·159행: D02의 '각 군'을 각 군 참모총장(해병대사령관)으로 명확히 표시"
-        ],
-        "review_record": "defense-directives/diagrams/reviews/dr-20261128-212215-visual.json",
-        "coverage": "개방 조건·군사시설 보안, 예산 제기 대상·조건, 유형별 참가비 지급 주체·단위·예외 대조. D02 예산 요구 주체 직위 명시 보강 필요."
+        "visual_qa": "이전 5장 실물 대조 기록 및 이번 D02 수정본 PNG·WebP 실물 검수 통과",
+        "pending_production_job_ids": [],
+        "visual_review_commit": "ccd8ae021ec14551677ef9943640f72869ea3b09",
+        "uncovered_required_learning_objectives": [],
+        "review_record": "defense-directives/diagrams/reviews/dr-20261128-222443-visual.json",
+        "coverage": "개방 조건·군사시설 보안, 예산 제기 대상·조건·정확한 직위와 해병대 예외, 유형별 참가비 지급 주체·단위·예외 대조 완료.",
+        "additional_diagrams_required": false
       },
       "script_ref": "DR-071",
       "script_sha256": "8300580714187ba1f9e36b4c4b605c06d9570acf1ad072b5de787a5558a46b2c",
       "confirmed_production_job_ids": [
         "DR-071-D01-script-182907",
         "DR-071-D05-script-182907",
-        "DR-071-D02-script-202807"
+        "DR-071-D02-script-202807",
+        "DR-071-D02-script-212215-actor"
       ]
     },
     {
@@ -12640,11 +12631,11 @@
           ]
         }
       ],
-      "status": "qa",
+      "status": "completed",
       "claimed_by": null,
       "claimed_at": null,
       "lease_expires_at": null,
-      "completed_at": null,
+      "completed_at": "2026-11-28T22:24:43+09:00",
       "outputs": [
         {
           "path": "defense-directives/lesson-071/diagrams/DR-071-D02-editorial-v1.svg",
@@ -12664,7 +12655,11 @@
       ],
       "layout_errors": [],
       "png_webp_pixel_equal": true,
-      "visual_review": "pending"
+      "visual_review": "passed: published PNG and WebP directly viewed; title, actor, exception, line breaks and layout confirmed",
+      "render_commit": "ccd8ae021ec14551677ef9943640f72869ea3b09",
+      "png_git_blob": "c18cedcaa685396af0910112f327931897c58ee7",
+      "webp_git_blob": "623a431cdce572d53b103a95935debaec9047051",
+      "review_record": "defense-directives/diagrams/reviews/dr-20261128-222443-visual.json"
     }
   ],
   "runs": [
@@ -13505,6 +13500,20 @@
       "diagram_ids": [
         "DR-071-D02"
       ]
+    },
+    {
+      "id": "dr-20261128-222443-visual",
+      "status": "visual_checkpoint_completed",
+      "started_at": "2026-11-28T22:24:43+09:00",
+      "new_diagrams_confirmed": 0,
+      "revised_diagrams_confirmed": 1,
+      "completed_reviews": 1,
+      "visual_reviewed": [
+        "DR-071-D02"
+      ],
+      "asset_commit": "ccd8ae021ec14551677ef9943640f72869ea3b09",
+      "remaining_reviews": 25,
+      "review_record": "defense-directives/diagrams/reviews/dr-20261128-222443-visual.json"
     }
   ],
   "exam": {

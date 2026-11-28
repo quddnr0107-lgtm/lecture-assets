@@ -1,0 +1,58 @@
+{
+  "run_id": "dr-20261128-222443-visual",
+  "checked_at": "2026-11-28T22:24:43+09:00",
+  "exam": 80,
+  "asset_commit": "ccd8ae021ec14551677ef9943640f72869ea3b09",
+  "source_basis": "existing_exam80_scripts",
+  "visual_reviewed": [
+    "DR-071-D02"
+  ],
+  "records": [
+    {
+      "id": "DR-071-D02",
+      "job_id": "DR-071-D02-script-212215-actor",
+      "mode": "revision",
+      "png_git_blob": "c18cedcaa685396af0910112f327931897c58ee7",
+      "webp_git_blob": "623a431cdce572d53b103a95935debaec9047051",
+      "visual_review": "passed",
+      "content_review": "passed",
+      "script_evidence": {
+        "source_git_blob": "869c8d8eb80efbba19eb02e9a719f65395751f42",
+        "source_sha256": "8300580714187ba1f9e36b4c4b605c06d9570acf1ad072b5de787a5558a46b2c",
+        "lines": [
+          69,
+          73,
+          77,
+          85,
+          87,
+          159
+        ]
+      },
+      "files": {
+        "svg": {
+          "path": "defense-directives/lesson-071/diagrams/DR-071-D02-editorial-v1.svg",
+          "bytes": 5965,
+          "sha256": "2340d7425c3b57373b1e5fcfe9c9ca246bad3bfbbcf7325df5b1e625c7a49144"
+        },
+        "png": {
+          "path": "defense-directives/lesson-071/diagrams/DR-071-D02-editorial-v1.png",
+          "bytes": 163739,
+          "sha256": "6cea3333339ccb2fea0ef07eca95ebffbf2a35b4cb919062b7b2c3b11931a4b5"
+        },
+        "webp": {
+          "path": "defense-directives/lesson-071/diagrams/DR-071-D02-editorial-v1.webp",
+          "bytes": 51220,
+          "sha256": "ec2a5ad7b9e10fbc92626689cd5d7b900a0d13f1473ddfa507897607c7e83f6c"
+        }
+      },
+      "layout_errors": [],
+      "png_webp_pixel_equal": "previous render pipeline verification recorded in queue; both published formats independently viewed in this run",
+      "note": "예산소요 제기·요구 주체와 해병대 예외, 검토·조정 주체가 구분되어 표시됨."
+    }
+  ],
+  "prior_full_review": "defense-directives/diagrams/reviews/dr-20261128-212215-visual.json",
+  "completed_lesson_reviews": [
+    "DR-071"
+  ],
+  "remaining_reviews": 25
+}
