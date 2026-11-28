@@ -3,7 +3,7 @@
   "subject": "defense-directives",
   "subject_name": "훈령",
   "created_at": "2026-11-27T10:25:00+09:00",
-  "updated_at": "2026-11-29T07:24:35+09:00",
+  "updated_at": "2026-11-29T08:24:46+09:00",
   "purpose": "제80회 기존 강의 스크립트 78편에 도식을 맞추고, 스크립트에 있는 학습 목적 중 필요한 내용만 보강한다.",
   "baseline": {
     "status": "files_completed",
@@ -66,7 +66,34 @@
     ]
   },
   "state": {
-    "active_run": null,
+    "active_run": {
+      "id": "dr-20261129-082446-next",
+      "started_at": "2026-11-29T08:24:46+09:00",
+      "claimed_at": "2026-11-29T08:24:46+09:00",
+      "lease_expires_at": "2026-11-29T10:24:46+09:00",
+      "status": "rendering_requested",
+      "lesson_ids": [
+        "DR-035",
+        "DR-057",
+        "DR-074"
+      ],
+      "diagram_ids": [
+        "DR-035-D04",
+        "DR-057-D01",
+        "DR-057-D02",
+        "DR-057-D03",
+        "DR-057-D05",
+        "DR-057-D06",
+        "DR-057-D07",
+        "DR-057-D08",
+        "DR-074-D01",
+        "DR-074-D02",
+        "DR-074-D03",
+        "DR-074-D04"
+      ],
+      "coordinator": "single_writer",
+      "source_head": "cc58d4fed6d5eb5b2a7e70dc69277fb70cc6592d"
+    },
     "last_successful_run": {
       "id": "dr-20261129-072435-visual",
       "status": "visual_checkpoint_completed",
@@ -107,7 +134,7 @@
     "production_jobs_queued": 0,
     "production_jobs_qa": 0,
     "production_jobs_completed": 194,
-    "production_jobs_running": 0,
+    "production_jobs_running": 12,
     "full_audit": {
       "id": "dr-full-audit-20261128",
       "status": "in_progress",
@@ -14744,6 +14771,378 @@
       "visual_review": "passed",
       "review_record": "defense-directives/diagrams/reviews/dr-20261129-072435-visual.json",
       "content_review": "passed_for_targeted_scope"
+    },
+    {
+      "id": "DR-035-D04-script-082446-precision",
+      "lesson_id": "DR-035",
+      "type": "script_alignment_revision",
+      "diagram_id": "DR-035-D04",
+      "learning_objective": "지역예비군동원과 교육훈련의 적용 범위 및 책임자 구분",
+      "script_ref": "DR-035",
+      "script_section": "113,119,129,133,143,145,147",
+      "script_sha256": "f34aa53a8ce916322a4d0a4c6a8b03f1f69ab6fe537bfc57c560e841de6c4b21",
+      "design_version": "editorial-v1",
+      "deduplication_key": "DR-035|f34aa53a8ce916322a4d0a4c6a8b03f1f69ab6fe537bfc57c560e841de6c4b21|113,119,129,133,143,145,147|지역예비군동원과 교육훈련의 적용 범위 및 책임자 구분|editorial-v1",
+      "evidence": [
+        {
+          "source_path": "docs/merged-lectures/훈령/본훈_1-46.txt",
+          "source_git_blob": "4fbb17daa28256cbe32c65d568ce9171fd0134b7",
+          "source_sha256": "f34aa53a8ce916322a4d0a4c6a8b03f1f69ab6fe537bfc57c560e841de6c4b21",
+          "line_numbers": [
+            113,
+            119,
+            129,
+            133,
+            143,
+            145,
+            147
+          ]
+        }
+      ],
+      "status": "running",
+      "claimed_by": "dr-20261129-082446-next",
+      "claimed_at": "2026-11-29T08:24:46+09:00",
+      "lease_expires_at": "2026-11-29T10:24:46+09:00"
+    },
+    {
+      "id": "DR-057-D01-script-082446-precision",
+      "lesson_id": "DR-057",
+      "type": "script_alignment_revision",
+      "diagram_id": "DR-057-D01",
+      "learning_objective": "두 동원훈련 유형의 장소와 기간 명확화",
+      "script_ref": "DR-057",
+      "script_section": "15,17,21,23,183,184",
+      "script_sha256": "1f0481d9cee437ba98d3d72508f5d33a7206185a6cea9cc82b2a6c1c7808f81c",
+      "design_version": "editorial-v1",
+      "deduplication_key": "DR-057|1f0481d9cee437ba98d3d72508f5d33a7206185a6cea9cc82b2a6c1c7808f81c|15,17,21,23,183,184|두 동원훈련 유형의 장소와 기간 명확화|editorial-v1",
+      "evidence": [
+        {
+          "source_path": "docs/merged-lectures/훈령/본훈_2-13.txt",
+          "source_git_blob": "ffc96c8e4216b282083166576b224cc1e7e1a741",
+          "source_sha256": "1f0481d9cee437ba98d3d72508f5d33a7206185a6cea9cc82b2a6c1c7808f81c",
+          "line_numbers": [
+            15,
+            17,
+            21,
+            23,
+            183,
+            184
+          ]
+        }
+      ],
+      "status": "running",
+      "claimed_by": "dr-20261129-082446-next",
+      "claimed_at": "2026-11-29T08:24:46+09:00",
+      "lease_expires_at": "2026-11-29T10:24:46+09:00"
+    },
+    {
+      "id": "DR-057-D02-script-082446-precision",
+      "lesson_id": "DR-057",
+      "type": "script_alignment_revision",
+      "diagram_id": "DR-057-D02",
+      "learning_objective": "전시전환요원 참가 직책과 불참 처리",
+      "script_ref": "DR-057",
+      "script_section": "77,83,85,97,188",
+      "script_sha256": "1f0481d9cee437ba98d3d72508f5d33a7206185a6cea9cc82b2a6c1c7808f81c",
+      "design_version": "editorial-v1",
+      "deduplication_key": "DR-057|1f0481d9cee437ba98d3d72508f5d33a7206185a6cea9cc82b2a6c1c7808f81c|77,83,85,97,188|전시전환요원 참가 직책과 불참 처리|editorial-v1",
+      "evidence": [
+        {
+          "source_path": "docs/merged-lectures/훈령/본훈_2-13.txt",
+          "source_git_blob": "ffc96c8e4216b282083166576b224cc1e7e1a741",
+          "source_sha256": "1f0481d9cee437ba98d3d72508f5d33a7206185a6cea9cc82b2a6c1c7808f81c",
+          "line_numbers": [
+            77,
+            83,
+            85,
+            97,
+            188
+          ]
+        }
+      ],
+      "status": "running",
+      "claimed_by": "dr-20261129-082446-next",
+      "claimed_at": "2026-11-29T08:24:46+09:00",
+      "lease_expires_at": "2026-11-29T10:24:46+09:00"
+    },
+    {
+      "id": "DR-057-D03-script-082446-precision",
+      "lesson_id": "DR-057",
+      "type": "script_alignment_revision",
+      "diagram_id": "DR-057-D03",
+      "learning_objective": "불시훈련 실시 판단과 소집권자 구분",
+      "script_ref": "DR-057",
+      "script_section": "65,67,105,113,187",
+      "script_sha256": "1f0481d9cee437ba98d3d72508f5d33a7206185a6cea9cc82b2a6c1c7808f81c",
+      "design_version": "editorial-v1",
+      "deduplication_key": "DR-057|1f0481d9cee437ba98d3d72508f5d33a7206185a6cea9cc82b2a6c1c7808f81c|65,67,105,113,187|불시훈련 실시 판단과 소집권자 구분|editorial-v1",
+      "evidence": [
+        {
+          "source_path": "docs/merged-lectures/훈령/본훈_2-13.txt",
+          "source_git_blob": "ffc96c8e4216b282083166576b224cc1e7e1a741",
+          "source_sha256": "1f0481d9cee437ba98d3d72508f5d33a7206185a6cea9cc82b2a6c1c7808f81c",
+          "line_numbers": [
+            65,
+            67,
+            105,
+            113,
+            187
+          ]
+        }
+      ],
+      "status": "running",
+      "claimed_by": "dr-20261129-082446-next",
+      "claimed_at": "2026-11-29T08:24:46+09:00",
+      "lease_expires_at": "2026-11-29T10:24:46+09:00"
+    },
+    {
+      "id": "DR-057-D05-script-082446-precision",
+      "lesson_id": "DR-057",
+      "type": "script_alignment_supplement",
+      "diagram_id": "DR-057-D05",
+      "learning_objective": "병력동원지원부대 책임·지원·기간·보충역 및 직책수행훈련",
+      "script_ref": "DR-057",
+      "script_section": "123,129,137,189",
+      "script_sha256": "1f0481d9cee437ba98d3d72508f5d33a7206185a6cea9cc82b2a6c1c7808f81c",
+      "design_version": "editorial-v1",
+      "deduplication_key": "DR-057|1f0481d9cee437ba98d3d72508f5d33a7206185a6cea9cc82b2a6c1c7808f81c|123,129,137,189|병력동원지원부대 책임·지원·기간·보충역 및 직책수행훈련|editorial-v1",
+      "evidence": [
+        {
+          "source_path": "docs/merged-lectures/훈령/본훈_2-13.txt",
+          "source_git_blob": "ffc96c8e4216b282083166576b224cc1e7e1a741",
+          "source_sha256": "1f0481d9cee437ba98d3d72508f5d33a7206185a6cea9cc82b2a6c1c7808f81c",
+          "line_numbers": [
+            123,
+            129,
+            137,
+            189
+          ]
+        }
+      ],
+      "status": "running",
+      "claimed_by": "dr-20261129-082446-next",
+      "claimed_at": "2026-11-29T08:24:46+09:00",
+      "lease_expires_at": "2026-11-29T10:24:46+09:00"
+    },
+    {
+      "id": "DR-057-D06-script-082446-precision",
+      "lesson_id": "DR-057",
+      "type": "script_alignment_supplement",
+      "diagram_id": "DR-057-D06",
+      "learning_objective": "지휘서신 2차 발송 명부 확인과 학생예비군 수송 원칙",
+      "script_ref": "DR-057",
+      "script_section": "139,141,149,151,155,190,191",
+      "script_sha256": "1f0481d9cee437ba98d3d72508f5d33a7206185a6cea9cc82b2a6c1c7808f81c",
+      "design_version": "editorial-v1",
+      "deduplication_key": "DR-057|1f0481d9cee437ba98d3d72508f5d33a7206185a6cea9cc82b2a6c1c7808f81c|139,141,149,151,155,190,191|지휘서신 2차 발송 명부 확인과 학생예비군 수송 원칙|editorial-v1",
+      "evidence": [
+        {
+          "source_path": "docs/merged-lectures/훈령/본훈_2-13.txt",
+          "source_git_blob": "ffc96c8e4216b282083166576b224cc1e7e1a741",
+          "source_sha256": "1f0481d9cee437ba98d3d72508f5d33a7206185a6cea9cc82b2a6c1c7808f81c",
+          "line_numbers": [
+            139,
+            141,
+            149,
+            151,
+            155,
+            190,
+            191
+          ]
+        }
+      ],
+      "status": "running",
+      "claimed_by": "dr-20261129-082446-next",
+      "claimed_at": "2026-11-29T08:24:46+09:00",
+      "lease_expires_at": "2026-11-29T10:24:46+09:00"
+    },
+    {
+      "id": "DR-057-D07-script-082446-precision",
+      "lesson_id": "DR-057",
+      "type": "script_alignment_supplement",
+      "diagram_id": "DR-057-D07",
+      "learning_objective": "Ⅱ형 훈련 시기와 군종장교 예외",
+      "script_ref": "DR-057",
+      "script_section": "161,165,167,169,192",
+      "script_sha256": "1f0481d9cee437ba98d3d72508f5d33a7206185a6cea9cc82b2a6c1c7808f81c",
+      "design_version": "editorial-v1",
+      "deduplication_key": "DR-057|1f0481d9cee437ba98d3d72508f5d33a7206185a6cea9cc82b2a6c1c7808f81c|161,165,167,169,192|Ⅱ형 훈련 시기와 군종장교 예외|editorial-v1",
+      "evidence": [
+        {
+          "source_path": "docs/merged-lectures/훈령/본훈_2-13.txt",
+          "source_git_blob": "ffc96c8e4216b282083166576b224cc1e7e1a741",
+          "source_sha256": "1f0481d9cee437ba98d3d72508f5d33a7206185a6cea9cc82b2a6c1c7808f81c",
+          "line_numbers": [
+            161,
+            165,
+            167,
+            169,
+            192
+          ]
+        }
+      ],
+      "status": "running",
+      "claimed_by": "dr-20261129-082446-next",
+      "claimed_at": "2026-11-29T08:24:46+09:00",
+      "lease_expires_at": "2026-11-29T10:24:46+09:00"
+    },
+    {
+      "id": "DR-057-D08-script-082446-precision",
+      "lesson_id": "DR-057",
+      "type": "script_alignment_supplement",
+      "diagram_id": "DR-057-D08",
+      "learning_objective": "해군·해병대 간부의 2개월·2주·1주일 및 공군 1월 초 명단 통보",
+      "script_ref": "DR-057",
+      "script_section": "175",
+      "script_sha256": "1f0481d9cee437ba98d3d72508f5d33a7206185a6cea9cc82b2a6c1c7808f81c",
+      "design_version": "editorial-v1",
+      "deduplication_key": "DR-057|1f0481d9cee437ba98d3d72508f5d33a7206185a6cea9cc82b2a6c1c7808f81c|175|해군·해병대 간부의 2개월·2주·1주일 및 공군 1월 초 명단 통보|editorial-v1",
+      "evidence": [
+        {
+          "source_path": "docs/merged-lectures/훈령/본훈_2-13.txt",
+          "source_git_blob": "ffc96c8e4216b282083166576b224cc1e7e1a741",
+          "source_sha256": "1f0481d9cee437ba98d3d72508f5d33a7206185a6cea9cc82b2a6c1c7808f81c",
+          "line_numbers": [
+            175
+          ]
+        }
+      ],
+      "status": "running",
+      "claimed_by": "dr-20261129-082446-next",
+      "claimed_at": "2026-11-29T08:24:46+09:00",
+      "lease_expires_at": "2026-11-29T10:24:46+09:00"
+    },
+    {
+      "id": "DR-074-D01-script-082446-precision",
+      "lesson_id": "DR-074",
+      "type": "script_alignment_revision",
+      "diagram_id": "DR-074-D01",
+      "learning_objective": "지연입소 시간·단체수송·본인 탑승 조건의 정확한 구분",
+      "script_ref": "DR-074",
+      "script_section": "19,25,31,39,53,59,164,165,166,167",
+      "script_sha256": "7ca8a9968b3f023c5458c61820a88347b9b20bb746aec36a9bdfe252028d9e3d",
+      "design_version": "editorial-v1",
+      "deduplication_key": "DR-074|7ca8a9968b3f023c5458c61820a88347b9b20bb746aec36a9bdfe252028d9e3d|19,25,31,39,53,59,164,165,166,167|지연입소 시간·단체수송·본인 탑승 조건의 정확한 구분|editorial-v1",
+      "evidence": [
+        {
+          "source_path": "docs/merged-lectures/훈령/본훈_2-30.txt",
+          "source_git_blob": "a066730cc048effefb091e76d274734f0dd6f589",
+          "source_sha256": "7ca8a9968b3f023c5458c61820a88347b9b20bb746aec36a9bdfe252028d9e3d",
+          "line_numbers": [
+            19,
+            25,
+            31,
+            39,
+            53,
+            59,
+            164,
+            165,
+            166,
+            167
+          ]
+        }
+      ],
+      "status": "running",
+      "claimed_by": "dr-20261129-082446-next",
+      "claimed_at": "2026-11-29T08:24:46+09:00",
+      "lease_expires_at": "2026-11-29T10:24:46+09:00"
+    },
+    {
+      "id": "DR-074-D02-script-082446-precision",
+      "lesson_id": "DR-074",
+      "type": "script_alignment_revision",
+      "diagram_id": "DR-074-D02",
+      "learning_objective": "환자 정의 및 복장불량 처리 원칙",
+      "script_ref": "DR-074",
+      "script_section": "63,67,77,83,89,99,168,169",
+      "script_sha256": "7ca8a9968b3f023c5458c61820a88347b9b20bb746aec36a9bdfe252028d9e3d",
+      "design_version": "editorial-v1",
+      "deduplication_key": "DR-074|7ca8a9968b3f023c5458c61820a88347b9b20bb746aec36a9bdfe252028d9e3d|63,67,77,83,89,99,168,169|환자 정의 및 복장불량 처리 원칙|editorial-v1",
+      "evidence": [
+        {
+          "source_path": "docs/merged-lectures/훈령/본훈_2-30.txt",
+          "source_git_blob": "a066730cc048effefb091e76d274734f0dd6f589",
+          "source_sha256": "7ca8a9968b3f023c5458c61820a88347b9b20bb746aec36a9bdfe252028d9e3d",
+          "line_numbers": [
+            63,
+            67,
+            77,
+            83,
+            89,
+            99,
+            168,
+            169
+          ]
+        }
+      ],
+      "status": "running",
+      "claimed_by": "dr-20261129-082446-next",
+      "claimed_at": "2026-11-29T08:24:46+09:00",
+      "lease_expires_at": "2026-11-29T10:24:46+09:00"
+    },
+    {
+      "id": "DR-074-D03-script-082446-precision",
+      "lesson_id": "DR-074",
+      "type": "script_alignment_revision",
+      "diagram_id": "DR-074-D03",
+      "learning_objective": "통신장비 통제 근거와 신고불참의 3차·연간 통합 1회 조건",
+      "script_ref": "DR-074",
+      "script_section": "109,113,117,142,146,148,156",
+      "script_sha256": "7ca8a9968b3f023c5458c61820a88347b9b20bb746aec36a9bdfe252028d9e3d",
+      "design_version": "editorial-v1",
+      "deduplication_key": "DR-074|7ca8a9968b3f023c5458c61820a88347b9b20bb746aec36a9bdfe252028d9e3d|109,113,117,142,146,148,156|통신장비 통제 근거와 신고불참의 3차·연간 통합 1회 조건|editorial-v1",
+      "evidence": [
+        {
+          "source_path": "docs/merged-lectures/훈령/본훈_2-30.txt",
+          "source_git_blob": "a066730cc048effefb091e76d274734f0dd6f589",
+          "source_sha256": "7ca8a9968b3f023c5458c61820a88347b9b20bb746aec36a9bdfe252028d9e3d",
+          "line_numbers": [
+            109,
+            113,
+            117,
+            142,
+            146,
+            148,
+            156
+          ]
+        }
+      ],
+      "status": "running",
+      "claimed_by": "dr-20261129-082446-next",
+      "claimed_at": "2026-11-29T08:24:46+09:00",
+      "lease_expires_at": "2026-11-29T10:24:46+09:00"
+    },
+    {
+      "id": "DR-074-D04-script-082446-precision",
+      "lesson_id": "DR-074",
+      "type": "script_alignment_revision",
+      "diagram_id": "DR-074-D04",
+      "learning_objective": "상비예비군 소집중단 4개 사유와 장기 승인",
+      "script_ref": "DR-074",
+      "script_section": "121,127,131,132,133,134,138",
+      "script_sha256": "7ca8a9968b3f023c5458c61820a88347b9b20bb746aec36a9bdfe252028d9e3d",
+      "design_version": "editorial-v1",
+      "deduplication_key": "DR-074|7ca8a9968b3f023c5458c61820a88347b9b20bb746aec36a9bdfe252028d9e3d|121,127,131,132,133,134,138|상비예비군 소집중단 4개 사유와 장기 승인|editorial-v1",
+      "evidence": [
+        {
+          "source_path": "docs/merged-lectures/훈령/본훈_2-30.txt",
+          "source_git_blob": "a066730cc048effefb091e76d274734f0dd6f589",
+          "source_sha256": "7ca8a9968b3f023c5458c61820a88347b9b20bb746aec36a9bdfe252028d9e3d",
+          "line_numbers": [
+            121,
+            127,
+            131,
+            132,
+            133,
+            134,
+            138
+          ]
+        }
+      ],
+      "status": "running",
+      "claimed_by": "dr-20261129-082446-next",
+      "claimed_at": "2026-11-29T08:24:46+09:00",
+      "lease_expires_at": "2026-11-29T10:24:46+09:00"
     }
   ],
   "runs": [
@@ -15953,6 +16352,32 @@
       "asset_commit": "a03ac47fd6fcbd93aa0a4b9fc66662bee2421a8c",
       "remaining_reviews": 18,
       "review_record": "defense-directives/diagrams/reviews/dr-20261129-072435-visual.json"
+    },
+    {
+      "id": "dr-20261129-082446-next",
+      "status": "rendering_requested",
+      "started_at": "2026-11-29T08:24:46+09:00",
+      "lesson_ids": [
+        "DR-035",
+        "DR-057",
+        "DR-074"
+      ],
+      "diagram_ids": [
+        "DR-035-D04",
+        "DR-057-D01",
+        "DR-057-D02",
+        "DR-057-D03",
+        "DR-057-D05",
+        "DR-057-D06",
+        "DR-057-D07",
+        "DR-057-D08",
+        "DR-074-D01",
+        "DR-074-D02",
+        "DR-074-D03",
+        "DR-074-D04"
+      ],
+      "source_blobs_verified": true,
+      "existing_assets_preserved": true
     }
   ],
   "exam": {
