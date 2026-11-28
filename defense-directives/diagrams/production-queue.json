@@ -66,19 +66,7 @@
     ]
   },
   "state": {
-    "active_run": {
-      "id": "dr-20261129-043047-script",
-      "started_at": "2026-11-29T04:30:47+09:00",
-      "lease_expires_at": "2026-11-29T06:30:47+09:00",
-      "status": "render_requested",
-      "lesson_ids": [
-        "DR-018"
-      ],
-      "production_job_ids": [
-        "DR-018-D05-script-032802-region-scope"
-      ],
-      "expected_head": "38fe3c21c646bb5c55cc89e0b08c5561b35ac0fa"
-    },
+    "active_run": null,
     "last_successful_run": {
       "id": "dr-20261129-032802-visual",
       "status": "visual_checkpoint_completed",
@@ -127,7 +115,7 @@
       "visual_review": "3 rendered PNGs visually checked: no clipping or overlap"
     },
     "production_jobs_queued": 0,
-    "production_jobs_qa": 0,
+    "production_jobs_qa": 1,
     "production_jobs_completed": 180,
     "production_jobs_running": 1,
     "full_audit": {
@@ -13985,14 +13973,32 @@
           ]
         }
       ],
-      "status": "running",
-      "claimed_by": "dr-20261129-043047-script",
-      "claimed_at": "2026-11-29T04:30:47+09:00",
-      "lease_expires_at": "2026-11-29T06:30:47+09:00",
+      "status": "qa",
+      "claimed_by": null,
+      "claimed_at": null,
+      "lease_expires_at": null,
       "completed_at": null,
-      "outputs": [],
+      "outputs": [
+        {
+          "path": "defense-directives/lesson-018/diagrams/DR-018-D05-editorial-v1.svg",
+          "bytes": 6064,
+          "sha256": "d3905cbb477be1c744390df5b394cfa50d80e518fbea2b85796f94e63c16a59d"
+        },
+        {
+          "path": "defense-directives/lesson-018/diagrams/DR-018-D05-editorial-v1.png",
+          "bytes": 139451,
+          "sha256": "2c9507ed7c34dc54bb60eb89244c5f5a57eac10c3e945ea4af34f9af6bf7f75f"
+        },
+        {
+          "path": "defense-directives/lesson-018/diagrams/DR-018-D05-editorial-v1.webp",
+          "bytes": 42246,
+          "sha256": "3224115de64da16f3b588a0b80fb4f6e504743bf5828d3bd3a3ecbf8f2129754"
+        }
+      ],
       "visual_review": "pending",
-      "reason": "현 도식 하단의 '동원 시'에 원고 57행의 지역예비군 적용 범위를 명시. 별도 새 도식 불필요."
+      "reason": "현 도식 하단의 '동원 시'에 원고 57행의 지역예비군 적용 범위를 명시. 별도 새 도식 불필요.",
+      "layout_errors": [],
+      "png_webp_pixel_equal": true
     }
   ],
   "runs": [
@@ -15024,6 +15030,16 @@
       "asset_commit": "1c55d3c58dde7e355c754618e8af2a74b34afeba",
       "remaining_reviews": 23,
       "review_record": "defense-directives/diagrams/reviews/dr-20261129-032802-visual.json"
+    },
+    {
+      "id": "dr-20261129-043047-script",
+      "status": "rendered_pending_visual_qa",
+      "new_diagrams": 0,
+      "revised_diagrams": 1,
+      "completed_reviews": 0,
+      "diagram_ids": [
+        "DR-018-D05"
+      ]
     }
   ],
   "exam": {
