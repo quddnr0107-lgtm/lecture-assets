@@ -66,42 +66,59 @@
     ]
   },
   "state": {
-    "active_run": null,
-    "last_successful_run": {
-      "id": "dr-20261129-032802-visual",
-      "status": "visual_checkpoint_completed",
-      "started_at": "2026-11-29T03:28:02+09:00",
-      "new_diagrams_confirmed": 1,
-      "revised_diagrams_confirmed": 3,
-      "final_targeted_passed": 4,
-      "completed_reviews": 2,
-      "visual_reviewed": [
-        "DR-014-D01",
-        "DR-014-D02",
-        "DR-014-D03",
-        "DR-014-D04",
-        "DR-014-D05",
-        "DR-014-D06",
-        "DR-014-D07",
-        "DR-015-D01",
-        "DR-015-D02",
-        "DR-015-D03",
-        "DR-018-D01",
-        "DR-018-D02",
-        "DR-018-D03",
-        "DR-018-D04",
-        "DR-018-D05"
+    "active_run": {
+      "id": "dr-20261129-043047-next",
+      "started_at": "2026-11-29T04:30:47+09:00",
+      "lease_expires_at": "2026-11-29T06:30:47+09:00",
+      "status": "render_requested",
+      "lesson_ids": [
+        "DR-005",
+        "DR-056"
       ],
-      "asset_commit": "1c55d3c58dde7e355c754618e8af2a74b34afeba",
-      "remaining_reviews": 23,
-      "review_record": "defense-directives/diagrams/reviews/dr-20261129-032802-visual.json"
+      "production_job_ids": [
+        "DR-005-D01-script-043047-precision",
+        "DR-005-D03-script-043047-precision",
+        "DR-056-D01-script-043047-precision",
+        "DR-056-D02-script-043047-precision",
+        "DR-056-D06-script-043047-precision"
+      ],
+      "expected_head": "9dc41ce4079936deeb5d639e6882306a4b1e541d"
+    },
+    "last_successful_run": {
+      "id": "dr-20261129-043047-visual",
+      "status": "visual_checkpoint_completed",
+      "started_at": "2026-11-29T04:30:47+09:00",
+      "new_diagrams_confirmed": 0,
+      "revised_diagrams_confirmed": 1,
+      "final_targeted_passed": 1,
+      "completed_reviews": 1,
+      "visual_reviewed": [
+        "DR-018-D05",
+        "DR-005-D01",
+        "DR-005-D02",
+        "DR-005-D03",
+        "DR-005-D04",
+        "DR-005-D05",
+        "DR-005-D06",
+        "DR-005-D07",
+        "DR-005-D08",
+        "DR-056-D01",
+        "DR-056-D02",
+        "DR-056-D03",
+        "DR-056-D04",
+        "DR-056-D05",
+        "DR-056-D06"
+      ],
+      "asset_commit": "9dc41ce4079936deeb5d639e6882306a4b1e541d",
+      "remaining_reviews": 22,
+      "review_record": "defense-directives/diagrams/reviews/dr-20261129-043047-visual.json"
     },
     "coverage_reviews_total": 78,
-    "coverage_reviews_queued": 23,
-    "coverage_reviews_completed": 55,
-    "confirmed_production_jobs": 180,
+    "coverage_reviews_queued": 22,
+    "coverage_reviews_completed": 56,
+    "confirmed_production_jobs": 181,
     "diagrams_added_after_baseline": 56,
-    "diagrams_revised_after_baseline": 97,
+    "diagrams_revised_after_baseline": 98,
     "script_bindings_verified": 78,
     "last_correction": {
       "updated_at": "2026-11-27T11:59:19+09:00",
@@ -115,9 +132,9 @@
       "visual_review": "3 rendered PNGs visually checked: no clipping or overlap"
     },
     "production_jobs_queued": 0,
-    "production_jobs_qa": 1,
-    "production_jobs_completed": 180,
-    "production_jobs_running": 1,
+    "production_jobs_qa": 0,
+    "production_jobs_completed": 181,
+    "production_jobs_running": 5,
     "full_audit": {
       "id": "dr-full-audit-20261128",
       "status": "in_progress",
@@ -789,15 +806,21 @@
       "lease_expires_at": null,
       "completed_at": null,
       "result": {
-        "scope": "기존 제80회 원고와 구조화 도식 대조, 확인된 누락·표현 보완",
+        "scope": "기존 원고 1–271행 및 전체 8개 WebP 대조",
         "full_review_completed": false,
         "source_git_blob": "e119829698465fab59a5cdda4e40edf9fca6be9e",
         "source_sha256": "3f5414920b4eaf0b29eb1e6779e71f6208c164c2384841a885ea24b52045f5e1",
-        "uncovered_required_learning_objectives": [],
-        "visual_qa": "이번 보강 도식 지정 구간 실물 검수 통과",
+        "uncovered_required_learning_objectives": [
+          "각 군 참모총장 사목의 위임된 사항 임무수행 명시",
+          "소대장이 수행하는 지시의 주체 명시"
+        ],
+        "visual_qa": "전체 WebP 직접 확인, 겹침·잘림 없음. 내용 보정 필요",
         "visual_review_commit": "9795f10809bf6682953a6bc1a62fd58f7535ab5c",
-        "pending_production_job_ids": [],
-        "review_record": "defense-directives/diagrams/reviews/dr-20261128-212215-visual.json"
+        "pending_production_job_ids": [
+          "DR-005-D01-script-043047-precision",
+          "DR-005-D03-script-043047-precision"
+        ],
+        "review_record": "defense-directives/diagrams/reviews/dr-20261129-043047-visual.json"
       },
       "script_ref": "DR-005",
       "script_sha256": "3f5414920b4eaf0b29eb1e6779e71f6208c164c2384841a885ea24b52045f5e1",
@@ -1049,14 +1072,23 @@
       "completed_at": null,
       "result": {
         "full_review_completed": false,
-        "scope": "기존 제80회 원고와 구조화 도식 대조, 확인된 누락·표현 보완",
+        "scope": "기존 원고 1–226행 및 전체 6개 WebP 대조",
         "source_git_blob": "3f7d287b41bcd46c67b630f6190db29fcdaa959f",
         "source_sha256": "bb42502a69465eaf13d277e43078bfe024b10b77533fcd4a33b16ebeffc7d4e0",
-        "visual_qa": "이번 보강 도식 지정 구간 실물 검수 통과",
-        "pending_production_job_ids": [],
+        "visual_qa": "전체 WebP 직접 확인, 겹침·잘림 없음. 내용 보정 필요",
+        "pending_production_job_ids": [
+          "DR-056-D01-script-043047-precision",
+          "DR-056-D02-script-043047-precision",
+          "DR-056-D06-script-043047-precision"
+        ],
         "visual_review_commit": "9795f10809bf6682953a6bc1a62fd58f7535ab5c",
-        "uncovered_required_learning_objectives": [],
-        "review_record": "defense-directives/diagrams/reviews/dr-20261128-212215-visual.json"
+        "uncovered_required_learning_objectives": [
+          "지휘관 교육 내용의 부대별 지역전사와 각 군 지침 명시",
+          "시험 정리의 별도 발수 기준 누락 보완",
+          "일반 자세 기준과 결정 주체 연결",
+          "162행 통제 절차 별도 보강 필요 여부 검토"
+        ],
+        "review_record": "defense-directives/diagrams/reviews/dr-20261129-043047-visual.json"
       },
       "script_ref": "DR-056",
       "script_sha256": "bb42502a69465eaf13d277e43078bfe024b10b77533fcd4a33b16ebeffc7d4e0",
@@ -1413,7 +1445,7 @@
       "lesson_id": "DR-018",
       "title": "예비군 조직·편성과 운영에 관한 훈령 제18조, 여성예비군 편성",
       "priority": 24,
-      "status": "queued",
+      "status": "completed",
       "existing_diagram_count": 5,
       "existing_diagram_ids": [
         "DR-018-D01",
@@ -1436,29 +1468,25 @@
           "24fb97a3ee7624f34385de6059b42116518392434e2ce20e9a247ba35c0e212a",
           "31f7802fab3534d301d9fcb5a2eb6f336fb1beb14d20b6558dfff203ec6a3da0",
           "535f80fcc2ee40522e7487137e7203e0d129619c539fec593b743aa6a27b1b77",
-          "0c4c8012d648ef093679c185d894fed4e28ed878ef9ff5cee329449e7d370c20"
+          "d3905cbb477be1c744390df5b394cfa50d80e518fbea2b85796f94e63c16a59d"
         ],
         "design_version": "editorial-v1"
       },
       "claimed_by": null,
       "claimed_at": null,
       "lease_expires_at": null,
-      "completed_at": null,
+      "completed_at": "2026-11-29T04:30:47+09:00",
       "result": {
         "scope": "원고 1–233행의 조문·설명·시험 핵심과 5개 구조화 원본 및 실제 WebP 대조",
-        "coverage": "제1~3항 및 별표 3·14, 편성·관리·본부·분대 인원·창설·해체, 차량 사용 범위 정밀 보정 필요",
-        "full_review_completed": false,
+        "coverage": "제1~3항·별표 3·14 및 지역예비군 동원 시 차량 사용 조건",
+        "full_review_completed": true,
         "source_git_blob": "a83b462a3a2e3570930b5dcf7251dd2a0e49ab2a",
         "source_sha256": "aef46cdbba0ce737e55bff52cc507e2baed173d0f585c9528a44879090e1c022",
-        "uncovered_required_learning_objectives": [
-          "DR-018-D05 차량 사용 주체 범위를 지역예비군 동원으로 명시"
-        ],
+        "uncovered_required_learning_objectives": [],
         "additional_diagrams_required": false,
-        "visual_qa": "해당 강의 전 도식 WebP 직접 확인, 겹침·잘림 없음",
-        "review_record": "defense-directives/diagrams/reviews/dr-20261129-032802-visual.json",
-        "pending_production_job_ids": [
-          "DR-018-D05-script-032802-region-scope"
-        ]
+        "visual_qa": "기존 4장 직전 검수 유지, D05 WebP 직접 확인, 겹침·잘림 없음, 렌더러 PNG·WebP 픽셀 일치",
+        "review_record": "defense-directives/diagrams/reviews/dr-20261129-043047-visual.json",
+        "pending_production_job_ids": []
       },
       "script_ref": "DR-018",
       "script_sha256": "aef46cdbba0ce737e55bff52cc507e2baed173d0f585c9528a44879090e1c022",
@@ -1466,7 +1494,8 @@
         "DR-018-D05-script-002833-precision",
         "DR-018-D01-script-002833-precision",
         "DR-018-D01-script-022638-coverage",
-        "DR-018-D05-script-022638-coverage"
+        "DR-018-D05-script-022638-coverage",
+        "DR-018-D05-script-032802-region-scope"
       ]
     },
     {
@@ -13973,11 +14002,11 @@
           ]
         }
       ],
-      "status": "qa",
+      "status": "completed",
       "claimed_by": null,
       "claimed_at": null,
       "lease_expires_at": null,
-      "completed_at": null,
+      "completed_at": "2026-11-29T04:30:47+09:00",
       "outputs": [
         {
           "path": "defense-directives/lesson-018/diagrams/DR-018-D05-editorial-v1.svg",
@@ -13995,10 +14024,170 @@
           "sha256": "3224115de64da16f3b588a0b80fb4f6e504743bf5828d3bd3a3ecbf8f2129754"
         }
       ],
-      "visual_review": "pending",
+      "visual_review": "passed",
       "reason": "현 도식 하단의 '동원 시'에 원고 57행의 지역예비군 적용 범위를 명시. 별도 새 도식 불필요.",
       "layout_errors": [],
-      "png_webp_pixel_equal": true
+      "png_webp_pixel_equal": true,
+      "content_review": "passed_for_targeted_scope",
+      "review_record": "defense-directives/diagrams/reviews/dr-20261129-043047-visual.json",
+      "webp_git_blob": "b502ff3225af44594e3429eac7480229d4f7b0b6"
+    },
+    {
+      "id": "DR-005-D01-script-043047-precision",
+      "lesson_id": "DR-005",
+      "type": "script_alignment_revision",
+      "target_diagram_id": "DR-005-D01",
+      "diagram_id": "DR-005-D01",
+      "learning_objective": "각 군 참모총장 사목의 위임된 사항 임무수행 명시",
+      "script_ref": "DR-005",
+      "script_section": "80",
+      "script_sha256": "3f5414920b4eaf0b29eb1e6779e71f6208c164c2384841a885ea24b52045f5e1",
+      "design_version": "editorial-v1",
+      "deduplication_key": "DR-005|3f5414920b4eaf0b29eb1e6779e71f6208c164c2384841a885ea24b52045f5e1|80|각 군 참모총장 사목의 위임된 사항 임무수행 명시|editorial-v1",
+      "evidence": [
+        {
+          "source_path": "docs/merged-lectures/훈령/본훈_1-5.txt",
+          "source_git_blob": "e119829698465fab59a5cdda4e40edf9fca6be9e",
+          "source_sha256": "3f5414920b4eaf0b29eb1e6779e71f6208c164c2384841a885ea24b52045f5e1",
+          "line_numbers": [
+            80
+          ]
+        }
+      ],
+      "status": "running",
+      "claimed_by": "dr-20261129-043047-next",
+      "claimed_at": "2026-11-29T04:30:47+09:00",
+      "lease_expires_at": "2026-11-29T06:30:47+09:00",
+      "completed_at": null,
+      "outputs": [],
+      "visual_review": "pending"
+    },
+    {
+      "id": "DR-005-D03-script-043047-precision",
+      "lesson_id": "DR-005",
+      "type": "script_alignment_revision",
+      "target_diagram_id": "DR-005-D03",
+      "diagram_id": "DR-005-D03",
+      "learning_objective": "소대장이 수행하는 지시의 주체 명시",
+      "script_ref": "DR-005",
+      "script_section": "170–192,264",
+      "script_sha256": "3f5414920b4eaf0b29eb1e6779e71f6208c164c2384841a885ea24b52045f5e1",
+      "design_version": "editorial-v1",
+      "deduplication_key": "DR-005|3f5414920b4eaf0b29eb1e6779e71f6208c164c2384841a885ea24b52045f5e1|170–192,264|소대장이 수행하는 지시의 주체 명시|editorial-v1",
+      "evidence": [
+        {
+          "source_path": "docs/merged-lectures/훈령/본훈_1-5.txt",
+          "source_git_blob": "e119829698465fab59a5cdda4e40edf9fca6be9e",
+          "source_sha256": "3f5414920b4eaf0b29eb1e6779e71f6208c164c2384841a885ea24b52045f5e1",
+          "line_numbers": [
+            170,
+            184,
+            192,
+            264
+          ]
+        }
+      ],
+      "status": "running",
+      "claimed_by": "dr-20261129-043047-next",
+      "claimed_at": "2026-11-29T04:30:47+09:00",
+      "lease_expires_at": "2026-11-29T06:30:47+09:00",
+      "completed_at": null,
+      "outputs": [],
+      "visual_review": "pending"
+    },
+    {
+      "id": "DR-056-D01-script-043047-precision",
+      "lesson_id": "DR-056",
+      "type": "script_alignment_revision",
+      "target_diagram_id": "DR-056-D01",
+      "diagram_id": "DR-056-D01",
+      "learning_objective": "지휘관 교육 내용의 부대별 지역전사와 각 군 지침 명시",
+      "script_ref": "DR-056",
+      "script_section": "59",
+      "script_sha256": "bb42502a69465eaf13d277e43078bfe024b10b77533fcd4a33b16ebeffc7d4e0",
+      "design_version": "editorial-v1",
+      "deduplication_key": "DR-056|bb42502a69465eaf13d277e43078bfe024b10b77533fcd4a33b16ebeffc7d4e0|59|지휘관 교육 내용의 부대별 지역전사와 각 군 지침 명시|editorial-v1",
+      "evidence": [
+        {
+          "source_path": "docs/merged-lectures/훈령/본훈_2-12.txt",
+          "source_git_blob": "3f7d287b41bcd46c67b630f6190db29fcdaa959f",
+          "source_sha256": "bb42502a69465eaf13d277e43078bfe024b10b77533fcd4a33b16ebeffc7d4e0",
+          "line_numbers": [
+            59
+          ]
+        }
+      ],
+      "status": "running",
+      "claimed_by": "dr-20261129-043047-next",
+      "claimed_at": "2026-11-29T04:30:47+09:00",
+      "lease_expires_at": "2026-11-29T06:30:47+09:00",
+      "completed_at": null,
+      "outputs": [],
+      "visual_review": "pending"
+    },
+    {
+      "id": "DR-056-D02-script-043047-precision",
+      "lesson_id": "DR-056",
+      "type": "script_alignment_revision",
+      "target_diagram_id": "DR-056-D02",
+      "diagram_id": "DR-056-D02",
+      "learning_objective": "시험 정리의 별도 발수 기준 누락 보완",
+      "script_ref": "DR-056",
+      "script_section": "120,218",
+      "script_sha256": "bb42502a69465eaf13d277e43078bfe024b10b77533fcd4a33b16ebeffc7d4e0",
+      "design_version": "editorial-v1",
+      "deduplication_key": "DR-056|bb42502a69465eaf13d277e43078bfe024b10b77533fcd4a33b16ebeffc7d4e0|120,218|시험 정리의 별도 발수 기준 누락 보완|editorial-v1",
+      "evidence": [
+        {
+          "source_path": "docs/merged-lectures/훈령/본훈_2-12.txt",
+          "source_git_blob": "3f7d287b41bcd46c67b630f6190db29fcdaa959f",
+          "source_sha256": "bb42502a69465eaf13d277e43078bfe024b10b77533fcd4a33b16ebeffc7d4e0",
+          "line_numbers": [
+            120,
+            218
+          ]
+        }
+      ],
+      "status": "running",
+      "claimed_by": "dr-20261129-043047-next",
+      "claimed_at": "2026-11-29T04:30:47+09:00",
+      "lease_expires_at": "2026-11-29T06:30:47+09:00",
+      "completed_at": null,
+      "outputs": [],
+      "visual_review": "pending"
+    },
+    {
+      "id": "DR-056-D06-script-043047-precision",
+      "lesson_id": "DR-056",
+      "type": "script_alignment_revision",
+      "target_diagram_id": "DR-056-D06",
+      "diagram_id": "DR-056-D06",
+      "learning_objective": "일반 자세 기준과 결정 주체 연결",
+      "script_ref": "DR-056",
+      "script_section": "126–144",
+      "script_sha256": "bb42502a69465eaf13d277e43078bfe024b10b77533fcd4a33b16ebeffc7d4e0",
+      "design_version": "editorial-v1",
+      "deduplication_key": "DR-056|bb42502a69465eaf13d277e43078bfe024b10b77533fcd4a33b16ebeffc7d4e0|126–144|일반 자세 기준과 결정 주체 연결|editorial-v1",
+      "evidence": [
+        {
+          "source_path": "docs/merged-lectures/훈령/본훈_2-12.txt",
+          "source_git_blob": "3f7d287b41bcd46c67b630f6190db29fcdaa959f",
+          "source_sha256": "bb42502a69465eaf13d277e43078bfe024b10b77533fcd4a33b16ebeffc7d4e0",
+          "line_numbers": [
+            126,
+            140,
+            142,
+            144
+          ]
+        }
+      ],
+      "status": "running",
+      "claimed_by": "dr-20261129-043047-next",
+      "claimed_at": "2026-11-29T04:30:47+09:00",
+      "lease_expires_at": "2026-11-29T06:30:47+09:00",
+      "completed_at": null,
+      "outputs": [],
+      "visual_review": "pending"
     }
   ],
   "runs": [
@@ -15040,6 +15229,35 @@
       "diagram_ids": [
         "DR-018-D05"
       ]
+    },
+    {
+      "id": "dr-20261129-043047-visual",
+      "status": "visual_checkpoint_completed",
+      "started_at": "2026-11-29T04:30:47+09:00",
+      "new_diagrams_confirmed": 0,
+      "revised_diagrams_confirmed": 1,
+      "final_targeted_passed": 1,
+      "completed_reviews": 1,
+      "visual_reviewed": [
+        "DR-018-D05",
+        "DR-005-D01",
+        "DR-005-D02",
+        "DR-005-D03",
+        "DR-005-D04",
+        "DR-005-D05",
+        "DR-005-D06",
+        "DR-005-D07",
+        "DR-005-D08",
+        "DR-056-D01",
+        "DR-056-D02",
+        "DR-056-D03",
+        "DR-056-D04",
+        "DR-056-D05",
+        "DR-056-D06"
+      ],
+      "asset_commit": "9dc41ce4079936deeb5d639e6882306a4b1e541d",
+      "remaining_reviews": 22,
+      "review_record": "defense-directives/diagrams/reviews/dr-20261129-043047-visual.json"
     }
   ],
   "exam": {

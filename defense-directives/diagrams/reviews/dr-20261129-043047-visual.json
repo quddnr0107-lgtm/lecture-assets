@@ -1,0 +1,168 @@
+{
+  "run_id": "dr-20261129-043047-visual",
+  "checked_at": "2026-11-29T04:30:47+09:00",
+  "exam": 80,
+  "asset_commit": "9dc41ce4079936deeb5d639e6882306a4b1e541d",
+  "source_basis": "existing_exam80_scripts",
+  "source_head": "22ca60a13462b4a89515110ba7f17de60008668c",
+  "current_catalog_git_blob": "9389d38bdcebf3b1f1b36aa14a6ef79565888558",
+  "map_git_blob": "60713fd9daf2462aa9560547192167481233d47d",
+  "exam_metadata_git_blob": "4173a05235b571c36d77e5f7fd88be510bde6943",
+  "visual_reviewed": [
+    "DR-018-D05",
+    "DR-005-D01",
+    "DR-005-D02",
+    "DR-005-D03",
+    "DR-005-D04",
+    "DR-005-D05",
+    "DR-005-D06",
+    "DR-005-D07",
+    "DR-005-D08",
+    "DR-056-D01",
+    "DR-056-D02",
+    "DR-056-D03",
+    "DR-056-D04",
+    "DR-056-D05",
+    "DR-056-D06"
+  ],
+  "records": [
+    {
+      "id": "DR-018-D05",
+      "job_id": "DR-018-D05-script-032802-region-scope",
+      "mode": "revision",
+      "webp_git_blob": "b502ff3225af44594e3429eac7480229d4f7b0b6",
+      "visual_review": "passed",
+      "content_review": "passed_for_targeted_scope",
+      "script_evidence": {
+        "source_path": "docs/merged-lectures/훈령/본훈_1-18.txt",
+        "source_git_blob": "a83b462a3a2e3570930b5dcf7251dd2a0e49ab2a",
+        "source_sha256": "aef46cdbba0ce737e55bff52cc507e2baed173d0f585c9528a44879090e1c022",
+        "line_numbers": [
+          57
+        ]
+      },
+      "files": [
+        {
+          "path": "defense-directives/lesson-018/diagrams/DR-018-D05-editorial-v1.svg",
+          "bytes": 6064,
+          "sha256": "d3905cbb477be1c744390df5b394cfa50d80e518fbea2b85796f94e63c16a59d"
+        },
+        {
+          "path": "defense-directives/lesson-018/diagrams/DR-018-D05-editorial-v1.png",
+          "bytes": 139451,
+          "sha256": "2c9507ed7c34dc54bb60eb89244c5f5a57eac10c3e945ea4af34f9af6bf7f75f"
+        },
+        {
+          "path": "defense-directives/lesson-018/diagrams/DR-018-D05-editorial-v1.webp",
+          "bytes": 42246,
+          "sha256": "3224115de64da16f3b588a0b80fb4f6e504743bf5828d3bd3a3ecbf8f2129754"
+        }
+      ],
+      "renderer_pixel_equality": true
+    }
+  ],
+  "full_reviews_completed": 1,
+  "lesson_reviews": [
+    {
+      "lesson_id": "DR-018",
+      "full_review_completed": true,
+      "source_git_blob": "a83b462a3a2e3570930b5dcf7251dd2a0e49ab2a",
+      "source_sha256": "aef46cdbba0ce737e55bff52cc507e2baed173d0f585c9528a44879090e1c022",
+      "source_line_range": [
+        1,
+        233
+      ],
+      "diagram_ids": [
+        "DR-018-D01",
+        "DR-018-D02",
+        "DR-018-D03",
+        "DR-018-D04",
+        "DR-018-D05"
+      ],
+      "uncovered_required_learning_objectives": [],
+      "pending_production_job_ids": [],
+      "svg_sha256": [
+        "7f6cdc12d0f6c5c9fac0aafe87afe46499ce5f202d833308760c9a74436ec537",
+        "24fb97a3ee7624f34385de6059b42116518392434e2ce20e9a247ba35c0e212a",
+        "31f7802fab3534d301d9fcb5a2eb6f336fb1beb14d20b6558dfff203ec6a3da0",
+        "535f80fcc2ee40522e7487137e7203e0d129619c539fec593b743aa6a27b1b77",
+        "d3905cbb477be1c744390df5b394cfa50d80e518fbea2b85796f94e63c16a59d"
+      ]
+    },
+    {
+      "lesson_id": "DR-005",
+      "full_review_completed": false,
+      "source_git_blob": "e119829698465fab59a5cdda4e40edf9fca6be9e",
+      "source_sha256": "3f5414920b4eaf0b29eb1e6779e71f6208c164c2384841a885ea24b52045f5e1",
+      "source_line_range": [
+        1,
+        271
+      ],
+      "diagram_ids": [
+        "DR-005-D01",
+        "DR-005-D02",
+        "DR-005-D03",
+        "DR-005-D04",
+        "DR-005-D05",
+        "DR-005-D06",
+        "DR-005-D07",
+        "DR-005-D08"
+      ],
+      "uncovered_required_learning_objectives": [
+        "각 군 참모총장 사목의 위임된 사항 임무수행 명시",
+        "소대장이 수행하는 지시의 주체 명시"
+      ],
+      "pending_production_job_ids": [
+        "DR-005-D01-script-043047-precision",
+        "DR-005-D03-script-043047-precision"
+      ],
+      "svg_sha256": [
+        "a2033add290691a89b55aa91c51755b74874d0ec202deed6861ea422c4548717",
+        "608fe5433b6b32b11b221808a74e1860d560a1e982a1ed44b7c7594db81de8c5",
+        "1dad3397707042fb06606fa8c13761e12314be0a2090f5012477205a4d9f8357",
+        "2c8a31e0c4988f5ab4e21b6f70f6a12470045c86830fc58be0fec820c4080d5d",
+        "86b95f0bff85d79701b2d8826e804b20b1c753be36009110a67f235291e83000",
+        "02772ec3b5208614b490c1cacb1bf61ec009e4c7af9684e77df72d155808bf7a",
+        "7cf8b57b169abaf037971647d8ffdab4945521c720056354f4db8dc5e946d087",
+        "34587150b956af2c3fcbd4ff75790566ceea1ead429acab64a968fdfcc0a1187"
+      ]
+    },
+    {
+      "lesson_id": "DR-056",
+      "full_review_completed": false,
+      "source_git_blob": "3f7d287b41bcd46c67b630f6190db29fcdaa959f",
+      "source_sha256": "bb42502a69465eaf13d277e43078bfe024b10b77533fcd4a33b16ebeffc7d4e0",
+      "source_line_range": [
+        1,
+        226
+      ],
+      "diagram_ids": [
+        "DR-056-D01",
+        "DR-056-D02",
+        "DR-056-D03",
+        "DR-056-D04",
+        "DR-056-D05",
+        "DR-056-D06"
+      ],
+      "uncovered_required_learning_objectives": [
+        "지휘관 교육 내용의 부대별 지역전사와 각 군 지침 명시",
+        "시험 정리의 별도 발수 기준 누락 보완",
+        "일반 자세 기준과 결정 주체 연결",
+        "162행 통제 절차 별도 보강 필요 여부 검토"
+      ],
+      "pending_production_job_ids": [
+        "DR-056-D01-script-043047-precision",
+        "DR-056-D02-script-043047-precision",
+        "DR-056-D06-script-043047-precision"
+      ],
+      "svg_sha256": [
+        "cc1f338d5ded7553430b7ed683ecbbeff6a63637de7b74464cf373932bc9a8ce",
+        "d667666e20307e2c1fc4ae9bcdde617bfcd2be1845b5892c7c45cde0161ebb40",
+        "5ed8df9841329dbe23913736068587d52cb2230c984185d87632e0b405bcbdba",
+        "a1fb0e19a0e2050549c3e9066c85f3f0a462640457382e937953d65e3b7be37c",
+        "25a13917ff98d726ea6ef736250dec2b94cdb91b4a1b2909e8423cabf2ac08d9",
+        "c9d4f70124cce35c556d30a3fb8756ef5358d366ee4abcbf55eb4c63047523cd"
+      ]
+    }
+  ]
+}

@@ -1,91 +1,419 @@
 {
   "schema_version": 2,
   "exam": 80,
-  "run_id": "dr-20261129-043047-script",
+  "run_id": "dr-20261129-043047-next",
   "groups": [
     {
-      "lesson_id": "DR-018",
-      "expected_source_blob": "a83b462a3a2e3570930b5dcf7251dd2a0e49ab2a",
-      "expected_script_sha256": "aef46cdbba0ce737e55bff52cc507e2baed173d0f585c9528a44879090e1c022",
-      "existing_max": 5,
+      "lesson_id": "DR-005",
+      "expected_source_blob": "e119829698465fab59a5cdda4e40edf9fca6be9e",
+      "expected_script_sha256": "3f5414920b4eaf0b29eb1e6779e71f6208c164c2384841a885ea24b52045f5e1",
+      "existing_max": 8,
       "items": [
         {
-          "id": "DR-018-D05",
-          "job_id": "DR-018-D05-script-032802-region-scope",
+          "id": "DR-005-D01",
+          "job_id": "DR-005-D01-script-043047-precision",
           "mode": "revision",
           "slide": {
-            "lessonId": "DR-018",
-            "articleKey": "1-18",
-            "title": "여성예비군 분대 편성과 물자",
-            "subtitle": "별표 14의 분대 종류와 편성 인원 기준이다.",
+            "lessonId": "DR-005",
+            "articleKey": "1-5",
+            "title": "정책을 정하는 곳과 시행하는 곳",
+            "subtitle": "국방부장관과 각 군 참모총장의 업무를 비교한다.",
             "layout": "equal",
             "left": {
-              "title": "분대 편성",
-              "subtitle": "별표 14",
+              "title": "국방부장관",
+              "subtitle": "제1호",
               "items": [
                 {
-                  "label": "의료구호분대",
-                  "text": "1~3개",
+                  "label": "총괄·정책",
+                  "text": "예비군 업무 총괄, 조직·편성·운영 정책수립 및 제도의 발전",
                   "bold": false
                 },
                 {
-                  "label": "급식지원분대",
-                  "text": "1~3개",
+                  "label": "인사·승인",
+                  "text": "업무담당자 임용·임명·해임과 추가 편성 승인",
                   "bold": false
                 },
                 {
-                  "label": "기동홍보분대",
-                  "text": "1~2개",
+                  "label": "지정·해제",
+                  "text": "수임군부대 지정 및 해제",
                   "bold": false
                 }
               ]
             },
             "right": {
-              "title": "인원·물자",
-              "subtitle": "별표 14",
+              "title": "각 군 참모총장",
+              "subtitle": "제2호",
               "items": [
                 {
-                  "label": "분대원",
-                  "text": "분대별 5~10명",
+                  "label": "시행·감독",
+                  "text": "국방부 지침의 시행방침 수립과 집행 감독",
                   "bold": false
                 },
                 {
-                  "label": "편성 단위",
-                  "text": "개인별 활동단체 또는 마을 단위",
+                  "label": "선발·훈련",
+                  "text": "업무담당자 선발 세부계획 수립·시행, 교육훈련 조정·통제",
                   "bold": false
                 },
                 {
-                  "label": "복장",
-                  "text": "시행령에 따른 복장, 지자체·직장 지원\n전투복·비무장 기본",
+                  "label": "지급",
+                  "text": "예비군 치료 및 보상금 지급",
                   "bold": false
                 }
               ]
             },
-            "sourceArticle": "조직·편성 훈령 제18조",
+            "sourceArticle": "조직·편성 훈령 제5조",
             "sourceClauses": [
-              "제1항제4호",
-              "별표 14"
+              "제1호",
+              "제2호"
             ],
-            "note": "지역예비군 동원 시 필요 차량은 지자체 조례·통합방위 지원본부 예규 등에 반영·사용. 장구류는 지자체·직장 예산 범위 내 추가 지원.",
-            "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000268674#J18-0:0",
+            "note": "장관: 전반적인 인사업무. 참모총장: 선발에 관한 세부계획 수립 및 시행. 참모총장은 위임된 사항도 임무수행.",
+            "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000268674#J5-0:0",
             "sourceVersion": "국방부훈령 제3104호",
             "effectiveDate": "2025-11-14",
+            "scriptRef": "DR-005",
+            "scriptEvidence": {
+              "source_git_blob": "e119829698465fab59a5cdda4e40edf9fca6be9e",
+              "source_sha256": "3f5414920b4eaf0b29eb1e6779e71f6208c164c2384841a885ea24b52045f5e1",
+              "lines": [
+                25,
+                26,
+                27,
+                29,
+                34,
+                46,
+                56,
+                74,
+                75,
+                76,
+                78,
+                80
+              ]
+            }
+          }
+        },
+        {
+          "id": "DR-005-D03",
+          "job_id": "DR-005-D03-script-043047-precision",
+          "mode": "revision",
+          "slide": {
+            "lessonId": "DR-005",
+            "articleKey": "1-5",
+            "title": "부대지휘관과 소대장의 임무",
+            "subtitle": "부대 운영 책임과 현장 소대 지휘 임무를 나눠 본다.",
+            "layout": "equal",
+            "left": {
+              "title": "부대지휘관",
+              "subtitle": "제4호 · 예비군중대 이상 단위 부대의 장",
+              "items": [
+                {
+                  "label": "운영·협조",
+                  "text": "법령상 임무, 지방병무청장과 협조 및 부대 유지",
+                  "bold": false
+                },
+                {
+                  "label": "무기·탄약",
+                  "text": "위임 시 관리책임, 훈련·작전 수령 시 관리·유지",
+                  "bold": false
+                },
+                {
+                  "label": "지역예비군",
+                  "text": "국방동원자원조사 참여",
+                  "bold": false
+                }
+              ]
+            },
+            "right": {
+              "title": "예비군소대장",
+              "subtitle": "제5호",
+              "items": [
+                {
+                  "label": "자원·훈련",
+                  "text": "소대자원 파악·유지, 참석 독려·확인, 인솔·군기유지, 부교관",
+                  "bold": false
+                },
+                {
+                  "label": "지휘·보급",
+                  "text": "동원 지휘통솔, 소대 편성·임무·응소 확인, 무기·탄약 수령·분배",
+                  "bold": false
+                },
+                {
+                  "label": "전투준비·교육",
+                  "text": "진지투입계획 확인·정찰, 전투준비 통제, 전시교육계획 시행",
+                  "bold": true
+                }
+              ]
+            },
+            "sourceArticle": "조직·편성 훈령 제5조",
+            "sourceClauses": [
+              "제4호",
+              "제5호"
+            ],
+            "note": "독립 직장예비군소대장 포함(권한·임무수행). 전투장비·물자 수령, 작전지속지원 확인·건의, 예비군지휘관 지시사항 수행.",
+            "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000268674#J5-0:0",
+            "sourceVersion": "국방부훈령 제3104호",
+            "effectiveDate": "2025-11-14",
+            "scriptRef": "DR-005",
+            "scriptEvidence": {
+              "source_git_blob": "e119829698465fab59a5cdda4e40edf9fca6be9e",
+              "source_sha256": "3f5414920b4eaf0b29eb1e6779e71f6208c164c2384841a885ea24b52045f5e1",
+              "lines": [
+                162,
+                164,
+                166,
+                170,
+                172,
+                184,
+                192,
+                264
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "lesson_id": "DR-056",
+      "expected_source_blob": "3f7d287b41bcd46c67b630f6190db29fcdaa959f",
+      "expected_script_sha256": "bb42502a69465eaf13d277e43078bfe024b10b77533fcd4a33b16ebeffc7d4e0",
+      "existing_max": 6,
+      "items": [
+        {
+          "id": "DR-056-D01",
+          "job_id": "DR-056-D01-script-043047-precision",
+          "mode": "revision",
+          "slide": {
+            "lessonId": "DR-056",
+            "articleKey": "2-12",
+            "title": "안보교육의 두 갈래",
+            "subtitle": "전 부대 공통과목이며 정치적 중립을 유지하여 실시한다.",
+            "layout": "equal",
+            "left": {
+              "title": "국방부 통제",
+              "subtitle": "제1항제1호가목",
+              "items": [
+                {
+                  "label": "원칙",
+                  "text": "국방부 표준교안 동영상으로 시청교육",
+                  "bold": false
+                },
+                {
+                  "label": "동영상 제한",
+                  "text": "표준교안 PPT로 훈련부대 지휘관이 교육",
+                  "bold": false
+                }
+              ]
+            },
+            "right": {
+              "title": "지휘관 교육",
+              "subtitle": "제1항제1호나목",
+              "items": [
+                {
+                  "label": "원칙",
+                  "text": "대(대)장급 이상 지휘관(영관장교)이 직접 교육",
+                  "bold": false
+                },
+                {
+                  "label": "필요시",
+                  "text": "부교관 운용, 사전 연구강의 실시",
+                  "bold": false
+                },
+                {
+                  "label": "내용",
+                  "text": "부대소개·작전계획·예비군임무,\n부대별 지역전사·훈련 유의사항",
+                  "bold": false
+                }
+              ]
+            },
+            "sourceArticle": "교육훈련 훈령 제12조",
+            "sourceClauses": [
+              "제1항제1호"
+            ],
+            "note": "세부내용은 각 군 지침에 따른다.",
             "evidence": [
               {
-                "claim": "여성예비군의 편성과 관리",
-                "quote": "① 여성예비군부대는 다음 각 호와 같이 편성한다.\n1. 여성예비군부대는 시(구가 없는 시)ㆍ군ㆍ구별 또는 직장예비군부대에 1개 소대 이상 편성할 수 있다.\n2. 부대 명칭은 여성예비군소대로 한다.\n3. 지역 및 직장예비군부대 예하부대로 편성하고, 여성예비군부대 지휘체계는 별표 3을 참조한다.\n4. 여성예비군부대 편성인원, 장비, 물자 기준은 별표 14와 같다.\n5. 여성예비군부대에 편성된 인원 및 장비ㆍ물자는 특별자치시, 시(구가 없는 시)ㆍ군ㆍ자치구의 예비군지역대에 관리하되, 예비군지역대가 없는 경우에는 예비군 기동대 또는 관리대대장이 지정하는 지역(직장)예비군부대에서 관리한다.\n6. 여성예비군 소대장의 임기는 2년이며, 연임할 수 있다.\n"
+                "claim": "정치적 중립",
+                "quote": "1. 안보교육은 투철한 국가 안보관과 대적관을 확립하고, 예비군의 역할과 사명감을 고양하는데 중점을 두고 정치적 중립을 유지하여 실시하며 국방부 통제 안보교육과 지휘관 교육으로 다음 각 목과 같이 구분한다. 다만, 과학화예비군훈련장의 안보교육은 각 군 참모총장(해병대의 경우에는 해병대사령관을 말한다.)이 세부방법 등을 정하여 시행한다."
+              },
+              {
+                "claim": "동영상 자료",
+                "quote": "가. 국방부 통제 안보교육은「국방부 예비군 안보교육 표준교안」동영상 자료를 활용하여 시청교육을 실시하며, 동영상 교육 제한시「국방부 예비군 안보교육 표준교안」PPT자료를 활용하여 훈련부대 지휘관이 교육을 실시한다."
+              },
+              {
+                "claim": "직접교육을 원칙",
+                "quote": "1) 대(대)장급 이상 지휘관(영관장교)의 직접교육을 원칙으로 하되 필요시 부교관을 운용하며 사전 연구 강의를 실시한다."
+              },
+              {
+                "claim": "부대소개",
+                "quote": "2) 부대소개, 작전계획 및 예비군임무, 부대별 지역전사, 훈련 간 유의사항을 포함하되 세부내용은 각 군 지침에 따른다."
               }
             ],
-            "scriptRef": "DR-018",
+            "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000286712#J12-0:0",
+            "sourceVersion": "국방부훈령 제3216호",
+            "effectiveDate": "2026-10-14",
+            "scriptRef": "DR-056",
             "scriptEvidence": {
-              "source_git_blob": "a83b462a3a2e3570930b5dcf7251dd2a0e49ab2a",
-              "source_sha256": "aef46cdbba0ce737e55bff52cc507e2baed173d0f585c9528a44879090e1c022",
+              "source_git_blob": "3f7d287b41bcd46c67b630f6190db29fcdaa959f",
+              "source_sha256": "bb42502a69465eaf13d277e43078bfe024b10b77533fcd4a33b16ebeffc7d4e0",
               "lines": [
-                55,
-                57,
-                59,
-                81,
-                230
+                59
+              ]
+            }
+          }
+        },
+        {
+          "id": "DR-056-D02",
+          "job_id": "DR-056-D02-script-043047-precision",
+          "mode": "revision",
+          "slide": {
+            "lessonId": "DR-056",
+            "articleKey": "2-12",
+            "title": "개인화기 사격 발수 비교",
+            "subtitle": "연 1회 사격을 고려한 수준유지·기초사격능력 배양이 목적이다.",
+            "layout": "split",
+            "left": {
+              "title": "유형별 발수",
+              "subtitle": "제1항제2호가목",
+              "items": [
+                {
+                  "label": "동원훈련Ⅰ형",
+                  "text": "연습 5발 + 기록 5발 = 2회 10발",
+                  "bold": false
+                },
+                {
+                  "label": "Ⅱ형·기본훈련",
+                  "text": "5발 1회 사격",
+                  "bold": false
+                },
+                {
+                  "label": "권총",
+                  "text": "5발 1회, 필요시 5발 추가 가능",
+                  "bold": false
+                }
+              ]
+            },
+            "right": {
+              "title": "별도 기준·합격",
+              "subtitle": "제1항제2호가목",
+              "items": [
+                {
+                  "label": "관련 조항",
+                  "text": "제13조제4항의 별도 기준 적용",
+                  "bold": false
+                },
+                {
+                  "label": "합격 기준",
+                  "text": "개인화기 사격 합격기준은 각 군이 결정",
+                  "bold": false
+                },
+                {
+                  "label": "저격수요원",
+                  "text": "40발: 영점 10·연습 10·측정 20\n실거리 제한 시 축소사격",
+                  "bold": true
+                }
+              ]
+            },
+            "sourceArticle": "교육훈련 훈령 제12조",
+            "sourceClauses": [
+              "제1항제2호가목"
+            ],
+            "note": "권총과 소총은 구분해 별도로 실시. 연 1회이지 분기 1회가 아니다.",
+            "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000286712#J12-0:0",
+            "sourceVersion": "국방부훈령 제3216호",
+            "effectiveDate": "2026-10-14",
+            "scriptRef": "DR-056",
+            "scriptEvidence": {
+              "source_git_blob": "3f7d287b41bcd46c67b630f6190db29fcdaa959f",
+              "source_sha256": "bb42502a69465eaf13d277e43078bfe024b10b77533fcd4a33b16ebeffc7d4e0",
+              "lines": [
+                91,
+                93,
+                97,
+                101,
+                105,
+                106,
+                116,
+                118,
+                120,
+                122,
+                148,
+                156,
+                216,
+                217,
+                218
+              ]
+            }
+          }
+        },
+        {
+          "id": "DR-056-D06",
+          "job_id": "DR-056-D06-script-043047-precision",
+          "mode": "revision",
+          "slide": {
+            "lessonId": "DR-056",
+            "articleKey": "2-12",
+            "title": "사격 관련 결정권자 비교",
+            "subtitle": "사격자세 결정, 대체 승인, 횟수 증가 판단은 서로 다르다.",
+            "layout": "equal",
+            "left": {
+              "title": "현장 여건",
+              "subtitle": "제1항제2호가목6)",
+              "items": [
+                {
+                  "label": "사격자세",
+                  "text": "수임군부대장 또는 훈련담당부대장",
+                  "bold": false
+                },
+                {
+                  "label": "기준",
+                  "text": "엎드려쏴 또는 입사호 자세\n사격장 여건 고려",
+                  "bold": false
+                },
+                {
+                  "label": "권총",
+                  "text": "서서쏴 실시 및 안전대책 강구",
+                  "bold": false
+                }
+              ]
+            },
+            "right": {
+              "title": "승인·판단",
+              "subtitle": "제1항제2호가목7)·8)",
+              "items": [
+                {
+                  "label": "장비위주부대",
+                  "text": "각 군 총장(해병대사령관) 승인 후 주특기훈련 등으로 대체 가능",
+                  "bold": false
+                },
+                {
+                  "label": "횟수 증가",
+                  "text": "모든 유형: 장성급 지휘관 판단",
+                  "bold": true
+                }
+              ]
+            },
+            "sourceArticle": "교육훈련 훈령 제12조",
+            "sourceClauses": [
+              "제1항제2호가목6)~8)"
+            ],
+            "note": "사격자세 결정 주체는 소집부대장이 아니다.",
+            "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000286712#J12-0:0",
+            "sourceVersion": "국방부훈령 제3216호",
+            "effectiveDate": "2026-10-14",
+            "scriptRef": "DR-056",
+            "scriptEvidence": {
+              "source_git_blob": "3f7d287b41bcd46c67b630f6190db29fcdaa959f",
+              "source_sha256": "bb42502a69465eaf13d277e43078bfe024b10b77533fcd4a33b16ebeffc7d4e0",
+              "lines": [
+                126,
+                140,
+                142,
+                144,
+                146,
+                148,
+                156,
+                200,
+                201,
+                202
               ]
             }
           }
