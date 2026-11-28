@@ -1,6 +1,6 @@
 # DR-057 · 예비군 교육훈련 훈령 제13조, 동원예비군훈련
 
-도식 **4장** · 1600 × 1120 · 흑백 편집형 디자인
+도식 **8장** · 1600 × 1120 · 흑백 편집형 디자인
 
 [훈령 전체 목록](../../README.md) · [전체 매니페스트](../../diagrams-manifest.json)
 
@@ -12,6 +12,7 @@
 
 근거: [교육훈련 훈령 제13조](https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000286712#J13-0:0) · 국방부훈령 제3216호
 
+
 ## DR-057-D02 · 전시전환요원의 훈련 준비
 
 [WebP](DR-057-D02-editorial-v1.webp) · [PNG](DR-057-D02-editorial-v1.png) · [SVG 원본](DR-057-D02-editorial-v1.svg)
@@ -19,6 +20,7 @@
 ![전시전환요원의 훈련 준비](DR-057-D02-editorial-v1.webp)
 
 근거: [교육훈련 훈령 제13조](https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000286712#J13-0:0) · 국방부훈령 제3216호
+
 
 ## DR-057-D03 · 불시 동원훈련Ⅰ형 소집권자
 
@@ -28,6 +30,7 @@
 
 근거: [교육훈련 훈령 제13조](https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000286712#J13-0:0) · 국방부훈령 제3216호
 
+
 ## DR-057-D04 · Ⅱ형의 신분별 훈련방법
 
 [WebP](DR-057-D04-editorial-v1.webp) · [PNG](DR-057-D04-editorial-v1.png) · [SVG 원본](DR-057-D04-editorial-v1.svg)
@@ -35,3 +38,40 @@
 ![Ⅱ형의 신분별 훈련방법](DR-057-D04-editorial-v1.webp)
 
 근거: [교육훈련 훈령 제13조](https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000286712#J13-0:0) · 국방부훈령 제3216호
+
+
+## DR-057-D05 · 병력동원지원부대 훈련
+
+[WebP](DR-057-D05-editorial-v1.webp) · [PNG](DR-057-D05-editorial-v1.png) · [SVG 원본](DR-057-D05-editorial-v1.svg)
+
+![병력동원지원부대 훈련](DR-057-D05-editorial-v1.webp)
+
+근거: [교육훈련 훈령 제13조](https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000286712#J13-0:0) · 국방부훈령 제3216호
+
+
+## DR-057-D06 · 지휘서신과 학생예비군 수송
+
+[WebP](DR-057-D06-editorial-v1.webp) · [PNG](DR-057-D06-editorial-v1.png) · [SVG 원본](DR-057-D06-editorial-v1.svg)
+
+![지휘서신과 학생예비군 수송](DR-057-D06-editorial-v1.webp)
+
+근거: [교육훈련 훈령 제13조](https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000286712#J13-0:0) · 국방부훈령 제3216호
+
+
+## DR-057-D07 · Ⅱ형의 시기와 필수과목
+
+[WebP](DR-057-D07-editorial-v1.webp) · [PNG](DR-057-D07-editorial-v1.png) · [SVG 원본](DR-057-D07-editorial-v1.svg)
+
+![Ⅱ형의 시기와 필수과목](DR-057-D07-editorial-v1.webp)
+
+근거: [교육훈련 훈령 제13조](https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000286712#J13-0:0) · 국방부훈령 제3216호
+
+
+## DR-057-D08 · Ⅱ형 대상 통보와 결과 확인
+
+[WebP](DR-057-D08-editorial-v1.webp) · [PNG](DR-057-D08-editorial-v1.png) · [SVG 원본](DR-057-D08-editorial-v1.svg)
+
+![Ⅱ형 대상 통보와 결과 확인](DR-057-D08-editorial-v1.webp)
+
+근거: [교육훈련 훈령 제13조](https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000286712#J13-0:0) · 국방부훈령 제3216호
+

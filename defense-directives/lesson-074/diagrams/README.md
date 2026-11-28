@@ -12,7 +12,6 @@
 
 근거: [교육훈련 훈령 제30조](https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000286712#J30-0:0) · 국방부훈령 제3216호
 
-별도 자녀 등원 지연입소는 제11조제3항제5호의 요건 적용.
 
 ## DR-074-D02 · 입소 때와 훈련 중의 처리
 
@@ -22,6 +21,7 @@
 
 근거: [교육훈련 훈령 제30조](https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000286712#J30-0:0) · 국방부훈령 제3216호
 
+
 ## DR-074-D03 · 휴대폰 사용과 3차 귀가 예외
 
 [WebP](DR-074-D03-editorial-v1.webp) · [PNG](DR-074-D03-editorial-v1.png) · [SVG 원본](DR-074-D03-editorial-v1.svg)
@@ -30,6 +30,7 @@
 
 근거: [교육훈련 훈령 제30조](https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000286712#J30-0:0) · 국방부훈령 제3216호
 
+
 ## DR-074-D04 · 상비예비군 소집 중단
 
 [WebP](DR-074-D04-editorial-v1.webp) · [PNG](DR-074-D04-editorial-v1.png) · [SVG 원본](DR-074-D04-editorial-v1.svg)
@@ -37,3 +38,4 @@
 ![상비예비군 소집 중단](DR-074-D04-editorial-v1.webp)
 
 근거: [교육훈련 훈령 제30조](https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000286712#J30-0:0) · 국방부훈령 제3216호
+

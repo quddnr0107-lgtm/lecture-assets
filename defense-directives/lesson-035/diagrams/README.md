@@ -12,6 +12,7 @@
 
 근거: [조직·편성 훈령 제46조](https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000268674#J46-0:0) · 국방부훈령 제3104호
 
+
 ## DR-035-D02 · 무기·탄약의 보관과 확인
 
 [WebP](DR-035-D02-editorial-v1.webp) · [PNG](DR-035-D02-editorial-v1.png) · [SVG 원본](DR-035-D02-editorial-v1.svg)
@@ -20,7 +21,6 @@
 
 근거: [조직·편성 훈령 제46조](https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000268674#J46-0:0) · 국방부훈령 제3104호
 
-초과무기: 작전소요 또는 작전가용 예비군 수보다 초과한 무기
 
 ## DR-035-D03 · 무기의 출고와 즉시 회수
 
@@ -30,6 +30,7 @@
 
 근거: [조직·편성 훈령 제46조](https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000268674#J46-0:0) · 국방부훈령 제3104호
 
+
 ## DR-035-D04 · 개인지급과 분배계획
 
 [WebP](DR-035-D04-editorial-v1.webp) · [PNG](DR-035-D04-editorial-v1.png) · [SVG 원본](DR-035-D04-editorial-v1.svg)
@@ -37,3 +38,4 @@
 ![개인지급과 분배계획](DR-035-D04-editorial-v1.webp)
 
 근거: [조직·편성 훈령 제46조](https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000268674#J46-0:0) · 국방부훈령 제3104호
+
