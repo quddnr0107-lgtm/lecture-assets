@@ -66,24 +66,7 @@
     ]
   },
   "state": {
-    "active_run": {
-      "id": "dr-20261129-043047-next",
-      "started_at": "2026-11-29T04:30:47+09:00",
-      "lease_expires_at": "2026-11-29T06:30:47+09:00",
-      "status": "render_requested",
-      "lesson_ids": [
-        "DR-005",
-        "DR-056"
-      ],
-      "production_job_ids": [
-        "DR-005-D01-script-043047-precision",
-        "DR-005-D03-script-043047-precision",
-        "DR-056-D01-script-043047-precision",
-        "DR-056-D02-script-043047-precision",
-        "DR-056-D06-script-043047-precision"
-      ],
-      "expected_head": "9dc41ce4079936deeb5d639e6882306a4b1e541d"
-    },
+    "active_run": null,
     "last_successful_run": {
       "id": "dr-20261129-043047-visual",
       "status": "visual_checkpoint_completed",
@@ -132,7 +115,7 @@
       "visual_review": "3 rendered PNGs visually checked: no clipping or overlap"
     },
     "production_jobs_queued": 0,
-    "production_jobs_qa": 0,
+    "production_jobs_qa": 5,
     "production_jobs_completed": 181,
     "production_jobs_running": 5,
     "full_audit": {
@@ -14054,13 +14037,31 @@
           ]
         }
       ],
-      "status": "running",
-      "claimed_by": "dr-20261129-043047-next",
-      "claimed_at": "2026-11-29T04:30:47+09:00",
-      "lease_expires_at": "2026-11-29T06:30:47+09:00",
+      "status": "qa",
+      "claimed_by": null,
+      "claimed_at": null,
+      "lease_expires_at": null,
       "completed_at": null,
-      "outputs": [],
-      "visual_review": "pending"
+      "outputs": [
+        {
+          "path": "defense-directives/lesson-005/diagrams/DR-005-D01-editorial-v1.svg",
+          "bytes": 6551,
+          "sha256": "7bd0714dd43de6a14bba885a6f87f2ab2f3f1d26e2931783d8b0d9060852d16f"
+        },
+        {
+          "path": "defense-directives/lesson-005/diagrams/DR-005-D01-editorial-v1.png",
+          "bytes": 183530,
+          "sha256": "3924acc517e1e141d65ee9f88ae4706f47006b934a21a4447800c9ef2c843ee9"
+        },
+        {
+          "path": "defense-directives/lesson-005/diagrams/DR-005-D01-editorial-v1.webp",
+          "bytes": 55380,
+          "sha256": "95f81c1d1b38137b2dd97625806853887c42a871c163d9a540b5dee26843b48f"
+        }
+      ],
+      "visual_review": "pending",
+      "layout_errors": [],
+      "png_webp_pixel_equal": true
     },
     {
       "id": "DR-005-D03-script-043047-precision",
@@ -14087,13 +14088,31 @@
           ]
         }
       ],
-      "status": "running",
-      "claimed_by": "dr-20261129-043047-next",
-      "claimed_at": "2026-11-29T04:30:47+09:00",
-      "lease_expires_at": "2026-11-29T06:30:47+09:00",
+      "status": "qa",
+      "claimed_by": null,
+      "claimed_at": null,
+      "lease_expires_at": null,
       "completed_at": null,
-      "outputs": [],
-      "visual_review": "pending"
+      "outputs": [
+        {
+          "path": "defense-directives/lesson-005/diagrams/DR-005-D03-editorial-v1.svg",
+          "bytes": 6999,
+          "sha256": "bc0c1bb81fc81b3630582409bae231233c94125db1b44e7e10667a55c6e743bf"
+        },
+        {
+          "path": "defense-directives/lesson-005/diagrams/DR-005-D03-editorial-v1.png",
+          "bytes": 202499,
+          "sha256": "e7d3d53b4d037dcb2fbfdcb325915919507988c12727021fa2273e7b62fa21dc"
+        },
+        {
+          "path": "defense-directives/lesson-005/diagrams/DR-005-D03-editorial-v1.webp",
+          "bytes": 61556,
+          "sha256": "09926c46e8cb2315281d794cca1c200793b3b74bea8feddfa4aa2e66f6acc608"
+        }
+      ],
+      "visual_review": "pending",
+      "layout_errors": [],
+      "png_webp_pixel_equal": true
     },
     {
       "id": "DR-056-D01-script-043047-precision",
@@ -14117,13 +14136,31 @@
           ]
         }
       ],
-      "status": "running",
-      "claimed_by": "dr-20261129-043047-next",
-      "claimed_at": "2026-11-29T04:30:47+09:00",
-      "lease_expires_at": "2026-11-29T06:30:47+09:00",
+      "status": "qa",
+      "claimed_by": null,
+      "claimed_at": null,
+      "lease_expires_at": null,
       "completed_at": null,
-      "outputs": [],
-      "visual_review": "pending"
+      "outputs": [
+        {
+          "path": "defense-directives/lesson-056/diagrams/DR-056-D01-editorial-v1.svg",
+          "bytes": 5909,
+          "sha256": "0f07d80750eaeaf075013ef666c8e3850b8b9ed1f17fefcb51ea657cadba48c4"
+        },
+        {
+          "path": "defense-directives/lesson-056/diagrams/DR-056-D01-editorial-v1.png",
+          "bytes": 149207,
+          "sha256": "b9aac775cea9f5b0707733cf6c9ffb935d881c206c1b2500fa2f46acdc4804c8"
+        },
+        {
+          "path": "defense-directives/lesson-056/diagrams/DR-056-D01-editorial-v1.webp",
+          "bytes": 45576,
+          "sha256": "dec464711477865770c153ea54b12e1708eca4ae0342f92046f4ecc993fa7834"
+        }
+      ],
+      "visual_review": "pending",
+      "layout_errors": [],
+      "png_webp_pixel_equal": true
     },
     {
       "id": "DR-056-D02-script-043047-precision",
@@ -14148,13 +14185,31 @@
           ]
         }
       ],
-      "status": "running",
-      "claimed_by": "dr-20261129-043047-next",
-      "claimed_at": "2026-11-29T04:30:47+09:00",
-      "lease_expires_at": "2026-11-29T06:30:47+09:00",
+      "status": "qa",
+      "claimed_by": null,
+      "claimed_at": null,
+      "lease_expires_at": null,
       "completed_at": null,
-      "outputs": [],
-      "visual_review": "pending"
+      "outputs": [
+        {
+          "path": "defense-directives/lesson-056/diagrams/DR-056-D02-editorial-v1.svg",
+          "bytes": 6465,
+          "sha256": "3d1a118322b4509ff8786ca679fb1bfb3a8dc1cecc8bad57b68cf17ed3908e34"
+        },
+        {
+          "path": "defense-directives/lesson-056/diagrams/DR-056-D02-editorial-v1.png",
+          "bytes": 162190,
+          "sha256": "34a8427935d3cbc60388b743e9f8624faca7093dd14d751da7bf22515a70392d"
+        },
+        {
+          "path": "defense-directives/lesson-056/diagrams/DR-056-D02-editorial-v1.webp",
+          "bytes": 51250,
+          "sha256": "6d690cbb0cf01f6c1e74c6cb3a7fbeb6940bf02aabb7c14753f55e2e64f7c0c2"
+        }
+      ],
+      "visual_review": "pending",
+      "layout_errors": [],
+      "png_webp_pixel_equal": true
     },
     {
       "id": "DR-056-D06-script-043047-precision",
@@ -14181,13 +14236,31 @@
           ]
         }
       ],
-      "status": "running",
-      "claimed_by": "dr-20261129-043047-next",
-      "claimed_at": "2026-11-29T04:30:47+09:00",
-      "lease_expires_at": "2026-11-29T06:30:47+09:00",
+      "status": "qa",
+      "claimed_by": null,
+      "claimed_at": null,
+      "lease_expires_at": null,
       "completed_at": null,
-      "outputs": [],
-      "visual_review": "pending"
+      "outputs": [
+        {
+          "path": "defense-directives/lesson-056/diagrams/DR-056-D06-editorial-v1.svg",
+          "bytes": 5914,
+          "sha256": "9832d9242a4c84215372337a5a8c362499e41b1e65e7abd76e708ffe2690fc00"
+        },
+        {
+          "path": "defense-directives/lesson-056/diagrams/DR-056-D06-editorial-v1.png",
+          "bytes": 151704,
+          "sha256": "97e186d9151c878a11d8a25adb2b1d97af2bd0dd61739d4ab8a4185ce5123596"
+        },
+        {
+          "path": "defense-directives/lesson-056/diagrams/DR-056-D06-editorial-v1.webp",
+          "bytes": 47512,
+          "sha256": "31899ab2d92efe51f13c781a593efe4bdb58a43a273801e4b5558c87cd10eaca"
+        }
+      ],
+      "visual_review": "pending",
+      "layout_errors": [],
+      "png_webp_pixel_equal": true
     }
   ],
   "runs": [
@@ -15258,6 +15331,20 @@
       "asset_commit": "9dc41ce4079936deeb5d639e6882306a4b1e541d",
       "remaining_reviews": 22,
       "review_record": "defense-directives/diagrams/reviews/dr-20261129-043047-visual.json"
+    },
+    {
+      "id": "dr-20261129-043047-next",
+      "status": "rendered_pending_visual_qa",
+      "new_diagrams": 0,
+      "revised_diagrams": 5,
+      "completed_reviews": 0,
+      "diagram_ids": [
+        "DR-005-D01",
+        "DR-005-D03",
+        "DR-056-D01",
+        "DR-056-D02",
+        "DR-056-D06"
+      ]
     }
   ],
   "exam": {
