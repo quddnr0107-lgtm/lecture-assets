@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "exam": 80,
-  "run_id": "dr-20261129-053052-next",
+  "run_id": "dr-20261129-062952-next",
   "groups": [
     {
       "lesson_id": "DR-032",
@@ -11,7 +11,7 @@
       "items": [
         {
           "id": "DR-032-D01",
-          "job_id": "DR-032-D01-script-053052-precision",
+          "job_id": "DR-032-D01-script-062952-precision",
           "mode": "revision",
           "slide": {
             "lessonId": "DR-032",
@@ -25,7 +25,7 @@
               "items": [
                 {
                   "label": "제1호가목 · 대상",
-                  "text": "예하 관련 군부대·지역 및 직장예비군부대·직장예비군이 설치된 직장",
+                  "text": "동원·예비군업무 관장 예하 군부대,\n지역·직장예비군부대 및 직장예비군 설치 직장",
                   "bold": false
                 },
                 {
@@ -90,9 +90,12 @@
               "source_git_blob": "921e712e1bb6fdbae70781e05e94d9eadf3cda7a",
               "source_sha256": "2859de9ae6aad672b3b66e81d770b1b203a3b0610e60069ddf6b7f86b8b5da22",
               "lines": [
+                15,
                 27,
+                37,
                 43,
-                57
+                57,
+                125
               ]
             }
           }
@@ -106,89 +109,8 @@
       "existing_max": 3,
       "items": [
         {
-          "id": "DR-033-D01",
-          "job_id": "DR-033-D01-script-053052-precision",
-          "mode": "revision",
-          "slide": {
-            "lessonId": "DR-033",
-            "articleKey": "1-44",
-            "title": "거주불명자의 통지 절차",
-            "subtitle": "지역예비군과 직장예비군의 전달 불능 처리 경로를 구분한다.",
-            "layout": "equal",
-            "left": {
-              "title": "지역예비군",
-              "subtitle": "소집통지서 전달이 불가능할 때",
-              "items": [
-                {
-                  "label": "제2호가목1)가)",
-                  "text": "지휘관이 해당 읍·면·동장에게 거주불명 등록을 의뢰한다.",
-                  "bold": false
-                },
-                {
-                  "label": "제2호가목1)가)",
-                  "text": "결과를 관리대대장에게 제출·보고한다.",
-                  "bold": false
-                }
-              ]
-            },
-            "right": {
-              "title": "직장예비군",
-              "subtitle": "직장 내 소집통지서 전달 불가능 시",
-              "items": [
-                {
-                  "label": "제2호가목1)나) · 01",
-                  "text": "대원의 주소지로 등기우편(배달 증명)을 보낸다.",
-                  "bold": false
-                },
-                {
-                  "label": "제2호가목1)나) · 02",
-                  "text": "등기 송달 불가 시 주소지 지역예비군지휘관에게 주민등록지 거주사실확인 의뢰",
-                  "bold": false
-                },
-                {
-                  "label": "제2호가목1)나) · 03",
-                  "text": "거주불명 결과를 관리대대장에게 제출·보고한다.",
-                  "bold": false
-                }
-              ]
-            },
-            "sourceArticle": "조직·편성 훈령 제44조",
-            "sourceClauses": [
-              "제2호가목1)가)",
-              "제2호가목1)나)"
-            ],
-            "note": "",
-            "evidence": [
-              {
-                "claim": "지역예비군 전달불능 처리",
-                "quote": "(1) 지역예비군지휘관은 소집통지서 전달이 불가능한 경우 해당 읍ㆍ면ㆍ동장에게 거주불명 등록을 의뢰하고, 그 결과를 관리대대장에게 제출 및 보고한다."
-              },
-              {
-                "claim": "직장 등기우편 송부",
-                "quote": "(1) 직장예비군지휘관은 직장 내에서 소집통지서 전달이 불가능한 경우해당 예비군대원의 주소지로 등기우편(배달 증명)으로 송부한다."
-              },
-              {
-                "claim": "직장 거주사실확인 의뢰",
-                "quote": "(2) 직장예비군지휘관이 등기우편 송달이 불가능한 경우 해당 예비군대원의 주소지 지역예비군지휘관에게 주민등록지에 거주사실확인을 의뢰하고, 거주불명 결과를 관리대대장에게 제출 및 보고한다."
-              }
-            ],
-            "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000268674#J44-0:0",
-            "sourceVersion": "국방부훈령 제3104호",
-            "effectiveDate": "2025-11-14",
-            "scriptRef": "DR-033",
-            "scriptEvidence": {
-              "source_git_blob": "a1521e1cac7e9d2455b2bdd134e3516bee0d8f18",
-              "source_sha256": "70c9b5a008b701e2f526395aa198aa483e30be4df39fd6d3a55be9dfdf2cb522",
-              "lines": [
-                71,
-                89
-              ]
-            }
-          }
-        },
-        {
           "id": "DR-033-D02",
-          "job_id": "DR-033-D02-script-053052-precision",
+          "job_id": "DR-033-D02-script-062952-precision",
           "mode": "revision",
           "slide": {
             "lessonId": "DR-033",
@@ -202,12 +124,12 @@
               "items": [
                 {
                   "label": "제2호가목1)다)",
-                  "text": "거주불명 고발시기는 등록결과를 접수한 때이다.",
+                  "text": "거주불명 등록 의뢰 후 등록결과를 접수한 때",
                   "bold": false
                 },
                 {
                   "label": "제2호가목2) · 30일",
-                  "text": "위반 발생 시 별지 제6호서식에 증거자료 첨부, 30일 이내 관리대대장에게 제출·보고",
+                  "text": "예비군법 위반 발생 시 별지 제6호서식에 증거자료 첨부, 30일 이내 관리대대장에게 제출·보고",
                   "bold": true
                 },
                 {
@@ -219,7 +141,7 @@
             },
             "right": {
               "title": "고발 이전 전출",
-              "subtitle": "현 소속 부대에 서류 이송",
+              "subtitle": "타 지역 전출 시 현 소속 부대에 서류 이송",
               "items": [
                 {
                   "label": "제2호가목3) · 이송",
@@ -263,87 +185,167 @@
               "source_git_blob": "a1521e1cac7e9d2455b2bdd134e3516bee0d8f18",
               "source_sha256": "70c9b5a008b701e2f526395aa198aa483e30be4df39fd6d3a55be9dfdf2cb522",
               "lines": [
+                91,
+                103,
                 107,
                 119,
-                193
+                123,
+                135,
+                187,
+                193,
+                194
               ]
             }
           }
-        },
+        }
+      ]
+    },
+    {
+      "lesson_id": "DR-056",
+      "expected_source_blob": "3f7d287b41bcd46c67b630f6190db29fcdaa959f",
+      "expected_script_sha256": "bb42502a69465eaf13d277e43078bfe024b10b77533fcd4a33b16ebeffc7d4e0",
+      "existing_max": 6,
+      "items": [
         {
-          "id": "DR-033-D03",
-          "job_id": "DR-033-D03-script-053052-precision",
+          "id": "DR-056-D02",
+          "job_id": "DR-056-D02-script-062952-precision",
           "mode": "revision",
           "slide": {
-            "lessonId": "DR-033",
-            "articleKey": "1-44",
-            "title": "고발심사위원회와 경찰 통보",
-            "subtitle": "위원회 구성과 심의 이후 14일의 기준시점을 확인한다.",
+            "lessonId": "DR-056",
+            "articleKey": "2-12",
+            "title": "개인화기 사격 발수 비교",
+            "subtitle": "연 1회 사격을 고려한 수준유지·기초사격능력 배양이 목적이다.",
             "layout": "split",
             "left": {
-              "title": "고발심사위원회",
-              "subtitle": "관리대대장이 구성·심의",
+              "title": "유형별 발수",
+              "subtitle": "제1항제2호가목",
               "items": [
                 {
-                  "label": "제2호나목1) · 위원장",
-                  "text": "관리대대장이 위원장을 맡는다.",
+                  "label": "동원훈련Ⅰ형",
+                  "text": "연습 5발 + 기록 5발 = 2회 10발",
                   "bold": false
                 },
                 {
-                  "label": "제2호나목1) · 위원",
-                  "text": "위원장과 별도로 3인 이상의 위원으로 구성한다.",
-                  "bold": true
+                  "label": "Ⅱ형·기본훈련",
+                  "text": "5발 1회 사격",
+                  "bold": false
                 },
                 {
-                  "label": "제2호나목1) · 직무대리",
-                  "text": "관리대대장 불참의 부득이한 사유가 있으면 지역대장이 직무를 대리한다.",
+                  "label": "권총",
+                  "text": "5발 1회, 필요시 5발 추가 가능",
                   "bold": false
                 }
               ]
             },
             "right": {
-              "title": "통보·기록",
-              "subtitle": "심의 후의 처리",
+              "title": "별도 기준·합격",
+              "subtitle": "제1항제2호가목",
               "items": [
                 {
-                  "label": "제2호나목1) · 14일",
-                  "text": "심의 후 14일 이내 별지 제6호서식 구비서류를 첨부하여 경찰서장에게 통보",
+                  "label": "관련 조항",
+                  "text": "간부 및 공군 병: 제13조제4항 적용",
+                  "bold": false
+                },
+                {
+                  "label": "합격 기준",
+                  "text": "개인화기 사격 합격기준은 각 군이 결정",
+                  "bold": false
+                },
+                {
+                  "label": "저격수요원",
+                  "text": "40발: 영점 10·연습 10·측정 20\n실거리 제한 시 축소사격",
+                  "bold": true
+                }
+              ]
+            },
+            "sourceArticle": "교육훈련 훈령 제12조",
+            "sourceClauses": [
+              "제1항제2호가목"
+            ],
+            "note": "권총과 소총은 구분해 별도로 실시. 연 1회이지 분기 1회가 아니다.",
+            "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000286712#J12-0:0",
+            "sourceVersion": "국방부훈령 제3216호",
+            "effectiveDate": "2026-10-14",
+            "scriptRef": "DR-056",
+            "scriptEvidence": {
+              "source_git_blob": "3f7d287b41bcd46c67b630f6190db29fcdaa959f",
+              "source_sha256": "bb42502a69465eaf13d277e43078bfe024b10b77533fcd4a33b16ebeffc7d4e0",
+              "lines": [
+                101,
+                105,
+                106,
+                116,
+                118,
+                120,
+                122,
+                218
+              ]
+            }
+          }
+        },
+        {
+          "id": "DR-056-D07",
+          "job_id": "DR-056-D07-script-062952-precision",
+          "mode": "new",
+          "slide": {
+            "lessonId": "DR-056",
+            "articleKey": "2-12",
+            "title": "훈련 안전관리의 통제 책임",
+            "subtitle": "통제 책임과 현장 안전관리의 주체를 구분한다.",
+            "layout": "equal",
+            "left": {
+              "title": "총괄 통제",
+              "subtitle": "제1항제2호나목",
+              "items": [
+                {
+                  "label": "총괄",
+                  "text": "중앙통제관이 전체 통제",
                   "bold": true
                 },
                 {
-                  "label": "제2호나목2)",
-                  "text": "경찰서 결과를 접수하면 국방동원정보체계의 예비군 편성카드에 기록한다.",
+                  "label": "현장",
+                  "text": "좌·우선통제관은 중앙통제관의 통제를 받음",
                   "bold": false
                 }
               ]
             },
-            "sourceArticle": "조직·편성 훈령 제44조",
-            "sourceClauses": [
-              "제2호나목"
-            ],
-            "note": "",
-            "evidence": [
-              {
-                "claim": "위원장 및 3인 이상 위원 구성·14일통보·직무대리",
-                "quote": "1) 관리대대장은 예비군지휘관으로부터 보고받은 위반자를 종합하여위원장(관리대대장) 및 3인 이상의 위원으로 하는 고발심사위원회를 구성 심의하고, 심의 후 14일 이내 별지 제6호서식에 의한 구비서류를 첨부하여 경찰서장에게 통보한다. 다만, 관리대대장이 부득이한 사유로 위원회에 참석할 수 없을 경우 지역대장이 그 직무를 대리하여 수행한다."
-              },
-              {
-                "claim": "결과 기록",
-                "quote": "2) 경찰서로부터 결과 접수 시 국방동원정보체계의 예비군 편성카드에결과를 기록한다."
-              }
-            ],
-            "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000268674#J44-0:0",
-            "sourceVersion": "국방부훈령 제3104호",
-            "effectiveDate": "2025-11-14",
-            "scriptRef": "DR-033",
-            "scriptEvidence": {
-              "source_git_blob": "a1521e1cac7e9d2455b2bdd134e3516bee0d8f18",
-              "source_sha256": "70c9b5a008b701e2f526395aa198aa483e30be4df39fd6d3a55be9dfdf2cb522",
-              "lines": [
-                139,
-                153
+            "right": {
+              "title": "현장 안전관리",
+              "subtitle": "제1항제2호다목",
+              "items": [
+                {
+                  "label": "사수통제원",
+                  "text": "중앙통제관의 지시에 따라 사수 통제",
+                  "bold": false
+                },
+                {
+                  "label": "편성 예외",
+                  "text": "현역 편성 곤란 시 훈련부대장 판단 하 예비전력관리 업무담당자 편성 가능",
+                  "bold": true
+                }
               ]
-            }
+            },
+            "sourceArticle": "교육훈련 훈령 제12조",
+            "sourceClauses": [
+              "제1항제2호나목",
+              "제1항제2호다목"
+            ],
+            "note": "훈련 안전관리는 중앙통제관의 통제 아래 이루어진다.",
+            "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000286712#J12-0:0",
+            "sourceVersion": "국방부훈령 제3216호",
+            "effectiveDate": "2026-10-14",
+            "scriptRef": "DR-056",
+            "scriptEvidence": {
+              "source_git_blob": "3f7d287b41bcd46c67b630f6190db29fcdaa959f",
+              "source_sha256": "bb42502a69465eaf13d277e43078bfe024b10b77533fcd4a33b16ebeffc7d4e0",
+              "lines": [
+                162,
+                166,
+                170,
+                180
+              ]
+            },
+            "evidence": []
           }
         }
       ]
