@@ -12,6 +12,7 @@
 
 근거: [조직·편성 훈령 제15조](https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000268674#J15-0:0) · 국방부훈령 제3104호
 
+
 ## DR-015-D02 · 직장부대 규모 조정과 해체
 
 [WebP](DR-015-D02-editorial-v1.webp) · [PNG](DR-015-D02-editorial-v1.png) · [SVG 원본](DR-015-D02-editorial-v1.svg)
@@ -20,6 +21,7 @@
 
 근거: [조직·편성 훈령 제15조](https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000268674#J15-0:0) · 국방부훈령 제3104호
 
+
 ## DR-015-D03 · 해체 뒤 장비 처리와 재편성
 
 [WebP](DR-015-D03-editorial-v1.webp) · [PNG](DR-015-D03-editorial-v1.png) · [SVG 원본](DR-015-D03-editorial-v1.svg)
@@ -27,3 +29,4 @@
 ![해체 뒤 장비 처리와 재편성](DR-015-D03-editorial-v1.webp)
 
 근거: [조직·편성 훈령 제15조](https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000268674#J15-0:0) · 국방부훈령 제3104호
+

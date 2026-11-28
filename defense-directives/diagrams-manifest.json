@@ -17,7 +17,7 @@
   "coverage": {
     "expected_lessons": 78,
     "included_lessons": 78,
-    "diagrams": 240,
+    "diagrams": 245,
     "missing_lessons": []
   },
   "law_versions": [
@@ -226,11 +226,14 @@
     {
       "id": "DR-014",
       "title": "예비군 조직·편성과 운영에 관한 훈령 제14조, 편성방법",
-      "diagram_count": 3,
+      "diagram_count": 6,
       "diagram_ids": [
         "DR-014-D01",
         "DR-014-D02",
-        "DR-014-D03"
+        "DR-014-D03",
+        "DR-014-D04",
+        "DR-014-D05",
+        "DR-014-D06"
       ],
       "path": "defense-directives/lesson-014/diagrams/",
       "script_ref": "DR-014"
@@ -272,11 +275,13 @@
     {
       "id": "DR-018",
       "title": "예비군 조직·편성과 운영에 관한 훈령 제18조, 여성예비군 편성",
-      "diagram_count": 3,
+      "diagram_count": 5,
       "diagram_ids": [
         "DR-018-D01",
         "DR-018-D02",
-        "DR-018-D03"
+        "DR-018-D03",
+        "DR-018-D04",
+        "DR-018-D05"
       ],
       "path": "defense-directives/lesson-018/diagrams/",
       "script_ref": "DR-018"
@@ -3503,28 +3508,44 @@
       "source_url": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000268674#J14-0:0",
       "source_version": "국방부훈령 제3104호",
       "effective_date": "2025-11-14",
-      "note": "",
+      "note": "대학원 특수·연구·관리과정 제외. 동원대상 제외가 아니다.",
       "width": 1600,
       "height": 1120,
       "body_font_size": 36,
       "files": {
         "svg": {
           "path": "defense-directives/lesson-014/diagrams/DR-014-D02-editorial-v1.svg",
-          "bytes": 5862,
-          "sha256": "b927e5b0082e7c64b2e631a2b95e6084f5caa427ed19b39d73a2d84482ecccd8"
+          "bytes": 6090,
+          "sha256": "d9a788d6f5d3142c5578cf52396fbfb7cb2793755b3f9ba4a5a10680000a334f"
         },
         "png": {
           "path": "defense-directives/lesson-014/diagrams/DR-014-D02-editorial-v1.png",
-          "bytes": 146030,
-          "sha256": "e8203e3dd61037575dc86538f4262f253233e23bb6b787d378313467b45f6c98"
+          "bytes": 157332,
+          "sha256": "148af2338d16f8e47924acfd92a86f1e2101348eb51738d6b752458476675193"
         },
         "webp": {
           "path": "defense-directives/lesson-014/diagrams/DR-014-D02-editorial-v1.webp",
-          "bytes": 46348,
-          "sha256": "34682197a61bdbdd2a9ba70aa7ee1795b4de82dfab33a1a68cd5b600ed8aa934"
+          "bytes": 50162,
+          "sha256": "70fc674c51024ad73f20d0dafa27d0bbfd50dc6b89a80d426b020d3ff0ad8112"
         }
       },
-      "script_ref": "DR-014"
+      "script_ref": "DR-014",
+      "script_evidence": {
+        "source_git_blob": "c49c3344fd9e3891e3e308f07443495f59321c3b",
+        "source_sha256": "08368482fce9b32c5649b356fc4aaa7cc4e690e99169958dff79b02aafc97130",
+        "lines": [
+          137,
+          138,
+          139,
+          140,
+          141,
+          153,
+          157,
+          163,
+          173,
+          177
+        ]
+      }
     },
     {
       "id": "DR-014-D03",
@@ -3565,6 +3586,158 @@
       "script_ref": "DR-014"
     },
     {
+      "id": "DR-014-D04",
+      "lecture_id": "DR-014",
+      "lesson_number": 14,
+      "title": "별표 11·12·13의 역할",
+      "article": "조직·편성 훈령 제14조",
+      "article_key": "1-14",
+      "source_clauses": [
+        "제1항제1호·제2호",
+        "제3항제3호·제4호"
+      ],
+      "source_url": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000268674#J14-0:0",
+      "source_version": "국방부훈령 제3104호",
+      "effective_date": "2025-11-14",
+      "note": "11·13은 편성기구도, 12는 본부요원 편성기준 및 직급.",
+      "width": 1600,
+      "height": 1120,
+      "body_font_size": 36,
+      "files": {
+        "svg": {
+          "path": "defense-directives/lesson-014/diagrams/DR-014-D04-editorial-v1.svg",
+          "bytes": 5394,
+          "sha256": "a12c71757ed0eb6cce25061499403c520b4ad6deb1d77f1ef743a80903ed1fbb"
+        },
+        "png": {
+          "path": "defense-directives/lesson-014/diagrams/DR-014-D04-editorial-v1.png",
+          "bytes": 129155,
+          "sha256": "57568b924741b4f9c007dc4d50b29b8d698ece73ed21cd689c67304e70ffaeb4"
+        },
+        "webp": {
+          "path": "defense-directives/lesson-014/diagrams/DR-014-D04-editorial-v1.webp",
+          "bytes": 41758,
+          "sha256": "8783bed550d90bd226db336f2439ce136e305e3e28950c65b754be77dd564917"
+        }
+      },
+      "script_ref": "DR-014",
+      "script_evidence": {
+        "source_git_blob": "c49c3344fd9e3891e3e308f07443495f59321c3b",
+        "source_sha256": "08368482fce9b32c5649b356fc4aaa7cc4e690e99169958dff79b02aafc97130",
+        "lines": [
+          23,
+          25,
+          35,
+          37,
+          179,
+          215,
+          216
+        ]
+      }
+    },
+    {
+      "id": "DR-014-D05",
+      "lecture_id": "DR-014",
+      "lesson_number": 14,
+      "title": "직장·대학 통합 편성의 원칙",
+      "article": "조직·편성 훈령 제14조",
+      "article_key": "1-14",
+      "source_clauses": [
+        "제1항제1호",
+        "제3항제4호",
+        "별표 11",
+        "별표 13"
+      ],
+      "source_url": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000268674#J14-0:0",
+      "source_version": "국방부훈령 제3104호",
+      "effective_date": "2025-11-14",
+      "note": "통합하되 혼합중대를 만드는 것이 아니다.",
+      "width": 1600,
+      "height": 1120,
+      "body_font_size": 36,
+      "files": {
+        "svg": {
+          "path": "defense-directives/lesson-014/diagrams/DR-014-D05-editorial-v1.svg",
+          "bytes": 6254,
+          "sha256": "5488b62ec365e594e6dfd18bfb1c7b0bb29b1e73881d5d531b00ceb85897bbf2"
+        },
+        "png": {
+          "path": "defense-directives/lesson-014/diagrams/DR-014-D05-editorial-v1.png",
+          "bytes": 161656,
+          "sha256": "6a162ee3a73e883776bb195ac6a7a70f09876b38c5dce761f05e3d0e123b1f76"
+        },
+        "webp": {
+          "path": "defense-directives/lesson-014/diagrams/DR-014-D05-editorial-v1.webp",
+          "bytes": 48722,
+          "sha256": "1412474942479ee4cbd812f20ae5ba7db7c0519b6962b81b76764322d20a235c"
+        }
+      },
+      "script_ref": "DR-014",
+      "script_evidence": {
+        "source_git_blob": "c49c3344fd9e3891e3e308f07443495f59321c3b",
+        "source_sha256": "08368482fce9b32c5649b356fc4aaa7cc4e690e99169958dff79b02aafc97130",
+        "lines": [
+          39,
+          41,
+          43,
+          47,
+          49,
+          51,
+          181,
+          217
+        ]
+      }
+    },
+    {
+      "id": "DR-014-D06",
+      "lecture_id": "DR-014",
+      "lesson_number": 14,
+      "title": "단일 직장 부대의 참모 겸임",
+      "article": "조직·편성 훈령 제14조",
+      "article_key": "1-14",
+      "source_clauses": [
+        "제1항제2호",
+        "별표 12"
+      ],
+      "source_url": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000268674#J14-0:0",
+      "source_version": "국방부훈령 제3104호",
+      "effective_date": "2025-11-14",
+      "note": "모든 참모를 대대장 및 중대장으로 단정하지 않는다.",
+      "width": 1600,
+      "height": 1120,
+      "body_font_size": 36,
+      "files": {
+        "svg": {
+          "path": "defense-directives/lesson-014/diagrams/DR-014-D06-editorial-v1.svg",
+          "bytes": 4842,
+          "sha256": "57de5fa8d3f609a0d6d092e3628c9760a64ed760c0da31cbcd8a8b75467fe7d6"
+        },
+        "png": {
+          "path": "defense-directives/lesson-014/diagrams/DR-014-D06-editorial-v1.png",
+          "bytes": 110744,
+          "sha256": "7fe8c4c5852a468f4eb8dbd17e86db513c378817e5de78a8c0086d77d89faf07"
+        },
+        "webp": {
+          "path": "defense-directives/lesson-014/diagrams/DR-014-D06-editorial-v1.webp",
+          "bytes": 36138,
+          "sha256": "a2d63608ec7d7cdf89b4bee6f4c961858c3dde7ec5a7b93d9f73b34f876ad085"
+        }
+      },
+      "script_ref": "DR-014",
+      "script_evidence": {
+        "source_git_blob": "c49c3344fd9e3891e3e308f07443495f59321c3b",
+        "source_sha256": "08368482fce9b32c5649b356fc4aaa7cc4e690e99169958dff79b02aafc97130",
+        "lines": [
+          55,
+          57,
+          59,
+          63,
+          65,
+          218
+        ]
+      }
+    },
+    {
       "id": "DR-015-D01",
       "lecture_id": "DR-015",
       "lesson_number": 15,
@@ -3577,28 +3750,48 @@
       "source_url": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000268674#J15-0:0",
       "source_version": "국방부훈령 제3104호",
       "effective_date": "2025-11-14",
-      "note": "",
+      "note": "산업단지 관리자를 포함. 부대규모 조정도 같은 절차. 요청서 접수일부터 10일 이내 회신(시행규칙).",
       "width": 1600,
       "height": 1120,
       "body_font_size": 36,
       "files": {
         "svg": {
           "path": "defense-directives/lesson-015/diagrams/DR-015-D01-editorial-v1.svg",
-          "bytes": 5956,
-          "sha256": "18ea1d9a76ed5611f5b29988f18a94716c5d793bb44d63c9b72bf77058ffff43"
+          "bytes": 6585,
+          "sha256": "3fa296a528b4c26c9c0b684832a75d15c5135950dc1345d88f676067f606cb15"
         },
         "png": {
           "path": "defense-directives/lesson-015/diagrams/DR-015-D01-editorial-v1.png",
-          "bytes": 171371,
-          "sha256": "4ed61afe4af8e4307167f34da666ed4afbdf420882ef8fef71b882cb3577fa13"
+          "bytes": 195583,
+          "sha256": "2ca742e4e4e10435537013765c11f21eb3fbcbde55e00ec1c81f8e686b6cc3d9"
         },
         "webp": {
           "path": "defense-directives/lesson-015/diagrams/DR-015-D01-editorial-v1.webp",
-          "bytes": 53398,
-          "sha256": "5b25d4ae70481eba7a3109141ccef05dc503cae38d7548a01ea76c8f399ab946"
+          "bytes": 61430,
+          "sha256": "757b223b71acc608925e050dd7aca09fa4cddad6a75c3f7f131fa599e2abbd58"
         }
       },
-      "script_ref": "DR-015"
+      "script_ref": "DR-015",
+      "script_evidence": {
+        "source_git_blob": "8edbfb4426dcfed074e5f58dedbb7695b10ef1cb",
+        "source_sha256": "e588ffa01bba7dd52550f285830c868b81a9faa6a29d0791d97d915bb0cd0d9d",
+        "lines": [
+          35,
+          39,
+          43,
+          45,
+          47,
+          63,
+          67,
+          71,
+          77,
+          81,
+          85,
+          103,
+          222,
+          224
+        ]
+      }
     },
     {
       "id": "DR-015-D02",
@@ -3614,28 +3807,47 @@
       "source_url": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000268674#J15-0:0",
       "source_version": "국방부훈령 제3104호",
       "effective_date": "2025-11-14",
-      "note": "",
+      "note": "군은 요구·의견, 지방병무청장은 통보·조치, 직장의 장은 실제 조정·해체.",
       "width": 1600,
       "height": 1120,
       "body_font_size": 36,
       "files": {
         "svg": {
           "path": "defense-directives/lesson-015/diagrams/DR-015-D02-editorial-v1.svg",
-          "bytes": 6308,
-          "sha256": "c0b3b4bee0119501e72c8c04e1aa5e975ab07aa2ae2b49ffb7dd0dd158223c33"
+          "bytes": 6455,
+          "sha256": "cc918c29691b31d39af2720f46d07857089ae06cd722bb2672bdc9d7c1f31a00"
         },
         "png": {
           "path": "defense-directives/lesson-015/diagrams/DR-015-D02-editorial-v1.png",
-          "bytes": 174629,
-          "sha256": "6984d0c1a6426b7071e4d69d39cf4f6bed51694a98078617d61fd2ac729b849b"
+          "bytes": 202299,
+          "sha256": "05cb508b57d09581bcdf4b624670d143ddb804e93f47300a94ae63193c22f367"
         },
         "webp": {
           "path": "defense-directives/lesson-015/diagrams/DR-015-D02-editorial-v1.webp",
-          "bytes": 52504,
-          "sha256": "05bb435d8df2105d8536709c3792cb6c06ee109723bb661932aaab2d4417f025"
+          "bytes": 61192,
+          "sha256": "0a38b4b1921c76ff8cf45b18ce183b05e0ff02405885c17a834fdaade32b24ad"
         }
       },
-      "script_ref": "DR-015"
+      "script_ref": "DR-015",
+      "script_evidence": {
+        "source_git_blob": "8edbfb4426dcfed074e5f58dedbb7695b10ef1cb",
+        "source_sha256": "e588ffa01bba7dd52550f285830c868b81a9faa6a29d0791d97d915bb0cd0d9d",
+        "lines": [
+          119,
+          123,
+          127,
+          133,
+          143,
+          147,
+          157,
+          163,
+          173,
+          226,
+          227,
+          228,
+          229
+        ]
+      }
     },
     {
       "id": "DR-015-D03",
@@ -3653,28 +3865,43 @@
       "source_url": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000268674#J15-0:0",
       "source_version": "국방부훈령 제3104호",
       "effective_date": "2025-11-14",
-      "note": "",
+      "note": "해체일 기준 1년. 추가 지시권자는 국방부장관.",
       "width": 1600,
       "height": 1120,
       "body_font_size": 36,
       "files": {
         "svg": {
           "path": "defense-directives/lesson-015/diagrams/DR-015-D03-editorial-v1.svg",
-          "bytes": 5774,
-          "sha256": "57d402a8203f29b64ec6b57b048574077489432e52481ea33ed1aa4feb6b5553"
+          "bytes": 6524,
+          "sha256": "6254118d72e7bf498e7c05a37c77646faf10639a35ae29059d2c245b4e180087"
         },
         "png": {
           "path": "defense-directives/lesson-015/diagrams/DR-015-D03-editorial-v1.png",
-          "bytes": 149691,
-          "sha256": "32d062dfdc82eaf16daa97aa2b0c55a925367eb255cca6ca0c267b278bdbccda"
+          "bytes": 176003,
+          "sha256": "8b98e47a327f04d9b9d3da6e2b4a56e4f06620244a1af9693ee1b0a4c5a72e25"
         },
         "webp": {
           "path": "defense-directives/lesson-015/diagrams/DR-015-D03-editorial-v1.webp",
-          "bytes": 45172,
-          "sha256": "63a4717780a4818ff3f81482871ce068b341521af6b005e108bd8bcfd8d45bdd"
+          "bytes": 53116,
+          "sha256": "d63873dfbbc6d4867b6ee03f962e7d93e5d1b52b692187a19762c4a8464bbd4d"
         }
       },
-      "script_ref": "DR-015"
+      "script_ref": "DR-015",
+      "script_evidence": {
+        "source_git_blob": "8edbfb4426dcfed074e5f58dedbb7695b10ef1cb",
+        "source_sha256": "e588ffa01bba7dd52550f285830c868b81a9faa6a29d0791d97d915bb0cd0d9d",
+        "lines": [
+          175,
+          177,
+          181,
+          195,
+          199,
+          205,
+          215,
+          230,
+          231
+        ]
+      }
     },
     {
       "id": "DR-016-D01",
@@ -3918,28 +4145,44 @@
       "source_url": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000268674#J18-0:0",
       "source_version": "국방부훈령 제3104호",
       "effective_date": "2025-11-14",
-      "note": "",
+      "note": "창설식 세부절차는 각 군 참모총장이 정한다.",
       "width": 1600,
       "height": 1120,
       "body_font_size": 36,
       "files": {
         "svg": {
           "path": "defense-directives/lesson-018/diagrams/DR-018-D02-editorial-v1.svg",
-          "bytes": 5935,
-          "sha256": "3577e8ffb46b7f855847db9185a90f7ab179f3af3e23755478c2b459c1af6cdf"
+          "bytes": 6323,
+          "sha256": "24fb97a3ee7624f34385de6059b42116518392434e2ce20e9a247ba35c0e212a"
         },
         "png": {
           "path": "defense-directives/lesson-018/diagrams/DR-018-D02-editorial-v1.png",
-          "bytes": 154328,
-          "sha256": "fff610daa9555af7fa2881feffbaeb029097d1b1b4868692ecdf8eea30ddfd62"
+          "bytes": 167888,
+          "sha256": "c5836988a2c41a2c1e3a0f2ff6753fc38f8d0e565a23c78e906ea1fc804bad61"
         },
         "webp": {
           "path": "defense-directives/lesson-018/diagrams/DR-018-D02-editorial-v1.webp",
-          "bytes": 48708,
-          "sha256": "737eae817cecd71ccaad478a85960953b158829835768bef4b25a85d19f50c5b"
+          "bytes": 51508,
+          "sha256": "5275bf65b81c2d891c2a92fb14cca3be35bdaedaae1eda9988f4217f1a6c29c2"
         }
       },
-      "script_ref": "DR-018"
+      "script_ref": "DR-018",
+      "script_evidence": {
+        "source_git_blob": "a83b462a3a2e3570930b5dcf7251dd2a0e49ab2a",
+        "source_sha256": "aef46cdbba0ce737e55bff52cc507e2baed173d0f585c9528a44879090e1c022",
+        "lines": [
+          135,
+          139,
+          153,
+          171,
+          175,
+          187,
+          224,
+          225,
+          226,
+          227
+        ]
+      }
     },
     {
       "id": "DR-018-D03",
@@ -3954,28 +4197,139 @@
       "source_url": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000268674#J18-0:0",
       "source_version": "국방부훈령 제3104호",
       "effective_date": "2025-11-14",
-      "note": "",
+      "note": "편성승인이 아니라 해체승인이다.",
       "width": 1600,
       "height": 1120,
       "body_font_size": 36,
       "files": {
         "svg": {
           "path": "defense-directives/lesson-018/diagrams/DR-018-D03-editorial-v1.svg",
-          "bytes": 5736,
-          "sha256": "fc6f305c50eeb7f0ee398fe403a86e837abe538f3af1a36db6baaa6f16fae0bf"
+          "bytes": 6454,
+          "sha256": "31f7802fab3534d301d9fcb5a2eb6f336fb1beb14d20b6558dfff203ec6a3da0"
         },
         "png": {
           "path": "defense-directives/lesson-018/diagrams/DR-018-D03-editorial-v1.png",
-          "bytes": 144377,
-          "sha256": "5eddca16cc58af6bba48e1d013d97a19bcbd227b99454ecb1f7b2b0d2b26b9f9"
+          "bytes": 165703,
+          "sha256": "579ea8d083c1852ec67b66c0f7479a30e9eb481b4c2dcbd73da42def2b0e3e5e"
         },
         "webp": {
           "path": "defense-directives/lesson-018/diagrams/DR-018-D03-editorial-v1.webp",
-          "bytes": 44898,
-          "sha256": "11ba4f0135a4a7c23c1adee6256c4d165592dd8bae38a51802f5371c8b857b68"
+          "bytes": 49888,
+          "sha256": "b84e0be705abd40265f3c29cfd04d28fa53a3bdf9e8803860ba6cafc9a27960f"
         }
       },
-      "script_ref": "DR-018"
+      "script_ref": "DR-018",
+      "script_evidence": {
+        "source_git_blob": "a83b462a3a2e3570930b5dcf7251dd2a0e49ab2a",
+        "source_sha256": "aef46cdbba0ce737e55bff52cc507e2baed173d0f585c9528a44879090e1c022",
+        "lines": [
+          195,
+          197,
+          201,
+          211,
+          213,
+          228
+        ]
+      }
+    },
+    {
+      "id": "DR-018-D04",
+      "lecture_id": "DR-018",
+      "lesson_number": 18,
+      "title": "여성예비군 별표와 본부 인원",
+      "article": "조직·편성 훈령 제18조",
+      "article_key": "1-18",
+      "source_clauses": [
+        "제1항제3호·제4호",
+        "별표 3",
+        "별표 14"
+      ],
+      "source_url": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000268674#J18-0:0",
+      "source_version": "국방부훈령 제3104호",
+      "effective_date": "2025-11-14",
+      "note": "본부는 통신병이 아닌 전령. 인원 부족 시 3~4명.",
+      "width": 1600,
+      "height": 1120,
+      "body_font_size": 36,
+      "files": {
+        "svg": {
+          "path": "defense-directives/lesson-018/diagrams/DR-018-D04-editorial-v1.svg",
+          "bytes": 5526,
+          "sha256": "535f80fcc2ee40522e7487137e7203e0d129619c539fec593b743aa6a27b1b77"
+        },
+        "png": {
+          "path": "defense-directives/lesson-018/diagrams/DR-018-D04-editorial-v1.png",
+          "bytes": 140648,
+          "sha256": "28649b3cd4819b0a7b8d851c1c28b3824431ae357bb9e414495edc41db552701"
+        },
+        "webp": {
+          "path": "defense-directives/lesson-018/diagrams/DR-018-D04-editorial-v1.webp",
+          "bytes": 41504,
+          "sha256": "225ff957e1ff25fab4e83ec3af1838f482b0d09ac7a1f874243335396a795d2f"
+        }
+      },
+      "script_ref": "DR-018",
+      "script_evidence": {
+        "source_git_blob": "a83b462a3a2e3570930b5dcf7251dd2a0e49ab2a",
+        "source_sha256": "aef46cdbba0ce737e55bff52cc507e2baed173d0f585c9528a44879090e1c022",
+        "lines": [
+          49,
+          51,
+          53,
+          61,
+          63,
+          65,
+          220,
+          221
+        ]
+      }
+    },
+    {
+      "id": "DR-018-D05",
+      "lecture_id": "DR-018",
+      "lesson_number": 18,
+      "title": "여성예비군 분대 편성과 물자",
+      "article": "조직·편성 훈령 제18조",
+      "article_key": "1-18",
+      "source_clauses": [
+        "제1항제4호",
+        "별표 14"
+      ],
+      "source_url": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000268674#J18-0:0",
+      "source_version": "국방부훈령 제3104호",
+      "effective_date": "2025-11-14",
+      "note": "분대 종류는 의료구호·급식지원·기동홍보.",
+      "width": 1600,
+      "height": 1120,
+      "body_font_size": 36,
+      "files": {
+        "svg": {
+          "path": "defense-directives/lesson-018/diagrams/DR-018-D05-editorial-v1.svg",
+          "bytes": 5927,
+          "sha256": "f1b444846e8f124dfab4c3257a3ceb7f582b957afbdc737f5e83a6ef2fb2b3d2"
+        },
+        "png": {
+          "path": "defense-directives/lesson-018/diagrams/DR-018-D05-editorial-v1.png",
+          "bytes": 121969,
+          "sha256": "b9cf57b1f439c4a68d62c8bf1075091bdfd5ef808a3f284b202ed887b53b32ff"
+        },
+        "webp": {
+          "path": "defense-directives/lesson-018/diagrams/DR-018-D05-editorial-v1.webp",
+          "bytes": 36806,
+          "sha256": "8e9aca97d0221ab2f5beca204667a438998fdb85f969a99444d75e9bed73b563"
+        }
+      },
+      "script_ref": "DR-018",
+      "script_evidence": {
+        "source_git_blob": "a83b462a3a2e3570930b5dcf7251dd2a0e49ab2a",
+        "source_sha256": "aef46cdbba0ce737e55bff52cc507e2baed173d0f585c9528a44879090e1c022",
+        "lines": [
+          55,
+          57,
+          59,
+          230
+        ]
+      }
     },
     {
       "id": "DR-019-D01",
