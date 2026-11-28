@@ -3,7 +3,7 @@
   "subject": "defense-directives",
   "subject_name": "훈령",
   "created_at": "2026-11-27T10:25:00+09:00",
-  "updated_at": "2026-11-28T20:28:07+09:00",
+  "updated_at": "2026-11-28T21:22:15+09:00",
   "purpose": "제80회 기존 강의 스크립트 78편에 도식을 맞추고, 스크립트에 있는 학습 목적 중 필요한 내용만 보강한다.",
   "baseline": {
     "status": "files_completed",
@@ -66,37 +66,55 @@
     ]
   },
   "state": {
-    "active_run": null,
-    "last_successful_run": {
-      "id": "dr-20261128-192226-visual",
-      "status": "visual_checkpoint_completed",
-      "started_at": "2026-11-28T19:25:00+09:00",
-      "new_diagrams_confirmed": 5,
-      "revised_diagrams_confirmed": 2,
-      "completed_reviews": 0,
-      "visual_reviewed": [
-        "DR-005-D02",
-        "DR-005-D08",
-        "DR-054-D01",
-        "DR-054-D05",
-        "DR-054-D06",
-        "DR-056-D05",
-        "DR-071-D01",
-        "DR-071-D05",
-        "DR-054-D02",
-        "DR-054-D03",
-        "DR-054-D04"
+    "active_run": {
+      "id": "dr-20261128-212215-script",
+      "status": "running",
+      "started_at": "2026-11-28T21:22:15+09:00",
+      "lesson_ids": [
+        "DR-071"
       ],
-      "asset_commit": "f00cf0dcd03c9b5f3e2d584c379417f86d84a3df",
-      "remaining_reviews": 27,
-      "review_record": "defense-directives/diagrams/reviews/dr-20261128-192226-visual.json"
+      "diagram_ids": [
+        "DR-071-D02"
+      ],
+      "lease_expires_at": "2026-11-28T23:22:15+09:00"
+    },
+    "last_successful_run": {
+      "id": "dr-20261128-212215-visual",
+      "status": "visual_checkpoint_completed",
+      "started_at": "2026-11-28T21:22:15+09:00",
+      "new_diagrams_confirmed": 1,
+      "revised_diagrams_confirmed": 9,
+      "completed_reviews": 1,
+      "visual_reviewed": [
+        "DR-005-D03",
+        "DR-005-D04",
+        "DR-005-D06",
+        "DR-054-D03",
+        "DR-056-D02",
+        "DR-056-D03",
+        "DR-056-D04",
+        "DR-056-D06",
+        "DR-071-D01",
+        "DR-071-D02",
+        "DR-071-D03",
+        "DR-071-D04",
+        "DR-071-D05",
+        "DR-054-D01",
+        "DR-054-D02",
+        "DR-054-D04",
+        "DR-054-D05",
+        "DR-054-D06"
+      ],
+      "asset_commit": "9795f10809bf6682953a6bc1a62fd58f7535ab5c",
+      "remaining_reviews": 26,
+      "review_record": "defense-directives/diagrams/reviews/dr-20261128-212215-visual.json"
     },
     "coverage_reviews_total": 78,
-    "coverage_reviews_queued": 27,
-    "coverage_reviews_completed": 51,
-    "confirmed_production_jobs": 149,
+    "coverage_reviews_queued": 26,
+    "coverage_reviews_completed": 52,
+    "confirmed_production_jobs": 159,
     "diagrams_added_after_baseline": 50,
-    "diagrams_revised_after_baseline": 82,
+    "diagrams_revised_after_baseline": 91,
     "script_bindings_verified": 78,
     "last_correction": {
       "updated_at": "2026-11-27T11:59:19+09:00",
@@ -110,9 +128,9 @@
       "visual_review": "3 rendered PNGs visually checked: no clipping or overlap"
     },
     "production_jobs_queued": 0,
-    "production_jobs_qa": 10,
-    "production_jobs_completed": 149,
-    "production_jobs_running": 10,
+    "production_jobs_qa": 0,
+    "production_jobs_completed": 159,
+    "production_jobs_running": 1,
     "full_audit": {
       "id": "dr-full-audit-20261128",
       "status": "in_progress",
@@ -788,19 +806,11 @@
         "full_review_completed": false,
         "source_git_blob": "e119829698465fab59a5cdda4e40edf9fca6be9e",
         "source_sha256": "3f5414920b4eaf0b29eb1e6779e71f6208c164c2384841a885ea24b52045f5e1",
-        "uncovered_required_learning_objectives": [
-          "30–31·68행: 부대기 및 현판 수여의 위임 주체와 특별감사 위임 비교",
-          "162행: 예비군부대 지휘관 정의 및 독립 직장예비군소대장 포함",
-          "144·229–235행: 포상 조치 및 수탁 경찰서장 나목·사목 표현 검토"
-        ],
-        "visual_qa": "이번 보강 WebP 직접 검수 완료; 남은 원고 정밀 대조는 별도 표시",
-        "visual_review_commit": "f00cf0dcd03c9b5f3e2d584c379417f86d84a3df",
-        "pending_production_job_ids": [
-          "DR-005-D03-script-202807",
-          "DR-005-D04-script-202807",
-          "DR-005-D06-script-202807"
-        ],
-        "review_record": "defense-directives/diagrams/reviews/dr-20261128-192226-visual.json"
+        "uncovered_required_learning_objectives": [],
+        "visual_qa": "이번 보강 도식 지정 구간 실물 검수 통과",
+        "visual_review_commit": "9795f10809bf6682953a6bc1a62fd58f7535ab5c",
+        "pending_production_job_ids": [],
+        "review_record": "defense-directives/diagrams/reviews/dr-20261128-212215-visual.json"
       },
       "script_ref": "DR-005",
       "script_sha256": "3f5414920b4eaf0b29eb1e6779e71f6208c164c2384841a885ea24b52045f5e1",
@@ -810,8 +820,13 @@
         "DR-005-D05-script-142522",
         "DR-005-D06-script-142522",
         "DR-005-D07-script-142522",
+        "DR-005-D02-script-162738",
+        "DR-005-D06-script-162738",
         "DR-005-D02-script-182907",
-        "DR-005-D08-script-182907"
+        "DR-005-D08-script-182907",
+        "DR-005-D03-script-202807",
+        "DR-005-D04-script-202807",
+        "DR-005-D06-script-202807"
       ]
     },
     {
@@ -962,7 +977,7 @@
       "lesson_id": "DR-054",
       "title": "예비군 교육훈련 훈령 제10조, 소집방법",
       "priority": 15,
-      "status": "queued",
+      "status": "completed",
       "existing_diagram_count": 6,
       "existing_diagram_ids": [
         "DR-054-D01",
@@ -979,32 +994,42 @@
         "국방부훈령 제3216호"
       ],
       "output_directory": "defense-directives/lesson-054/diagrams/",
-      "input_fingerprint": null,
+      "input_fingerprint": {
+        "script_sha256": "1a3289c6e64971170d302817facad9a9d3c64bc8b87e885983454280ee1f579f",
+        "existing_svg_sha256": [
+          "3712b7e8d9eb4ef3265d1bb3b10ebbb149fae8ef59dda307ff9043d25aebffd0",
+          "da5f91bfca91ccba09b6ba7088b6ee4fec266ef804b180601450ab122b779b24",
+          "8482956a731c265dbb78e1b49f88c9eac40a19cedf58b7242fbed6788d54742f",
+          "9032c8e5c3c2d28b63f950d1d0d0a06d3bc2b599726726e10d0a7caa637eb184",
+          "41f4f336cd9ef4e367c94dedef387caad7f123f9aac16f79ce0d0aa9406e7003",
+          "d3e68f2e15fbb00ccc1dd189ca1b392ad3a51d36db0066410d7672bcacde14ed"
+        ],
+        "design_version": "editorial-v1"
+      },
       "claimed_by": null,
       "claimed_at": null,
       "lease_expires_at": null,
-      "completed_at": null,
+      "completed_at": "2026-11-28T21:22:15+09:00",
       "result": {
-        "full_review_completed": false,
-        "scope": "기존 제80회 원고와 구조화 도식 대조, 확인된 누락·표현 보완",
+        "full_review_completed": true,
+        "scope": "기존 원고 전문 1–164행과 D01–D06 도식 전체 대조 및 실제 이미지 검수",
         "source_git_blob": "1d254945393cb22f81facc46ec50d3e926579e6a",
         "source_sha256": "1a3289c6e64971170d302817facad9a9d3c64bc8b87e885983454280ee1f579f",
-        "visual_qa": "이번 보강 WebP 직접 검수 완료; 남은 원고 정밀 대조는 별도 표시",
-        "pending_production_job_ids": [
-          "DR-054-D03-script-202807"
-        ],
-        "visual_review_commit": "f00cf0dcd03c9b5f3e2d584c379417f86d84a3df",
-        "uncovered_required_learning_objectives": [
-          "100·128행: 전자고지 및 통지서 전달의 주체인 예비군지휘관을 D03 또는 D04에 명시"
-        ],
-        "review_record": "defense-directives/diagrams/reviews/dr-20261128-192226-visual.json"
+        "visual_qa": "이번 보강 도식 지정 구간 실물 검수 통과",
+        "pending_production_job_ids": [],
+        "visual_review_commit": "9795f10809bf6682953a6bc1a62fd58f7535ab5c",
+        "uncovered_required_learning_objectives": [],
+        "review_record": "defense-directives/diagrams/reviews/dr-20261128-212215-visual.json",
+        "coverage": "정기·불시 소집 근거·주체, 인터넷 31/30/23/22일·공시시각, 신청 효력·무단불참·휴일/전국단위, 모바일 16/15/7일, 차수별 수단·증빙·예외 및 주체. 132행의 개인 차수별 행정정리 원칙은 D06의 차수별 구분과 연결되는 보조 설명으로 별도 도식 불필요.",
+        "additional_diagrams_required": false
       },
       "script_ref": "DR-054",
       "script_sha256": "1a3289c6e64971170d302817facad9a9d3c64bc8b87e885983454280ee1f579f",
       "confirmed_production_job_ids": [
         "DR-054-D01-script-182907",
         "DR-054-D05-script-182907",
-        "DR-054-D06-script-182907"
+        "DR-054-D06-script-182907",
+        "DR-054-D03-script-202807"
       ]
     },
     {
@@ -1040,24 +1065,20 @@
         "scope": "기존 제80회 원고와 구조화 도식 대조, 확인된 누락·표현 보완",
         "source_git_blob": "3f7d287b41bcd46c67b630f6190db29fcdaa959f",
         "source_sha256": "bb42502a69465eaf13d277e43078bfe024b10b77533fcd4a33b16ebeffc7d4e0",
-        "visual_qa": "이번 보강 WebP 직접 검수 완료; 남은 원고 정밀 대조는 별도 표시",
-        "pending_production_job_ids": [
-          "DR-056-D02-script-202807",
-          "DR-056-D03-script-202807",
-          "DR-056-D04-script-202807",
-          "DR-056-D06-script-202807"
-        ],
-        "visual_review_commit": "f00cf0dcd03c9b5f3e2d584c379417f86d84a3df",
-        "uncovered_required_learning_objectives": [
-          "91·101·195–222행: 연 1회·수준유지·기초사격능력 및 원고의 시험 핵심 누락 검토",
-          "126–156·180·193행: 결정권자, 통제원 편성 예외, 안전절차의 전후 조건을 기존 도식과 정밀 대조"
-        ],
-        "review_record": "defense-directives/diagrams/reviews/dr-20261128-192226-visual.json"
+        "visual_qa": "이번 보강 도식 지정 구간 실물 검수 통과",
+        "pending_production_job_ids": [],
+        "visual_review_commit": "9795f10809bf6682953a6bc1a62fd58f7535ab5c",
+        "uncovered_required_learning_objectives": [],
+        "review_record": "defense-directives/diagrams/reviews/dr-20261128-212215-visual.json"
       },
       "script_ref": "DR-056",
       "script_sha256": "bb42502a69465eaf13d277e43078bfe024b10b77533fcd4a33b16ebeffc7d4e0",
       "confirmed_production_job_ids": [
-        "DR-056-D05-script-182907"
+        "DR-056-D05-script-182907",
+        "DR-056-D02-script-202807",
+        "DR-056-D03-script-202807",
+        "DR-056-D04-script-202807",
+        "DR-056-D06-script-202807"
       ]
     },
     {
@@ -1119,25 +1140,26 @@
       "completed_at": null,
       "result": {
         "full_review_completed": false,
-        "scope": "기존 제80회 원고와 구조화 도식 대조, 확인된 누락·표현 보완",
+        "scope": "원고 전문 1–171행, D01–D05 전체 대조 및 실물 확인",
         "source_git_blob": "869c8d8eb80efbba19eb02e9a719f65395751f42",
         "source_sha256": "8300580714187ba1f9e36b4c4b605c06d9570acf1ad072b5de787a5558a46b2c",
-        "visual_qa": "이번 보강 WebP 직접 검수 완료; 남은 원고 정밀 대조는 별도 표시",
+        "visual_qa": "이번 보강 도식 지정 구간 실물 검수 통과",
         "pending_production_job_ids": [
-          "DR-071-D01-script-182907",
-          "DR-071-D02-script-202807"
+          "DR-071-D02-script-212215-actor"
         ],
-        "visual_review_commit": "f00cf0dcd03c9b5f3e2d584c379417f86d84a3df",
+        "visual_review_commit": "9795f10809bf6682953a6bc1a62fd58f7535ab5c",
         "uncovered_required_learning_objectives": [
-          "49·59·63·157행: D01 보안대책을 군사시설 보안대책으로 명시(스크립트 시험 핵심)",
-          "69·77·85행: D02의 예산소요 제기 대상 및 예산편성지침 조건 명시 검토"
+          "69·73·77·85·87·159행: D02의 '각 군'을 각 군 참모총장(해병대사령관)으로 명확히 표시"
         ],
-        "review_record": "defense-directives/diagrams/reviews/dr-20261128-192226-visual.json"
+        "review_record": "defense-directives/diagrams/reviews/dr-20261128-212215-visual.json",
+        "coverage": "개방 조건·군사시설 보안, 예산 제기 대상·조건, 유형별 참가비 지급 주체·단위·예외 대조. D02 예산 요구 주체 직위 명시 보강 필요."
       },
       "script_ref": "DR-071",
       "script_sha256": "8300580714187ba1f9e36b4c4b605c06d9570acf1ad072b5de787a5558a46b2c",
       "confirmed_production_job_ids": [
-        "DR-071-D05-script-182907"
+        "DR-071-D01-script-182907",
+        "DR-071-D05-script-182907",
+        "DR-071-D02-script-202807"
       ]
     },
     {
@@ -11906,7 +11928,7 @@
       "script_sha256": "8300580714187ba1f9e36b4c4b605c06d9570acf1ad072b5de787a5558a46b2c",
       "design_version": "editorial-v1",
       "deduplication_key": "DR-071|8300580714187ba1f9e36b4c4b605c06d9570acf1ad072b5de787a5558a46b2c|17,23,29,33,35,37,39,45,49,59,63,65,157|민간 개방의 결정 주체·조건·각 군 지침 명시|editorial-v1",
-      "status": "qa",
+      "status": "completed",
       "claimed_by": null,
       "claimed_at": null,
       "lease_expires_at": null,
@@ -11951,11 +11973,11 @@
       ],
       "layout_errors": [],
       "png_webp_pixel_equal": true,
-      "visual_review": "pending",
-      "visual_reviewed_at": "2026-11-28T19:25:00+09:00",
-      "webp_git_blob": "1232ebb5260ba3fe7d70299c8645a839a9c45000",
-      "render_commit": "f00cf0dcd03c9b5f3e2d584c379417f86d84a3df",
-      "completed_at": null
+      "visual_review": "공개 WebP 실물 직접 검수: 문자·숫자 겹침 및 잘림 없음; 렌더러 1600×1120 PNG/WebP 픽셀 일치 확인. 원고 지정 구간 대조 통과.",
+      "visual_reviewed_at": "2026-11-28T21:22:15+09:00",
+      "webp_git_blob": "7391e8bdff56339165660e2fe392f094f17e4b1c",
+      "render_commit": "9795f10809bf6682953a6bc1a62fd58f7535ab5c",
+      "completed_at": "2026-11-28T21:22:15+09:00"
     },
     {
       "id": "DR-071-D05-script-182907",
@@ -12108,11 +12130,11 @@
           ]
         }
       ],
-      "status": "qa",
+      "status": "completed",
       "claimed_by": null,
       "claimed_at": null,
       "lease_expires_at": null,
-      "completed_at": null,
+      "completed_at": "2026-11-28T21:22:15+09:00",
       "outputs": [
         {
           "path": "defense-directives/lesson-071/diagrams/DR-071-D02-editorial-v1.svg",
@@ -12132,7 +12154,10 @@
       ],
       "layout_errors": [],
       "png_webp_pixel_equal": true,
-      "visual_review": "pending"
+      "visual_review": "공개 WebP 실물 직접 검수: 문자·숫자 겹침 및 잘림 없음; 렌더러 1600×1120 PNG/WebP 픽셀 일치 확인. 원고 지정 구간 대조 통과.",
+      "visual_reviewed_at": "2026-11-28T21:22:15+09:00",
+      "webp_git_blob": "af26dbff64c46cb5df6bdfb1121957e70e8d1ddd",
+      "render_commit": "9795f10809bf6682953a6bc1a62fd58f7535ab5c"
     },
     {
       "id": "DR-054-D03-script-202807",
@@ -12160,11 +12185,11 @@
           ]
         }
       ],
-      "status": "qa",
+      "status": "completed",
       "claimed_by": null,
       "claimed_at": null,
       "lease_expires_at": null,
-      "completed_at": null,
+      "completed_at": "2026-11-28T21:22:15+09:00",
       "outputs": [
         {
           "path": "defense-directives/lesson-054/diagrams/DR-054-D03-editorial-v1.svg",
@@ -12184,7 +12209,10 @@
       ],
       "layout_errors": [],
       "png_webp_pixel_equal": true,
-      "visual_review": "pending"
+      "visual_review": "공개 WebP 실물 직접 검수: 문자·숫자 겹침 및 잘림 없음; 렌더러 1600×1120 PNG/WebP 픽셀 일치 확인. 원고 지정 구간 대조 통과.",
+      "visual_reviewed_at": "2026-11-28T21:22:15+09:00",
+      "webp_git_blob": "65f00635aeb4da52424c69896d11ad20f4df7309",
+      "render_commit": "9795f10809bf6682953a6bc1a62fd58f7535ab5c"
     },
     {
       "id": "DR-005-D03-script-202807",
@@ -12214,11 +12242,11 @@
           ]
         }
       ],
-      "status": "qa",
+      "status": "completed",
       "claimed_by": null,
       "claimed_at": null,
       "lease_expires_at": null,
-      "completed_at": null,
+      "completed_at": "2026-11-28T21:22:15+09:00",
       "outputs": [
         {
           "path": "defense-directives/lesson-005/diagrams/DR-005-D03-editorial-v1.svg",
@@ -12238,7 +12266,10 @@
       ],
       "layout_errors": [],
       "png_webp_pixel_equal": true,
-      "visual_review": "pending"
+      "visual_review": "공개 WebP 실물 직접 검수: 문자·숫자 겹침 및 잘림 없음; 렌더러 1600×1120 PNG/WebP 픽셀 일치 확인. 원고 지정 구간 대조 통과.",
+      "visual_reviewed_at": "2026-11-28T21:22:15+09:00",
+      "webp_git_blob": "a22e38d06022a01522e8b8dfc1c268b4c42c9a6d",
+      "render_commit": "9795f10809bf6682953a6bc1a62fd58f7535ab5c"
     },
     {
       "id": "DR-005-D04-script-202807",
@@ -12269,11 +12300,11 @@
           ]
         }
       ],
-      "status": "qa",
+      "status": "completed",
       "claimed_by": null,
       "claimed_at": null,
       "lease_expires_at": null,
-      "completed_at": null,
+      "completed_at": "2026-11-28T21:22:15+09:00",
       "outputs": [
         {
           "path": "defense-directives/lesson-005/diagrams/DR-005-D04-editorial-v1.svg",
@@ -12293,7 +12324,10 @@
       ],
       "layout_errors": [],
       "png_webp_pixel_equal": true,
-      "visual_review": "pending"
+      "visual_review": "공개 WebP 실물 직접 검수: 문자·숫자 겹침 및 잘림 없음; 렌더러 1600×1120 PNG/WebP 픽셀 일치 확인. 원고 지정 구간 대조 통과.",
+      "visual_reviewed_at": "2026-11-28T21:22:15+09:00",
+      "webp_git_blob": "a6ed85ebfd072f503f089c66e7a86079bee03c25",
+      "render_commit": "9795f10809bf6682953a6bc1a62fd58f7535ab5c"
     },
     {
       "id": "DR-005-D06-script-202807",
@@ -12326,11 +12360,11 @@
           ]
         }
       ],
-      "status": "qa",
+      "status": "completed",
       "claimed_by": null,
       "claimed_at": null,
       "lease_expires_at": null,
-      "completed_at": null,
+      "completed_at": "2026-11-28T21:22:15+09:00",
       "outputs": [
         {
           "path": "defense-directives/lesson-005/diagrams/DR-005-D06-editorial-v1.svg",
@@ -12350,7 +12384,10 @@
       ],
       "layout_errors": [],
       "png_webp_pixel_equal": true,
-      "visual_review": "pending"
+      "visual_review": "공개 WebP 실물 직접 검수: 문자·숫자 겹침 및 잘림 없음; 렌더러 1600×1120 PNG/WebP 픽셀 일치 확인. 원고 지정 구간 대조 통과.",
+      "visual_reviewed_at": "2026-11-28T21:22:15+09:00",
+      "webp_git_blob": "76e404575a4b11fd0928856406f004c9e4a6cda2",
+      "render_commit": "9795f10809bf6682953a6bc1a62fd58f7535ab5c"
     },
     {
       "id": "DR-056-D02-script-202807",
@@ -12386,11 +12423,11 @@
           ]
         }
       ],
-      "status": "qa",
+      "status": "completed",
       "claimed_by": null,
       "claimed_at": null,
       "lease_expires_at": null,
-      "completed_at": null,
+      "completed_at": "2026-11-28T21:22:15+09:00",
       "outputs": [
         {
           "path": "defense-directives/lesson-056/diagrams/DR-056-D02-editorial-v1.svg",
@@ -12410,7 +12447,10 @@
       ],
       "layout_errors": [],
       "png_webp_pixel_equal": true,
-      "visual_review": "pending"
+      "visual_review": "공개 WebP 실물 직접 검수: 문자·숫자 겹침 및 잘림 없음; 렌더러 1600×1120 PNG/WebP 픽셀 일치 확인. 원고 지정 구간 대조 통과.",
+      "visual_reviewed_at": "2026-11-28T21:22:15+09:00",
+      "webp_git_blob": "9628ee87808ae14dbeb961f3ea2e62f71fa8a61e",
+      "render_commit": "9795f10809bf6682953a6bc1a62fd58f7535ab5c"
     },
     {
       "id": "DR-056-D03-script-202807",
@@ -12438,11 +12478,11 @@
           ]
         }
       ],
-      "status": "qa",
+      "status": "completed",
       "claimed_by": null,
       "claimed_at": null,
       "lease_expires_at": null,
-      "completed_at": null,
+      "completed_at": "2026-11-28T21:22:15+09:00",
       "outputs": [
         {
           "path": "defense-directives/lesson-056/diagrams/DR-056-D03-editorial-v1.svg",
@@ -12462,7 +12502,10 @@
       ],
       "layout_errors": [],
       "png_webp_pixel_equal": true,
-      "visual_review": "pending"
+      "visual_review": "공개 WebP 실물 직접 검수: 문자·숫자 겹침 및 잘림 없음; 렌더러 1600×1120 PNG/WebP 픽셀 일치 확인. 원고 지정 구간 대조 통과.",
+      "visual_reviewed_at": "2026-11-28T21:22:15+09:00",
+      "webp_git_blob": "84602ac0e7a04646a8d01094c4c5375235ab00af",
+      "render_commit": "9795f10809bf6682953a6bc1a62fd58f7535ab5c"
     },
     {
       "id": "DR-056-D04-script-202807",
@@ -12492,11 +12535,11 @@
           ]
         }
       ],
-      "status": "qa",
+      "status": "completed",
       "claimed_by": null,
       "claimed_at": null,
       "lease_expires_at": null,
-      "completed_at": null,
+      "completed_at": "2026-11-28T21:22:15+09:00",
       "outputs": [
         {
           "path": "defense-directives/lesson-056/diagrams/DR-056-D04-editorial-v1.svg",
@@ -12516,7 +12559,10 @@
       ],
       "layout_errors": [],
       "png_webp_pixel_equal": true,
-      "visual_review": "pending"
+      "visual_review": "공개 WebP 실물 직접 검수: 문자·숫자 겹침 및 잘림 없음; 렌더러 1600×1120 PNG/WebP 픽셀 일치 확인. 원고 지정 구간 대조 통과.",
+      "visual_reviewed_at": "2026-11-28T21:22:15+09:00",
+      "webp_git_blob": "c9290fdca0525a02e48c8172e3ac59bb45eb0352",
+      "render_commit": "9795f10809bf6682953a6bc1a62fd58f7535ab5c"
     },
     {
       "id": "DR-056-D06-script-202807",
@@ -12549,11 +12595,11 @@
           ]
         }
       ],
-      "status": "qa",
+      "status": "completed",
       "claimed_by": null,
       "claimed_at": null,
       "lease_expires_at": null,
-      "completed_at": null,
+      "completed_at": "2026-11-28T21:22:15+09:00",
       "outputs": [
         {
           "path": "defense-directives/lesson-056/diagrams/DR-056-D06-editorial-v1.svg",
@@ -12573,7 +12619,43 @@
       ],
       "layout_errors": [],
       "png_webp_pixel_equal": true,
-      "visual_review": "pending"
+      "visual_review": "공개 WebP 실물 직접 검수: 문자·숫자 겹침 및 잘림 없음; 렌더러 1600×1120 PNG/WebP 픽셀 일치 확인. 원고 지정 구간 대조 통과.",
+      "visual_reviewed_at": "2026-11-28T21:22:15+09:00",
+      "webp_git_blob": "56a98b0ba2aa5c57362b1a845d8d1bc2b7c5e43b",
+      "render_commit": "9795f10809bf6682953a6bc1a62fd58f7535ab5c"
+    },
+    {
+      "id": "DR-071-D02-script-212215-actor",
+      "lesson_id": "DR-071",
+      "type": "script_alignment_revision",
+      "target_diagram_id": "DR-071-D02",
+      "diagram_id": "DR-071-D02",
+      "learning_objective": "예산소요 제기·요구 주체의 정확한 직위 명시",
+      "script_ref": "DR-071",
+      "script_section": "69,73,77,85,87,159",
+      "script_sha256": "8300580714187ba1f9e36b4c4b605c06d9570acf1ad072b5de787a5558a46b2c",
+      "design_version": "editorial-v1",
+      "deduplication_key": "DR-071|8300580714187ba1f9e36b4c4b605c06d9570acf1ad072b5de787a5558a46b2c|69,73,77,85,87,159|예산소요 제기·요구 주체의 정확한 직위 명시|editorial-v1",
+      "evidence": [
+        {
+          "source_path": "docs/merged-lectures/훈령/본훈_2-27.txt",
+          "source_git_blob": "869c8d8eb80efbba19eb02e9a719f65395751f42",
+          "source_sha256": "8300580714187ba1f9e36b4c4b605c06d9570acf1ad072b5de787a5558a46b2c",
+          "line_numbers": [
+            69,
+            73,
+            77,
+            85,
+            87,
+            159
+          ]
+        }
+      ],
+      "status": "running",
+      "claimed_by": "dr-20261128-212215-script",
+      "claimed_at": "2026-11-28T21:22:15+09:00",
+      "lease_expires_at": "2026-11-28T23:22:15+09:00",
+      "completed_at": null
     }
   ],
   "runs": [
@@ -13361,6 +13443,48 @@
         "DR-056-D03",
         "DR-056-D04",
         "DR-056-D06"
+      ]
+    },
+    {
+      "id": "dr-20261128-212215-visual",
+      "status": "visual_checkpoint_completed",
+      "started_at": "2026-11-28T21:22:15+09:00",
+      "new_diagrams_confirmed": 1,
+      "revised_diagrams_confirmed": 9,
+      "completed_reviews": 1,
+      "visual_reviewed": [
+        "DR-005-D03",
+        "DR-005-D04",
+        "DR-005-D06",
+        "DR-054-D03",
+        "DR-056-D02",
+        "DR-056-D03",
+        "DR-056-D04",
+        "DR-056-D06",
+        "DR-071-D01",
+        "DR-071-D02",
+        "DR-071-D03",
+        "DR-071-D04",
+        "DR-071-D05",
+        "DR-054-D01",
+        "DR-054-D02",
+        "DR-054-D04",
+        "DR-054-D05",
+        "DR-054-D06"
+      ],
+      "asset_commit": "9795f10809bf6682953a6bc1a62fd58f7535ab5c",
+      "remaining_reviews": 26,
+      "review_record": "defense-directives/diagrams/reviews/dr-20261128-212215-visual.json"
+    },
+    {
+      "id": "dr-20261128-212215-script",
+      "status": "rendering_requested",
+      "started_at": "2026-11-28T21:22:15+09:00",
+      "lesson_ids": [
+        "DR-071"
+      ],
+      "diagram_ids": [
+        "DR-071-D02"
       ]
     }
   ],
