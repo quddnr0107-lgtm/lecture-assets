@@ -66,24 +66,7 @@
     ]
   },
   "state": {
-    "active_run": {
-      "id": "dr-20261129-053052-next",
-      "status": "running",
-      "started_at": "2026-11-29T05:30:52+09:00",
-      "lease_expires_at": "2026-11-29T07:30:52+09:00",
-      "lesson_ids": [
-        "DR-032",
-        "DR-033"
-      ],
-      "diagram_ids": [
-        "DR-032-D01",
-        "DR-033-D01",
-        "DR-033-D02",
-        "DR-033-D03"
-      ],
-      "coordinator_slots": 1,
-      "worker_slots": 3
-    },
+    "active_run": null,
     "last_successful_run": {
       "id": "dr-20261129-053052-visual",
       "status": "visual_checkpoint_completed",
@@ -128,7 +111,7 @@
       "visual_review": "3 rendered PNGs visually checked: no clipping or overlap"
     },
     "production_jobs_queued": 0,
-    "production_jobs_qa": 0,
+    "production_jobs_qa": 4,
     "production_jobs_completed": 186,
     "production_jobs_running": 4,
     "full_audit": {
@@ -14334,12 +14317,31 @@
           ]
         }
       ],
-      "status": "running",
-      "claimed_by": "dr-20261129-053052-next",
-      "claimed_at": "2026-11-29T05:30:52+09:00",
-      "lease_expires_at": "2026-11-29T07:30:52+09:00",
+      "status": "qa",
+      "claimed_by": null,
+      "claimed_at": null,
+      "lease_expires_at": null,
       "completed_at": null,
-      "outputs": []
+      "outputs": [
+        {
+          "path": "defense-directives/lesson-032/diagrams/DR-032-D01-editorial-v1.svg",
+          "bytes": 7080,
+          "sha256": "d4fcc78771b834194a1fadae86c2e312373c38e53cfdaa40a995ccd0bac7c5f7"
+        },
+        {
+          "path": "defense-directives/lesson-032/diagrams/DR-032-D01-editorial-v1.png",
+          "bytes": 188187,
+          "sha256": "b6d3493d7a480e23bc901597c6b0f5c35615073a7c2aad3321077667ddef9db6"
+        },
+        {
+          "path": "defense-directives/lesson-032/diagrams/DR-032-D01-editorial-v1.webp",
+          "bytes": 57108,
+          "sha256": "4c2e016beb0505cab5af1654214fba24bdef76f3f8ac1cddb36f9d82d9706871"
+        }
+      ],
+      "layout_errors": [],
+      "png_webp_pixel_equal": true,
+      "visual_review": "pending"
     },
     {
       "id": "DR-033-D01-script-053052-precision",
@@ -14364,12 +14366,31 @@
           ]
         }
       ],
-      "status": "running",
-      "claimed_by": "dr-20261129-053052-next",
-      "claimed_at": "2026-11-29T05:30:52+09:00",
-      "lease_expires_at": "2026-11-29T07:30:52+09:00",
+      "status": "qa",
+      "claimed_by": null,
+      "claimed_at": null,
+      "lease_expires_at": null,
       "completed_at": null,
-      "outputs": []
+      "outputs": [
+        {
+          "path": "defense-directives/lesson-033/diagrams/DR-033-D01-editorial-v1.svg",
+          "bytes": 6385,
+          "sha256": "96c78825c05a49a6a9e349870d49fb31177b746d1d3478c1728f1e0964a9445f"
+        },
+        {
+          "path": "defense-directives/lesson-033/diagrams/DR-033-D01-editorial-v1.png",
+          "bytes": 175115,
+          "sha256": "04350990b19340bc9e560a0c91901baf9dfbeeeae4a0056dd14d994240b50e95"
+        },
+        {
+          "path": "defense-directives/lesson-033/diagrams/DR-033-D01-editorial-v1.webp",
+          "bytes": 53536,
+          "sha256": "3f6303f5507186d58f71debaa7ebac6e301905372e66587874e235ea74494bbb"
+        }
+      ],
+      "layout_errors": [],
+      "png_webp_pixel_equal": true,
+      "visual_review": "pending"
     },
     {
       "id": "DR-033-D02-script-053052-precision",
@@ -14395,12 +14416,31 @@
           ]
         }
       ],
-      "status": "running",
-      "claimed_by": "dr-20261129-053052-next",
-      "claimed_at": "2026-11-29T05:30:52+09:00",
-      "lease_expires_at": "2026-11-29T07:30:52+09:00",
+      "status": "qa",
+      "claimed_by": null,
+      "claimed_at": null,
+      "lease_expires_at": null,
       "completed_at": null,
-      "outputs": []
+      "outputs": [
+        {
+          "path": "defense-directives/lesson-033/diagrams/DR-033-D02-editorial-v1.svg",
+          "bytes": 6097,
+          "sha256": "b32295999bf3614c6e8b237496c10900436f81f151c907e62a07015c0c796457"
+        },
+        {
+          "path": "defense-directives/lesson-033/diagrams/DR-033-D02-editorial-v1.png",
+          "bytes": 170105,
+          "sha256": "6a390a34c55af8710fae8b1a15dea049d65ae963a252734f61832918429840ef"
+        },
+        {
+          "path": "defense-directives/lesson-033/diagrams/DR-033-D02-editorial-v1.webp",
+          "bytes": 51862,
+          "sha256": "7d7682331d068279df85d4a6cd14e8d05db55d82f4837a28aac9bef86e14fc3d"
+        }
+      ],
+      "layout_errors": [],
+      "png_webp_pixel_equal": true,
+      "visual_review": "pending"
     },
     {
       "id": "DR-033-D03-script-053052-precision",
@@ -14425,12 +14465,31 @@
           ]
         }
       ],
-      "status": "running",
-      "claimed_by": "dr-20261129-053052-next",
-      "claimed_at": "2026-11-29T05:30:52+09:00",
-      "lease_expires_at": "2026-11-29T07:30:52+09:00",
+      "status": "qa",
+      "claimed_by": null,
+      "claimed_at": null,
+      "lease_expires_at": null,
       "completed_at": null,
-      "outputs": []
+      "outputs": [
+        {
+          "path": "defense-directives/lesson-033/diagrams/DR-033-D03-editorial-v1.svg",
+          "bytes": 6414,
+          "sha256": "a94ac63fbd5e4f0c6448ccbf945c92ea09ad5f66a7e0910036fc5d4e33aca75c"
+        },
+        {
+          "path": "defense-directives/lesson-033/diagrams/DR-033-D03-editorial-v1.png",
+          "bytes": 185729,
+          "sha256": "9e2645d3be57b1d420d56d542d2bd86454f262c67f1615d1b208cf3696db24ae"
+        },
+        {
+          "path": "defense-directives/lesson-033/diagrams/DR-033-D03-editorial-v1.webp",
+          "bytes": 56108,
+          "sha256": "e38c43b78c7cec77f16778c7568ff80ddea44ad83fc13bb2f48660765ec7a1c8"
+        }
+      ],
+      "layout_errors": [],
+      "png_webp_pixel_equal": true,
+      "visual_review": "pending"
     }
   ],
   "runs": [
@@ -15557,6 +15616,19 @@
       ],
       "source_blobs_verified": true,
       "existing_assets_preserved": true
+    },
+    {
+      "id": "dr-20261129-053052-next",
+      "status": "rendered_pending_visual_qa",
+      "new_diagrams": 0,
+      "revised_diagrams": 4,
+      "completed_reviews": 0,
+      "diagram_ids": [
+        "DR-032-D01",
+        "DR-033-D01",
+        "DR-033-D02",
+        "DR-033-D03"
+      ]
     }
   ],
   "exam": {
