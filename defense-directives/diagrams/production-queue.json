@@ -3,7 +3,7 @@
   "subject": "defense-directives",
   "subject_name": "훈령",
   "created_at": "2026-11-27T10:25:00+09:00",
-  "updated_at": "2026-11-29T03:28:02+09:00",
+  "updated_at": "2026-11-29T04:30:47+09:00",
   "purpose": "제80회 기존 강의 스크립트 78편에 도식을 맞추고, 스크립트에 있는 학습 목적 중 필요한 내용만 보강한다.",
   "baseline": {
     "status": "files_completed",
@@ -66,7 +66,19 @@
     ]
   },
   "state": {
-    "active_run": null,
+    "active_run": {
+      "id": "dr-20261129-043047-script",
+      "started_at": "2026-11-29T04:30:47+09:00",
+      "lease_expires_at": "2026-11-29T06:30:47+09:00",
+      "status": "render_requested",
+      "lesson_ids": [
+        "DR-018"
+      ],
+      "production_job_ids": [
+        "DR-018-D05-script-032802-region-scope"
+      ],
+      "expected_head": "38fe3c21c646bb5c55cc89e0b08c5561b35ac0fa"
+    },
     "last_successful_run": {
       "id": "dr-20261129-032802-visual",
       "status": "visual_checkpoint_completed",
@@ -114,10 +126,10 @@
       "report": "defense-directives/diagrams/script-alignment-qa.json",
       "visual_review": "3 rendered PNGs visually checked: no clipping or overlap"
     },
-    "production_jobs_queued": 1,
+    "production_jobs_queued": 0,
     "production_jobs_qa": 0,
     "production_jobs_completed": 180,
-    "production_jobs_running": 0,
+    "production_jobs_running": 1,
     "full_audit": {
       "id": "dr-full-audit-20261128",
       "status": "in_progress",
@@ -13973,10 +13985,10 @@
           ]
         }
       ],
-      "status": "queued",
-      "claimed_by": null,
-      "claimed_at": null,
-      "lease_expires_at": null,
+      "status": "running",
+      "claimed_by": "dr-20261129-043047-script",
+      "claimed_at": "2026-11-29T04:30:47+09:00",
+      "lease_expires_at": "2026-11-29T06:30:47+09:00",
       "completed_at": null,
       "outputs": [],
       "visual_review": "pending",
