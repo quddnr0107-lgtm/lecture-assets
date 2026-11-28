@@ -1,170 +1,98 @@
 {
   "schema_version": 2,
   "exam": 80,
-  "run_id": "dr-20261129-043047-next",
+  "run_id": "dr-20261129-053052-next",
   "groups": [
     {
-      "lesson_id": "DR-005",
-      "expected_source_blob": "e119829698465fab59a5cdda4e40edf9fca6be9e",
-      "expected_script_sha256": "3f5414920b4eaf0b29eb1e6779e71f6208c164c2384841a885ea24b52045f5e1",
-      "existing_max": 8,
+      "lesson_id": "DR-032",
+      "expected_source_blob": "921e712e1bb6fdbae70781e05e94d9eadf3cda7a",
+      "expected_script_sha256": "2859de9ae6aad672b3b66e81d770b1b203a3b0610e60069ddf6b7f86b8b5da22",
+      "existing_max": 3,
       "items": [
         {
-          "id": "DR-005-D01",
-          "job_id": "DR-005-D01-script-043047-precision",
+          "id": "DR-032-D01",
+          "job_id": "DR-032-D01-script-053052-precision",
           "mode": "revision",
           "slide": {
-            "lessonId": "DR-005",
-            "articleKey": "1-5",
-            "title": "정책을 정하는 곳과 시행하는 곳",
-            "subtitle": "국방부장관과 각 군 참모총장의 업무를 비교한다.",
+            "lessonId": "DR-032",
+            "articleKey": "1-43",
+            "title": "정기감사와 특별감사",
+            "subtitle": "실시주체·대상·주기 조정권자를 비교한다.",
             "layout": "equal",
             "left": {
-              "title": "국방부장관",
-              "subtitle": "제1호",
+              "title": "정기감사",
+              "subtitle": "수임군부대장이 실시",
               "items": [
                 {
-                  "label": "총괄·정책",
-                  "text": "예비군 업무 총괄, 조직·편성·운영 정책수립 및 제도의 발전",
+                  "label": "제1호가목 · 대상",
+                  "text": "예하 관련 군부대·지역 및 직장예비군부대·직장예비군이 설치된 직장",
                   "bold": false
                 },
                 {
-                  "label": "인사·승인",
-                  "text": "업무담당자 임용·임명·해임과 추가 편성 승인",
-                  "bold": false
+                  "label": "제1호나목 · 주기",
+                  "text": "감사대상별 매년 실시가 원칙이다.",
+                  "bold": true
                 },
                 {
-                  "label": "지정·해제",
-                  "text": "수임군부대 지정 및 해제",
+                  "label": "제1호나목 · 조정",
+                  "text": "감사대상·자원수 등을 고려하여 각 군 참모총장이 시기·주기 조정",
                   "bold": false
                 }
               ]
             },
             "right": {
-              "title": "각 군 참모총장",
-              "subtitle": "제2호",
+              "title": "특별감사",
+              "subtitle": "각 군 참모총장이 실시",
               "items": [
                 {
-                  "label": "시행·감독",
-                  "text": "국방부 지침의 시행방침 수립과 집행 감독",
+                  "label": "제2호가목 · 대상",
+                  "text": "예하부대·예비군업무와 관계되는 행정관서 등에 대해 실시한다.",
                   "bold": false
                 },
                 {
-                  "label": "선발·훈련",
-                  "text": "업무담당자 선발 세부계획 수립·시행, 교육훈련 조정·통제",
+                  "label": "제2호가목 · 주기",
+                  "text": "매년 실시하되 각 군 참모총장이 주기를 조정할 수 있다.",
                   "bold": false
                 },
                 {
-                  "label": "지급",
-                  "text": "예비군 치료 및 보상금 지급",
-                  "bold": false
-                }
-              ]
-            },
-            "sourceArticle": "조직·편성 훈령 제5조",
-            "sourceClauses": [
-              "제1호",
-              "제2호"
-            ],
-            "note": "장관: 전반적인 인사업무. 참모총장: 선발에 관한 세부계획 수립 및 시행. 참모총장은 위임된 사항도 임무수행.",
-            "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000268674#J5-0:0",
-            "sourceVersion": "국방부훈령 제3104호",
-            "effectiveDate": "2025-11-14",
-            "scriptRef": "DR-005",
-            "scriptEvidence": {
-              "source_git_blob": "e119829698465fab59a5cdda4e40edf9fca6be9e",
-              "source_sha256": "3f5414920b4eaf0b29eb1e6779e71f6208c164c2384841a885ea24b52045f5e1",
-              "lines": [
-                25,
-                26,
-                27,
-                29,
-                34,
-                46,
-                56,
-                74,
-                75,
-                76,
-                78,
-                80
-              ]
-            }
-          }
-        },
-        {
-          "id": "DR-005-D03",
-          "job_id": "DR-005-D03-script-043047-precision",
-          "mode": "revision",
-          "slide": {
-            "lessonId": "DR-005",
-            "articleKey": "1-5",
-            "title": "부대지휘관과 소대장의 임무",
-            "subtitle": "부대 운영 책임과 현장 소대 지휘 임무를 나눠 본다.",
-            "layout": "equal",
-            "left": {
-              "title": "부대지휘관",
-              "subtitle": "제4호 · 예비군중대 이상 단위 부대의 장",
-              "items": [
-                {
-                  "label": "운영·협조",
-                  "text": "법령상 임무, 지방병무청장과 협조 및 부대 유지",
-                  "bold": false
-                },
-                {
-                  "label": "무기·탄약",
-                  "text": "위임 시 관리책임, 훈련·작전 수령 시 관리·유지",
-                  "bold": false
-                },
-                {
-                  "label": "지역예비군",
-                  "text": "국방동원자원조사 참여",
-                  "bold": false
-                }
-              ]
-            },
-            "right": {
-              "title": "예비군소대장",
-              "subtitle": "제5호",
-              "items": [
-                {
-                  "label": "자원·훈련",
-                  "text": "소대자원 파악·유지, 참석 독려·확인, 인솔·군기유지, 부교관",
-                  "bold": false
-                },
-                {
-                  "label": "지휘·보급",
-                  "text": "동원 지휘통솔, 소대 편성·임무·응소 확인, 무기·탄약 수령·분배",
-                  "bold": false
-                },
-                {
-                  "label": "전투준비·교육",
-                  "text": "진지투입계획 확인·정찰, 전투준비 통제, 전시교육계획 시행",
+                  "label": "제2호가목 · 직할",
+                  "text": "국방부 직할부대는 육군 참모총장이 실시한다.",
                   "bold": true
                 }
               ]
             },
-            "sourceArticle": "조직·편성 훈령 제5조",
+            "sourceArticle": "조직·편성 훈령 제43조",
             "sourceClauses": [
-              "제4호",
-              "제5호"
+              "제1호가목",
+              "제1호나목",
+              "제2호가목"
             ],
-            "note": "독립 직장예비군소대장 포함(권한·임무수행). 전투장비·물자 수령, 작전지속지원 확인·건의, 예비군지휘관 지시사항 수행.",
-            "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000268674#J5-0:0",
+            "note": "세부 감사방법 및 절차는 각 군 지침에 따른다.",
+            "evidence": [
+              {
+                "claim": "정기감사 대상",
+                "quote": "가. 감사대상은 수임군부대 예하 동원업무 및 예비군업무를 관장하는 군부대, 지역예비군 및 직장예비군부대, 직장예비군이 설치되어있는 직장이다."
+              },
+              {
+                "claim": "정기감사 주기 조정권자",
+                "quote": "나. 감사주기는 감사대상별로 매년 실시하는 것을 원칙으로 하되, 감사대상 및 자원수 등을 고려 각 군 참모총장이 그 시기 및 주기를 조정할 수 있다."
+              },
+              {
+                "claim": "특별감사의 실시주체와 직할부대 예외",
+                "quote": "가. 각 군 참모총장은 예하부대, 예비군업무와 관계되는 행정관서 등에 대해 매년 실시하되, 각 군 참모총장이 주기를 조정할 수 있으며, 국방부 직할부대에 대해서는 육군 참모총장이 실시한다."
+              }
+            ],
+            "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000268674#J43-0:0",
             "sourceVersion": "국방부훈령 제3104호",
             "effectiveDate": "2025-11-14",
-            "scriptRef": "DR-005",
+            "scriptRef": "DR-032",
             "scriptEvidence": {
-              "source_git_blob": "e119829698465fab59a5cdda4e40edf9fca6be9e",
-              "source_sha256": "3f5414920b4eaf0b29eb1e6779e71f6208c164c2384841a885ea24b52045f5e1",
+              "source_git_blob": "921e712e1bb6fdbae70781e05e94d9eadf3cda7a",
+              "source_sha256": "2859de9ae6aad672b3b66e81d770b1b203a3b0610e60069ddf6b7f86b8b5da22",
               "lines": [
-                162,
-                164,
-                166,
-                170,
-                172,
-                184,
-                192,
-                264
+                27,
+                43,
+                57
               ]
             }
           }
@@ -172,248 +100,248 @@
       ]
     },
     {
-      "lesson_id": "DR-056",
-      "expected_source_blob": "3f7d287b41bcd46c67b630f6190db29fcdaa959f",
-      "expected_script_sha256": "bb42502a69465eaf13d277e43078bfe024b10b77533fcd4a33b16ebeffc7d4e0",
-      "existing_max": 6,
+      "lesson_id": "DR-033",
+      "expected_source_blob": "a1521e1cac7e9d2455b2bdd134e3516bee0d8f18",
+      "expected_script_sha256": "70c9b5a008b701e2f526395aa198aa483e30be4df39fd6d3a55be9dfdf2cb522",
+      "existing_max": 3,
       "items": [
         {
-          "id": "DR-056-D01",
-          "job_id": "DR-056-D01-script-043047-precision",
+          "id": "DR-033-D01",
+          "job_id": "DR-033-D01-script-053052-precision",
           "mode": "revision",
           "slide": {
-            "lessonId": "DR-056",
-            "articleKey": "2-12",
-            "title": "안보교육의 두 갈래",
-            "subtitle": "전 부대 공통과목이며 정치적 중립을 유지하여 실시한다.",
+            "lessonId": "DR-033",
+            "articleKey": "1-44",
+            "title": "거주불명자의 통지 절차",
+            "subtitle": "지역예비군과 직장예비군의 전달 불능 처리 경로를 구분한다.",
             "layout": "equal",
             "left": {
-              "title": "국방부 통제",
-              "subtitle": "제1항제1호가목",
+              "title": "지역예비군",
+              "subtitle": "소집통지서 전달이 불가능할 때",
               "items": [
                 {
-                  "label": "원칙",
-                  "text": "국방부 표준교안 동영상으로 시청교육",
+                  "label": "제2호가목1)가)",
+                  "text": "지휘관이 해당 읍·면·동장에게 거주불명 등록을 의뢰한다.",
                   "bold": false
                 },
                 {
-                  "label": "동영상 제한",
-                  "text": "표준교안 PPT로 훈련부대 지휘관이 교육",
+                  "label": "제2호가목1)가)",
+                  "text": "결과를 관리대대장에게 제출·보고한다.",
                   "bold": false
                 }
               ]
             },
             "right": {
-              "title": "지휘관 교육",
-              "subtitle": "제1항제1호나목",
+              "title": "직장예비군",
+              "subtitle": "직장 내 소집통지서 전달 불가능 시",
               "items": [
                 {
-                  "label": "원칙",
-                  "text": "대(대)장급 이상 지휘관(영관장교)이 직접 교육",
+                  "label": "제2호가목1)나) · 01",
+                  "text": "대원의 주소지로 등기우편(배달 증명)을 보낸다.",
                   "bold": false
                 },
                 {
-                  "label": "필요시",
-                  "text": "부교관 운용, 사전 연구강의 실시",
+                  "label": "제2호가목1)나) · 02",
+                  "text": "등기 송달 불가 시 주소지 지역예비군지휘관에게 주민등록지 거주사실확인 의뢰",
                   "bold": false
                 },
                 {
-                  "label": "내용",
-                  "text": "부대소개·작전계획·예비군임무,\n부대별 지역전사·훈련 유의사항",
+                  "label": "제2호가목1)나) · 03",
+                  "text": "거주불명 결과를 관리대대장에게 제출·보고한다.",
                   "bold": false
                 }
               ]
             },
-            "sourceArticle": "교육훈련 훈령 제12조",
+            "sourceArticle": "조직·편성 훈령 제44조",
             "sourceClauses": [
-              "제1항제1호"
+              "제2호가목1)가)",
+              "제2호가목1)나)"
             ],
-            "note": "세부내용은 각 군 지침에 따른다.",
+            "note": "",
             "evidence": [
               {
-                "claim": "정치적 중립",
-                "quote": "1. 안보교육은 투철한 국가 안보관과 대적관을 확립하고, 예비군의 역할과 사명감을 고양하는데 중점을 두고 정치적 중립을 유지하여 실시하며 국방부 통제 안보교육과 지휘관 교육으로 다음 각 목과 같이 구분한다. 다만, 과학화예비군훈련장의 안보교육은 각 군 참모총장(해병대의 경우에는 해병대사령관을 말한다.)이 세부방법 등을 정하여 시행한다."
+                "claim": "지역예비군 전달불능 처리",
+                "quote": "(1) 지역예비군지휘관은 소집통지서 전달이 불가능한 경우 해당 읍ㆍ면ㆍ동장에게 거주불명 등록을 의뢰하고, 그 결과를 관리대대장에게 제출 및 보고한다."
               },
               {
-                "claim": "동영상 자료",
-                "quote": "가. 국방부 통제 안보교육은「국방부 예비군 안보교육 표준교안」동영상 자료를 활용하여 시청교육을 실시하며, 동영상 교육 제한시「국방부 예비군 안보교육 표준교안」PPT자료를 활용하여 훈련부대 지휘관이 교육을 실시한다."
+                "claim": "직장 등기우편 송부",
+                "quote": "(1) 직장예비군지휘관은 직장 내에서 소집통지서 전달이 불가능한 경우해당 예비군대원의 주소지로 등기우편(배달 증명)으로 송부한다."
               },
               {
-                "claim": "직접교육을 원칙",
-                "quote": "1) 대(대)장급 이상 지휘관(영관장교)의 직접교육을 원칙으로 하되 필요시 부교관을 운용하며 사전 연구 강의를 실시한다."
-              },
-              {
-                "claim": "부대소개",
-                "quote": "2) 부대소개, 작전계획 및 예비군임무, 부대별 지역전사, 훈련 간 유의사항을 포함하되 세부내용은 각 군 지침에 따른다."
+                "claim": "직장 거주사실확인 의뢰",
+                "quote": "(2) 직장예비군지휘관이 등기우편 송달이 불가능한 경우 해당 예비군대원의 주소지 지역예비군지휘관에게 주민등록지에 거주사실확인을 의뢰하고, 거주불명 결과를 관리대대장에게 제출 및 보고한다."
               }
             ],
-            "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000286712#J12-0:0",
-            "sourceVersion": "국방부훈령 제3216호",
-            "effectiveDate": "2026-10-14",
-            "scriptRef": "DR-056",
+            "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000268674#J44-0:0",
+            "sourceVersion": "국방부훈령 제3104호",
+            "effectiveDate": "2025-11-14",
+            "scriptRef": "DR-033",
             "scriptEvidence": {
-              "source_git_blob": "3f7d287b41bcd46c67b630f6190db29fcdaa959f",
-              "source_sha256": "bb42502a69465eaf13d277e43078bfe024b10b77533fcd4a33b16ebeffc7d4e0",
+              "source_git_blob": "a1521e1cac7e9d2455b2bdd134e3516bee0d8f18",
+              "source_sha256": "70c9b5a008b701e2f526395aa198aa483e30be4df39fd6d3a55be9dfdf2cb522",
               "lines": [
-                59
+                71,
+                89
               ]
             }
           }
         },
         {
-          "id": "DR-056-D02",
-          "job_id": "DR-056-D02-script-043047-precision",
+          "id": "DR-033-D02",
+          "job_id": "DR-033-D02-script-053052-precision",
           "mode": "revision",
           "slide": {
-            "lessonId": "DR-056",
-            "articleKey": "2-12",
-            "title": "개인화기 사격 발수 비교",
-            "subtitle": "연 1회 사격을 고려한 수준유지·기초사격능력 배양이 목적이다.",
+            "lessonId": "DR-033",
+            "articleKey": "1-44",
+            "title": "위반자 보고와 전출 시 처리",
+            "subtitle": "거주불명 고발시기, 위반 발생 보고기한, 관할 이전을 정리한다.",
             "layout": "split",
             "left": {
-              "title": "유형별 발수",
-              "subtitle": "제1항제2호가목",
+              "title": "보고·고발 시점",
+              "subtitle": "예비군지휘관이 처리",
               "items": [
                 {
-                  "label": "동원훈련Ⅰ형",
-                  "text": "연습 5발 + 기록 5발 = 2회 10발",
+                  "label": "제2호가목1)다)",
+                  "text": "거주불명 고발시기는 등록결과를 접수한 때이다.",
                   "bold": false
                 },
                 {
-                  "label": "Ⅱ형·기본훈련",
-                  "text": "5발 1회 사격",
-                  "bold": false
+                  "label": "제2호가목2) · 30일",
+                  "text": "위반 발생 시 별지 제6호서식에 증거자료 첨부, 30일 이내 관리대대장에게 제출·보고",
+                  "bold": true
                 },
                 {
-                  "label": "권총",
-                  "text": "5발 1회, 필요시 5발 추가 가능",
+                  "label": "제1호 · 처벌기준",
+                  "text": "「예비군법」 제15조(벌칙)를 따른다.",
                   "bold": false
                 }
               ]
             },
             "right": {
-              "title": "별도 기준·합격",
-              "subtitle": "제1항제2호가목",
+              "title": "고발 이전 전출",
+              "subtitle": "현 소속 부대에 서류 이송",
               "items": [
                 {
-                  "label": "관련 조항",
-                  "text": "제13조제4항의 별도 기준 적용",
+                  "label": "제2호가목3) · 이송",
+                  "text": "관련 서류를 현 소속 예비군부대로 이송한다.",
                   "bold": false
                 },
                 {
-                  "label": "합격 기준",
-                  "text": "개인화기 사격 합격기준은 각 군이 결정",
+                  "label": "제2호가목3) · 보고",
+                  "text": "서류를 받은 해당 부대에서 관리대대장에게 제출·보고한다.",
                   "bold": false
-                },
-                {
-                  "label": "저격수요원",
-                  "text": "40발: 영점 10·연습 10·측정 20\n실거리 제한 시 축소사격",
-                  "bold": true
                 }
               ]
             },
-            "sourceArticle": "교육훈련 훈령 제12조",
+            "sourceArticle": "조직·편성 훈령 제44조",
             "sourceClauses": [
-              "제1항제2호가목"
+              "제1호",
+              "제2호가목1)다)",
+              "제2호가목2)",
+              "제2호가목3)"
             ],
-            "note": "권총과 소총은 구분해 별도로 실시. 연 1회이지 분기 1회가 아니다.",
-            "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000286712#J12-0:0",
-            "sourceVersion": "국방부훈령 제3216호",
-            "effectiveDate": "2026-10-14",
-            "scriptRef": "DR-056",
+            "note": "",
+            "evidence": [
+              {
+                "claim": "거주불명 고발 시점",
+                "quote": "(1) 예비군지휘관이 거주불명 등록 의뢰 후 거주불명 등록결과 접수 시"
+              },
+              {
+                "claim": "위반자30일보고",
+                "quote": "2) 교육훈련 무단불참 등 예비군법 위반자가 발생하였을 시에는 예비군지휘관은 별지 제6호서식에 관련 증거 자료를 첨부하여 30일 이내에 관리대대장에게 제출 및 보고한다."
+              },
+              {
+                "claim": "전출 시 현소속부대 처리",
+                "quote": "3) 고발대상자가 고발 이전에 타 지역으로 전출 시에는 관련 서류를 현 소속 예비군부대로 이송하여 해당 예비군부대에서 관리대대장에게제출 및 보고한다."
+              }
+            ],
+            "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000268674#J44-0:0",
+            "sourceVersion": "국방부훈령 제3104호",
+            "effectiveDate": "2025-11-14",
+            "scriptRef": "DR-033",
             "scriptEvidence": {
-              "source_git_blob": "3f7d287b41bcd46c67b630f6190db29fcdaa959f",
-              "source_sha256": "bb42502a69465eaf13d277e43078bfe024b10b77533fcd4a33b16ebeffc7d4e0",
+              "source_git_blob": "a1521e1cac7e9d2455b2bdd134e3516bee0d8f18",
+              "source_sha256": "70c9b5a008b701e2f526395aa198aa483e30be4df39fd6d3a55be9dfdf2cb522",
               "lines": [
-                91,
-                93,
-                97,
-                101,
-                105,
-                106,
-                116,
-                118,
-                120,
-                122,
-                148,
-                156,
-                216,
-                217,
-                218
+                107,
+                119,
+                193
               ]
             }
           }
         },
         {
-          "id": "DR-056-D06",
-          "job_id": "DR-056-D06-script-043047-precision",
+          "id": "DR-033-D03",
+          "job_id": "DR-033-D03-script-053052-precision",
           "mode": "revision",
           "slide": {
-            "lessonId": "DR-056",
-            "articleKey": "2-12",
-            "title": "사격 관련 결정권자 비교",
-            "subtitle": "사격자세 결정, 대체 승인, 횟수 증가 판단은 서로 다르다.",
-            "layout": "equal",
+            "lessonId": "DR-033",
+            "articleKey": "1-44",
+            "title": "고발심사위원회와 경찰 통보",
+            "subtitle": "위원회 구성과 심의 이후 14일의 기준시점을 확인한다.",
+            "layout": "split",
             "left": {
-              "title": "현장 여건",
-              "subtitle": "제1항제2호가목6)",
+              "title": "고발심사위원회",
+              "subtitle": "관리대대장이 구성·심의",
               "items": [
                 {
-                  "label": "사격자세",
-                  "text": "수임군부대장 또는 훈련담당부대장",
+                  "label": "제2호나목1) · 위원장",
+                  "text": "관리대대장이 위원장을 맡는다.",
                   "bold": false
                 },
                 {
-                  "label": "기준",
-                  "text": "엎드려쏴 또는 입사호 자세\n사격장 여건 고려",
-                  "bold": false
+                  "label": "제2호나목1) · 위원",
+                  "text": "위원장과 별도로 3인 이상의 위원으로 구성한다.",
+                  "bold": true
                 },
                 {
-                  "label": "권총",
-                  "text": "서서쏴 실시 및 안전대책 강구",
+                  "label": "제2호나목1) · 직무대리",
+                  "text": "관리대대장 불참의 부득이한 사유가 있으면 지역대장이 직무를 대리한다.",
                   "bold": false
                 }
               ]
             },
             "right": {
-              "title": "승인·판단",
-              "subtitle": "제1항제2호가목7)·8)",
+              "title": "통보·기록",
+              "subtitle": "심의 후의 처리",
               "items": [
                 {
-                  "label": "장비위주부대",
-                  "text": "각 군 총장(해병대사령관) 승인 후 주특기훈련 등으로 대체 가능",
-                  "bold": false
+                  "label": "제2호나목1) · 14일",
+                  "text": "심의 후 14일 이내 별지 제6호서식 구비서류를 첨부하여 경찰서장에게 통보",
+                  "bold": true
                 },
                 {
-                  "label": "횟수 증가",
-                  "text": "모든 유형: 장성급 지휘관 판단",
-                  "bold": true
+                  "label": "제2호나목2)",
+                  "text": "경찰서 결과를 접수하면 국방동원정보체계의 예비군 편성카드에 기록한다.",
+                  "bold": false
                 }
               ]
             },
-            "sourceArticle": "교육훈련 훈령 제12조",
+            "sourceArticle": "조직·편성 훈령 제44조",
             "sourceClauses": [
-              "제1항제2호가목6)~8)"
+              "제2호나목"
             ],
-            "note": "사격자세 결정 주체는 소집부대장이 아니다.",
-            "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000286712#J12-0:0",
-            "sourceVersion": "국방부훈령 제3216호",
-            "effectiveDate": "2026-10-14",
-            "scriptRef": "DR-056",
+            "note": "",
+            "evidence": [
+              {
+                "claim": "위원장 및 3인 이상 위원 구성·14일통보·직무대리",
+                "quote": "1) 관리대대장은 예비군지휘관으로부터 보고받은 위반자를 종합하여위원장(관리대대장) 및 3인 이상의 위원으로 하는 고발심사위원회를 구성 심의하고, 심의 후 14일 이내 별지 제6호서식에 의한 구비서류를 첨부하여 경찰서장에게 통보한다. 다만, 관리대대장이 부득이한 사유로 위원회에 참석할 수 없을 경우 지역대장이 그 직무를 대리하여 수행한다."
+              },
+              {
+                "claim": "결과 기록",
+                "quote": "2) 경찰서로부터 결과 접수 시 국방동원정보체계의 예비군 편성카드에결과를 기록한다."
+              }
+            ],
+            "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000268674#J44-0:0",
+            "sourceVersion": "국방부훈령 제3104호",
+            "effectiveDate": "2025-11-14",
+            "scriptRef": "DR-033",
             "scriptEvidence": {
-              "source_git_blob": "3f7d287b41bcd46c67b630f6190db29fcdaa959f",
-              "source_sha256": "bb42502a69465eaf13d277e43078bfe024b10b77533fcd4a33b16ebeffc7d4e0",
+              "source_git_blob": "a1521e1cac7e9d2455b2bdd134e3516bee0d8f18",
+              "source_sha256": "70c9b5a008b701e2f526395aa198aa483e30be4df39fd6d3a55be9dfdf2cb522",
               "lines": [
-                126,
-                140,
-                142,
-                144,
-                146,
-                148,
-                156,
-                200,
-                201,
-                202
+                139,
+                153
               ]
             }
           }
