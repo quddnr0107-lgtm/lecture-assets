@@ -66,18 +66,7 @@
     ]
   },
   "state": {
-    "active_run": {
-      "id": "dr-20261128-212215-script",
-      "status": "running",
-      "started_at": "2026-11-28T21:22:15+09:00",
-      "lesson_ids": [
-        "DR-071"
-      ],
-      "diagram_ids": [
-        "DR-071-D02"
-      ],
-      "lease_expires_at": "2026-11-28T23:22:15+09:00"
-    },
+    "active_run": null,
     "last_successful_run": {
       "id": "dr-20261128-212215-visual",
       "status": "visual_checkpoint_completed",
@@ -128,7 +117,7 @@
       "visual_review": "3 rendered PNGs visually checked: no clipping or overlap"
     },
     "production_jobs_queued": 0,
-    "production_jobs_qa": 0,
+    "production_jobs_qa": 1,
     "production_jobs_completed": 159,
     "production_jobs_running": 1,
     "full_audit": {
@@ -12651,11 +12640,31 @@
           ]
         }
       ],
-      "status": "running",
-      "claimed_by": "dr-20261128-212215-script",
-      "claimed_at": "2026-11-28T21:22:15+09:00",
-      "lease_expires_at": "2026-11-28T23:22:15+09:00",
-      "completed_at": null
+      "status": "qa",
+      "claimed_by": null,
+      "claimed_at": null,
+      "lease_expires_at": null,
+      "completed_at": null,
+      "outputs": [
+        {
+          "path": "defense-directives/lesson-071/diagrams/DR-071-D02-editorial-v1.svg",
+          "bytes": 5965,
+          "sha256": "2340d7425c3b57373b1e5fcfe9c9ca246bad3bfbbcf7325df5b1e625c7a49144"
+        },
+        {
+          "path": "defense-directives/lesson-071/diagrams/DR-071-D02-editorial-v1.png",
+          "bytes": 163739,
+          "sha256": "6cea3333339ccb2fea0ef07eca95ebffbf2a35b4cb919062b7b2c3b11931a4b5"
+        },
+        {
+          "path": "defense-directives/lesson-071/diagrams/DR-071-D02-editorial-v1.webp",
+          "bytes": 51220,
+          "sha256": "ec2a5ad7b9e10fbc92626689cd5d7b900a0d13f1473ddfa507897607c7e83f6c"
+        }
+      ],
+      "layout_errors": [],
+      "png_webp_pixel_equal": true,
+      "visual_review": "pending"
     }
   ],
   "runs": [
@@ -13483,6 +13492,16 @@
       "lesson_ids": [
         "DR-071"
       ],
+      "diagram_ids": [
+        "DR-071-D02"
+      ]
+    },
+    {
+      "id": "dr-20261128-212215-script",
+      "status": "rendered_pending_visual_qa",
+      "new_diagrams": 0,
+      "revised_diagrams": 1,
+      "completed_reviews": 0,
       "diagram_ids": [
         "DR-071-D02"
       ]
