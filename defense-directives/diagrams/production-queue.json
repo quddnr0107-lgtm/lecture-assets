@@ -3,7 +3,7 @@
   "subject": "defense-directives",
   "subject_name": "훈령",
   "created_at": "2026-11-27T10:25:00+09:00",
-  "updated_at": "2026-11-28T22:24:43+09:00",
+  "updated_at": "2026-11-28T23:26:49+09:00",
   "purpose": "제80회 기존 강의 스크립트 78편에 도식을 맞추고, 스크립트에 있는 학습 목적 중 필요한 내용만 보강한다.",
   "baseline": {
     "status": "files_completed",
@@ -66,7 +66,33 @@
     ]
   },
   "state": {
-    "active_run": null,
+    "active_run": {
+      "id": "dr-20261128-232649-script",
+      "status": "rendering",
+      "started_at": "2026-11-28T23:26:49+09:00",
+      "lease_expires_at": "2026-11-29T01:26:49+09:00",
+      "claimed_lessons": [
+        "DR-014",
+        "DR-015",
+        "DR-018"
+      ],
+      "claimed_production_jobs": [
+        "DR-014-D04-script-232649",
+        "DR-014-D05-script-232649",
+        "DR-014-D06-script-232649",
+        "DR-014-D02-script-232649",
+        "DR-015-D01-script-232649",
+        "DR-015-D02-script-232649",
+        "DR-015-D03-script-232649",
+        "DR-018-D04-script-232649",
+        "DR-018-D05-script-232649",
+        "DR-018-D02-script-232649",
+        "DR-018-D03-script-232649"
+      ],
+      "coordinator": "single_writer",
+      "workers": 3,
+      "checkpoint": "script_matched_render_request"
+    },
     "last_successful_run": {
       "id": "dr-20261128-222443-visual",
       "status": "visual_checkpoint_completed",
@@ -102,7 +128,7 @@
     "production_jobs_queued": 0,
     "production_jobs_qa": 0,
     "production_jobs_completed": 160,
-    "production_jobs_running": 0,
+    "production_jobs_running": 11,
     "full_audit": {
       "id": "dr-full-audit-20261128",
       "status": "in_progress",
@@ -1254,7 +1280,19 @@
       "claimed_at": null,
       "lease_expires_at": null,
       "completed_at": null,
-      "result": null,
+      "result": {
+        "scope": "기존 제80회 스크립트와 구조화 도식 대조; 확인된 보강·수정 원본 작성",
+        "full_review_completed": false,
+        "source_git_blob": "c49c3344fd9e3891e3e308f07443495f59321c3b",
+        "source_sha256": "08368482fce9b32c5649b356fc4aaa7cc4e690e99169958dff79b02aafc97130",
+        "pending_production_job_ids": [
+          "DR-014-D04-script-232649",
+          "DR-014-D05-script-232649",
+          "DR-014-D06-script-232649",
+          "DR-014-D02-script-232649"
+        ],
+        "visual_qa": "렌더링 및 이미지 검수 대기"
+      },
       "script_ref": "DR-014",
       "script_sha256": "08368482fce9b32c5649b356fc4aaa7cc4e690e99169958dff79b02aafc97130"
     },
@@ -1283,7 +1321,18 @@
       "claimed_at": null,
       "lease_expires_at": null,
       "completed_at": null,
-      "result": null,
+      "result": {
+        "scope": "기존 제80회 스크립트와 구조화 도식 대조; 확인된 보강·수정 원본 작성",
+        "full_review_completed": false,
+        "source_git_blob": "8edbfb4426dcfed074e5f58dedbb7695b10ef1cb",
+        "source_sha256": "e588ffa01bba7dd52550f285830c868b81a9faa6a29d0791d97d915bb0cd0d9d",
+        "pending_production_job_ids": [
+          "DR-015-D01-script-232649",
+          "DR-015-D02-script-232649",
+          "DR-015-D03-script-232649"
+        ],
+        "visual_qa": "렌더링 및 이미지 검수 대기"
+      },
       "script_ref": "DR-015",
       "script_sha256": "e588ffa01bba7dd52550f285830c868b81a9faa6a29d0791d97d915bb0cd0d9d"
     },
@@ -1362,7 +1411,19 @@
       "claimed_at": null,
       "lease_expires_at": null,
       "completed_at": null,
-      "result": null,
+      "result": {
+        "scope": "기존 제80회 스크립트와 구조화 도식 대조; 확인된 보강·수정 원본 작성",
+        "full_review_completed": false,
+        "source_git_blob": "a83b462a3a2e3570930b5dcf7251dd2a0e49ab2a",
+        "source_sha256": "aef46cdbba0ce737e55bff52cc507e2baed173d0f585c9528a44879090e1c022",
+        "pending_production_job_ids": [
+          "DR-018-D04-script-232649",
+          "DR-018-D05-script-232649",
+          "DR-018-D02-script-232649",
+          "DR-018-D03-script-232649"
+        ],
+        "visual_qa": "렌더링 및 이미지 검수 대기"
+      },
       "script_ref": "DR-018",
       "script_sha256": "aef46cdbba0ce737e55bff52cc507e2baed173d0f585c9528a44879090e1c022"
     },
@@ -12660,6 +12721,409 @@
       "png_git_blob": "c18cedcaa685396af0910112f327931897c58ee7",
       "webp_git_blob": "623a431cdce572d53b103a95935debaec9047051",
       "review_record": "defense-directives/diagrams/reviews/dr-20261128-222443-visual.json"
+    },
+    {
+      "id": "DR-014-D04-script-232649",
+      "lesson_id": "DR-014",
+      "type": "script_alignment_supplement",
+      "target_diagram_id": null,
+      "diagram_id": "DR-014-D04",
+      "learning_objective": "별표 11·12·13의 시험 핵심 번호와 기능 비교",
+      "script_ref": "DR-014",
+      "script_section": "23,25,35,37,179,215,216",
+      "script_sha256": "08368482fce9b32c5649b356fc4aaa7cc4e690e99169958dff79b02aafc97130",
+      "design_version": "editorial-v1",
+      "deduplication_key": "DR-014|08368482fce9b32c5649b356fc4aaa7cc4e690e99169958dff79b02aafc97130|23,25,35,37,179,215,216|별표 11·12·13의 시험 핵심 번호와 기능 비교|editorial-v1",
+      "evidence": [
+        {
+          "source_path": "docs/merged-lectures/훈령/본훈_1-14.txt",
+          "source_git_blob": "c49c3344fd9e3891e3e308f07443495f59321c3b",
+          "source_sha256": "08368482fce9b32c5649b356fc4aaa7cc4e690e99169958dff79b02aafc97130",
+          "line_numbers": [
+            23,
+            25,
+            35,
+            37,
+            179,
+            215,
+            216
+          ]
+        }
+      ],
+      "status": "running",
+      "claimed_by": "dr-20261128-232649-script",
+      "claimed_at": "2026-11-28T23:26:49+09:00",
+      "lease_expires_at": "2026-11-29T01:26:49+09:00",
+      "completed_at": null,
+      "outputs": []
+    },
+    {
+      "id": "DR-014-D05-script-232649",
+      "lesson_id": "DR-014",
+      "type": "script_alignment_supplement",
+      "target_diagram_id": null,
+      "diagram_id": "DR-014-D05",
+      "learning_objective": "별표 11 및 13의 통합·감소편성·편성 선택권",
+      "script_ref": "DR-014",
+      "script_section": "39,41,43,47,49,51,181,217",
+      "script_sha256": "08368482fce9b32c5649b356fc4aaa7cc4e690e99169958dff79b02aafc97130",
+      "design_version": "editorial-v1",
+      "deduplication_key": "DR-014|08368482fce9b32c5649b356fc4aaa7cc4e690e99169958dff79b02aafc97130|39,41,43,47,49,51,181,217|별표 11 및 13의 통합·감소편성·편성 선택권|editorial-v1",
+      "evidence": [
+        {
+          "source_path": "docs/merged-lectures/훈령/본훈_1-14.txt",
+          "source_git_blob": "c49c3344fd9e3891e3e308f07443495f59321c3b",
+          "source_sha256": "08368482fce9b32c5649b356fc4aaa7cc4e690e99169958dff79b02aafc97130",
+          "line_numbers": [
+            39,
+            41,
+            43,
+            47,
+            49,
+            51,
+            181,
+            217
+          ]
+        }
+      ],
+      "status": "running",
+      "claimed_by": "dr-20261128-232649-script",
+      "claimed_at": "2026-11-28T23:26:49+09:00",
+      "lease_expires_at": "2026-11-29T01:26:49+09:00",
+      "completed_at": null,
+      "outputs": []
+    },
+    {
+      "id": "DR-014-D06-script-232649",
+      "lesson_id": "DR-014",
+      "type": "script_alignment_supplement",
+      "target_diagram_id": null,
+      "diagram_id": "DR-014-D06",
+      "learning_objective": "별표 12의 여단·대대 참모 겸임과 병과 범위",
+      "script_ref": "DR-014",
+      "script_section": "55,57,59,63,65,218",
+      "script_sha256": "08368482fce9b32c5649b356fc4aaa7cc4e690e99169958dff79b02aafc97130",
+      "design_version": "editorial-v1",
+      "deduplication_key": "DR-014|08368482fce9b32c5649b356fc4aaa7cc4e690e99169958dff79b02aafc97130|55,57,59,63,65,218|별표 12의 여단·대대 참모 겸임과 병과 범위|editorial-v1",
+      "evidence": [
+        {
+          "source_path": "docs/merged-lectures/훈령/본훈_1-14.txt",
+          "source_git_blob": "c49c3344fd9e3891e3e308f07443495f59321c3b",
+          "source_sha256": "08368482fce9b32c5649b356fc4aaa7cc4e690e99169958dff79b02aafc97130",
+          "line_numbers": [
+            55,
+            57,
+            59,
+            63,
+            65,
+            218
+          ]
+        }
+      ],
+      "status": "running",
+      "claimed_by": "dr-20261128-232649-script",
+      "claimed_at": "2026-11-28T23:26:49+09:00",
+      "lease_expires_at": "2026-11-29T01:26:49+09:00",
+      "completed_at": null,
+      "outputs": []
+    },
+    {
+      "id": "DR-014-D02-script-232649",
+      "lesson_id": "DR-014",
+      "type": "script_alignment_revision",
+      "target_diagram_id": "DR-014-D02",
+      "diagram_id": "DR-014-D02",
+      "learning_objective": "대학 편성 대상과 수업연한 초과 시 보류·편성 처리",
+      "script_ref": "DR-014",
+      "script_section": "137,138,139,140,141,153,157,163,173,177",
+      "script_sha256": "08368482fce9b32c5649b356fc4aaa7cc4e690e99169958dff79b02aafc97130",
+      "design_version": "editorial-v1",
+      "deduplication_key": "DR-014|08368482fce9b32c5649b356fc4aaa7cc4e690e99169958dff79b02aafc97130|137,138,139,140,141,153,157,163,173,177|대학 편성 대상과 수업연한 초과 시 보류·편성 처리|editorial-v1",
+      "evidence": [
+        {
+          "source_path": "docs/merged-lectures/훈령/본훈_1-14.txt",
+          "source_git_blob": "c49c3344fd9e3891e3e308f07443495f59321c3b",
+          "source_sha256": "08368482fce9b32c5649b356fc4aaa7cc4e690e99169958dff79b02aafc97130",
+          "line_numbers": [
+            137,
+            138,
+            139,
+            140,
+            141,
+            153,
+            157,
+            163,
+            173,
+            177
+          ]
+        }
+      ],
+      "status": "running",
+      "claimed_by": "dr-20261128-232649-script",
+      "claimed_at": "2026-11-28T23:26:49+09:00",
+      "lease_expires_at": "2026-11-29T01:26:49+09:00",
+      "completed_at": null,
+      "outputs": []
+    },
+    {
+      "id": "DR-015-D01-script-232649",
+      "lesson_id": "DR-015",
+      "type": "script_alignment_revision",
+      "target_diagram_id": "DR-015-D01",
+      "diagram_id": "DR-015-D01",
+      "learning_objective": "편성 절차 서식 번호·제출처·회신 기한",
+      "script_ref": "DR-015",
+      "script_section": "35,39,43,45,47,63,67,71,77,81,85,103,222,224",
+      "script_sha256": "e588ffa01bba7dd52550f285830c868b81a9faa6a29d0791d97d915bb0cd0d9d",
+      "design_version": "editorial-v1",
+      "deduplication_key": "DR-015|e588ffa01bba7dd52550f285830c868b81a9faa6a29d0791d97d915bb0cd0d9d|35,39,43,45,47,63,67,71,77,81,85,103,222,224|편성 절차 서식 번호·제출처·회신 기한|editorial-v1",
+      "evidence": [
+        {
+          "source_path": "docs/merged-lectures/훈령/본훈_1-15.txt",
+          "source_git_blob": "8edbfb4426dcfed074e5f58dedbb7695b10ef1cb",
+          "source_sha256": "e588ffa01bba7dd52550f285830c868b81a9faa6a29d0791d97d915bb0cd0d9d",
+          "line_numbers": [
+            35,
+            39,
+            43,
+            45,
+            47,
+            63,
+            67,
+            71,
+            77,
+            81,
+            85,
+            103,
+            222,
+            224
+          ]
+        }
+      ],
+      "status": "running",
+      "claimed_by": "dr-20261128-232649-script",
+      "claimed_at": "2026-11-28T23:26:49+09:00",
+      "lease_expires_at": "2026-11-29T01:26:49+09:00",
+      "completed_at": null,
+      "outputs": []
+    },
+    {
+      "id": "DR-015-D02-script-232649",
+      "lesson_id": "DR-015",
+      "type": "script_alignment_revision",
+      "target_diagram_id": "DR-015-D02",
+      "diagram_id": "DR-015-D02",
+      "learning_objective": "군 요구와 직장 신청의 두 해체 절차 구분",
+      "script_ref": "DR-015",
+      "script_section": "119,123,127,133,143,147,157,163,173,226,227,228,229",
+      "script_sha256": "e588ffa01bba7dd52550f285830c868b81a9faa6a29d0791d97d915bb0cd0d9d",
+      "design_version": "editorial-v1",
+      "deduplication_key": "DR-015|e588ffa01bba7dd52550f285830c868b81a9faa6a29d0791d97d915bb0cd0d9d|119,123,127,133,143,147,157,163,173,226,227,228,229|군 요구와 직장 신청의 두 해체 절차 구분|editorial-v1",
+      "evidence": [
+        {
+          "source_path": "docs/merged-lectures/훈령/본훈_1-15.txt",
+          "source_git_blob": "8edbfb4426dcfed074e5f58dedbb7695b10ef1cb",
+          "source_sha256": "e588ffa01bba7dd52550f285830c868b81a9faa6a29d0791d97d915bb0cd0d9d",
+          "line_numbers": [
+            119,
+            123,
+            127,
+            133,
+            143,
+            147,
+            157,
+            163,
+            173,
+            226,
+            227,
+            228,
+            229
+          ]
+        }
+      ],
+      "status": "running",
+      "claimed_by": "dr-20261128-232649-script",
+      "claimed_at": "2026-11-28T23:26:49+09:00",
+      "lease_expires_at": "2026-11-29T01:26:49+09:00",
+      "completed_at": null,
+      "outputs": []
+    },
+    {
+      "id": "DR-015-D03-script-232649",
+      "lesson_id": "DR-015",
+      "type": "script_alignment_revision",
+      "target_diagram_id": "DR-015-D03",
+      "diagram_id": "DR-015-D03",
+      "learning_objective": "해체 후 장비 처리 책임·재편성 제한·지휘계통 보고",
+      "script_ref": "DR-015",
+      "script_section": "175,177,181,195,199,205,215,230,231",
+      "script_sha256": "e588ffa01bba7dd52550f285830c868b81a9faa6a29d0791d97d915bb0cd0d9d",
+      "design_version": "editorial-v1",
+      "deduplication_key": "DR-015|e588ffa01bba7dd52550f285830c868b81a9faa6a29d0791d97d915bb0cd0d9d|175,177,181,195,199,205,215,230,231|해체 후 장비 처리 책임·재편성 제한·지휘계통 보고|editorial-v1",
+      "evidence": [
+        {
+          "source_path": "docs/merged-lectures/훈령/본훈_1-15.txt",
+          "source_git_blob": "8edbfb4426dcfed074e5f58dedbb7695b10ef1cb",
+          "source_sha256": "e588ffa01bba7dd52550f285830c868b81a9faa6a29d0791d97d915bb0cd0d9d",
+          "line_numbers": [
+            175,
+            177,
+            181,
+            195,
+            199,
+            205,
+            215,
+            230,
+            231
+          ]
+        }
+      ],
+      "status": "running",
+      "claimed_by": "dr-20261128-232649-script",
+      "claimed_at": "2026-11-28T23:26:49+09:00",
+      "lease_expires_at": "2026-11-29T01:26:49+09:00",
+      "completed_at": null,
+      "outputs": []
+    },
+    {
+      "id": "DR-018-D04-script-232649",
+      "lesson_id": "DR-018",
+      "type": "script_alignment_supplement",
+      "target_diagram_id": null,
+      "diagram_id": "DR-018-D04",
+      "learning_objective": "별표 3·14 및 본부 5명과 부족 시 3~4명 비교",
+      "script_ref": "DR-018",
+      "script_section": "49,51,53,61,63,65,220,221",
+      "script_sha256": "aef46cdbba0ce737e55bff52cc507e2baed173d0f585c9528a44879090e1c022",
+      "design_version": "editorial-v1",
+      "deduplication_key": "DR-018|aef46cdbba0ce737e55bff52cc507e2baed173d0f585c9528a44879090e1c022|49,51,53,61,63,65,220,221|별표 3·14 및 본부 5명과 부족 시 3~4명 비교|editorial-v1",
+      "evidence": [
+        {
+          "source_path": "docs/merged-lectures/훈령/본훈_1-18.txt",
+          "source_git_blob": "a83b462a3a2e3570930b5dcf7251dd2a0e49ab2a",
+          "source_sha256": "aef46cdbba0ce737e55bff52cc507e2baed173d0f585c9528a44879090e1c022",
+          "line_numbers": [
+            49,
+            51,
+            53,
+            61,
+            63,
+            65,
+            220,
+            221
+          ]
+        }
+      ],
+      "status": "running",
+      "claimed_by": "dr-20261128-232649-script",
+      "claimed_at": "2026-11-28T23:26:49+09:00",
+      "lease_expires_at": "2026-11-29T01:26:49+09:00",
+      "completed_at": null,
+      "outputs": []
+    },
+    {
+      "id": "DR-018-D05-script-232649",
+      "lesson_id": "DR-018",
+      "type": "script_alignment_supplement",
+      "target_diagram_id": null,
+      "diagram_id": "DR-018-D05",
+      "learning_objective": "별표 14의 분대 수·분대별 인원·편성 단위",
+      "script_ref": "DR-018",
+      "script_section": "55,57,59,230",
+      "script_sha256": "aef46cdbba0ce737e55bff52cc507e2baed173d0f585c9528a44879090e1c022",
+      "design_version": "editorial-v1",
+      "deduplication_key": "DR-018|aef46cdbba0ce737e55bff52cc507e2baed173d0f585c9528a44879090e1c022|55,57,59,230|별표 14의 분대 수·분대별 인원·편성 단위|editorial-v1",
+      "evidence": [
+        {
+          "source_path": "docs/merged-lectures/훈령/본훈_1-18.txt",
+          "source_git_blob": "a83b462a3a2e3570930b5dcf7251dd2a0e49ab2a",
+          "source_sha256": "aef46cdbba0ce737e55bff52cc507e2baed173d0f585c9528a44879090e1c022",
+          "line_numbers": [
+            55,
+            57,
+            59,
+            230
+          ]
+        }
+      ],
+      "status": "running",
+      "claimed_by": "dr-20261128-232649-script",
+      "claimed_at": "2026-11-28T23:26:49+09:00",
+      "lease_expires_at": "2026-11-29T01:26:49+09:00",
+      "completed_at": null,
+      "outputs": []
+    },
+    {
+      "id": "DR-018-D02-script-232649",
+      "lesson_id": "DR-018",
+      "type": "script_alignment_revision",
+      "target_diagram_id": "DR-018-D02",
+      "diagram_id": "DR-018-D02",
+      "learning_objective": "창설 지원서 서식 및 창설식 세부절차 결정권",
+      "script_ref": "DR-018",
+      "script_section": "135,139,153,171,175,187,224,225,226,227",
+      "script_sha256": "aef46cdbba0ce737e55bff52cc507e2baed173d0f585c9528a44879090e1c022",
+      "design_version": "editorial-v1",
+      "deduplication_key": "DR-018|aef46cdbba0ce737e55bff52cc507e2baed173d0f585c9528a44879090e1c022|135,139,153,171,175,187,224,225,226,227|창설 지원서 서식 및 창설식 세부절차 결정권|editorial-v1",
+      "evidence": [
+        {
+          "source_path": "docs/merged-lectures/훈령/본훈_1-18.txt",
+          "source_git_blob": "a83b462a3a2e3570930b5dcf7251dd2a0e49ab2a",
+          "source_sha256": "aef46cdbba0ce737e55bff52cc507e2baed173d0f585c9528a44879090e1c022",
+          "line_numbers": [
+            135,
+            139,
+            153,
+            171,
+            175,
+            187,
+            224,
+            225,
+            226,
+            227
+          ]
+        }
+      ],
+      "status": "running",
+      "claimed_by": "dr-20261128-232649-script",
+      "claimed_at": "2026-11-28T23:26:49+09:00",
+      "lease_expires_at": "2026-11-29T01:26:49+09:00",
+      "completed_at": null,
+      "outputs": []
+    },
+    {
+      "id": "DR-018-D03-script-232649",
+      "lesson_id": "DR-018",
+      "type": "script_alignment_revision",
+      "target_diagram_id": "DR-018-D03",
+      "diagram_id": "DR-018-D03",
+      "learning_objective": "해체 승인 후 실제 해체 주체와 통보처",
+      "script_ref": "DR-018",
+      "script_section": "195,197,201,211,213,228",
+      "script_sha256": "aef46cdbba0ce737e55bff52cc507e2baed173d0f585c9528a44879090e1c022",
+      "design_version": "editorial-v1",
+      "deduplication_key": "DR-018|aef46cdbba0ce737e55bff52cc507e2baed173d0f585c9528a44879090e1c022|195,197,201,211,213,228|해체 승인 후 실제 해체 주체와 통보처|editorial-v1",
+      "evidence": [
+        {
+          "source_path": "docs/merged-lectures/훈령/본훈_1-18.txt",
+          "source_git_blob": "a83b462a3a2e3570930b5dcf7251dd2a0e49ab2a",
+          "source_sha256": "aef46cdbba0ce737e55bff52cc507e2baed173d0f585c9528a44879090e1c022",
+          "line_numbers": [
+            195,
+            197,
+            201,
+            211,
+            213,
+            228
+          ]
+        }
+      ],
+      "status": "running",
+      "claimed_by": "dr-20261128-232649-script",
+      "claimed_at": "2026-11-28T23:26:49+09:00",
+      "lease_expires_at": "2026-11-29T01:26:49+09:00",
+      "completed_at": null,
+      "outputs": []
     }
   ],
   "runs": [
