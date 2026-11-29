@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "worker_id": "D",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "lecture_id": "MS-136",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_81의3.txt",
+  "script_git_blob_sha": "994349aca94ad968835f66ff6a1afd2649fba541",
+  "script_sha256": "ab62d96bdbf3cff0c901631ceabb4d4f73b2e444e3262f7f0d6a0f49b675b61c",
+  "base_main_commit": "f09521856f208ea2c1e7ea65c40c1a311343ae3b",
+  "lease_token": "D-20261129T1143Z-run03-d817f3",
+  "lease_claimed_at": "2026-11-29T11:44:06.528Z",
+  "checkpoint_at": "2026-11-29T11:53:23.464Z",
+  "full_script_read": true,
+  "script_line_count": 129,
+  "existing_diagram_ids": [
+    "MS-136-D01-editorial-v1"
+  ],
+  "coverage_evidence": [
+    {
+      "source_lines": [
+        [
+          39,
+          57
+        ],
+        [
+          95,
+          124
+        ]
+      ],
+      "topic": "금지 정보의 결정과 제보 처리",
+      "proposed_diagram_id": "MS-136-D02-editorial-v1"
+    }
+  ],
+  "outcome": "local_render_reviewed_remote_webp_pending",
+  "file_changes": [
+    {
+      "staging_path": "military-service-act/parallel/results/D/MS-136/D-20261129T1143Z-run03/MS-136-D02-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-136/diagrams/MS-136-D02-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "da034ed9114bf766c0f5ff90d5350837c06874494c30799ac8adf6a5abd128c2",
+      "bytes": 5919
+    }
+  ],
+  "editorial_fragment": [
+    {
+      "lecture_id": "MS-136",
+      "diagram_id": "MS-136-D02-editorial-v1",
+      "total": 2,
+      "title": "금지 정보의 결정과 제보 처리",
+      "subtitle": "본법과 시행령의 제2항을 구별",
+      "layout": "compare",
+      "source_keys": [
+        "병역법|본법|81의3"
+      ],
+      "sections": [
+        {
+          "heading": "금지 정보 종류",
+          "items": [
+            {
+              "label": "결정 기준",
+              "text": "대통령령으로 정함",
+              "ref": "법 제81조의3제2항"
+            },
+            {
+              "label": "시험 구별",
+              "text": "국방부령 또는 병무청장이 정하는 것이 아님",
+              "ref": "원고 비교"
+            }
+          ]
+        },
+        {
+          "heading": "제보와 처리",
+          "items": [
+            {
+              "label": "결정 주체",
+              "text": "병무청장이 정함",
+              "ref": "영 제162조제2항"
+            },
+            {
+              "label": "대상",
+              "text": "시행령 제162조제1항의 금지 정보에 관한 제보와 처리",
+              "ref": "영 제162조제2항"
+            }
+          ]
+        }
+      ],
+      "script_line_spans": [
+        [
+          39,
+          57
+        ],
+        [
+          95,
+          124
+        ]
+      ]
+    }
+  ],
+  "visual_qa": {
+    "status": "local_render_and_contact_sheet_reviewed",
+    "items": [
+      {
+        "id": "MS-136-D02-editorial-v1",
+        "size": 40,
+        "svg_sha256": "da034ed9114bf766c0f5ff90d5350837c06874494c30799ac8adf6a5abd128c2",
+        "svg_bytes": 5919,
+        "webp_sha256": "c035822578099ea21af88b18bdbe7ce289c165c958d19b54b8e80b7517927227",
+        "webp_bytes": 41460,
+        "dimensions": [
+          1600,
+          1120
+        ],
+        "lossless": true,
+        "bounds_valid": true,
+        "svg_git_blob_sha": "ef956c4784c28ba7cb19b44b6034c354b9e9d10d"
+      }
+    ],
+    "note": "원고 전문 대조·SVG 범위검사·1600×1120 VP8L 확인 및 실제 축소 화면 검토. WebP 원격 전송 대기; 정식 통합 불가."
+  },
+  "ready_to_integrate": false
+}
