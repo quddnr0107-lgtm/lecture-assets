@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "worker_id": "D",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "lecture_id": "MS-133",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_80의2.txt",
+  "script_git_blob_sha": "734442d2944ec50dff0682ab85e487b0f01fb450",
+  "script_sha256": "c2484a48a4312cd98948e285a220fab1d51b7aa741d78379b50abbf3ea913c94",
+  "base_main_commit": "169769ed89cc035f2695e364018def0d47b48f25",
+  "lease_token": "D-20261129T094228Z-512ef79265d3",
+  "lease_claimed_at": "2026-11-29T09:43:13.207Z",
+  "lease_expires_at_at_checkpoint": "2026-11-29T10:37:02.227Z",
+  "checkpoint_at": "2026-11-29T09:52:02.227Z",
+  "full_script_fetched": true,
+  "script_line_count": 116,
+  "coverage_evidence": [
+    {
+      "lines": [
+        19,
+        41
+      ],
+      "covered": "D01+D02",
+      "topic": "공동이용 3개 권한 주체·전자정부법·개인정보 처리 포함"
+    },
+    {
+      "lines": [
+        45,
+        103
+      ],
+      "covered": "D01+D02",
+      "topic": "13개 사무·5개 묶음·후보생 종류·마지막 예우"
+    }
+  ],
+  "existing_diagram_ids": [
+    "MS-133-D01-editorial-v1"
+  ],
+  "outcome": "supplement_draft",
+  "file_changes": [
+    {
+      "staging_path": "military-service-act/parallel/results/D/MS-133/D-20261129T094228Z/MS-133-D02-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-133/diagrams/MS-133-D02-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "ef2c3c33143fba80d5a80092a0b923aa070c793d30daf8ab43731d4d324b2570",
+      "bytes": 6957,
+      "webp_status": "local_render_only"
+    }
+  ],
+  "editorial_fragment": [
+    {
+      "lecture_id": "MS-133",
+      "diagram_id": "MS-133-D02-editorial-v1",
+      "title": "공동이용의 권한과 13개 사무",
+      "subtitle": "가족관계 전산정보를 이용할 수 있는 사무의 범위",
+      "layout": "compare",
+      "source_keys": [
+        "병역법|본법|80의2",
+        "병역법|시행령|158의3"
+      ],
+      "sections": [
+        {
+          "heading": "본법이 정한 권한",
+          "items": [
+            {
+              "label": "공동이용 주체 3명",
+              "ref": "법 제80조의2",
+              "text": "병무청장·지방병무청장 병무지청장"
+            },
+            {
+              "label": "이용 범위와 방법",
+              "ref": "법 제80조의2",
+              "text": "대통령령 지정 병무행정 사무 전자정부법에 따른 공동이용 개인정보 보호법상 처리 포함"
+            }
+          ]
+        },
+        {
+          "heading": "시행령의 13개 사무",
+          "items": [
+            {
+              "label": "다섯 묶음",
+              "ref": "영 제158조의3",
+              "text": "선발·병적 3 / 시기·처지 3 면제·처분변경 3 / 국외 2 선양·예우 2"
+            },
+            {
+              "label": "4호와 마지막 2개",
+              "ref": "영 제158조의3",
+              "text": "의무·법무·수의사관후보생 편입 12호 선양사업·13호 명문가 선정"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "visual_qa": {
+    "status": "local_raster_reviewed_remote_webp_pending",
+    "reviewed_at": "2026-11-29T10:00:37.187Z",
+    "tool": "Inkscape + Pillow lossless WebP; Noto Sans CJK KR",
+    "files": [
+      {
+        "diagram_id": "MS-133-D02-editorial-v1",
+        "svg_sha256": "ef2c3c33143fba80d5a80092a0b923aa070c793d30daf8ab43731d4d324b2570",
+        "local_webp_sha256": "43944068bb07568c1e7981e34330a6c258c8b4111fc6ab1242a5f2b4a25e3761",
+        "local_webp_bytes": 57562,
+        "canvas": [
+          1600,
+          1120
+        ],
+        "lossless_vp8l": true,
+        "decoded_pixels_match_render": true,
+        "font_metrics_overlap_or_overflow": 0,
+        "visual_check": "actual render reviewed; no clipping or overlap observed",
+        "remote_webp_staged": false
+      }
+    ],
+    "blocking_reason": "로컬 WebP 바이너리를 연결된 GitHub 도구에 직접 넘기는 파일 경로 인터페이스가 없고 직접 GitHub HTTP DNS 연결이 실패함. 저장소 WebP 미확인. ready_to_integrate 금지."
+  },
+  "ready_to_integrate": false,
+  "source_ambiguity": null,
+  "previous_draft_path": "military-service-act/parallel/results/D/MS-133/D-20261129T094228Z/draft.json",
+  "revision_at": "2026-11-29T10:00:37.187Z",
+  "current_main_checked": "3916bdf5c5afd79e830c9bd0b8c87deac5f8a125"
+}

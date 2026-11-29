@@ -2,51 +2,70 @@
   "schema_version": 1,
   "worker_id": "D",
   "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
-  "status": "active",
+  "status": "idle",
   "owner_run_id": "D-20261129T094228Z",
   "lease_token": "D-20261129T094228Z-512ef79265d3",
   "claimed_at": "2026-11-29T09:43:13.207Z",
-  "heartbeat_at": "2026-11-29T09:52:02.227Z",
-  "expires_at": "2026-11-29T10:37:02.227Z",
-  "claimed_lecture_ids": [
-    "MS-127",
-    "MS-132",
-    "MS-144",
-    "MS-161",
-    "MS-163"
-  ],
+  "heartbeat_at": "2026-11-29T10:00:37.187Z",
+  "expires_at": "2026-11-29T10:00:37.187Z",
+  "claimed_lecture_ids": [],
   "ready_bundle_refs": [
     {
       "lecture_id": "MS-165",
-      "path": "military-service-act/parallel/results/D/MS-165/D-20261129T094228Z/bundle.json"
+      "path": "military-service-act/parallel/results/D/MS-165/D-20261129T094228Z/bundle.json",
+      "bundle_commit": "8f8dc71f5eeec492ec20d1bbc0c0a20de5c730bd"
     }
   ],
   "last_setup_at": "2026-11-29T09:10:05Z",
   "draft_refs": [
     {
       "lecture_id": "MS-128",
-      "path": "military-service-act/parallel/results/D/MS-128/D-20261129T094228Z/draft.json",
-      "state": "draft_svg"
+      "path": "military-service-act/parallel/results/D/MS-128/D-20261129T094228Z/revision-02/draft.json",
+      "state": "local_render_reviewed_remote_webp_pending"
     },
     {
       "lecture_id": "MS-131",
-      "path": "military-service-act/parallel/results/D/MS-131/D-20261129T094228Z/draft.json",
-      "state": "draft_svg"
+      "path": "military-service-act/parallel/results/D/MS-131/D-20261129T094228Z/revision-02/draft.json",
+      "state": "local_render_reviewed_remote_webp_pending"
     },
     {
       "lecture_id": "MS-133",
-      "path": "military-service-act/parallel/results/D/MS-133/D-20261129T094228Z/draft.json",
-      "state": "draft_svg"
+      "path": "military-service-act/parallel/results/D/MS-133/D-20261129T094228Z/revision-02/draft.json",
+      "state": "local_render_reviewed_remote_webp_pending"
     },
     {
       "lecture_id": "MS-139",
-      "path": "military-service-act/parallel/results/D/MS-139/D-20261129T094228Z/draft.json",
-      "state": "draft_svg"
+      "path": "military-service-act/parallel/results/D/MS-139/D-20261129T094228Z/revision-02/draft.json",
+      "state": "local_render_reviewed_remote_webp_pending"
     },
     {
       "lecture_id": "MS-140",
-      "path": "military-service-act/parallel/results/D/MS-140/D-20261129T094228Z/draft.json",
-      "state": "draft_svg"
+      "path": "military-service-act/parallel/results/D/MS-140/D-20261129T094228Z/revision-02/draft.json",
+      "state": "local_render_reviewed_remote_webp_pending"
     }
-  ]
+  ],
+  "last_released_at": "2026-11-29T10:00:37.187Z",
+  "last_run_checkpoint": {
+    "run_id": "D-20261129T094228Z",
+    "ready_lecture_ids": [
+      "MS-165"
+    ],
+    "draft_lecture_ids": [
+      "MS-128",
+      "MS-131",
+      "MS-133",
+      "MS-139",
+      "MS-140"
+    ],
+    "local_rendered_pages": 7,
+    "remote_webp_staged": 0,
+    "remaining_preliminary_reviews": [
+      "MS-127",
+      "MS-132",
+      "MS-144",
+      "MS-161",
+      "MS-163"
+    ],
+    "note": "초안 후속 검수 및 바이너리 반영 필요. 중복 제작 방지. MS-131 원고 문구 기한 산입 불명확 기록 유지."
+  }
 }

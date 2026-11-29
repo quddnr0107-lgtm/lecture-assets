@@ -1,0 +1,140 @@
+{
+  "schema_version": 1,
+  "worker_id": "D",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "lecture_id": "MS-140",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_82의5.txt",
+  "script_git_blob_sha": "38521e28b2e58779577e0afb486d972cfa84b976",
+  "script_sha256": "1044065c6b3dbbb378cc75cac3cfd1eec38fe0fb1bf91880edcd8ca8b2c766c1",
+  "base_main_commit": "169769ed89cc035f2695e364018def0d47b48f25",
+  "lease_token": "D-20261129T094228Z-512ef79265d3",
+  "lease_claimed_at": "2026-11-29T09:43:13.207Z",
+  "lease_expires_at_at_checkpoint": "2026-11-29T10:37:02.227Z",
+  "checkpoint_at": "2026-11-29T09:52:02.227Z",
+  "full_script_fetched": true,
+  "script_line_count": 136,
+  "coverage_evidence": [
+    {
+      "lines": [
+        21,
+        61
+      ],
+      "covered": "D01",
+      "topic": "지원 대상·주체 및 지방청장 시설 설치 운영"
+    },
+    {
+      "lines": [
+        63,
+        69
+      ],
+      "covered": "D02",
+      "topic": "대통령령 위임"
+    },
+    {
+      "lines": [
+        73,
+        99
+      ],
+      "covered": "D01+D02",
+      "topic": "네 종류 지원시설 업무 및 기타 업무 인정 주체"
+    },
+    {
+      "lines": [
+        101,
+        119
+      ],
+      "covered": "D02",
+      "topic": "병무청장 설치기준·운영절차 고시"
+    }
+  ],
+  "existing_diagram_ids": [
+    "MS-140-D01-editorial-v1"
+  ],
+  "outcome": "supplement_draft",
+  "file_changes": [
+    {
+      "staging_path": "military-service-act/parallel/results/D/MS-140/D-20261129T094228Z/MS-140-D02-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-140/diagrams/MS-140-D02-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "e25ea2d528beea3519218d8d0ffe1b06c046888903a127cb8deb2f5cef1cbb5d",
+      "bytes": 6362,
+      "webp_status": "local_render_only"
+    }
+  ],
+  "editorial_fragment": [
+    {
+      "lecture_id": "MS-140",
+      "diagram_id": "MS-140-D02-editorial-v1",
+      "title": "지원시설 설치와 기준 고시",
+      "subtitle": "설치·운영하는 사람과 기준을 정하는 사람의 구별",
+      "layout": "compare",
+      "source_keys": [
+        "병역법|본법|82의5",
+        "병역법|시행령|163의5"
+      ],
+      "sections": [
+        {
+          "heading": "지방병무청장의 역할",
+          "items": [
+            {
+              "label": "설치·운영",
+              "ref": "법 제82조의5②",
+              "text": "지방병무청장(병무지청장 포함) 지원시설 설치·운영 가능"
+            },
+            {
+              "label": "그 밖의 지원 업무",
+              "ref": "영 제163조의5①4호",
+              "text": "병역의무 이행 준비에 필요하다고 지방병무청장이 인정하는 업무"
+            }
+          ]
+        },
+        {
+          "heading": "기준·절차의 위임",
+          "items": [
+            {
+              "label": "설치·운영 필요 사항",
+              "ref": "법 제82조의5③",
+              "text": "대통령령으로 정함"
+            },
+            {
+              "label": "설치기준·운영절차",
+              "ref": "영 제163조의5②",
+              "text": "병무청장이 정하여 고시 지방병무청장이 아님"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "visual_qa": {
+    "status": "local_raster_reviewed_remote_webp_pending",
+    "reviewed_at": "2026-11-29T10:00:37.187Z",
+    "tool": "Inkscape + Pillow lossless WebP; Noto Sans CJK KR",
+    "files": [
+      {
+        "diagram_id": "MS-140-D02-editorial-v1",
+        "svg_sha256": "e25ea2d528beea3519218d8d0ffe1b06c046888903a127cb8deb2f5cef1cbb5d",
+        "local_webp_sha256": "8156347a1bf4356a85a17c168e0233d179f5d7a58f812196b032e066098d822a",
+        "local_webp_bytes": 47656,
+        "canvas": [
+          1600,
+          1120
+        ],
+        "lossless_vp8l": true,
+        "decoded_pixels_match_render": true,
+        "font_metrics_overlap_or_overflow": 0,
+        "visual_check": "actual render reviewed; no clipping or overlap observed",
+        "remote_webp_staged": false
+      }
+    ],
+    "blocking_reason": "로컬 WebP 바이너리를 연결된 GitHub 도구에 직접 넘기는 파일 경로 인터페이스가 없고 직접 GitHub HTTP DNS 연결이 실패함. 저장소 WebP 미확인. ready_to_integrate 금지."
+  },
+  "ready_to_integrate": false,
+  "source_ambiguity": null,
+  "previous_draft_path": "military-service-act/parallel/results/D/MS-140/D-20261129T094228Z/draft.json",
+  "revision_at": "2026-11-29T10:00:37.187Z",
+  "current_main_checked": "3916bdf5c5afd79e830c9bd0b8c87deac5f8a125"
+}

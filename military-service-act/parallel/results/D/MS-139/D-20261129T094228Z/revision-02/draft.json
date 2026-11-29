@@ -1,0 +1,273 @@
+{
+  "schema_version": 1,
+  "worker_id": "D",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "lecture_id": "MS-139",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_82의4.txt",
+  "script_git_blob_sha": "5c7329b728ce1a6b9e5f9f1c8f6a8d38567dabde",
+  "script_sha256": "e4fb21b26f1462b1e823974c7e0e42f0d97a8897df182098e652fa0ebf175ed7",
+  "base_main_commit": "169769ed89cc035f2695e364018def0d47b48f25",
+  "lease_token": "D-20261129T094228Z-512ef79265d3",
+  "lease_claimed_at": "2026-11-29T09:43:13.207Z",
+  "lease_expires_at_at_checkpoint": "2026-11-29T10:37:02.227Z",
+  "checkpoint_at": "2026-11-29T09:52:02.227Z",
+  "full_script_fetched": true,
+  "script_line_count": 145,
+  "coverage_evidence": [
+    {
+      "lines": [
+        17,
+        55
+      ],
+      "covered": "D01+D02",
+      "topic": "포상과 요청·선정 주체 비교·포상 기준 절차 위임"
+    },
+    {
+      "lines": [
+        59,
+        83
+      ],
+      "covered": "D01+D02",
+      "topic": "기준·필요시 위원회 심의·포상 수여"
+    },
+    {
+      "lines": [
+        85,
+        113
+      ],
+      "covered": "D03+D04",
+      "topic": "위원회 역할·인원·임명 방식·임기·의결·간사"
+    },
+    {
+      "lines": [
+        117,
+        123
+      ],
+      "covered": "D04",
+      "topic": "존속기한과 운영 세부 결정"
+    }
+  ],
+  "existing_diagram_ids": [
+    "MS-139-D01-editorial-v1"
+  ],
+  "outcome": "supplement_draft",
+  "file_changes": [
+    {
+      "staging_path": "military-service-act/parallel/results/D/MS-139/D-20261129T094228Z/MS-139-D02-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-139/diagrams/MS-139-D02-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "143235523dcf6c6a59f0410c0d06efc4d46cab6cd793eaf754d45cb8c643d4df",
+      "bytes": 6442,
+      "webp_status": "local_render_only"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/D/MS-139/D-20261129T094228Z/revision-02/MS-139-D03-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-139/diagrams/MS-139-D03-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "3e8400304f23440c47d342fcd58f3ff2cfbdbc76576aabff82ed4b1acd305667",
+      "bytes": 6681,
+      "webp_status": "local_render_only"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/D/MS-139/D-20261129T094228Z/MS-139-D04-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-139/diagrams/MS-139-D04-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "8d3648277af38f85b4bacd63f931c739521a9aab5cc3f5fce3590cc09e93665d",
+      "bytes": 5753,
+      "webp_status": "local_render_only"
+    }
+  ],
+  "editorial_fragment": [
+    {
+      "lecture_id": "MS-139",
+      "diagram_id": "MS-139-D02-editorial-v1",
+      "title": "선정·포상·심의의 주체",
+      "subtitle": "포상 기준과 절차의 위임 및 심의의 재량",
+      "layout": "compare",
+      "source_keys": [
+        "병역법|본법|82의4",
+        "병역법|시행령|163의3"
+      ],
+      "sections": [
+        {
+          "heading": "선정과 포상의 구별",
+          "items": [
+            {
+              "label": "선정",
+              "ref": "원고 비교 설명",
+              "text": "병역명문가 선정은 병무청장"
+            },
+            {
+              "label": "포상·예우",
+              "ref": "법 제82조의4①",
+              "text": "병무청장 또는 지방병무청장 병무지청장 포함 지원·협조는 요청 가능"
+            }
+          ]
+        },
+        {
+          "heading": "포상의 기준과 심의",
+          "items": [
+            {
+              "label": "기준·절차 위임",
+              "ref": "법 제82조의4②",
+              "text": "대통령령으로 정함 국방부령이 아님"
+            },
+            {
+              "label": "심사위원회 심의",
+              "ref": "영 제163조의3②",
+              "text": "병무청장이 포상하려는 경우 필요하면 심의를 거칠 수 있음"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "lecture_id": "MS-139",
+      "diagram_id": "MS-139-D03-editorial-v1",
+      "title": "병역명문가 심사위원회의 구성",
+      "subtitle": "병무청에 설치하는 위원회의 역할과 구성원",
+      "layout": "compare",
+      "source_keys": [
+        "병역법|본법|82의4",
+        "병역법|시행령|163의4"
+      ],
+      "sections": [
+        {
+          "heading": "위원회 역할·규모",
+          "items": [
+            {
+              "label": "설치·심의 대상",
+              "ref": "영 제163조의4①",
+              "text": "병무청에 설치 선정·미선정·선정취소 포상 및 예우 관련 사항"
+            },
+            {
+              "label": "위원 수",
+              "ref": "영 제163조의4②",
+              "text": "위원장 1명을 포함하여 5명 이상 7명 이내"
+            }
+          ]
+        },
+        {
+          "heading": "호선·위촉·지명",
+          "items": [
+            {
+              "label": "위원장·위원",
+              "ref": "영 제163조의4③·④",
+              "text": "위원장은 위원 중 호선 병무행정에 관한 학식·경험이 풍부한 사람 중 병무청장이 위촉"
+            },
+            {
+              "label": "간사 1명",
+              "ref": "영 제163조의4⑦",
+              "text": "병무청장이 소속 공무원 중 지명"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "lecture_id": "MS-139",
+      "diagram_id": "MS-139-D04-editorial-v1",
+      "title": "심사위원회 임기와 의결",
+      "subtitle": "재적위원과 출석위원의 기준 및 존속기한",
+      "layout": "compare",
+      "source_keys": [
+        "병역법|본법|82의4",
+        "병역법|시행령|163의4"
+      ],
+      "sections": [
+        {
+          "heading": "임기·회의",
+          "items": [
+            {
+              "label": "위원 임기",
+              "ref": "영 제163조의4⑤",
+              "text": "2년, 한 차례만 연임 가능"
+            },
+            {
+              "label": "개의·의결",
+              "ref": "영 제163조의4⑥",
+              "text": "재적위원 과반수 출석으로 개의 출석위원 과반수 찬성으로 의결"
+            }
+          ]
+        },
+        {
+          "heading": "존속·운영",
+          "items": [
+            {
+              "label": "존속기한",
+              "ref": "영 제163조의4⑧",
+              "text": "2029년 4월 30일까지"
+            },
+            {
+              "label": "나머지 운영 사항",
+              "ref": "영 제163조의4⑨",
+              "text": "병무청장이 정함"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "visual_qa": {
+    "status": "local_raster_reviewed_remote_webp_pending",
+    "reviewed_at": "2026-11-29T10:00:37.187Z",
+    "tool": "Inkscape + Pillow lossless WebP; Noto Sans CJK KR",
+    "files": [
+      {
+        "diagram_id": "MS-139-D02-editorial-v1",
+        "svg_sha256": "143235523dcf6c6a59f0410c0d06efc4d46cab6cd793eaf754d45cb8c643d4df",
+        "local_webp_sha256": "a9498b52bc3be21459cace576430628c22978f5c1d1c3bdd854363afb5be8230",
+        "local_webp_bytes": 50104,
+        "canvas": [
+          1600,
+          1120
+        ],
+        "lossless_vp8l": true,
+        "decoded_pixels_match_render": true,
+        "font_metrics_overlap_or_overflow": 0,
+        "visual_check": "actual render reviewed; no clipping or overlap observed",
+        "remote_webp_staged": false
+      },
+      {
+        "diagram_id": "MS-139-D03-editorial-v1",
+        "svg_sha256": "3e8400304f23440c47d342fcd58f3ff2cfbdbc76576aabff82ed4b1acd305667",
+        "local_webp_sha256": "753f0eac3632b917ea9cc3654d5982c6451eb522fbc164663f69679bd2e922c1",
+        "local_webp_bytes": 54948,
+        "canvas": [
+          1600,
+          1120
+        ],
+        "lossless_vp8l": true,
+        "decoded_pixels_match_render": true,
+        "font_metrics_overlap_or_overflow": 0,
+        "visual_check": "actual render reviewed; no clipping or overlap observed",
+        "remote_webp_staged": false
+      },
+      {
+        "diagram_id": "MS-139-D04-editorial-v1",
+        "svg_sha256": "8d3648277af38f85b4bacd63f931c739521a9aab5cc3f5fce3590cc09e93665d",
+        "local_webp_sha256": "cf15dc67c3b3ba299dfd87f98e6fd355780a5fbf585856962b037b473d6af753",
+        "local_webp_bytes": 42332,
+        "canvas": [
+          1600,
+          1120
+        ],
+        "lossless_vp8l": true,
+        "decoded_pixels_match_render": true,
+        "font_metrics_overlap_or_overflow": 0,
+        "visual_check": "actual render reviewed; no clipping or overlap observed",
+        "remote_webp_staged": false
+      }
+    ],
+    "blocking_reason": "로컬 WebP 바이너리를 연결된 GitHub 도구에 직접 넘기는 파일 경로 인터페이스가 없고 직접 GitHub HTTP DNS 연결이 실패함. 저장소 WebP 미확인. ready_to_integrate 금지."
+  },
+  "ready_to_integrate": false,
+  "source_ambiguity": null,
+  "revision_note": "원고 96~99행의 병무행정 관련 학식·경험 자격을 명시하도록 D03 초안을 보완. 원본 경로 보존.",
+  "previous_draft_path": "military-service-act/parallel/results/D/MS-139/D-20261129T094228Z/draft.json",
+  "revision_at": "2026-11-29T10:00:37.187Z",
+  "current_main_checked": "3916bdf5c5afd79e830c9bd0b8c87deac5f8a125"
+}
