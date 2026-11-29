@@ -1,0 +1,193 @@
+{
+  "schema_version": 1,
+  "worker_id": "A",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "lecture_id": "MS-042",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_28.txt",
+  "script_git_blob_sha": "c591e0e161c2db14012fba19bddad78fb9abc9c2",
+  "base_main_commit": "3916bdf5c5afd79e830c9bd0b8c87deac5f8a125",
+  "lease_token": "A-20261129T094719Z-43165334",
+  "reviewed_at": "2026-11-29T10:02:39.477Z",
+  "full_script_read": true,
+  "script_line_count": 119,
+  "existing_diagram_id": "MS-042-D01-editorial-v1",
+  "coverage_evidence": "기존 도식은 지역별 결정·명부·범위와 기준·홀로 거주자의 가족 지역 소집에 대응. 세 조문 단위 비교, 제35호 서식, 기관·형태·분야의 본문·단서 구분 및 합숙근무 요청·허가가 빠짐.",
+  "editorial_draft_candidates": [
+    {
+      "spans": [
+        [
+          25,
+          37
+        ],
+        [
+          41,
+          57
+        ],
+        [
+          61,
+          69
+        ]
+      ],
+      "topic": "세 결정 단위와 명부 구분",
+      "candidate": {
+        "title": "징집·선발·소집 단위 비교",
+        "subtitle": "제15조·제21조·제28조 / 시행령 제51조",
+        "layout": "compare",
+        "sections": [
+          {
+            "heading": "법률상 결정 단위",
+            "items": [
+              {
+                "label": "현역병 징집순서",
+                "text": "시·군·구별",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "상근예비역 선발",
+                "text": "거주지별",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "사회복무요원 소집순서",
+                "text": "지역별",
+                "ref": "제80회 강의 원고"
+              }
+            ]
+          },
+          {
+            "heading": "사회복무요원 명부",
+            "items": [
+              {
+                "label": "시행령 제51조 제1항",
+                "text": "지방병무청장이 시·군·구별 작성",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "시행규칙 제37조",
+                "text": "별지 제35호서식",
+                "ref": "제80회 강의 원고"
+              }
+            ]
+          }
+        ],
+        "takeaway": "법의 순서 결정은 지역별 / 시행령의 명부는 시·군·구별"
+      }
+    },
+    {
+      "spans": [
+        [
+          71,
+          85
+        ]
+      ],
+      "topic": "복무기관 및 예외 지정",
+      "candidate": {
+        "title": "소집 실시의 본문과 단서",
+        "subtitle": "시행령 제51조 제2항",
+        "layout": "compare",
+        "sections": [
+          {
+            "heading": "본문",
+            "items": [
+              {
+                "label": "대상",
+                "text": "사회복무요원 소집 순서가 결정된 사람",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "지정",
+                "text": "복무기관을 정하여 실시",
+                "ref": "제80회 강의 원고"
+              }
+            ]
+          },
+          {
+            "heading": "단서",
+            "items": [
+              {
+                "label": "대상 1",
+                "text": "법 제26조 제4항에 따라 선발한 사회복무요원",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "대상 2",
+                "text": "법 제55조 제3항에 따라 군사교육소집을 하지 않은 보충역",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "지정 가능",
+                "text": "복무기관·복무형태·복무분야",
+                "ref": "제80회 강의 원고"
+              }
+            ]
+          }
+        ],
+        "takeaway": "본문은 기관 1개 / 단서는 기관·형태·분야 3개"
+      }
+    },
+    {
+      "spans": [
+        [
+          89,
+          103
+        ]
+      ],
+      "topic": "합숙근무 및 가족 지역 소집 조건",
+      "candidate": {
+        "title": "합숙근무와 가족 지역 소집",
+        "subtitle": "시행령 제51조 제3·4항",
+        "layout": "compare",
+        "sections": [
+          {
+            "heading": "합숙근무",
+            "items": [
+              {
+                "label": "시설",
+                "text": "합숙근무시설을 갖춘 복무기관",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "요청",
+                "text": "복무기관의 장",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "결정",
+                "text": "지방병무청장이 합숙근무를 하게 할 수 있음",
+                "ref": "제80회 강의 원고"
+              }
+            ]
+          },
+          {
+            "heading": "가족 거주 지역 소집",
+            "items": [
+              {
+                "label": "대상",
+                "text": "소집 통지서를 받은 홀로 거주하는 사람",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "조건",
+                "text": "본인이 원하는 경우",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "결정",
+                "text": "지방병무청장이 부모·그 밖의 가족 거주 지역에서 소집 가능",
+                "ref": "제80회 강의 원고"
+              }
+            ]
+          }
+        ],
+        "takeaway": "합숙 요청은 기관장 / 가족 지역은 본인 희망"
+      }
+    }
+  ],
+  "review_status": "in_progress",
+  "ready_to_integrate": false,
+  "visual_qa": "not_rendered",
+  "note": "원고 전문 대조와 편집 초안만 저장. D번호는 최종 제작 시 최신 자산·활성 초안·미통합 결과를 대조하여 배정. SVG/WebP 생성·실제 화면 검수·봉인 전까지 완료 금지."
+}

@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "worker_id": "A",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "lecture_id": "MS-022",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_15.txt",
+  "script_git_blob_sha": "f038e322bdb1929d53e4c8b0053695229294f1dc",
+  "base_main_commit": "3916bdf5c5afd79e830c9bd0b8c87deac5f8a125",
+  "lease_token": "A-20261129T094719Z-43165334",
+  "reviewed_at": "2026-11-29T10:02:39.477Z",
+  "full_script_read": true,
+  "script_line_count": 126,
+  "existing_diagram_id": "MS-022-D01-editorial-v1",
+  "coverage_evidence": "기존 도식은 순서 결정 주체·지역 단위·기준 주체·자질·명부 작성 보관을 정확히 담음. 원고가 반복 강조한 함정 비교 및 제17호 서식만 보완 필요.",
+  "editorial_draft_candidates": [
+    {
+      "spans": [
+        [
+          73,
+          81
+        ],
+        [
+          97,
+          109
+        ],
+        [
+          115,
+          121
+        ]
+      ],
+      "topic": "징집순서의 함정 및 명부 서식",
+      "candidate": {
+        "title": "징집순서 시험 구분과 명부",
+        "subtitle": "병역법 제15조 · 시행규칙 제17조",
+        "layout": "compare",
+        "sections": [
+          {
+            "heading": "결정기준",
+            "items": [
+              {
+                "label": "자질",
+                "text": "신체등급·학력·연령 등",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "구별",
+                "text": "희망시기·생년월일이 아님",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "명칭",
+                "text": "징집순서 결정의 기준",
+                "ref": "제80회 강의 원고"
+              }
+            ]
+          },
+          {
+            "heading": "명부 관리",
+            "items": [
+              {
+                "label": "작성·보관",
+                "text": "지방병무청장",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "서식",
+                "text": "현역병입영 대상자 명부\n별지 제17호서식",
+                "ref": "제80회 강의 원고"
+              }
+            ]
+          }
+        ],
+        "takeaway": "순서 결정과 명부 관리: 지방 / 기준: 본청"
+      }
+    }
+  ],
+  "review_status": "in_progress",
+  "ready_to_integrate": false,
+  "visual_qa": "not_rendered",
+  "note": "원고 전문 대조와 편집 초안만 저장. D번호는 최종 제작 시 최신 자산·활성 초안·미통합 결과를 대조하여 배정. SVG/WebP 생성·실제 화면 검수·봉인 전까지 완료 금지."
+}

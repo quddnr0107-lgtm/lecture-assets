@@ -1,0 +1,170 @@
+{
+  "schema_version": 1,
+  "worker_id": "A",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "lecture_id": "MS-027",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_20의2.txt",
+  "script_git_blob_sha": "9ab10b0fee95d312fe37c0ef50bff24bfbe5ef17",
+  "base_main_commit": "3916bdf5c5afd79e830c9bd0b8c87deac5f8a125",
+  "lease_token": "A-20261129T094719Z-43165334",
+  "reviewed_at": "2026-11-29T10:02:39.477Z",
+  "full_script_read": true,
+  "script_line_count": 159,
+  "existing_diagram_id": "MS-027-D01-editorial-v1",
+  "coverage_evidence": "기존 1장은 선발·대상·본인 지원·4년·중단·보수에 대응. 입영 준용과 위임 범위, 가산복무지원금 지급 대상자 선발·취소·입영·기록 전달 흐름은 빠짐.",
+  "editorial_draft_candidates": [
+    {
+      "spans": [
+        [
+          78,
+          114
+        ]
+      ],
+      "topic": "입영 준용·대통령령 위임",
+      "candidate": {
+        "title": "입영 준용과 대통령령",
+        "subtitle": "병역법 제20조의2 제3·4·5·6항",
+        "layout": "compare",
+        "sections": [
+          {
+            "heading": "입영 준용",
+            "items": [
+              {
+                "label": "병역준비역 선발자",
+                "text": "입영에 관하여 제20조 제2항 준용",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "복무 중인 현역병",
+                "text": "제4항 준용 대상 아님",
+                "ref": "제80회 강의 원고"
+              }
+            ]
+          },
+          {
+            "heading": "대통령령",
+            "items": [
+              {
+                "label": "보수",
+                "text": "대통령령으로 정하는 바에 따라 지급",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "복무 중단",
+                "text": "대통령령으로 정하는 부적합 사유",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "위임 사항",
+                "text": "선발·선발 취소·복무 등에 필요한 사항",
+                "ref": "제80회 강의 원고"
+              }
+            ]
+          }
+        ],
+        "takeaway": "중단 허가 주체와 사유를 정하는 규범은 구별"
+      }
+    },
+    {
+      "spans": [
+        [
+          122,
+          132
+        ]
+      ],
+      "topic": "가산복무 지원금 대상자 선발 및 취소",
+      "candidate": {
+        "title": "가산복무 선발·취소의 통보",
+        "subtitle": "시행규칙 제26조 제1~4항",
+        "layout": "compare",
+        "sections": [
+          {
+            "heading": "선발 시",
+            "items": [
+              {
+                "label": "국방부장관 또는 각 군 참모총장",
+                "text": "선발자 명부를 지체 없이 병무청장에게",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "병무청장",
+                "text": "지방병무청장에게 명부 전달\n검사·입영 통지서가 나가지 않도록",
+                "ref": "제80회 강의 원고"
+              }
+            ]
+          },
+          {
+            "heading": "취소 시",
+            "items": [
+              {
+                "label": "국방부장관 또는 각 군 참모총장",
+                "text": "취소 명단을 병무청장에게 통보",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "병무청장",
+                "text": "지방병무청장에게 알려\n선발 전 신분으로 관리",
+                "ref": "제80회 강의 원고"
+              }
+            ]
+          }
+        ],
+        "takeaway": "선발과 취소 모두 군 → 병무청장 → 지방병무청장"
+      }
+    },
+    {
+      "spans": [
+        [
+          134,
+          138
+        ]
+      ],
+      "topic": "교육 수료 이후 입영·기록 송부",
+      "candidate": {
+        "title": "교육 수료 뒤 현역 편입",
+        "subtitle": "시행규칙 제26조 제5·6항",
+        "layout": "compare",
+        "sections": [
+          {
+            "heading": "각 군 참모총장",
+            "items": [
+              {
+                "label": "교육과정 마친 날부터 30일 이내",
+                "text": "제26호 현역선발 통지서 교부",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "입영·병적 편입",
+                "text": "소속 군의 병적에 편입\n제27호 현역 편입자 명부 송부",
+                "ref": "제80회 강의 원고"
+              }
+            ]
+          },
+          {
+            "heading": "지방병무청장",
+            "items": [
+              {
+                "label": "명부 수령",
+                "text": "현역 편입자 명부 수령",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "지체 없이",
+                "text": "병적기록표를 입영부대의 장에게 송부",
+                "ref": "제80회 강의 원고"
+              }
+            ]
+          }
+        ],
+        "takeaway": "4년은 임기 상한 / 30일은 수료 후 통지 기한"
+      }
+    }
+  ],
+  "review_status": "in_progress",
+  "ready_to_integrate": false,
+  "visual_qa": "not_rendered",
+  "note": "원고 전문 대조와 편집 초안만 저장. D번호는 최종 제작 시 최신 자산·활성 초안·미통합 결과를 대조하여 배정. SVG/WebP 생성·실제 화면 검수·봉인 전까지 완료 금지."
+}
