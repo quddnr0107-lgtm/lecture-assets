@@ -1,294 +1,72 @@
 {
   "schema_version": 2,
   "exam": 80,
-  "run_id": "dr-20261129-142720-next",
+  "run_id": "dr-20261129-162632",
   "groups": [
-    {
-      "lesson_id": "DR-055",
-      "expected_source_blob": "c7dfe75b40d8cda2f6bc6892e22bd692d36fd348",
-      "expected_script_sha256": "4003dd22ad3f58e08c5f77da50ab1f13e8c0fc5f9c6ad3e50abe941f2e3a4fa5",
-      "existing_max": 6,
-      "items": [
-        {
-          "id": "DR-055-D01",
-          "job_id": "DR-055-D01-script-142720-precision",
-          "mode": "revision",
-          "slide": {
-            "lessonId": "DR-055",
-            "articleKey": "2-11",
-            "title": "성과위주 훈련과 권한 위임",
-            "subtitle": "임무에 맞는 훈련과 성과평가·위임 권한을 연결한다.",
-            "layout": "equal",
-            "left": {
-              "title": "훈련·성과 원칙",
-              "subtitle": "제1·2항",
-              "items": [
-                {
-                  "label": "세부과제",
-                  "text": "전·평시 임무에 맞게, 각 군 참모총장 선정",
-                  "bold": false
-                },
-                {
-                  "label": "성과·평가",
-                  "text": "측정식 합격제·과학화 장비 활용 가능 / 객관적·투명한 평가 / 평가방법·인센티브 각 군 위임",
-                  "bold": false
-                },
-                {
-                  "label": "일일훈련",
-                  "text": "16:00 이전 퇴소 지양",
-                  "bold": true
-                }
-              ]
-            },
-            "right": {
-              "title": "예비군지휘관 위임",
-              "subtitle": "제4항",
-              "items": [
-                {
-                  "label": "권한자",
-                  "text": "수임군부대장: 일부 또는 전부 위임 가능",
-                  "bold": true
-                },
-                {
-                  "label": "제외",
-                  "text": "입영훈련 제외",
-                  "bold": true
-                }
-              ]
-            },
-            "sourceArticle": "교육훈련 훈령 제11조",
-            "sourceClauses": [
-              "제1항",
-              "제2항",
-              "제4항"
-            ],
-            "note": "해병대의 세부과제는 해병대사령관이 선정.",
-            "evidence": [],
-            "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000286712#J11-0:0",
-            "sourceVersion": "국방부훈령 제3216호",
-            "effectiveDate": "2026-10-14",
-            "scriptRef": "DR-055",
-            "scriptEvidence": {
-              "source_git_blob": "c7dfe75b40d8cda2f6bc6892e22bd692d36fd348",
-              "source_sha256": "4003dd22ad3f58e08c5f77da50ab1f13e8c0fc5f9c6ad3e50abe941f2e3a4fa5",
-              "lines": [
-                15,
-                31,
-                41,
-                43,
-                122
-              ]
-            }
-          }
-        },
-        {
-          "id": "DR-055-D02",
-          "job_id": "DR-055-D02-script-142720-precision",
-          "mode": "revision",
-          "slide": {
-            "lessonId": "DR-055",
-            "articleKey": "2-11",
-            "title": "입·퇴소시간 조정 기준",
-            "subtitle": "거리로 인한 조정과 자녀 등원에 따른 지연입소를 구분한다.",
-            "layout": "split",
-            "left": {
-              "title": "거리·이동 여건",
-              "subtitle": "제3항제1호·제2호",
-              "items": [
-                {
-                  "label": "Ⅰ형 조기퇴소",
-                  "text": "소집(훈련)부대부터 개별: 주민등록 주소지 / 단체: 집결지까지 100km 이상 → 1~2시간 조기퇴소 가능",
-                  "bold": false
-                },
-                {
-                  "label": "과학화훈련장",
-                  "text": "100km 이상 및 이동 제한 사유 등으로 09:00 입소 제한 시 10:00 범위 조정",
-                  "bold": false
-                }
-              ]
-            },
-            "right": {
-              "title": "자녀 등원",
-              "subtitle": "제3항제5호",
-              "items": [
-                {
-                  "label": "대상",
-                  "text": "맞벌이·한 부모: 어린이집·유치원 재원 자녀 등원으로 정시 입소 곤란",
-                  "bold": false
-                },
-                {
-                  "label": "증빙",
-                  "text": "가족관계 증명서 및 어린이집·유치원 재원·재학 증명서",
-                  "bold": false
-                },
-                {
-                  "label": "허용",
-                  "text": "입소시간 기준 최대 2시간 이내 지연입소",
-                  "bold": false
-                }
-              ]
-            },
-            "sourceArticle": "교육훈련 훈령 제11조",
-            "sourceClauses": [
-              "제3항제1호",
-              "제3항제2호",
-              "제3항제5호"
-            ],
-            "note": "조기퇴소 세부: 각 군 훈련규정 / 과학화훈련장 조정: 각 군 참모총장(해병대사령관).",
-            "evidence": [],
-            "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000286712#J11-0:0",
-            "sourceVersion": "국방부훈령 제3216호",
-            "effectiveDate": "2026-10-14",
-            "scriptRef": "DR-055",
-            "scriptEvidence": {
-              "source_git_blob": "c7dfe75b40d8cda2f6bc6892e22bd692d36fd348",
-              "source_sha256": "4003dd22ad3f58e08c5f77da50ab1f13e8c0fc5f9c6ad3e50abe941f2e3a4fa5",
-              "lines": [
-                57,
-                61,
-                67,
-                71,
-                97,
-                101,
-                111
-              ]
-            }
-          }
-        }
-      ]
-    },
     {
       "lesson_id": "DR-068",
       "expected_source_blob": "e5c42e57538e0dcee9e331e1e1037067afb6cb61",
       "expected_script_sha256": "809552e2e5aba26f46eefb75d70135eaa72585edcd7c05d737abb532812462cd",
-      "existing_max": 3,
+      "existing_max": 6,
       "items": [
         {
-          "id": "DR-068-D04",
-          "job_id": "DR-068-D04-script-142720-precision",
+          "id": "DR-068-D07",
+          "job_id": "DR-068-D07-script-162632-precision",
           "mode": "new",
           "slide": {
             "lessonId": "DR-068",
             "articleKey": "2-24",
-            "title": "연기 신청과 예외 처리",
-            "subtitle": "신청 서류의 제출 방법과 예외를 구분한다.",
+            "title": "질병·위독·사망의 대상 조건",
+            "subtitle": "별표 7에서 질병 상태와 가족 범위를 구분한다.",
             "layout": "equal",
             "left": {
-              "title": "일반 신청",
-              "subtitle": "제1항",
-              "items": [
-                {
-                  "label": "제출처",
-                  "text": "소속 예비군부대",
-                  "bold": true
-                },
-                {
-                  "label": "방법",
-                  "text": "방문·홈페이지(앱)·FAX·서류 촬영 전송·문자",
-                  "bold": true
-                }
-              ]
-            },
-            "right": {
-              "title": "예외",
-              "subtitle": "제1·3항",
-              "items": [
-                {
-                  "label": "해외 출국자",
-                  "text": "국방동원정보체계 입·출국 현황으로 갈음",
-                  "bold": true
-                },
-                {
-                  "label": "주요 업무수행",
-                  "text": "홈페이지·앱 신청 시 개인 사유서 서명 생략 가능",
-                  "bold": true
-                },
-                {
-                  "label": "동원훈련Ⅰ형",
-                  "text": "병무청 연동 연기정보로 해당 기간 처리",
-                  "bold": true
-                }
-              ]
-            },
-            "sourceArticle": "교육훈련 훈령 제24조",
-            "sourceClauses": [
-              "제1항",
-              "제3항"
-            ],
-            "note": "각종 시험응시의 서명 생략으로 바꾸면 안 된다.",
-            "evidence": [],
-            "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000286712#J24-0:0",
-            "sourceVersion": "국방부훈령 제3216호",
-            "effectiveDate": "2026-10-14",
-            "scriptRef": "DR-068",
-            "scriptEvidence": {
-              "source_git_blob": "e5c42e57538e0dcee9e331e1e1037067afb6cb61",
-              "source_sha256": "809552e2e5aba26f46eefb75d70135eaa72585edcd7c05d737abb532812462cd",
-              "lines": [
-                23,
-                31,
-                37,
-                39,
-                43,
-                51,
-                55,
-                57,
-                105,
-                107
-              ]
-            }
-          }
-        },
-        {
-          "id": "DR-068-D05",
-          "job_id": "DR-068-D05-script-142720-precision",
-          "mode": "new",
-          "slide": {
-            "lessonId": "DR-068",
-            "articleKey": "2-24",
-            "title": "연기 횟수 제한과 확인서",
-            "subtitle": "통산 제한과 연간 제한을 구분한다.",
-            "layout": "equal",
-            "left": {
-              "title": "통산 6회",
+              "title": "질병·심신장애",
               "subtitle": "별표 7",
               "items": [
                 {
-                  "label": "각종 시험·주요 업무수행",
-                  "text": "예비군 편성기간 중 통산 6회; 병무청 동원훈련 연기 포함",
+                  "label": "상태",
+                  "text": "훈련일 입원 중 또는 거동 불가",
                   "bold": true
                 },
                 {
-                  "label": "시험 연기기간",
-                  "text": "부과된 훈련유형이 다른 경우에 한해 각각 차감",
+                  "label": "보호",
+                  "text": "보호가 필요한 정신질환",
+                  "bold": true
+                },
+                {
+                  "label": "명백한 질병",
+                  "text": "훈련일이 포함된 진단서 제출",
                   "bold": true
                 }
               ]
             },
             "right": {
-              "title": "별도 기준",
-              "subtitle": "별표 7·별지 1",
+              "title": "위독·사망",
+              "subtitle": "별표 7",
               "items": [
                 {
-                  "label": "후계농·어업경영인",
-                  "text": "농·어업에 큰 지장이 있는 경우 연 2회까지",
+                  "label": "위독",
+                  "text": "직계가족·배우자의 부모 / 본인 외 간호할 사람 없음",
                   "bold": true
                 },
                 {
-                  "label": "주요업무 수행 확인서",
-                  "text": "내용이 부실하면 연기 제한 가능; 상세 기재",
+                  "label": "사망",
+                  "text": "위독보다 넓은 범위: 형제자매·큰아버지·고모·이모·외삼촌 등",
+                  "bold": true
+                },
+                {
+                  "label": "기간",
+                  "text": "사망일부터 소집일 포함 7일까지 중복",
                   "bold": true
                 }
               ]
             },
-            "sourceArticle": "교육훈련 훈령 제24조",
             "sourceClauses": [
               "제7항",
-              "별표 7",
-              "별지 1"
+              "별표 7"
             ],
-            "note": "연기 사유·서류는 별표 7이다.",
-            "evidence": [],
+            "note": "사망 대상 예시는 원고에 제시된 범위이며 전체 목록이 아니다.",
+            "sourceArticle": "교육훈련 훈령 제24조",
             "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000286712#J24-0:0",
             "sourceVersion": "국방부훈령 제3216호",
             "effectiveDate": "2026-10-14",
@@ -298,93 +76,13 @@
               "source_sha256": "809552e2e5aba26f46eefb75d70135eaa72585edcd7c05d737abb532812462cd",
               "lines": [
                 161,
-                179,
-                185,
-                187,
-                191,
-                193,
-                197
-              ]
-            }
-          }
-        },
-        {
-          "id": "DR-068-D06",
-          "job_id": "DR-068-D06-script-142720-precision",
-          "mode": "new",
-          "slide": {
-            "lessonId": "DR-068",
-            "articleKey": "2-24",
-            "title": "연기 사유별 기간과 조건",
-            "subtitle": "별표 7의 기간 기준과 기타 사유를 구분한다.",
-            "layout": "equal",
-            "left": {
-              "title": "기간 기준",
-              "subtitle": "별표 7",
-              "items": [
-                {
-                  "label": "사망",
-                  "text": "사망일부터 소집일 포함 7일까지의 기간과 겹침",
-                  "bold": true
-                },
-                {
-                  "label": "본인 결혼",
-                  "text": "소집일 전후 14일 이내",
-                  "bold": true
-                },
-                {
-                  "label": "배우자 출산",
-                  "text": "출산일·예정일과 소집기간 전후 30일 중복",
-                  "bold": true
-                }
-              ]
-            },
-            "right": {
-              "title": "기타 사유",
-              "subtitle": "별표 7",
-              "items": [
-                {
-                  "label": "질병·위독·재난",
-                  "text": "질병·심신장애, 대체 간호인 없는 위독, 재난 수습",
-                  "bold": true
-                },
-                {
-                  "label": "해외·시험·수업",
-                  "text": "출입국일 포함, 시험 접수~종료·출석수업 등 중복",
-                  "bold": true
-                },
-                {
-                  "label": "그 밖의 대상",
-                  "text": "대체역 편입 신청·군 동원업체 필수요원 심사 대상",
-                  "bold": true
-                }
-              ]
-            },
-            "sourceArticle": "교육훈련 훈령 제24조",
-            "sourceClauses": [
-              "제7항",
-              "별표 7"
-            ],
-            "note": "구체적 증빙서류와 조건은 기존 별표 7 원고 기준.",
-            "evidence": [],
-            "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000286712#J24-0:0",
-            "sourceVersion": "국방부훈령 제3216호",
-            "effectiveDate": "2026-10-14",
-            "scriptRef": "DR-068",
-            "scriptEvidence": {
-              "source_git_blob": "e5c42e57538e0dcee9e331e1e1037067afb6cb61",
-              "source_sha256": "809552e2e5aba26f46eefb75d70135eaa72585edcd7c05d737abb532812462cd",
-              "lines": [
+                169,
                 171,
                 173,
-                175,
-                177,
-                179,
-                181,
-                183,
-                189
+                175
               ]
-            }
+            },
+            "evidence": []
           }
         }
       ]
@@ -393,135 +91,67 @@
       "lesson_id": "DR-075",
       "expected_source_blob": "bf26c40e283b35bc4cb110b897f77ee75f331c82",
       "expected_script_sha256": "cc78d9579f52efb7d62592a876d5d581628f6b00f51138dce2013c1d7fcac5be",
-      "existing_max": 3,
+      "existing_max": 4,
       "items": [
         {
-          "id": "DR-075-D03",
-          "job_id": "DR-075-D03-script-142720-precision",
-          "mode": "revision",
-          "slide": {
-            "lessonId": "DR-075",
-            "articleKey": "2-31",
-            "title": "7년차 이상 비상소집망 점검",
-            "subtitle": "정기 점검월과 전입자 확인기한을 구분한다.",
-            "layout": "split",
-            "left": {
-              "title": "반기 1회",
-              "subtitle": "제3항제2호",
-              "items": [
-                {
-                  "label": "일반 예비군부대",
-                  "text": "1월·7월 실시",
-                  "bold": false
-                },
-                {
-                  "label": "대학직장예비군부대",
-                  "text": "졸업·복학을 고려하여 3월·9월 실시",
-                  "bold": false
-                },
-                {
-                  "label": "확인·최신화",
-                  "text": "수임군부대장 통제 / 예비군지휘관 책임: 편성·임무·비상연락대책",
-                  "bold": true
-                }
-              ]
-            },
-            "right": {
-              "title": "전입자 발생",
-              "subtitle": "제3항제3호",
-              "items": [
-                {
-                  "label": "기한",
-                  "text": "예비군중대가 7일 이내 확인",
-                  "bold": false
-                },
-                {
-                  "label": "방법",
-                  "text": "전파수단으로 대상자에게 편성·임무 확인",
-                  "bold": false
-                },
-                {
-                  "label": "고발 규정",
-                  "text": "비상소집망 점검 3회 불응 고발 규정 없음",
-                  "bold": true
-                }
-              ]
-            },
-            "sourceArticle": "교육훈련 훈령 제31조",
-            "sourceClauses": [
-              "제3항제2호",
-              "제3항제3호"
-            ],
-            "note": "SNS·전화·안내문 등으로 확인·최신화한다.",
-            "evidence": [],
-            "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000286712#J31-0:0",
-            "sourceVersion": "국방부훈령 제3216호",
-            "effectiveDate": "2026-10-14",
-            "scriptRef": "DR-075",
-            "scriptEvidence": {
-              "source_git_blob": "bf26c40e283b35bc4cb110b897f77ee75f331c82",
-              "source_sha256": "cc78d9579f52efb7d62592a876d5d581628f6b00f51138dce2013c1d7fcac5be",
-              "lines": [
-                65,
-                69,
-                81,
-                83,
-                97,
-                109,
-                121
-              ]
-            }
-          }
-        },
-        {
-          "id": "DR-075-D04",
-          "job_id": "DR-075-D04-script-142720-precision",
+          "id": "DR-075-D05",
+          "job_id": "DR-075-D05-script-162632-precision",
           "mode": "new",
           "slide": {
             "lessonId": "DR-075",
             "articleKey": "2-31",
-            "title": "소속 변경과 훈련참여 보장",
-            "subtitle": "훈련 장소와 결과 통보, 편의시설 보장을 구분한다.",
+            "title": "입·퇴소 수송 책임의 구분",
+            "subtitle": "소집부대의 호송 기준과 개별 이동 지원을 구분한다.",
             "layout": "equal",
             "left": {
-              "title": "원소속부대 응소",
-              "subtitle": "제4항",
+              "title": "수송·호송",
+              "subtitle": "제1항제1·2호",
               "items": [
                 {
-                  "label": "조건",
-                  "text": "소속변경 등으로 원소속부대에서 훈련 응소",
+                  "label": "단체수송",
+                  "text": "입소 시 차량수송한 경우 퇴소 차량도 부대 마련",
                   "bold": true
                 },
                 {
-                  "label": "훈련·결과",
-                  "text": "원소속부대에서 실시 후 현 소속부대로 결과 통보",
+                  "label": "일반",
+                  "text": "입·퇴소 모두 군부대~4차선 도로",
+                  "bold": true
+                },
+                {
+                  "label": "예외",
+                  "text": "전방 군단·지역방위사단 지역은 국도 2차선까지",
                   "bold": true
                 }
               ]
             },
             "right": {
-              "title": "여군 출신 간부",
-              "subtitle": "제5항",
+              "title": "소집부대·호송단",
+              "subtitle": "제1항제2·3호",
               "items": [
                 {
-                  "label": "대상",
-                  "text": "입영훈련 시",
+                  "label": "개별 입·퇴소",
+                  "text": "소집부대장 책임: 혼잡지역 안내, 가까운 역·터미널까지 군 차량 지원",
                   "bold": true
                 },
                 {
-                  "label": "조치",
-                  "text": "숙소·화장실 등 편의시설 준비하여 훈련참여 여건 보장",
+                  "label": "안전",
+                  "text": "운행 감독관 탑승",
+                  "bold": true
+                },
+                {
+                  "label": "호송단",
+                  "text": "집결지 질서유지·이동 안내",
                   "bold": true
                 }
               ]
             },
-            "sourceArticle": "교육훈련 훈령 제31조",
             "sourceClauses": [
-              "제4항",
-              "제5항"
+              "제1항제1호",
+              "제1항제2호",
+              "제1항제3호"
             ],
-            "note": "원소속부대에서 훈련하고 현 소속부대로 결과를 통보한다.",
-            "evidence": [],
+            "note": "군·병무청 수송·호송 시범식 토의는 연 1회 이상.",
+            "sourceArticle": "교육훈련 훈령 제31조",
             "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000286712#J31-0:0",
             "sourceVersion": "국방부훈령 제3216호",
             "effectiveDate": "2026-10-14",
@@ -530,20 +160,20 @@
               "source_git_blob": "bf26c40e283b35bc4cb110b897f77ee75f331c82",
               "source_sha256": "cc78d9579f52efb7d62592a876d5d581628f6b00f51138dce2013c1d7fcac5be",
               "lines": [
-                125,
-                127,
-                131,
-                133
+                21,
+                25,
+                35,
+                39,
+                41,
+                45,
+                49,
+                51
               ]
-            }
+            },
+            "evidence": []
           }
         }
       ]
     }
-  ],
-  "retry": {
-    "requested_at": "2026-11-29T15:30:30+09:00",
-    "previous_workflow_run": 46229823430,
-    "reason": "restore matching active_run and job claims"
-  }
+  ]
 }
