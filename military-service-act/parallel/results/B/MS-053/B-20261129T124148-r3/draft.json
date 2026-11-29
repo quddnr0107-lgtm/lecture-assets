@@ -1,0 +1,182 @@
+{
+  "schema_version": 1,
+  "worker_id": "B",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "lecture_id": "MS-053",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_32의3.txt",
+  "script_git_blob_sha": "4c116f81a25dabb5812e22f57ab81311252337f8",
+  "base_main_commit": "f18173ed7128d1e518aff94b0ad6c67eac8e2d02",
+  "lease_token": "B-20261129T124148-r3-c4e7b19d",
+  "lease_claimed_at": "2026-11-29T12:42:51.786Z",
+  "checkpoint_at": "2026-11-29T12:52:26.150Z",
+  "full_script_read": true,
+  "ready_to_integrate": false,
+  "full_lecture_complete": false,
+  "outcome": "in_progress",
+  "coverage_evidence": {
+    "script_line_count": 183,
+    "existing_assets": [
+      {
+        "name": "MS-053-D01-editorial-v1.svg",
+        "git_blob_sha": "9228a5a4548baf41bed1515f4779cf7efaefacd7"
+      },
+      {
+        "name": "MS-053-D01-editorial-v1.webp",
+        "git_blob_sha": "bcd24eb157ddbfc8fdda4489e4bfcc5d904f8840"
+      },
+      {
+        "name": "MS-053-D02-editorial-v1.svg",
+        "git_blob_sha": "67b20ff4c4033e020657d01b5728315c9ca83763"
+      },
+      {
+        "name": "MS-053-D02-editorial-v1.webp",
+        "git_blob_sha": "d4a1765cec1b94f9a08834d953cbd8387d161d51"
+      }
+    ],
+    "existing_source_line_spans": [
+      [
+        19,
+        29
+      ],
+      [
+        33,
+        75
+      ],
+      [
+        77,
+        89
+      ]
+    ],
+    "new_source_line_spans": [
+      [
+        91,
+        111
+      ],
+      [
+        113,
+        165
+      ],
+      [
+        169,
+        178
+      ]
+    ],
+    "review": "기존 두 도식은 법 제32조의3 1~3항을 지원한다. 제4항 위임 근거 및 시행령 65조의5 목적 3·행위 5개, 본인 투표 구분을 추가한다. 167행의 경고·복무기간 연장은 다음 54강 조문과의 연결 설명으로 중복 도식화하지 않는다.",
+    "full_lecture_complete": false
+  },
+  "file_changes": [
+    {
+      "staging_path": "military-service-act/parallel/results/B/MS-053/B-20261129T124148-r3/MS-053-D03-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-053/diagrams/MS-053-D03-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "850481dee5746bacf765c640493d96bb2fed3eff79285079e26e00736710f7d2",
+      "bytes": 4517,
+      "git_blob_sha": "4317657dc9a2ef145bd9b592ba56a0b237dc11fc"
+    }
+  ],
+  "pending_binary": {
+    "target_path": "military-service-act/lesson-053/diagrams/MS-053-D03-editorial-v1.webp",
+    "before_git_blob_sha": null,
+    "expected_sha256": "ab12c892b5e4575ce45275ffa0cb73281e073a65c003f3b4241f085b36200c4a",
+    "expected_git_blob_sha": "13b9acbbbdbdc21b7bf255167528792298119246",
+    "bytes": 49644,
+    "local_render_exists": true,
+    "remote_uploaded": false
+  },
+  "editorial_fragment": [
+    {
+      "diagram_id": "MS-053-D03-editorial-v1",
+      "operation": "insert",
+      "content": {
+        "lecture_id": "MS-053",
+        "title": "정치적 행위의 금지 한계",
+        "subtitle": "시행령 제65조의5 · 목적과 행위를 함께 판단",
+        "layout": "compare",
+        "sections": [
+          {
+            "heading": "정치적 목적 3가지",
+            "items": [
+              {
+                "label": "정당 조직",
+                "text": "정당의 조직·확장 및 목적 달성",
+                "ref": "영 제65조의5"
+              },
+              {
+                "label": "특정 정당",
+                "text": "지지 또는 반대",
+                "ref": "영 제65조의5"
+              },
+              {
+                "label": "공직선거 후보자",
+                "text": "당선 또는 낙선 목적",
+                "ref": "영 제65조의5"
+              }
+            ]
+          },
+          {
+            "heading": "금지 행위 5가지",
+            "items": [
+              {
+                "label": "시위운동",
+                "text": "기획·조직·지휘·참가·원조",
+                "ref": "영 제65조의5"
+              },
+              {
+                "label": "정당 기관지",
+                "text": "발행·편집·배부·원조·방해",
+                "ref": "영 제65조의5"
+              },
+              {
+                "label": "정당·후보 지지·반대 의견",
+                "text": "집회 등 발표·간행물 수록·정보통신망 게시",
+                "ref": "영 제65조의5"
+              },
+              {
+                "label": "정당 표지(기·완장·복식 등)",
+                "text": "제작·배부·착용 / 착용 권유·방해",
+                "ref": "영 제65조의5"
+              },
+              {
+                "label": "금전·물질",
+                "text": "어떤 명목이든 특정 정당 지지·반대",
+                "ref": "영 제65조의5"
+              }
+            ]
+          }
+        ],
+        "takeaway": "정치적 목적과 행위를 함께 판단. 법 제32조의3④는 대통령령으로 위임. 본인 투표 가능.",
+        "source_keys": [],
+        "content_authority": "existing_exam80_lecture_script",
+        "script_line_spans": [
+          [
+            91,
+            165
+          ],
+          [
+            169,
+            178
+          ]
+        ]
+      }
+    }
+  ],
+  "visual_qa": [
+    {
+      "diagram_id": "MS-053-D03-editorial-v1",
+      "visual_review": "pass_local",
+      "dimensions": [
+        1600,
+        1120
+      ],
+      "lossless": true,
+      "pixel_match_svg_raster": true,
+      "text_clipping": false,
+      "overlap": false,
+      "korean_word_split": false,
+      "notes": "로컬 800×560 축소화면과 픽셀 일치 검증. 원격 WebP 없음."
+    }
+  ]
+}
