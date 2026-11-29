@@ -2423,40 +2423,62 @@
       "checkpoint": 14,
       "evidence_refs": [
         "military-service-act/production-evidence/exam80-generation-2/draft-batches/20261128-11/checkpoint-13-visual-review.json",
-        "military-service-act/production-evidence/exam80-generation-2/MS-065/014-publication-review.json"
+        "military-service-act/production-evidence/exam80-generation-2/MS-065/014-publication-review.json",
+        "military-service-act/production-evidence/exam80-generation-2/MS-065/015-parallel-B-partial-publication.json"
       ],
       "outcome": null,
       "changed_diagram_ids": [],
       "new_diagram_ids": [
         "MS-065-D02-editorial-v1",
-        "MS-065-D04-editorial-v1"
-      ],
-      "previously_verified_existing_diagram_ids": [],
-      "script_fulltext_retrieved": true,
-      "pending_draft_targets": [
+        "MS-065-D04-editorial-v1",
         "MS-065-D03-editorial-v1",
         "MS-065-D05-editorial-v1"
       ],
+      "previously_verified_existing_diagram_ids": [],
+      "script_fulltext_retrieved": true,
+      "pending_draft_targets": [],
       "evidence_sha256": "6e12e556297c0ee7ec84e3036dabeed1d5914eb653673899eeb2bd755e664267",
       "partial_publication": {
-        "published_supplements": 2,
-        "review_ref": "military-service-act/production-evidence/exam80-generation-2/MS-065/014-publication-review.json",
+        "published_supplements": 4,
+        "review_ref": "military-service-act/production-evidence/exam80-generation-2/MS-065/015-parallel-B-partial-publication.json",
         "remaining": [
-          "MS-065-D03-editorial-v1",
-          "MS-065-D05-editorial-v1"
+          {
+            "lines": [
+              53,
+              55
+            ],
+            "topic": "선정 신청 첨부자료와 업체 승계 서류"
+          },
+          {
+            "lines": [
+              63,
+              65
+            ],
+            "topic": "농업기계 관련 자격 확인"
+          }
         ],
         "full_lecture_complete": false
       },
       "published_diagram_claim_review": {
         "status": "verified",
-        "reviewed_date_kst": "2026-11-28",
-        "page_count": 3,
-        "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-056-110.json",
+        "reviewed_date_kst": "2026-11-29",
+        "page_count": 5,
+        "audit": "military-service-act/production-evidence/exam80-generation-2/MS-065/015-parallel-B-partial-publication.json",
         "full_script_coverage_completed_by_this_review": false
       },
       "current_draft_snapshot": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/active-drafts-current.json",
       "draft_snapshot_instruction": "Use this current content/hash snapshot before older draft checkpoints; old checkpoints are historical.",
-      "partition_id": "B"
+      "partition_id": "B",
+      "parallel_consumed_bundles": [
+        {
+          "worker_id": "B",
+          "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+          "bundle_commit": "68451b12bf7f9c303a36e692c369a23ea6f8dd0e",
+          "bundle_path": "military-service-act/parallel/results/B/MS-065/B-20261129-0948-r1/bundle.json",
+          "bundle_sha256": "55bd3f8553a400926352341620f279600abd6bb16abf1d2536e957aa646d82bd",
+          "publication_evidence": "military-service-act/production-evidence/exam80-generation-2/MS-065/015-parallel-B-partial-publication.json"
+        }
+      ]
     },
     {
       "lecture_id": "MS-066",
@@ -3414,7 +3436,8 @@
         "military-service-act/production-evidence/exam80-generation-2/draft-batches/20261128-11/checkpoint-17-MS-094-coverage-drafts.json",
         "military-service-act/production-evidence/exam80-generation-2/MS-094/018-17bd5da595bfe18506623aab1b76c2a2a8e9035930b2442a2bcc26199b9f0654.json",
         "military-service-act/production-evidence/exam80-generation-2/MS-094/019-correction-text-spec.json",
-        "military-service-act/production-evidence/exam80-generation-2/MS-094/020-parallel-C-partial-publication.json"
+        "military-service-act/production-evidence/exam80-generation-2/MS-094/020-parallel-C-partial-publication.json",
+        "military-service-act/production-evidence/exam80-generation-2/MS-094/021-publication-receipt.json"
       ],
       "outcome": null,
       "changed_diagram_ids": [],
@@ -3550,7 +3573,8 @@
           "bundle_commit": "07a766087675c20bd4f6d24513abd7c3a1ed3da0",
           "bundle_path": "military-service-act/parallel/results/C/MS-094/C-20261129-1841-01/bundle.json",
           "bundle_sha256": "5988bfabfbef0c3c88a189a057d79b8603e3ff523e9ffab50b72704a97c03c24",
-          "publication_evidence": "military-service-act/production-evidence/exam80-generation-2/MS-094/020-parallel-C-partial-publication.json"
+          "publication_evidence": "military-service-act/production-evidence/exam80-generation-2/MS-094/020-parallel-C-partial-publication.json",
+          "publication_commit": "acc4682dd88f4d7b4b6dfc6a146959697384b048"
         }
       ]
     },
@@ -5962,8 +5986,8 @@
       "title": "병역법 제96조, 양벌규정",
       "priority": 2,
       "generation": 2,
-      "status": "pending",
-      "script_alignment_status": "script_alignment_pending",
+      "status": "completed",
+      "script_alignment_status": "script_alignment_verified",
       "source": {
         "path": "docs/merged-lectures/병역법/본법_96.txt",
         "script_git_blob_sha": "1cd232b4adde19303279166646f7d5ef7c0dee4e"
@@ -5971,14 +5995,18 @@
       "existing_diagram_ids": [
         "MS-165-D01-editorial-v1"
       ],
-      "full_script_read": false,
+      "full_script_read": true,
       "lease": null,
       "checkpoint": 0,
-      "evidence_refs": [],
-      "outcome": null,
+      "evidence_refs": [
+        "military-service-act/production-evidence/exam80-generation-2/MS-165/001-parallel-D-coverage.json"
+      ],
+      "outcome": "reuse_existing",
       "changed_diagram_ids": [],
       "new_diagram_ids": [],
-      "previously_verified_existing_diagram_ids": [],
+      "previously_verified_existing_diagram_ids": [
+        "MS-165-D01-editorial-v1"
+      ],
       "published_diagram_claim_review": {
         "status": "verified",
         "reviewed_date_kst": "2026-11-28",
@@ -5986,7 +6014,18 @@
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-111-166.json",
         "full_script_coverage_completed_by_this_review": false
       },
-      "partition_id": "D"
+      "partition_id": "D",
+      "script_fulltext_retrieved": true,
+      "parallel_consumed_bundles": [
+        {
+          "worker_id": "D",
+          "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+          "bundle_commit": "bd8c9a75185930f3e47c84ace434a1b5969ad21a",
+          "bundle_path": "military-service-act/parallel/results/D/MS-165/D-20261129T094228Z/bundle.json",
+          "bundle_sha256": "ca7dffcdb0796a1ed03c0586ba081f9c524831df7e8c96fa730a88f0c2a04edb",
+          "publication_evidence": "military-service-act/production-evidence/exam80-generation-2/MS-165/001-parallel-D-coverage.json"
+        }
+      ]
     },
     {
       "lecture_id": "MS-166",
@@ -6098,13 +6137,18 @@
   "last_publication_checkpoint": {
     "date_kst": "2026-11-29",
     "lecture_ids": [
-      "MS-094"
+      "MS-065",
+      "MS-165"
     ],
-    "published_new": 11,
+    "published_new": 2,
     "published_corrections": 0,
-    "completed_lectures": [],
+    "completed_lectures": [
+      "MS-165"
+    ],
     "evidence_refs": [
-      "military-service-act/production-evidence/exam80-generation-2/MS-094/020-parallel-C-partial-publication.json"
+      "military-service-act/production-evidence/exam80-generation-2/MS-065/015-parallel-B-partial-publication.json",
+      "military-service-act/production-evidence/exam80-generation-2/MS-165/001-parallel-D-coverage.json",
+      "military-service-act/production-evidence/exam80-generation-2/MS-094/021-publication-receipt.json"
     ]
   },
   "last_coverage_checkpoint": {

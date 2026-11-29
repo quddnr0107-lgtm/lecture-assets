@@ -5,10 +5,10 @@
     "expected_lectures": 166,
     "actual_lectures": 166,
     "missing_lectures": [],
-    "content_diagrams": 303,
-    "rendered_diagrams": 327,
-    "vector_files": 327,
-    "lossless_webp_files": 327
+    "content_diagrams": 305,
+    "rendered_diagrams": 329,
+    "vector_files": 329,
+    "lossless_webp_files": 329
   },
   "layout": {
     "canvas": [
@@ -89,10 +89,10 @@
   ],
   "asset_sizes": {
     "webp_min_bytes": 25526,
-    "webp_median_bytes": 52608,
+    "webp_median_bytes": 52560,
     "webp_max_bytes": 74434,
-    "webp_total_bytes": 16813040,
-    "all_formats_total_bytes": 18936383
+    "webp_total_bytes": 16892652,
+    "all_formats_total_bytes": 19026245
   },
   "limitations": [
     "핵심 구조를 요약한 강의 보조 도식으로, 강의 대본 전체나 모든 항·호의 전문은 포함하지 않음",
@@ -109,25 +109,27 @@
     "sample_script_aligned_pages": 283,
     "remaining_script_alignment_pages": 0,
     "past_law_review_is_not_full_script_alignment": true,
-    "completed_script_coverage_lectures": 22,
+    "completed_script_coverage_lectures": 23,
     "latest_reuse_evidence": [
       "military-service-act/production-evidence/exam80-generation-2/MS-156/001-af0c7faf52471215c3c5c860501f7ea60ad114764d263e616eee34259bb50d8b.json",
       "military-service-act/production-evidence/exam80-generation-2/MS-158/001-3c7a4aaa776d8b6ce186aa913b2fcf205ec8ea7ea239f3d53e19776010726518.json"
     ],
-    "current_review_scope": "all 327 published diagram claims; full lecture coverage 22/166"
+    "current_review_scope": "all 329 published diagram claims; full lecture coverage 23/166"
   },
   "current_publication": {
-    "diagram_count": 327,
-    "concept_diagram_count": 303,
+    "diagram_count": 329,
+    "concept_diagram_count": 305,
     "existing_pages": 283,
-    "new_script_supplement_pages": 44,
+    "new_script_supplement_pages": 46,
     "verified_existing_pages": 283,
-    "completed_lectures": 22,
+    "completed_lectures": 23,
     "evidence": [
-      "military-service-act/production-evidence/exam80-generation-2/MS-094/020-parallel-C-partial-publication.json"
+      "military-service-act/production-evidence/exam80-generation-2/MS-065/015-parallel-B-partial-publication.json",
+      "military-service-act/production-evidence/exam80-generation-2/MS-165/001-parallel-D-coverage.json",
+      "military-service-act/production-evidence/exam80-generation-2/MS-094/021-publication-receipt.json"
     ],
-    "published_diagram_claims_verified_pages": 327,
-    "pending_full_script_coverage_lectures": 144,
+    "published_diagram_claims_verified_pages": 329,
+    "pending_full_script_coverage_lectures": 143,
     "latest_full_asset_audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/REPORT.md"
   },
   "latest_coverage_review": {
@@ -159,9 +161,13 @@
     "pending_lectures": 147
   },
   "latest_parallel_publication": {
-    "evidence": "military-service-act/production-evidence/exam80-generation-2/MS-094/020-parallel-C-partial-publication.json",
-    "worker_id": "C",
-    "pages": 11,
-    "full_lecture_complete": false
+    "evidence": [
+      "military-service-act/production-evidence/exam80-generation-2/MS-065/015-parallel-B-partial-publication.json",
+      "military-service-act/production-evidence/exam80-generation-2/MS-165/001-parallel-D-coverage.json"
+    ],
+    "pages": 2,
+    "completed_lectures": [
+      "MS-165"
+    ]
   }
 }

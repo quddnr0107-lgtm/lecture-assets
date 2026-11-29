@@ -1,0 +1,314 @@
+{
+  "schema_version": 1,
+  "worker_id": "B",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "lecture_id": "MS-065",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_34의5.txt",
+  "script_git_blob_sha": "74c8bb42ce2c144513f61ff341683c2c94c9fc98",
+  "base_main_commit": "169769ed89cc035f2695e364018def0d47b48f25",
+  "lease_token": "B-20261129-0948-r1-4f9cbbaff23b",
+  "lease_claimed_at": "2026-11-29T09:49:04.199Z",
+  "lease_expires_at_at_seal": "2026-11-29T10:37:31.772Z",
+  "sealed_at": "2026-11-29T09:52:31.772Z",
+  "full_script_read": true,
+  "coverage_evidence": {
+    "script_line_count": 120,
+    "existing_assets_reused": [
+      "MS-065-D01-editorial-v1",
+      "MS-065-D02-editorial-v1",
+      "MS-065-D04-editorial-v1"
+    ],
+    "source_spans": [
+      {
+        "lines": [
+          17,
+          31
+        ],
+        "topic": "신분 박탈 전 의무 청문"
+      },
+      {
+        "lines": [
+          33,
+          47
+        ],
+        "topic": "전담의사 서식 52호의7·8·9"
+      },
+      {
+        "lines": [
+          49,
+          67
+        ],
+        "topic": "선정 및 편입 서식"
+      },
+      {
+        "lines": [
+          69,
+          89
+        ],
+        "topic": "기록표의 관리·송부 및 분기 보고"
+      },
+      {
+        "lines": [
+          91,
+          115
+        ],
+        "topic": "신상변동·복무만료·유보"
+      }
+    ],
+    "uncovered": [
+      {
+        "lines": [
+          53,
+          55
+        ],
+        "topic": "선정 신청 첨부자료와 업체 승계 서류"
+      },
+      {
+        "lines": [
+          63,
+          65
+        ],
+        "topic": "농업기계 관련 자격 확인"
+      }
+    ],
+    "full_lecture_complete": false
+  },
+  "outcome": "partial_supplement_publication_ready",
+  "file_changes": [
+    {
+      "staging_path": "military-service-act/parallel/results/B/MS-065/B-20261129-0948-r1/MS-065-D03-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-065/diagrams/MS-065-D03-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "1bf19bac6ddc0567a17c37b2f879a3a481900d20025e63ec5c2412e06a972265",
+      "bytes": 5064,
+      "git_blob_sha": "3f8859c8026d35561d67eef031d95dbbfa6c6020"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/B/MS-065/B-20261129-0948-r1/MS-065-D03-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-065/diagrams/MS-065-D03-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "109a5ac2bb2583071e9daccba992bb3a861d7b81ea50b2340e3e6fd822d15402",
+      "bytes": 38062,
+      "git_blob_sha": "385a0b7dfc2f995b2447377b1d4549d3f3417dce"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/B/MS-065/B-20261129-0948-r1/MS-065-D05-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-065/diagrams/MS-065-D05-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "062b20f1274fbd55075da8fccfcc3fe431ea391fa998863bc5e5572be4668553",
+      "bytes": 5186,
+      "git_blob_sha": "c062db80010ca09538e6e6c6c1d68f9b3244c533"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/B/MS-065/B-20261129-0948-r1/MS-065-D05-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-065/diagrams/MS-065-D05-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "ee005e26a58f130e5ef5fdc7619ccbcf2acef053690758295e5728a8caca2b22",
+      "bytes": 41550,
+      "git_blob_sha": "8c93f9b666898b3198efd75fd470d143cce7884b"
+    }
+  ],
+  "editorial_fragment": [
+    {
+      "diagram_id": "MS-065-D03-editorial-v1",
+      "operation": "insert",
+      "content": {
+        "lecture_id": "MS-065",
+        "title": "병적기록표와 복무기록표",
+        "subtitle": "시행규칙 제55·56조 · 정리하는 장부와 송부하는 장부",
+        "layout": "compare",
+        "sections": [
+          {
+            "heading": "병적기록표",
+            "items": [
+              {
+                "label": "관리 주체",
+                "text": "관할 지방병무청장",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "정리 시점",
+                "text": "편입·편입취소·복무만료",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "명부",
+                "text": "제67호서식",
+                "ref": "제80회 강의 원고"
+              }
+            ]
+          },
+          {
+            "heading": "복무기록표",
+            "items": [
+              {
+                "label": "제68호서식",
+                "text": "편입 시 관할 지방병무청장이 작성 → 병역지정업체의 장",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "개별복무 예외",
+                "text": "병역지정업체 밖의 업체에서 개별복무 시 편입 당시 지방병무청장이 직접 관리",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "업체 이동",
+                "text": "새 복무 업체의 장에게 송부",
+                "ref": "제80회 강의 원고"
+              }
+            ]
+          }
+        ],
+        "takeaway": "제69호 관리현황서: 분기 말일 기준 → 다음 달 15일까지 병무청장 보고",
+        "source_keys": [],
+        "content_authority": "existing_exam80_lecture_script",
+        "script_line_spans": [
+          [
+            69,
+            89
+          ],
+          [
+            111,
+            114
+          ]
+        ]
+      }
+    },
+    {
+      "diagram_id": "MS-065-D05-editorial-v1",
+      "operation": "insert",
+      "content": {
+        "lecture_id": "MS-065",
+        "title": "복무 관리와 편입취소 유보",
+        "subtitle": "시행규칙 제60·62·64·65·65조의2",
+        "layout": "compare",
+        "sections": [
+          {
+            "heading": "복무 관리",
+            "items": [
+              {
+                "label": "전직·교육훈련·파견 승인",
+                "text": "62호 신청서",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "신상변동 통보",
+                "text": "76호 통보서 → 지방병무청장이 67호 명부 정리",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "복무만료 처분",
+                "text": "75호 / 관할 지방병무청장이 병적기록표·명부 정리",
+                "ref": "제80회 강의 원고"
+              }
+            ]
+          },
+          {
+            "heading": "해고 다툼 중 유보",
+            "items": [
+              {
+                "label": "신청",
+                "text": "62호 신청서에 구제신청서 사본 또는 소송서류 사본을 첨부",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "제출",
+                "text": "관할 지방병무청장",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "유보 이후",
+                "text": "결과 수시 확인 → 편입취소 여부 결정",
+                "ref": "제80회 강의 원고"
+              }
+            ]
+          }
+        ],
+        "takeaway": "해고를 다투는 중이면 편입취소 유보 가능",
+        "source_keys": [],
+        "content_authority": "existing_exam80_lecture_script",
+        "script_line_spans": [
+          [
+            91,
+            101
+          ],
+          [
+            115,
+            115
+          ]
+        ]
+      }
+    }
+  ],
+  "visual_qa": [
+    {
+      "diagram_id": "MS-065-D03-editorial-v1",
+      "visual_review": "pass",
+      "actual_webp_displayed_in_current_run": true,
+      "dimensions": [
+        1600,
+        1120
+      ],
+      "lossless": true,
+      "text_clipping": false,
+      "overlap": false,
+      "korean_word_split": false,
+      "source_line_spans": [
+        [
+          69,
+          89
+        ],
+        [
+          111,
+          114
+        ]
+      ],
+      "previous_evidence": {
+        "evidence_document": "correction65",
+        "path": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-065-draft-corrections.json",
+        "json_pointer": "/changes/0/validation"
+      },
+      "notes": "두 열의 줄바꿈·여백 및 본문·하단 정리 시각 확인. 기존 활성 초안 원본과 해시 동일."
+    },
+    {
+      "diagram_id": "MS-065-D05-editorial-v1",
+      "visual_review": "pass",
+      "actual_webp_displayed_in_current_run": true,
+      "dimensions": [
+        1600,
+        1120
+      ],
+      "lossless": true,
+      "text_clipping": false,
+      "overlap": false,
+      "korean_word_split": false,
+      "source_line_spans": [
+        [
+          91,
+          101
+        ],
+        [
+          115,
+          115
+        ]
+      ],
+      "previous_evidence": {
+        "evidence_document": "correction65",
+        "path": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-065-draft-corrections.json",
+        "json_pointer": "/changes/1/validation"
+      },
+      "notes": "두 열의 줄바꿈·여백 및 본문·하단 정리 시각 확인. 기존 활성 초안 원본과 해시 동일."
+    }
+  ],
+  "ready_to_integrate": true,
+  "full_lecture_complete": false,
+  "notes": "두 기존 교정 초안의 공개 경로 편입만 승인 후보. 원고 전체 완료로 집계하지 말 것. 추가 범위는 후속 작업 필요.",
+  "bundle_commit": "68451b12bf7f9c303a36e692c369a23ea6f8dd0e",
+  "bundle_path": "military-service-act/parallel/results/B/MS-065/B-20261129-0948-r1/bundle.json",
+  "bundle_sha256": "55bd3f8553a400926352341620f279600abd6bb16abf1d2536e957aa646d82bd",
+  "publication_parent": "acc4682dd88f4d7b4b6dfc6a146959697384b048",
+  "coordinator_verification": "source blob/SHA256 verified; all four assets independently verified SHA256, Git blob, byte length, VP8L 1600×1120 and prior visual QA; new IDs not in current manifests"
+}
