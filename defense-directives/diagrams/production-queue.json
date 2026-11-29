@@ -3,7 +3,7 @@
   "subject": "defense-directives",
   "subject_name": "훈령",
   "created_at": "2026-11-27T10:25:00+09:00",
-  "updated_at": "2026-11-29T13:28:19+09:00",
+  "updated_at": "2026-11-29T14:27:20+09:00",
   "purpose": "제80회 기존 강의 스크립트 78편에 도식을 맞추고, 스크립트에 있는 학습 목적 중 필요한 내용만 보강한다.",
   "baseline": {
     "status": "files_completed",
@@ -68,43 +68,30 @@
   "state": {
     "active_run": null,
     "last_successful_run": {
-      "id": "dr-20261129-132819-visual",
+      "id": "dr-20261129-142720-visual",
       "status": "visual_checkpoint_completed",
-      "started_at": "2026-11-29T13:28:19+09:00",
-      "completed_at": "2026-11-29T13:28:19+09:00",
-      "new_diagrams_confirmed": 6,
-      "revised_diagrams_confirmed": 4,
-      "final_targeted_passed": 10,
-      "completed_reviews": 0,
+      "started_at": "2026-11-29T14:27:20+09:00",
+      "completed_at": "2026-11-29T14:27:20+09:00",
+      "new_diagrams_confirmed": 0,
+      "revised_diagrams_confirmed": 3,
+      "final_targeted_passed": 3,
+      "completed_reviews": 2,
       "visual_reviewed": [
-        "DR-044-D03",
-        "DR-044-D04",
-        "DR-044-D05",
         "DR-044-D06",
-        "DR-044-D07",
-        "DR-055-D01",
-        "DR-055-D03",
-        "DR-055-D04",
-        "DR-055-D05",
-        "DR-055-D06",
-        "DR-066-D01",
-        "DR-066-D03",
-        "DR-066-D04",
-        "DR-044-D01",
-        "DR-044-D02",
         "DR-055-D02",
-        "DR-066-D02"
+        "DR-055-D05",
+        "DR-066-D01"
       ],
-      "asset_commit": "dea24a45432800f4884517521ba813806ac40334",
-      "remaining_reviews": 17,
-      "review_record": "defense-directives/diagrams/reviews/dr-20261129-132819-visual.json"
+      "asset_commit": "bad45d2c2cc1cff26a9ea1be92cf263a67998fbc",
+      "remaining_reviews": 15,
+      "review_record": "defense-directives/diagrams/reviews/dr-20261129-142720-visual.json"
     },
     "coverage_reviews_total": 78,
-    "coverage_reviews_queued": 17,
-    "coverage_reviews_completed": 61,
-    "confirmed_production_jobs": 234,
+    "coverage_reviews_queued": 15,
+    "coverage_reviews_completed": 63,
+    "confirmed_production_jobs": 237,
     "diagrams_added_after_baseline": 79,
-    "diagrams_revised_after_baseline": 153,
+    "diagrams_revised_after_baseline": 156,
     "script_bindings_verified": 78,
     "last_correction": {
       "updated_at": "2026-11-27T11:59:19+09:00",
@@ -118,9 +105,9 @@
       "visual_review": "3 rendered PNGs visually checked: no clipping or overlap"
     },
     "production_jobs_queued": 0,
-    "production_jobs_qa": 4,
-    "production_jobs_completed": 234,
-    "production_jobs_running": 4,
+    "production_jobs_qa": 0,
+    "production_jobs_completed": 237,
+    "production_jobs_running": 7,
     "full_audit": {
       "id": "dr-full-audit-20261128",
       "status": "in_progress",
@@ -1754,7 +1741,7 @@
       "lesson_id": "DR-044",
       "title": "예비군 교육훈련 훈령 제2조, 정의",
       "priority": 30,
-      "status": "queued",
+      "status": "completed",
       "existing_diagram_count": 7,
       "existing_diagram_ids": [
         "DR-044-D01",
@@ -1772,14 +1759,45 @@
         "국방부훈령 제3216호"
       ],
       "output_directory": "defense-directives/lesson-044/diagrams/",
-      "input_fingerprint": null,
+      "input_fingerprint": {
+        "script_sha256": "0206905eb062e524f80223e7a012eef9608ecf3d66b9d9d97cb9f52582b9a935",
+        "existing_svg_sha256": [
+          "a85aa6a86ea9bdc0cc69baf9bec0527e4e77f05acaf68bdfb34b1b1b62970bb5",
+          "77258f2da79ed6a3295f6a7a456cd97e329332afd7f9d117033c42e23d7b9c24",
+          "147b62fe888ae85d51c9f526e924f6b4448bbe5290f1b7cb728822d9d2c4f423",
+          "92a6c7577588957ed25c59679854d473bd69babcfe106d4fef81f47f94e5c286",
+          "81dbc3ae1c23767490c8781ce99355fe72e865dcaf0d5dbb48382fc7fe637270",
+          "2d022562bf7a584edc094b67b43ec39ad669c8c571f015b7ada6c7f14ae175e3",
+          "367cf24adbe8e790cbd9a22b10a618b3018e45b796474a2c3a99270c74183ce3"
+        ],
+        "design_version": "editorial-v1"
+      },
       "claimed_by": null,
       "claimed_at": null,
       "lease_expires_at": null,
-      "completed_at": null,
-      "result": null,
+      "completed_at": "2026-11-29T14:27:20+09:00",
+      "result": {
+        "full_review_completed": true,
+        "scope": "기존 원고 전문 및 7장 대조; 직전 전수 이미지 검수와 이번 수정본 재검수 결합",
+        "coverage": "1~18호: 교육훈련·동원 유형과 연차, 지역·간부교육, 보류·연기, 수임군부대장 권한, 선택제도, 보충·위임·이월, 부대·원격교육, 상비예비군 기간 및 참가비",
+        "source_git_blob": "2df67c82efdd9706bb32375ef99c6536575348de",
+        "source_sha256": "0206905eb062e524f80223e7a012eef9608ecf3d66b9d9d97cb9f52582b9a935",
+        "uncovered_required_learning_objectives": [],
+        "additional_diagrams_required": false,
+        "visual_qa": "직전 전수 검수 + 변경 WebP 직접 재검수; 겹침·잘림 없음",
+        "visual_review_commit": "bad45d2c2cc1cff26a9ea1be92cf263a67998fbc",
+        "review_record": "defense-directives/diagrams/reviews/dr-20261129-142720-visual.json",
+        "pending_production_job_ids": []
+      },
       "script_ref": "DR-044",
-      "script_sha256": "0206905eb062e524f80223e7a012eef9608ecf3d66b9d9d97cb9f52582b9a935"
+      "script_sha256": "0206905eb062e524f80223e7a012eef9608ecf3d66b9d9d97cb9f52582b9a935",
+      "confirmed_production_job_ids": [
+        "DR-044-D03-script-123053-precision",
+        "DR-044-D04-script-123053-precision",
+        "DR-044-D05-script-123053-precision",
+        "DR-044-D07-script-123053-precision",
+        "DR-044-D06-script-132819-precision"
+      ]
     },
     {
       "id": "DR-055-coverage-review-v1",
@@ -1819,7 +1837,7 @@
       "lesson_id": "DR-066",
       "title": "예비군 교육훈련 훈령 제22조, 훈련일정조정 등의 승인권한",
       "priority": 32,
-      "status": "queued",
+      "status": "completed",
       "existing_diagram_count": 4,
       "existing_diagram_ids": [
         "DR-066-D01",
@@ -1834,14 +1852,40 @@
         "국방부훈령 제3216호"
       ],
       "output_directory": "defense-directives/lesson-066/diagrams/",
-      "input_fingerprint": null,
+      "input_fingerprint": {
+        "script_sha256": "fea4026adfc7f265f5f21826bb81c0c548a563d5d4293731ab4018031e627d7c",
+        "existing_svg_sha256": [
+          "96a90ff1f4929ce57db66e8e23ca0cc6909591be25c33baca39a08b51f724616",
+          "8bdcbfb591e5ec7005a961b27930f14462ddb45439755dfa2ac82d998407919b",
+          "f8f6109eba630d28b129e2fa82c668c6166d6e937b4a863c8349c7f7b7a7e9fb",
+          "ad30fe74b3a91d533c25b83720455f9b1d2060d7ed5c99ef47c39f0c514f9e24"
+        ],
+        "design_version": "editorial-v1"
+      },
       "claimed_by": null,
       "claimed_at": null,
       "lease_expires_at": null,
-      "completed_at": null,
-      "result": null,
+      "completed_at": "2026-11-29T14:27:20+09:00",
+      "result": {
+        "full_review_completed": true,
+        "scope": "기존 원고 전문 및 4장 대조; 직전 전수 이미지 검수와 이번 수정본 재검수 결합",
+        "coverage": "1~4호: 일정 조정·종료 권한, 잔여시간 처리 및 간부·공군 병 예외, 통보시점 차감, 미인지 도착자·동일 유형 예외·연기자, 예비시간",
+        "source_git_blob": "7a6861a2a49919f2d1013dd304962eeaa598cc63",
+        "source_sha256": "fea4026adfc7f265f5f21826bb81c0c548a563d5d4293731ab4018031e627d7c",
+        "uncovered_required_learning_objectives": [],
+        "additional_diagrams_required": false,
+        "visual_qa": "직전 전수 검수 + 변경 WebP 직접 재검수; 겹침·잘림 없음",
+        "visual_review_commit": "bad45d2c2cc1cff26a9ea1be92cf263a67998fbc",
+        "review_record": "defense-directives/diagrams/reviews/dr-20261129-142720-visual.json",
+        "pending_production_job_ids": []
+      },
       "script_ref": "DR-066",
-      "script_sha256": "fea4026adfc7f265f5f21826bb81c0c548a563d5d4293731ab4018031e627d7c"
+      "script_sha256": "fea4026adfc7f265f5f21826bb81c0c548a563d5d4293731ab4018031e627d7c",
+      "confirmed_production_job_ids": [
+        "DR-066-D03-script-123053-precision",
+        "DR-066-D04-script-123053-precision",
+        "DR-066-D01-script-132819-precision"
+      ]
     },
     {
       "id": "DR-068-coverage-review-v1",
@@ -17233,7 +17277,7 @@
           ]
         }
       ],
-      "status": "qa",
+      "status": "completed",
       "claimed_by": null,
       "claimed_at": null,
       "lease_expires_at": null,
@@ -17256,7 +17300,12 @@
       ],
       "layout_errors": [],
       "png_webp_pixel_equal": true,
-      "visual_review": "pending"
+      "visual_review": "published WebP viewed; no clipping or overlap",
+      "content_review": "passed_for_targeted_scope",
+      "visual_review_record": "defense-directives/diagrams/reviews/dr-20261129-142720-visual.json",
+      "webp_git_blob": "39ef0c8509ee0f2d74013e1d0c86a06fbe4b73ef",
+      "render_commit": "bad45d2c2cc1cff26a9ea1be92cf263a67998fbc",
+      "completed_at": "2026-11-29T14:27:20+09:00"
     },
     {
       "id": "DR-055-D05-script-132819-precision",
@@ -17282,7 +17331,7 @@
           ]
         }
       ],
-      "status": "qa",
+      "status": "completed",
       "claimed_by": null,
       "claimed_at": null,
       "lease_expires_at": null,
@@ -17305,7 +17354,12 @@
       ],
       "layout_errors": [],
       "png_webp_pixel_equal": true,
-      "visual_review": "pending"
+      "visual_review": "published WebP viewed; no clipping or overlap",
+      "content_review": "passed_for_targeted_scope",
+      "visual_review_record": "defense-directives/diagrams/reviews/dr-20261129-142720-visual.json",
+      "webp_git_blob": "9e7f20664658f7ee5d168419b683bf813dc8cdc5",
+      "render_commit": "bad45d2c2cc1cff26a9ea1be92cf263a67998fbc",
+      "completed_at": "2026-11-29T14:27:20+09:00"
     },
     {
       "id": "DR-066-D01-script-132819-precision",
@@ -17339,7 +17393,7 @@
           ]
         }
       ],
-      "status": "qa",
+      "status": "completed",
       "claimed_by": null,
       "claimed_at": null,
       "lease_expires_at": null,
@@ -17362,7 +17416,12 @@
       ],
       "layout_errors": [],
       "png_webp_pixel_equal": true,
-      "visual_review": "pending"
+      "visual_review": "published WebP viewed; no clipping or overlap",
+      "content_review": "passed_for_targeted_scope",
+      "visual_review_record": "defense-directives/diagrams/reviews/dr-20261129-142720-visual.json",
+      "webp_git_blob": "21c08c028392e8500c95617c7b320da5253bf822",
+      "render_commit": "bad45d2c2cc1cff26a9ea1be92cf263a67998fbc",
+      "completed_at": "2026-11-29T14:27:20+09:00"
     },
     {
       "id": "DR-055-D02-script-132819-precision",
@@ -17393,7 +17452,7 @@
           ]
         }
       ],
-      "status": "qa",
+      "status": "superseded",
       "claimed_by": null,
       "claimed_at": null,
       "lease_expires_at": null,
@@ -17416,7 +17475,242 @@
       ],
       "layout_errors": [],
       "png_webp_pixel_equal": true,
-      "visual_review": "pending"
+      "visual_review": "published WebP viewed; no clipping or overlap",
+      "content_review": "revision_required",
+      "visual_review_record": "defense-directives/diagrams/reviews/dr-20261129-142720-visual.json",
+      "webp_git_blob": "ae7def74134e4c26cddb808382b7c0c14917ccb5",
+      "render_commit": "bad45d2c2cc1cff26a9ea1be92cf263a67998fbc",
+      "completed_at": "2026-11-29T14:27:20+09:00"
+    },
+    {
+      "id": "DR-055-D01-script-142720-precision",
+      "lesson_id": "DR-055",
+      "type": "script_alignment_revision",
+      "diagram_id": "DR-055-D01",
+      "learning_objective": "객관적·투명한 평가기준과 위임 범위 명시",
+      "script_ref": "DR-055",
+      "script_section": "15,31,41,43,122",
+      "script_sha256": "4003dd22ad3f58e08c5f77da50ab1f13e8c0fc5f9c6ad3e50abe941f2e3a4fa5",
+      "design_version": "editorial-v1",
+      "deduplication_key": "DR-055|4003dd22ad3f58e08c5f77da50ab1f13e8c0fc5f9c6ad3e50abe941f2e3a4fa5|15,31,41,43,122|객관적·투명한 평가기준과 위임 범위 명시|editorial-v1",
+      "evidence": [
+        {
+          "source_path": "docs/merged-lectures/훈령/본훈_2-11.txt",
+          "source_git_blob": "c7dfe75b40d8cda2f6bc6892e22bd692d36fd348",
+          "source_sha256": "4003dd22ad3f58e08c5f77da50ab1f13e8c0fc5f9c6ad3e50abe941f2e3a4fa5",
+          "line_numbers": [
+            15,
+            31,
+            41,
+            43,
+            122
+          ]
+        }
+      ],
+      "status": "running",
+      "claimed_by": "dr-20261129-142720",
+      "claimed_at": "2026-11-29T14:27:20+09:00",
+      "lease_expires_at": "2026-11-29T16:27:20+09:00",
+      "outputs": []
+    },
+    {
+      "id": "DR-055-D02-script-142720-precision",
+      "lesson_id": "DR-055",
+      "type": "script_alignment_revision",
+      "diagram_id": "DR-055-D02",
+      "learning_objective": "거리의 출발점·등원 대상 요건 정확화",
+      "script_ref": "DR-055",
+      "script_section": "57,61,67,71,97,101,111",
+      "script_sha256": "4003dd22ad3f58e08c5f77da50ab1f13e8c0fc5f9c6ad3e50abe941f2e3a4fa5",
+      "design_version": "editorial-v1",
+      "deduplication_key": "DR-055|4003dd22ad3f58e08c5f77da50ab1f13e8c0fc5f9c6ad3e50abe941f2e3a4fa5|57,61,67,71,97,101,111|거리의 출발점·등원 대상 요건 정확화|editorial-v1",
+      "evidence": [
+        {
+          "source_path": "docs/merged-lectures/훈령/본훈_2-11.txt",
+          "source_git_blob": "c7dfe75b40d8cda2f6bc6892e22bd692d36fd348",
+          "source_sha256": "4003dd22ad3f58e08c5f77da50ab1f13e8c0fc5f9c6ad3e50abe941f2e3a4fa5",
+          "line_numbers": [
+            57,
+            61,
+            67,
+            71,
+            97,
+            101,
+            111
+          ]
+        }
+      ],
+      "status": "running",
+      "claimed_by": "dr-20261129-142720",
+      "claimed_at": "2026-11-29T14:27:20+09:00",
+      "lease_expires_at": "2026-11-29T16:27:20+09:00",
+      "outputs": []
+    },
+    {
+      "id": "DR-068-D04-script-142720-precision",
+      "lesson_id": "DR-068",
+      "type": "script_coverage_gap",
+      "diagram_id": "DR-068-D04",
+      "learning_objective": "연기 신청 경로·서명 예외 및 동원훈련Ⅰ형 처리",
+      "script_ref": "DR-068",
+      "script_section": "23,31,37,39,43,51,55,57,105,107",
+      "script_sha256": "809552e2e5aba26f46eefb75d70135eaa72585edcd7c05d737abb532812462cd",
+      "design_version": "editorial-v1",
+      "deduplication_key": "DR-068|809552e2e5aba26f46eefb75d70135eaa72585edcd7c05d737abb532812462cd|23,31,37,39,43,51,55,57,105,107|연기 신청 경로·서명 예외 및 동원훈련Ⅰ형 처리|editorial-v1",
+      "evidence": [
+        {
+          "source_path": "docs/merged-lectures/훈령/본훈_2-24.txt",
+          "source_git_blob": "e5c42e57538e0dcee9e331e1e1037067afb6cb61",
+          "source_sha256": "809552e2e5aba26f46eefb75d70135eaa72585edcd7c05d737abb532812462cd",
+          "line_numbers": [
+            23,
+            31,
+            37,
+            39,
+            43,
+            51,
+            55,
+            57,
+            105,
+            107
+          ]
+        }
+      ],
+      "status": "running",
+      "claimed_by": "dr-20261129-142720",
+      "claimed_at": "2026-11-29T14:27:20+09:00",
+      "lease_expires_at": "2026-11-29T16:27:20+09:00",
+      "outputs": []
+    },
+    {
+      "id": "DR-068-D05-script-142720-precision",
+      "lesson_id": "DR-068",
+      "type": "script_coverage_gap",
+      "diagram_id": "DR-068-D05",
+      "learning_objective": "별표 7 연기 횟수와 주요업무 확인서 기준",
+      "script_ref": "DR-068",
+      "script_section": "161,179,185,187,191,193,197",
+      "script_sha256": "809552e2e5aba26f46eefb75d70135eaa72585edcd7c05d737abb532812462cd",
+      "design_version": "editorial-v1",
+      "deduplication_key": "DR-068|809552e2e5aba26f46eefb75d70135eaa72585edcd7c05d737abb532812462cd|161,179,185,187,191,193,197|별표 7 연기 횟수와 주요업무 확인서 기준|editorial-v1",
+      "evidence": [
+        {
+          "source_path": "docs/merged-lectures/훈령/본훈_2-24.txt",
+          "source_git_blob": "e5c42e57538e0dcee9e331e1e1037067afb6cb61",
+          "source_sha256": "809552e2e5aba26f46eefb75d70135eaa72585edcd7c05d737abb532812462cd",
+          "line_numbers": [
+            161,
+            179,
+            185,
+            187,
+            191,
+            193,
+            197
+          ]
+        }
+      ],
+      "status": "running",
+      "claimed_by": "dr-20261129-142720",
+      "claimed_at": "2026-11-29T14:27:20+09:00",
+      "lease_expires_at": "2026-11-29T16:27:20+09:00",
+      "outputs": []
+    },
+    {
+      "id": "DR-068-D06-script-142720-precision",
+      "lesson_id": "DR-068",
+      "type": "script_coverage_gap",
+      "diagram_id": "DR-068-D06",
+      "learning_objective": "별표 7의 기간·대상에 따른 연기 조건 비교",
+      "script_ref": "DR-068",
+      "script_section": "171,173,175,177,179,181,183,189",
+      "script_sha256": "809552e2e5aba26f46eefb75d70135eaa72585edcd7c05d737abb532812462cd",
+      "design_version": "editorial-v1",
+      "deduplication_key": "DR-068|809552e2e5aba26f46eefb75d70135eaa72585edcd7c05d737abb532812462cd|171,173,175,177,179,181,183,189|별표 7의 기간·대상에 따른 연기 조건 비교|editorial-v1",
+      "evidence": [
+        {
+          "source_path": "docs/merged-lectures/훈령/본훈_2-24.txt",
+          "source_git_blob": "e5c42e57538e0dcee9e331e1e1037067afb6cb61",
+          "source_sha256": "809552e2e5aba26f46eefb75d70135eaa72585edcd7c05d737abb532812462cd",
+          "line_numbers": [
+            171,
+            173,
+            175,
+            177,
+            179,
+            181,
+            183,
+            189
+          ]
+        }
+      ],
+      "status": "running",
+      "claimed_by": "dr-20261129-142720",
+      "claimed_at": "2026-11-29T14:27:20+09:00",
+      "lease_expires_at": "2026-11-29T16:27:20+09:00",
+      "outputs": []
+    },
+    {
+      "id": "DR-075-D03-script-142720-precision",
+      "lesson_id": "DR-075",
+      "type": "script_alignment_revision",
+      "diagram_id": "DR-075-D03",
+      "learning_objective": "비상소집망 통제·책임 주체와 고발 함정",
+      "script_ref": "DR-075",
+      "script_section": "65,69,81,83,97,109,121",
+      "script_sha256": "cc78d9579f52efb7d62592a876d5d581628f6b00f51138dce2013c1d7fcac5be",
+      "design_version": "editorial-v1",
+      "deduplication_key": "DR-075|cc78d9579f52efb7d62592a876d5d581628f6b00f51138dce2013c1d7fcac5be|65,69,81,83,97,109,121|비상소집망 통제·책임 주체와 고발 함정|editorial-v1",
+      "evidence": [
+        {
+          "source_path": "docs/merged-lectures/훈령/본훈_2-31.txt",
+          "source_git_blob": "bf26c40e283b35bc4cb110b897f77ee75f331c82",
+          "source_sha256": "cc78d9579f52efb7d62592a876d5d581628f6b00f51138dce2013c1d7fcac5be",
+          "line_numbers": [
+            65,
+            69,
+            81,
+            83,
+            97,
+            109,
+            121
+          ]
+        }
+      ],
+      "status": "running",
+      "claimed_by": "dr-20261129-142720",
+      "claimed_at": "2026-11-29T14:27:20+09:00",
+      "lease_expires_at": "2026-11-29T16:27:20+09:00",
+      "outputs": []
+    },
+    {
+      "id": "DR-075-D04-script-142720-precision",
+      "lesson_id": "DR-075",
+      "type": "script_coverage_gap",
+      "diagram_id": "DR-075-D04",
+      "learning_objective": "소속변경 응소와 여군 출신 간부의 입영훈련 여건",
+      "script_ref": "DR-075",
+      "script_section": "125,127,131,133",
+      "script_sha256": "cc78d9579f52efb7d62592a876d5d581628f6b00f51138dce2013c1d7fcac5be",
+      "design_version": "editorial-v1",
+      "deduplication_key": "DR-075|cc78d9579f52efb7d62592a876d5d581628f6b00f51138dce2013c1d7fcac5be|125,127,131,133|소속변경 응소와 여군 출신 간부의 입영훈련 여건|editorial-v1",
+      "evidence": [
+        {
+          "source_path": "docs/merged-lectures/훈령/본훈_2-31.txt",
+          "source_git_blob": "bf26c40e283b35bc4cb110b897f77ee75f331c82",
+          "source_sha256": "cc78d9579f52efb7d62592a876d5d581628f6b00f51138dce2013c1d7fcac5be",
+          "line_numbers": [
+            125,
+            127,
+            131,
+            133
+          ]
+        }
+      ],
+      "status": "running",
+      "claimed_by": "dr-20261129-142720",
+      "claimed_at": "2026-11-29T14:27:20+09:00",
+      "lease_expires_at": "2026-11-29T16:27:20+09:00",
+      "outputs": []
     }
   ],
   "runs": [
@@ -18985,6 +19279,46 @@
         "DR-055-D02",
         "DR-066-D01"
       ]
+    },
+    {
+      "id": "dr-20261129-142720-visual",
+      "status": "visual_checkpoint_completed",
+      "started_at": "2026-11-29T14:27:20+09:00",
+      "completed_at": "2026-11-29T14:27:20+09:00",
+      "new_diagrams_confirmed": 0,
+      "revised_diagrams_confirmed": 3,
+      "final_targeted_passed": 3,
+      "completed_reviews": 2,
+      "visual_reviewed": [
+        "DR-044-D06",
+        "DR-055-D02",
+        "DR-055-D05",
+        "DR-066-D01"
+      ],
+      "asset_commit": "bad45d2c2cc1cff26a9ea1be92cf263a67998fbc",
+      "remaining_reviews": 15,
+      "review_record": "defense-directives/diagrams/reviews/dr-20261129-142720-visual.json"
+    },
+    {
+      "id": "dr-20261129-142720-next",
+      "status": "rendering_requested",
+      "started_at": "2026-11-29T14:27:20+09:00",
+      "lesson_ids": [
+        "DR-055",
+        "DR-068",
+        "DR-075"
+      ],
+      "diagram_ids": [
+        "DR-055-D01",
+        "DR-055-D02",
+        "DR-068-D04",
+        "DR-068-D05",
+        "DR-068-D06",
+        "DR-075-D03",
+        "DR-075-D04"
+      ],
+      "source_blobs_verified": true,
+      "existing_assets_preserved": true
     }
   ],
   "exam": {
