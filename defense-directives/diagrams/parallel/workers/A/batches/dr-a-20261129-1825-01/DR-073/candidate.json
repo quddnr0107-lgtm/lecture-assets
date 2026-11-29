@@ -1,0 +1,629 @@
+{
+  "schema_version": 1,
+  "generation": "dr-exam80-parallel-20261129-v1",
+  "worker_key": "A",
+  "batch_id": "dr-a-20261129-1825-01",
+  "lesson_id": "DR-073",
+  "base_main_commit": "5cbe5a2b5cc03b81cb4032dfac54bac32e4d046b",
+  "script_git_blob_sha": "9776ef16467a9445834c85721c20b5d79e01f11c",
+  "script_sha256": "2bc24bc7b68b8a99a27a9b91bcbdb50b62a61ea9b437c34dbd93be785caf62fa",
+  "source_ranges": [
+    [
+      1,
+      223
+    ]
+  ],
+  "learning_purpose": "보상·치료·안전 활동의 책임 주체·응급처치·훈련 조건 누락 보완",
+  "style_version": "editorial-v1",
+  "deduplication_key": "DR-073|2bc24bc7b68b8a99a27a9b91bcbdb50b62a61ea9b437c34dbd93be785caf62fa|full|coverage-review|editorial-v1",
+  "existing_diagram_hashes": [
+    {
+      "diagram_id": "DR-073-D01",
+      "svg": "e757cd8373cbbae04d805a1f6f2d3a389fd080574b9c5e3b1fe7bbe454570824",
+      "png": "d8b9fc7e137327a7ad5aa0b1973629900145f674662e99ec22b2a7a0e94093fa",
+      "webp": "a5949d1a6a352ff15ca3cc471bc660fe1d2c7423fb7e1d8fa84f67d8ab870a95"
+    },
+    {
+      "diagram_id": "DR-073-D02",
+      "svg": "24cbdcb9800336945d8926a1310384513aa21cd7ad388b7af2a518104468eab7",
+      "png": "2144c5319fb91df9a087e4a51f481ac6d13cdbc47bf4b6b3081e0f0ec1c32c29",
+      "webp": "6a519ccbf2a646c70be93ae823368d816cb3b293817debd3cfe287f06c151e2b"
+    }
+  ],
+  "existing_max": 2,
+  "changes": [
+    {
+      "diagram_id": "DR-073-D01",
+      "operation": "modify",
+      "source_ranges": [
+        [
+          15,
+          29
+        ],
+        [
+          33,
+          55
+        ],
+        [
+          59,
+          87
+        ]
+      ],
+      "learning_purpose": "사전 안전대책의 책임자 및 보상·치료 준거 구별",
+      "deduplication_key": "DR-073|2bc24bc7b68b8a99a27a9b91bcbdb50b62a61ea9b437c34dbd93be785caf62fa|15-29,33-55,59-87|사전 안전대책의 책임자 및 보상·치료 준거 구별|editorial-v1",
+      "before": {
+        "title": "훈련 안전과 보상·치료",
+        "subtitle": "사전 위험관리와 사고 이후 적용 훈령을 함께 정리한다.",
+        "left": {
+          "title": "사전 안전대책",
+          "subtitle": "제2호",
+          "items": [
+            {
+              "label": "시설·물자",
+              "text": "수임군부대별 안전진단·연간 정비계획·주기 점검",
+              "bold": false
+            },
+            {
+              "label": "차량·장비 이동",
+              "text": "소집부대장 책임 하 차량점검·교통통제 등 조치",
+              "bold": false
+            },
+            {
+              "label": "입소 시",
+              "text": "신검반으로 훈련 가능 여부 판단·응급후송 대책",
+              "bold": false
+            }
+          ]
+        },
+        "right": {
+          "title": "보상·치료 기준",
+          "subtitle": "제1호",
+          "items": [
+            {
+              "label": "휴업·치료",
+              "text": "예비군 휴업 보상과 치료 등에 관한 훈령",
+              "bold": false
+            },
+            {
+              "label": "환자 관리",
+              "text": "국방 환자관리 훈령",
+              "bold": false
+            }
+          ]
+        },
+        "note": ""
+      },
+      "source_delta": {
+        "lessonId": "DR-073",
+        "articleKey": "2-29",
+        "title": "훈련 안전과 보상·치료",
+        "subtitle": "사전 위험관리와 사고 이후 적용 훈령을 함께 정리한다.",
+        "layout": "split",
+        "left": {
+          "title": "사전 안전대책",
+          "subtitle": "제2호",
+          "items": [
+            {
+              "label": "시설·물자",
+              "text": "수임군부대별 시설 안전진단·연간 정비계획·주기 점검",
+              "bold": false
+            },
+            {
+              "label": "차량·장비 이동",
+              "text": "훈련소집부대장 책임 하 차량점검·교통통제·훈련군기 확립",
+              "bold": true
+            },
+            {
+              "label": "입소 시",
+              "text": "신검반 운용·훈련 가능 여부 사전 판단·응급후송 대책",
+              "bold": false
+            }
+          ]
+        },
+        "right": {
+          "title": "보상·치료 기준",
+          "subtitle": "제1호",
+          "items": [
+            {
+              "label": "휴업·치료",
+              "text": "예비군 휴업 보상과 치료 등에 관한 훈령",
+              "bold": false
+            },
+            {
+              "label": "환자 관리",
+              "text": "국방 환자관리 훈령",
+              "bold": false
+            }
+          ]
+        },
+        "sourceArticle": "교육훈련 훈령 제29조",
+        "sourceClauses": [
+          "제1호",
+          "제2호가목",
+          "제2호나목",
+          "제2호다목"
+        ],
+        "note": "제2호 예방 대책의 수립·시행: 각 군 참모총장(해병대: 해병대사령관).",
+        "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000286712#J29-0:0",
+        "sourceVersion": "국방부훈령 제3216호",
+        "effectiveDate": "2026-10-14",
+        "scriptRef": "DR-073",
+        "scriptEvidence": {
+          "source_git_blob": "9776ef16467a9445834c85721c20b5d79e01f11c",
+          "source_sha256": "2bc24bc7b68b8a99a27a9b91bcbdb50b62a61ea9b437c34dbd93be785caf62fa",
+          "lines": [
+            15,
+            29,
+            33,
+            55,
+            59,
+            87
+          ],
+          "ranges": [
+            [
+              15,
+              29
+            ],
+            [
+              33,
+              55
+            ],
+            [
+              59,
+              87
+            ]
+          ]
+        }
+      },
+      "visual_qa": "pending"
+    },
+    {
+      "diagram_id": "DR-073-D02",
+      "operation": "modify",
+      "source_ranges": [
+        [
+          91,
+          105
+        ],
+        [
+          109,
+          143
+        ]
+      ],
+      "learning_purpose": "응급처치요원 종류와 보충역 연차별 훈련 정확히 구분",
+      "deduplication_key": "DR-073|2bc24bc7b68b8a99a27a9b91bcbdb50b62a61ea9b437c34dbd93be785caf62fa|91-105,109-143|응급처치요원 종류와 보충역 연차별 훈련 정확히 구분|editorial-v1",
+      "before": {
+        "title": "응급처치요원 활용 기준",
+        "subtitle": "예비역 군의관과 의사 출신 보충역을 활용할 수 있다.",
+        "left": {
+          "title": "활용 인원",
+          "subtitle": "제2호라목",
+          "items": [
+            {
+              "label": "예비역 군의관",
+              "text": "동원훈련Ⅱ형을 희망하는 군의관 운용 가능",
+              "bold": false
+            },
+            {
+              "label": "의사 출신 보충역",
+              "text": "공중보건의·병역판정검사 전담의사 출신",
+              "bold": false
+            },
+            {
+              "label": "소집 판단",
+              "text": "대대장급 지휘관이 응소 가능 여부 파악 후 통지",
+              "bold": false
+            }
+          ]
+        },
+        "right": {
+          "title": "보충역 훈련",
+          "subtitle": "제2호라목2)",
+          "items": [
+            {
+              "label": "1~4년차",
+              "text": "동원훈련Ⅱ형 적용",
+              "bold": false
+            },
+            {
+              "label": "5~6년차",
+              "text": "기본 8시간 + 작계 2회 12시간 적용",
+              "bold": false
+            }
+          ]
+        },
+        "note": ""
+      },
+      "source_delta": {
+        "lessonId": "DR-073",
+        "articleKey": "2-29",
+        "title": "응급처치요원 활용 기준",
+        "subtitle": "예비역 군의관과 의사 출신 보충역을 활용할 수 있다.",
+        "layout": "split",
+        "left": {
+          "title": "활용 인원",
+          "subtitle": "제2호라목",
+          "items": [
+            {
+              "label": "예비역 군의관",
+              "text": "동원훈련Ⅱ형을 희망하는 예비역 군의관 운용 가능",
+              "bold": false
+            },
+            {
+              "label": "보충역",
+              "text": "공중보건의·병역판정검사 전담의사 출신",
+              "bold": false
+            },
+            {
+              "label": "소집 판단",
+              "text": "대대장급 지휘관 판단 하 응소 가능 여부 파악 후 소집통지서 교부",
+              "bold": false
+            }
+          ]
+        },
+        "right": {
+          "title": "보충역 훈련",
+          "subtitle": "제2호라목2)",
+          "items": [
+            {
+              "label": "1~4년차",
+              "text": "동원훈련Ⅱ형 적용",
+              "bold": false
+            },
+            {
+              "label": "5~6년차",
+              "text": "기본훈련 1일(8시간) + 작계훈련 2회(12시간)",
+              "bold": true
+            }
+          ]
+        },
+        "sourceArticle": "교육훈련 훈령 제29조",
+        "sourceClauses": [
+          "제2호라목"
+        ],
+        "note": "예비역 군의관에게 동미참훈련 28시간을 적용한다는 규정은 없다.",
+        "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000286712#J29-0:0",
+        "sourceVersion": "국방부훈령 제3216호",
+        "effectiveDate": "2026-10-14",
+        "scriptRef": "DR-073",
+        "scriptEvidence": {
+          "source_git_blob": "9776ef16467a9445834c85721c20b5d79e01f11c",
+          "source_sha256": "2bc24bc7b68b8a99a27a9b91bcbdb50b62a61ea9b437c34dbd93be785caf62fa",
+          "lines": [
+            91,
+            105,
+            109,
+            143
+          ],
+          "ranges": [
+            [
+              91,
+              105
+            ],
+            [
+              109,
+              143
+            ]
+          ]
+        }
+      },
+      "visual_qa": "pending"
+    },
+    {
+      "diagram_id": "DR-073-D03",
+      "operation": "add",
+      "source_ranges": [
+        [
+          135,
+          143
+        ],
+        [
+          214,
+          214
+        ]
+      ],
+      "learning_purpose": "응급처치요원의 소집 순서와 활용 훈련 유형",
+      "deduplication_key": "DR-073|2bc24bc7b68b8a99a27a9b91bcbdb50b62a61ea9b437c34dbd93be785caf62fa|135-143,214-214|응급처치요원의 소집 순서와 활용 훈련 유형|editorial-v1",
+      "before": null,
+      "source_delta": {
+        "lessonId": "DR-073",
+        "articleKey": "2-29",
+        "layout": "split",
+        "sourceArticle": "교육훈련 훈령 제29조",
+        "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000286712#J29-0:0",
+        "sourceVersion": "국방부훈령 제3216호",
+        "effectiveDate": "2026-10-14",
+        "scriptRef": "DR-073",
+        "title": "응급처치요원 소집과 활용",
+        "subtitle": "응소 가능 여부를 먼저 파악하고 소집통지서를 교부한다.",
+        "sourceClauses": [
+          "제2호라목3)"
+        ],
+        "left": {
+          "title": "소집 순서",
+          "subtitle": "대대장급 지휘관 판단 하",
+          "items": [
+            {
+              "label": "먼저",
+              "text": "응소 가능 여부 파악",
+              "bold": true
+            },
+            {
+              "label": "그다음",
+              "text": "소집통지서 교부",
+              "bold": true
+            }
+          ]
+        },
+        "right": {
+          "title": "활용 훈련",
+          "subtitle": "제2호라목3)",
+          "items": [
+            {
+              "label": "유형",
+              "text": "동원훈련Ⅱ형·기본훈련·작계훈련",
+              "bold": false
+            },
+            {
+              "label": "보충",
+              "text": "유형별 보충훈련 (2차 및 3차 훈련)",
+              "bold": true
+            }
+          ]
+        },
+        "note": "확인 → 통지서 교부 순서.",
+        "scriptEvidence": {
+          "source_git_blob": "9776ef16467a9445834c85721c20b5d79e01f11c",
+          "source_sha256": "2bc24bc7b68b8a99a27a9b91bcbdb50b62a61ea9b437c34dbd93be785caf62fa",
+          "lines": [
+            135,
+            143,
+            214
+          ],
+          "ranges": [
+            [
+              135,
+              143
+            ],
+            [
+              214,
+              214
+            ]
+          ]
+        }
+      },
+      "visual_qa": "pending"
+    },
+    {
+      "diagram_id": "DR-073-D04",
+      "operation": "add",
+      "source_ranges": [
+        [
+          147,
+          173
+        ],
+        [
+          215,
+          217
+        ]
+      ],
+      "learning_purpose": "민원·흡연 예방과 잔여시간 교육의 세 조건",
+      "deduplication_key": "DR-073|2bc24bc7b68b8a99a27a9b91bcbdb50b62a61ea9b437c34dbd93be785caf62fa|147-173,215-217|민원·흡연 예방과 잔여시간 교육의 세 조건|editorial-v1",
+      "before": null,
+      "source_delta": {
+        "lessonId": "DR-073",
+        "articleKey": "2-29",
+        "layout": "split",
+        "sourceArticle": "교육훈련 훈령 제29조",
+        "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000286712#J29-0:0",
+        "sourceVersion": "국방부훈령 제3216호",
+        "effectiveDate": "2026-10-14",
+        "scriptRef": "DR-073",
+        "title": "민원·흡연 예방과 잔여시간 교육",
+        "subtitle": "제3호부터 제5호의 조치와 적용 조건을 구별한다.",
+        "sourceClauses": [
+          "제3호",
+          "제4호",
+          "제5호"
+        ],
+        "left": {
+          "title": "사전 예방",
+          "subtitle": "제3호·제4호",
+          "items": [
+            {
+              "label": "민원예상 지역",
+              "text": "지역주민과 협조하여 민원 및 위험요인을 사전에 제거",
+              "bold": false
+            },
+            {
+              "label": "훈련장 및 훈련시설 등",
+              "text": "금연구역·흡연 장소를 지정·게시하여 운영하여야 함",
+              "bold": false
+            }
+          ]
+        },
+        "right": {
+          "title": "잔여시간 교육",
+          "subtitle": "제5호",
+          "items": [
+            {
+              "label": "선행 조건",
+              "text": "해당 연도 기타 예비군훈련 일부 이수",
+              "bold": false
+            },
+            {
+              "label": "소집·희망",
+              "text": "동원훈련Ⅰ형 소집 + 입영훈련 희망",
+              "bold": false
+            },
+            {
+              "label": "조치",
+              "text": "잔여시간 교육",
+              "bold": true
+            }
+          ]
+        },
+        "note": "제5호의 두 선행 조건과 입영훈련 희망을 모두 유지한다.",
+        "scriptEvidence": {
+          "source_git_blob": "9776ef16467a9445834c85721c20b5d79e01f11c",
+          "source_sha256": "2bc24bc7b68b8a99a27a9b91bcbdb50b62a61ea9b437c34dbd93be785caf62fa",
+          "lines": [
+            147,
+            173,
+            215,
+            217
+          ],
+          "ranges": [
+            [
+              147,
+              173
+            ],
+            [
+              215,
+              217
+            ]
+          ]
+        }
+      },
+      "visual_qa": "pending"
+    },
+    {
+      "diagram_id": "DR-073-D05",
+      "operation": "add",
+      "source_ranges": [
+        [
+          15,
+          29
+        ],
+        [
+          43,
+          75
+        ],
+        [
+          177,
+          201
+        ],
+        [
+          205,
+          209
+        ],
+        [
+          218,
+          218
+        ]
+      ],
+      "learning_purpose": "총괄 조치 주체와 시설·이동·수송 사고의 책임 비교",
+      "deduplication_key": "DR-073|2bc24bc7b68b8a99a27a9b91bcbdb50b62a61ea9b437c34dbd93be785caf62fa|15-29,43-75,177-201,205-209,218-218|총괄 조치 주체와 시설·이동·수송 사고의 책임 비교|editorial-v1",
+      "before": null,
+      "source_delta": {
+        "lessonId": "DR-073",
+        "articleKey": "2-29",
+        "layout": "split",
+        "sourceArticle": "교육훈련 훈령 제29조",
+        "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000286712#J29-0:0",
+        "sourceVersion": "국방부훈령 제3216호",
+        "effectiveDate": "2026-10-14",
+        "scriptRef": "DR-073",
+        "title": "안전 책임 주체를 구별하라",
+        "subtitle": "시설과 이동, 동원훈련Ⅰ형 입영병력 수송 사고를 구분한다.",
+        "sourceClauses": [
+          "본문",
+          "제2호",
+          "제2호가목",
+          "제2호나목",
+          "제6호"
+        ],
+        "left": {
+          "title": "안전사고 예방",
+          "subtitle": "제2호",
+          "items": [
+            {
+              "label": "시설·물자",
+              "text": "수임군부대별 안전진단·정비계획·점검",
+              "bold": false
+            },
+            {
+              "label": "차량·장비 이동",
+              "text": "훈련소집부대장 책임",
+              "bold": true
+            }
+          ]
+        },
+        "right": {
+          "title": "수송 중 사고",
+          "subtitle": "제6호",
+          "items": [
+            {
+              "label": "조건",
+              "text": "동원훈련Ⅰ형 입영병력 차량수송 중 사고 발생",
+              "bold": false
+            },
+            {
+              "label": "협조 주체",
+              "text": "해당 지방병무청 + 사고지역 관할 수임군부대",
+              "bold": true
+            },
+            {
+              "label": "조치",
+              "text": "사고 조치에 필요한 사항 상호 협조·지원",
+              "bold": false
+            }
+          ]
+        },
+        "note": "본문의 조치 의무: 각 군 참모총장(해병대사령관)과 병무청장.",
+        "scriptEvidence": {
+          "source_git_blob": "9776ef16467a9445834c85721c20b5d79e01f11c",
+          "source_sha256": "2bc24bc7b68b8a99a27a9b91bcbdb50b62a61ea9b437c34dbd93be785caf62fa",
+          "lines": [
+            15,
+            29,
+            43,
+            75,
+            177,
+            201,
+            205,
+            209,
+            218
+          ],
+          "ranges": [
+            [
+              15,
+              29
+            ],
+            [
+              43,
+              75
+            ],
+            [
+              177,
+              201
+            ],
+            [
+              205,
+              209
+            ],
+            [
+              218,
+              218
+            ]
+          ]
+        }
+      },
+      "visual_qa": "pending"
+    }
+  ],
+  "review_result": {
+    "script_blob_matches": true,
+    "content_review": "full_script_compared",
+    "existing_reuse": [],
+    "findings": [
+      "D01 훈련소집부대장 정확한 명칭 및 안전조치 보완",
+      "D02 소집 절차·연차별 시간 정밀화",
+      "라목3), 제3~6호, 총괄 조치 주체의 시험 핵심 비교 보완"
+    ],
+    "render_status": "pending",
+    "visual_qa": "pending",
+    "canonical_completion": false
+  },
+  "status": "candidate_submitted_pending_render"
+}
