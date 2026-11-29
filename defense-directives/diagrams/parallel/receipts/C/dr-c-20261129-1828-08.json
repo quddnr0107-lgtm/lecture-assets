@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "generation": "dr-exam80-parallel-20261129-v1",
+  "worker_key": "C",
+  "batch_id": "dr-c-20261129-1828-08",
+  "status": "partially_accepted_for_render",
+  "run_id": "dr-20261129-1828-parallel-integrated",
+  "updated_at": "2026-11-29T18:28:01+09:00",
+  "lessons": [
+    {
+      "lesson_id": "DR-058",
+      "candidate_commit": "27bfeb3b2ee0d7756546d134d01a732a25e9c790",
+      "candidate_blob": "ca754cfdbb2ca7fbeef14e0624f073d1fef75847",
+      "accepted": [
+        {
+          "id": "DR-058-D01",
+          "mode": "revision",
+          "job_id": "DR-058-D01-parallel-1828-c"
+        },
+        {
+          "id": "DR-058-D03",
+          "mode": "new",
+          "job_id": "DR-058-D03-parallel-1828-c"
+        },
+        {
+          "id": "DR-058-D04",
+          "mode": "new",
+          "job_id": "DR-058-D04-parallel-1828-c"
+        }
+      ],
+      "held": [
+        {
+          "id": "DR-058-D02",
+          "reason": "원고 113행 상급부대 통제 조건 누락: 보완 필요"
+        },
+        {
+          "id": "DR-058-D05",
+          "reason": "개인 장비 원칙·안전 조건·불시훈련 소집 및 대체 조건 누락: 보완 필요"
+        }
+      ],
+      "final_qa": "pending"
+    }
+  ]
+}

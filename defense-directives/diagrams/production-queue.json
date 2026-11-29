@@ -66,7 +66,34 @@
     ]
   },
   "state": {
-    "active_run": null,
+    "active_run": {
+      "id": "dr-20261129-1828-parallel-integrated",
+      "status": "rendering_requested",
+      "started_at": "2026-11-29T18:28:01+09:00",
+      "claimed_at": "2026-11-29T18:28:01+09:00",
+      "lease_expires_at": "2026-11-29T20:28:01+09:00",
+      "lesson_ids": [
+        "DR-059",
+        "DR-073",
+        "DR-052",
+        "DR-058"
+      ],
+      "diagram_ids": [
+        "DR-059-D01",
+        "DR-059-D03",
+        "DR-059-D04",
+        "DR-073-D01",
+        "DR-073-D02",
+        "DR-073-D03",
+        "DR-073-D04",
+        "DR-073-D05",
+        "DR-052-D03",
+        "DR-052-D04",
+        "DR-058-D01",
+        "DR-058-D03",
+        "DR-058-D04"
+      ]
+    },
     "last_successful_run": {
       "id": "dr-20261129-1828-coordinator-visual",
       "status": "visual_checkpoint_completed",
@@ -108,7 +135,7 @@
     "production_jobs_queued": 0,
     "production_jobs_qa": 0,
     "production_jobs_completed": 250,
-    "production_jobs_running": 0,
+    "production_jobs_running": 13,
     "full_audit": {
       "id": "dr-full-audit-20261128",
       "status": "in_progress",
@@ -2617,7 +2644,28 @@
       "claimed_at": null,
       "lease_expires_at": null,
       "completed_at": null,
-      "result": null,
+      "result": {
+        "scope": "candidate_integrated_render_pending",
+        "candidate_commit": "b064596b865303869bcdf0ad86fa9a82ddcb7c5e",
+        "candidate_batch": "dr-b-20261129-1828-08",
+        "worker_key": "B",
+        "accepted_diagram_ids": [
+          "DR-052-D03",
+          "DR-052-D04"
+        ],
+        "pending_production_job_ids": [
+          "DR-052-D03-parallel-1828-b",
+          "DR-052-D04-parallel-1828-b"
+        ],
+        "held_candidates": [
+          {
+            "id": "DR-052-D05",
+            "reason": "원고 89·91행 재부과 적용 부대의 구체적 범위 누락: 보완 필요"
+          }
+        ],
+        "script_sha256": "09fa7f04a92f047298b141b2659a4bf4ebfb5260a8e6f9fffcb3606ec610763e",
+        "full_review_complete": false
+      },
       "script_ref": "DR-052",
       "script_sha256": "09fa7f04a92f047298b141b2659a4bf4ebfb5260a8e6f9fffcb3606ec610763e"
     },
@@ -2645,7 +2693,34 @@
       "claimed_at": null,
       "lease_expires_at": null,
       "completed_at": null,
-      "result": null,
+      "result": {
+        "scope": "candidate_integrated_render_pending",
+        "candidate_commit": "27bfeb3b2ee0d7756546d134d01a732a25e9c790",
+        "candidate_batch": "dr-c-20261129-1828-08",
+        "worker_key": "C",
+        "accepted_diagram_ids": [
+          "DR-058-D01",
+          "DR-058-D03",
+          "DR-058-D04"
+        ],
+        "pending_production_job_ids": [
+          "DR-058-D01-parallel-1828-c",
+          "DR-058-D03-parallel-1828-c",
+          "DR-058-D04-parallel-1828-c"
+        ],
+        "held_candidates": [
+          {
+            "id": "DR-058-D02",
+            "reason": "원고 113행 상급부대 통제 조건 누락: 보완 필요"
+          },
+          {
+            "id": "DR-058-D05",
+            "reason": "개인 장비 원칙·안전 조건·불시훈련 소집 및 대체 조건 누락: 보완 필요"
+          }
+        ],
+        "script_sha256": "182a21b7ac545d1ae91da0c880653391950036b8677ec8d6793278a7bf6a21c9",
+        "full_review_complete": false
+      },
       "script_ref": "DR-058",
       "script_sha256": "182a21b7ac545d1ae91da0c880653391950036b8677ec8d6793278a7bf6a21c9"
     },
@@ -2673,7 +2748,25 @@
       "claimed_at": null,
       "lease_expires_at": null,
       "completed_at": null,
-      "result": null,
+      "result": {
+        "scope": "candidate_integrated_render_pending",
+        "candidate_commit": "752f6933359ac7045e86d2dcaf71c8b543690a7f",
+        "candidate_batch": "dr-a-20261129-1825-01",
+        "worker_key": "A",
+        "accepted_diagram_ids": [
+          "DR-059-D01",
+          "DR-059-D03",
+          "DR-059-D04"
+        ],
+        "pending_production_job_ids": [
+          "DR-059-D01-parallel-1828-a",
+          "DR-059-D03-parallel-1828-a",
+          "DR-059-D04-parallel-1828-a"
+        ],
+        "held_candidates": [],
+        "script_sha256": "c9cb3dcfabb360af5861983aeccbd4bb7a611f23babc26a52daec2c07e3d90a9",
+        "full_review_complete": false
+      },
       "script_ref": "DR-059",
       "script_sha256": "c9cb3dcfabb360af5861983aeccbd4bb7a611f23babc26a52daec2c07e3d90a9"
     },
@@ -2876,7 +2969,29 @@
       "claimed_at": null,
       "lease_expires_at": null,
       "completed_at": null,
-      "result": null,
+      "result": {
+        "scope": "candidate_integrated_render_pending",
+        "candidate_commit": "a309d58a23422d78145afba8c1b7c11fd7ddebcd",
+        "candidate_batch": "dr-a-20261129-1825-01",
+        "worker_key": "A",
+        "accepted_diagram_ids": [
+          "DR-073-D01",
+          "DR-073-D02",
+          "DR-073-D03",
+          "DR-073-D04",
+          "DR-073-D05"
+        ],
+        "pending_production_job_ids": [
+          "DR-073-D01-parallel-1828-a",
+          "DR-073-D02-parallel-1828-a",
+          "DR-073-D03-parallel-1828-a",
+          "DR-073-D04-parallel-1828-a",
+          "DR-073-D05-parallel-1828-a"
+        ],
+        "held_candidates": [],
+        "script_sha256": "2bc24bc7b68b8a99a27a9b91bcbdb50b62a61ea9b437c34dbd93be785caf62fa",
+        "full_review_complete": false
+      },
       "script_ref": "DR-073",
       "script_sha256": "2bc24bc7b68b8a99a27a9b91bcbdb50b62a61ea9b437c34dbd93be785caf62fa"
     },
@@ -18409,6 +18524,457 @@
       "webp_git_blob": "2226d71603721c6715f56f8a4f467c9d9079c7de",
       "review_record": "defense-directives/diagrams/reviews/dr-20261129-1828-coordinator-visual.json",
       "verified_asset_commit": "14dcc8c6473bd2d60239d6a67e9c07778d6c83c7"
+    },
+    {
+      "id": "DR-059-D01-parallel-1828-a",
+      "lesson_id": "DR-059",
+      "type": "script_precision_revision",
+      "diagram_id": "DR-059-D01",
+      "learning_objective": "부대교육과 학교교육의 통제·대상·방법 구분",
+      "script_ref": "DR-059",
+      "script_section": "15,17,25,33,55,67",
+      "script_sha256": "c9cb3dcfabb360af5861983aeccbd4bb7a611f23babc26a52daec2c07e3d90a9",
+      "design_version": "editorial-v1",
+      "deduplication_key": "DR-059|c9cb3dcfabb360af5861983aeccbd4bb7a611f23babc26a52daec2c07e3d90a9|15-17,25-33,55-67|부대교육과 학교교육의 통제·대상·방법 구분|editorial-v1",
+      "evidence": [
+        {
+          "source_git_blob": "2c8e8e9e2688b980ded7df4f24b6e4ac21edb8b8",
+          "source_sha256": "c9cb3dcfabb360af5861983aeccbd4bb7a611f23babc26a52daec2c07e3d90a9",
+          "line_numbers": [
+            15,
+            17,
+            25,
+            33,
+            55,
+            67
+          ]
+        }
+      ],
+      "status": "running",
+      "claimed_by": "dr-20261129-1828-parallel-integrated",
+      "claimed_at": "2026-11-29T18:28:01+09:00",
+      "lease_expires_at": "2026-11-29T20:28:01+09:00",
+      "outputs": [],
+      "candidate_commit": "752f6933359ac7045e86d2dcaf71c8b543690a7f",
+      "candidate_batch": "dr-a-20261129-1825-01",
+      "worker_key": "A"
+    },
+    {
+      "id": "DR-059-D03-parallel-1828-a",
+      "lesson_id": "DR-059",
+      "type": "script_coverage_gap",
+      "diagram_id": "DR-059-D03",
+      "learning_objective": "소집교육의 학급 편성과 수시·기회교육 비교",
+      "script_ref": "DR-059",
+      "script_section": "33,45,53,57,125,127",
+      "script_sha256": "c9cb3dcfabb360af5861983aeccbd4bb7a611f23babc26a52daec2c07e3d90a9",
+      "design_version": "editorial-v1",
+      "deduplication_key": "DR-059|c9cb3dcfabb360af5861983aeccbd4bb7a611f23babc26a52daec2c07e3d90a9|33-45,53-57,125-127|소집교육의 학급 편성과 수시·기회교육 비교|editorial-v1",
+      "evidence": [
+        {
+          "source_git_blob": "2c8e8e9e2688b980ded7df4f24b6e4ac21edb8b8",
+          "source_sha256": "c9cb3dcfabb360af5861983aeccbd4bb7a611f23babc26a52daec2c07e3d90a9",
+          "line_numbers": [
+            33,
+            45,
+            53,
+            57,
+            125,
+            127
+          ]
+        }
+      ],
+      "status": "running",
+      "claimed_by": "dr-20261129-1828-parallel-integrated",
+      "claimed_at": "2026-11-29T18:28:01+09:00",
+      "lease_expires_at": "2026-11-29T20:28:01+09:00",
+      "outputs": [],
+      "candidate_commit": "752f6933359ac7045e86d2dcaf71c8b543690a7f",
+      "candidate_batch": "dr-a-20261129-1825-01",
+      "worker_key": "A"
+    },
+    {
+      "id": "DR-059-D04-parallel-1828-a",
+      "lesson_id": "DR-059",
+      "type": "script_coverage_gap",
+      "diagram_id": "DR-059-D04",
+      "learning_objective": "직무교육과 양성교육 대상·목적·방법 비교",
+      "script_ref": "DR-059",
+      "script_section": "89,107,109,116,131,132",
+      "script_sha256": "c9cb3dcfabb360af5861983aeccbd4bb7a611f23babc26a52daec2c07e3d90a9",
+      "design_version": "editorial-v1",
+      "deduplication_key": "DR-059|c9cb3dcfabb360af5861983aeccbd4bb7a611f23babc26a52daec2c07e3d90a9|89-107,109-116,131-132|직무교육과 양성교육 대상·목적·방법 비교|editorial-v1",
+      "evidence": [
+        {
+          "source_git_blob": "2c8e8e9e2688b980ded7df4f24b6e4ac21edb8b8",
+          "source_sha256": "c9cb3dcfabb360af5861983aeccbd4bb7a611f23babc26a52daec2c07e3d90a9",
+          "line_numbers": [
+            89,
+            107,
+            109,
+            116,
+            131,
+            132
+          ]
+        }
+      ],
+      "status": "running",
+      "claimed_by": "dr-20261129-1828-parallel-integrated",
+      "claimed_at": "2026-11-29T18:28:01+09:00",
+      "lease_expires_at": "2026-11-29T20:28:01+09:00",
+      "outputs": [],
+      "candidate_commit": "752f6933359ac7045e86d2dcaf71c8b543690a7f",
+      "candidate_batch": "dr-a-20261129-1825-01",
+      "worker_key": "A"
+    },
+    {
+      "id": "DR-073-D01-parallel-1828-a",
+      "lesson_id": "DR-073",
+      "type": "script_precision_revision",
+      "diagram_id": "DR-073-D01",
+      "learning_objective": "사전 안전대책의 책임자 및 보상·치료 준거 구별",
+      "script_ref": "DR-073",
+      "script_section": "15,29,33,55,59,87",
+      "script_sha256": "2bc24bc7b68b8a99a27a9b91bcbdb50b62a61ea9b437c34dbd93be785caf62fa",
+      "design_version": "editorial-v1",
+      "deduplication_key": "DR-073|2bc24bc7b68b8a99a27a9b91bcbdb50b62a61ea9b437c34dbd93be785caf62fa|15-29,33-55,59-87|사전 안전대책의 책임자 및 보상·치료 준거 구별|editorial-v1",
+      "evidence": [
+        {
+          "source_git_blob": "9776ef16467a9445834c85721c20b5d79e01f11c",
+          "source_sha256": "2bc24bc7b68b8a99a27a9b91bcbdb50b62a61ea9b437c34dbd93be785caf62fa",
+          "line_numbers": [
+            15,
+            29,
+            33,
+            55,
+            59,
+            87
+          ]
+        }
+      ],
+      "status": "running",
+      "claimed_by": "dr-20261129-1828-parallel-integrated",
+      "claimed_at": "2026-11-29T18:28:01+09:00",
+      "lease_expires_at": "2026-11-29T20:28:01+09:00",
+      "outputs": [],
+      "candidate_commit": "a309d58a23422d78145afba8c1b7c11fd7ddebcd",
+      "candidate_batch": "dr-a-20261129-1825-01",
+      "worker_key": "A"
+    },
+    {
+      "id": "DR-073-D02-parallel-1828-a",
+      "lesson_id": "DR-073",
+      "type": "script_precision_revision",
+      "diagram_id": "DR-073-D02",
+      "learning_objective": "응급처치요원 종류와 보충역 연차별 훈련 정확히 구분",
+      "script_ref": "DR-073",
+      "script_section": "91,105,109,143",
+      "script_sha256": "2bc24bc7b68b8a99a27a9b91bcbdb50b62a61ea9b437c34dbd93be785caf62fa",
+      "design_version": "editorial-v1",
+      "deduplication_key": "DR-073|2bc24bc7b68b8a99a27a9b91bcbdb50b62a61ea9b437c34dbd93be785caf62fa|91-105,109-143|응급처치요원 종류와 보충역 연차별 훈련 정확히 구분|editorial-v1",
+      "evidence": [
+        {
+          "source_git_blob": "9776ef16467a9445834c85721c20b5d79e01f11c",
+          "source_sha256": "2bc24bc7b68b8a99a27a9b91bcbdb50b62a61ea9b437c34dbd93be785caf62fa",
+          "line_numbers": [
+            91,
+            105,
+            109,
+            143
+          ]
+        }
+      ],
+      "status": "running",
+      "claimed_by": "dr-20261129-1828-parallel-integrated",
+      "claimed_at": "2026-11-29T18:28:01+09:00",
+      "lease_expires_at": "2026-11-29T20:28:01+09:00",
+      "outputs": [],
+      "candidate_commit": "a309d58a23422d78145afba8c1b7c11fd7ddebcd",
+      "candidate_batch": "dr-a-20261129-1825-01",
+      "worker_key": "A"
+    },
+    {
+      "id": "DR-073-D03-parallel-1828-a",
+      "lesson_id": "DR-073",
+      "type": "script_coverage_gap",
+      "diagram_id": "DR-073-D03",
+      "learning_objective": "응급처치요원의 소집 순서와 활용 훈련 유형",
+      "script_ref": "DR-073",
+      "script_section": "135,143,214",
+      "script_sha256": "2bc24bc7b68b8a99a27a9b91bcbdb50b62a61ea9b437c34dbd93be785caf62fa",
+      "design_version": "editorial-v1",
+      "deduplication_key": "DR-073|2bc24bc7b68b8a99a27a9b91bcbdb50b62a61ea9b437c34dbd93be785caf62fa|135-143,214-214|응급처치요원의 소집 순서와 활용 훈련 유형|editorial-v1",
+      "evidence": [
+        {
+          "source_git_blob": "9776ef16467a9445834c85721c20b5d79e01f11c",
+          "source_sha256": "2bc24bc7b68b8a99a27a9b91bcbdb50b62a61ea9b437c34dbd93be785caf62fa",
+          "line_numbers": [
+            135,
+            143,
+            214
+          ]
+        }
+      ],
+      "status": "running",
+      "claimed_by": "dr-20261129-1828-parallel-integrated",
+      "claimed_at": "2026-11-29T18:28:01+09:00",
+      "lease_expires_at": "2026-11-29T20:28:01+09:00",
+      "outputs": [],
+      "candidate_commit": "a309d58a23422d78145afba8c1b7c11fd7ddebcd",
+      "candidate_batch": "dr-a-20261129-1825-01",
+      "worker_key": "A"
+    },
+    {
+      "id": "DR-073-D04-parallel-1828-a",
+      "lesson_id": "DR-073",
+      "type": "script_coverage_gap",
+      "diagram_id": "DR-073-D04",
+      "learning_objective": "민원·흡연 예방과 잔여시간 교육의 세 조건",
+      "script_ref": "DR-073",
+      "script_section": "147,173,215,217",
+      "script_sha256": "2bc24bc7b68b8a99a27a9b91bcbdb50b62a61ea9b437c34dbd93be785caf62fa",
+      "design_version": "editorial-v1",
+      "deduplication_key": "DR-073|2bc24bc7b68b8a99a27a9b91bcbdb50b62a61ea9b437c34dbd93be785caf62fa|147-173,215-217|민원·흡연 예방과 잔여시간 교육의 세 조건|editorial-v1",
+      "evidence": [
+        {
+          "source_git_blob": "9776ef16467a9445834c85721c20b5d79e01f11c",
+          "source_sha256": "2bc24bc7b68b8a99a27a9b91bcbdb50b62a61ea9b437c34dbd93be785caf62fa",
+          "line_numbers": [
+            147,
+            173,
+            215,
+            217
+          ]
+        }
+      ],
+      "status": "running",
+      "claimed_by": "dr-20261129-1828-parallel-integrated",
+      "claimed_at": "2026-11-29T18:28:01+09:00",
+      "lease_expires_at": "2026-11-29T20:28:01+09:00",
+      "outputs": [],
+      "candidate_commit": "a309d58a23422d78145afba8c1b7c11fd7ddebcd",
+      "candidate_batch": "dr-a-20261129-1825-01",
+      "worker_key": "A"
+    },
+    {
+      "id": "DR-073-D05-parallel-1828-a",
+      "lesson_id": "DR-073",
+      "type": "script_coverage_gap",
+      "diagram_id": "DR-073-D05",
+      "learning_objective": "총괄 조치 주체와 시설·이동·수송 사고의 책임 비교",
+      "script_ref": "DR-073",
+      "script_section": "15,29,43,75,177,201,205,209,218",
+      "script_sha256": "2bc24bc7b68b8a99a27a9b91bcbdb50b62a61ea9b437c34dbd93be785caf62fa",
+      "design_version": "editorial-v1",
+      "deduplication_key": "DR-073|2bc24bc7b68b8a99a27a9b91bcbdb50b62a61ea9b437c34dbd93be785caf62fa|15-29,43-75,177-201,205-209,218-218|총괄 조치 주체와 시설·이동·수송 사고의 책임 비교|editorial-v1",
+      "evidence": [
+        {
+          "source_git_blob": "9776ef16467a9445834c85721c20b5d79e01f11c",
+          "source_sha256": "2bc24bc7b68b8a99a27a9b91bcbdb50b62a61ea9b437c34dbd93be785caf62fa",
+          "line_numbers": [
+            15,
+            29,
+            43,
+            75,
+            177,
+            201,
+            205,
+            209,
+            218
+          ]
+        }
+      ],
+      "status": "running",
+      "claimed_by": "dr-20261129-1828-parallel-integrated",
+      "claimed_at": "2026-11-29T18:28:01+09:00",
+      "lease_expires_at": "2026-11-29T20:28:01+09:00",
+      "outputs": [],
+      "candidate_commit": "a309d58a23422d78145afba8c1b7c11fd7ddebcd",
+      "candidate_batch": "dr-a-20261129-1825-01",
+      "worker_key": "A"
+    },
+    {
+      "id": "DR-052-D03-parallel-1828-b",
+      "lesson_id": "DR-052",
+      "type": "script_coverage_gap",
+      "diagram_id": "DR-052-D03",
+      "learning_objective": "병 1~4년차 동원훈련 시간",
+      "script_ref": "DR-052",
+      "script_section": "39,45,49,51,55,69,81,146,147",
+      "script_sha256": "09fa7f04a92f047298b141b2659a4bf4ebfb5260a8e6f9fffcb3606ec610763e",
+      "design_version": "editorial-v1",
+      "deduplication_key": "DR-052|09fa7f04a92f047298b141b2659a4bf4ebfb5260a8e6f9fffcb3606ec610763e|39,45,49,51,55,69,81,146,147|병 1~4년차 동원훈련 시간|editorial-v1",
+      "evidence": [
+        {
+          "source_git_blob": "59dae998b4bb42f2b72e76a1b1c9a5da317a691b",
+          "source_sha256": "09fa7f04a92f047298b141b2659a4bf4ebfb5260a8e6f9fffcb3606ec610763e",
+          "line_numbers": [
+            39,
+            45,
+            49,
+            51,
+            55,
+            69,
+            81,
+            146,
+            147
+          ]
+        }
+      ],
+      "status": "running",
+      "claimed_by": "dr-20261129-1828-parallel-integrated",
+      "claimed_at": "2026-11-29T18:28:01+09:00",
+      "lease_expires_at": "2026-11-29T20:28:01+09:00",
+      "outputs": [],
+      "candidate_commit": "b064596b865303869bcdf0ad86fa9a82ddcb7c5e",
+      "candidate_batch": "dr-b-20261129-1828-08",
+      "worker_key": "B"
+    },
+    {
+      "id": "DR-052-D04-parallel-1828-b",
+      "lesson_id": "DR-052",
+      "type": "script_coverage_gap",
+      "diagram_id": "DR-052-D04",
+      "learning_objective": "연차·신분별 훈련 구분",
+      "script_ref": "DR-052",
+      "script_section": "47,57,59,61,69,145,147,148,149",
+      "script_sha256": "09fa7f04a92f047298b141b2659a4bf4ebfb5260a8e6f9fffcb3606ec610763e",
+      "design_version": "editorial-v1",
+      "deduplication_key": "DR-052|09fa7f04a92f047298b141b2659a4bf4ebfb5260a8e6f9fffcb3606ec610763e|47,57,59,61,69,145,147,148,149|연차·신분별 훈련 구분|editorial-v1",
+      "evidence": [
+        {
+          "source_git_blob": "59dae998b4bb42f2b72e76a1b1c9a5da317a691b",
+          "source_sha256": "09fa7f04a92f047298b141b2659a4bf4ebfb5260a8e6f9fffcb3606ec610763e",
+          "line_numbers": [
+            47,
+            57,
+            59,
+            61,
+            69,
+            145,
+            147,
+            148,
+            149
+          ]
+        }
+      ],
+      "status": "running",
+      "claimed_by": "dr-20261129-1828-parallel-integrated",
+      "claimed_at": "2026-11-29T18:28:01+09:00",
+      "lease_expires_at": "2026-11-29T20:28:01+09:00",
+      "outputs": [],
+      "candidate_commit": "b064596b865303869bcdf0ad86fa9a82ddcb7c5e",
+      "candidate_batch": "dr-b-20261129-1828-08",
+      "worker_key": "B"
+    },
+    {
+      "id": "DR-058-D01-parallel-1828-c",
+      "lesson_id": "DR-058",
+      "type": "script_precision_revision",
+      "diagram_id": "DR-058-D01",
+      "learning_objective": "기본훈련과 작계훈련",
+      "script_ref": "DR-058",
+      "script_section": "21,27,37,39,47,51,57,59,61,63",
+      "script_sha256": "182a21b7ac545d1ae91da0c880653391950036b8677ec8d6793278a7bf6a21c9",
+      "design_version": "editorial-v1",
+      "deduplication_key": "DR-058|182a21b7ac545d1ae91da0c880653391950036b8677ec8d6793278a7bf6a21c9|21,27,37,39,47,51,57,59,61,63|기본훈련과 작계훈련|editorial-v1",
+      "evidence": [
+        {
+          "source_git_blob": "ed736f79b3265ee998f543622d310d467876b545",
+          "source_sha256": "182a21b7ac545d1ae91da0c880653391950036b8677ec8d6793278a7bf6a21c9",
+          "line_numbers": [
+            21,
+            27,
+            37,
+            39,
+            47,
+            51,
+            57,
+            59,
+            61,
+            63
+          ]
+        }
+      ],
+      "status": "running",
+      "claimed_by": "dr-20261129-1828-parallel-integrated",
+      "claimed_at": "2026-11-29T18:28:01+09:00",
+      "lease_expires_at": "2026-11-29T20:28:01+09:00",
+      "outputs": [],
+      "candidate_commit": "27bfeb3b2ee0d7756546d134d01a732a25e9c790",
+      "candidate_batch": "dr-c-20261129-1828-08",
+      "worker_key": "C"
+    },
+    {
+      "id": "DR-058-D03-parallel-1828-c",
+      "lesson_id": "DR-058",
+      "type": "script_coverage_gap",
+      "diagram_id": "DR-058-D03",
+      "learning_objective": "반기 작계훈련시간의 조정",
+      "script_ref": "DR-058",
+      "script_section": "69,73,75,79,85,87,200",
+      "script_sha256": "182a21b7ac545d1ae91da0c880653391950036b8677ec8d6793278a7bf6a21c9",
+      "design_version": "editorial-v1",
+      "deduplication_key": "DR-058|182a21b7ac545d1ae91da0c880653391950036b8677ec8d6793278a7bf6a21c9|69,73,75,79,85,87,200|반기 작계훈련시간의 조정|editorial-v1",
+      "evidence": [
+        {
+          "source_git_blob": "ed736f79b3265ee998f543622d310d467876b545",
+          "source_sha256": "182a21b7ac545d1ae91da0c880653391950036b8677ec8d6793278a7bf6a21c9",
+          "line_numbers": [
+            69,
+            73,
+            75,
+            79,
+            85,
+            87,
+            200
+          ]
+        }
+      ],
+      "status": "running",
+      "claimed_by": "dr-20261129-1828-parallel-integrated",
+      "claimed_at": "2026-11-29T18:28:01+09:00",
+      "lease_expires_at": "2026-11-29T20:28:01+09:00",
+      "outputs": [],
+      "candidate_commit": "27bfeb3b2ee0d7756546d134d01a732a25e9c790",
+      "candidate_batch": "dr-c-20261129-1828-08",
+      "worker_key": "C"
+    },
+    {
+      "id": "DR-058-D04-parallel-1828-c",
+      "lesson_id": "DR-058",
+      "type": "script_coverage_gap",
+      "diagram_id": "DR-058-D04",
+      "learning_objective": "예비군중대장 위임훈련",
+      "script_ref": "DR-058",
+      "script_section": "119,121,123,129,131,133,135,137",
+      "script_sha256": "182a21b7ac545d1ae91da0c880653391950036b8677ec8d6793278a7bf6a21c9",
+      "design_version": "editorial-v1",
+      "deduplication_key": "DR-058|182a21b7ac545d1ae91da0c880653391950036b8677ec8d6793278a7bf6a21c9|119,121,123,129,131,133,135,137|예비군중대장 위임훈련|editorial-v1",
+      "evidence": [
+        {
+          "source_git_blob": "ed736f79b3265ee998f543622d310d467876b545",
+          "source_sha256": "182a21b7ac545d1ae91da0c880653391950036b8677ec8d6793278a7bf6a21c9",
+          "line_numbers": [
+            119,
+            121,
+            123,
+            129,
+            131,
+            133,
+            135,
+            137
+          ]
+        }
+      ],
+      "status": "running",
+      "claimed_by": "dr-20261129-1828-parallel-integrated",
+      "claimed_at": "2026-11-29T18:28:01+09:00",
+      "lease_expires_at": "2026-11-29T20:28:01+09:00",
+      "outputs": [],
+      "candidate_commit": "27bfeb3b2ee0d7756546d134d01a732a25e9c790",
+      "candidate_batch": "dr-c-20261129-1828-08",
+      "worker_key": "C"
     }
   ],
   "runs": [
@@ -20181,6 +20747,42 @@
       "asset_commit": "14dcc8c6473bd2d60239d6a67e9c07778d6c83c7",
       "remaining_reviews": 10,
       "review_record": "defense-directives/diagrams/reviews/dr-20261129-1828-coordinator-visual.json"
+    },
+    {
+      "id": "dr-20261129-1828-parallel-integrated",
+      "status": "rendering_requested",
+      "started_at": "2026-11-29T18:28:01+09:00",
+      "lesson_ids": [
+        "DR-059",
+        "DR-073",
+        "DR-052",
+        "DR-058"
+      ],
+      "diagram_ids": [
+        "DR-059-D01",
+        "DR-059-D03",
+        "DR-059-D04",
+        "DR-073-D01",
+        "DR-073-D02",
+        "DR-073-D03",
+        "DR-073-D04",
+        "DR-073-D05",
+        "DR-052-D03",
+        "DR-052-D04",
+        "DR-058-D01",
+        "DR-058-D03",
+        "DR-058-D04"
+      ],
+      "worker_batches": [
+        "A/dr-a-20261129-1825-01",
+        "B/dr-b-20261129-1828-08",
+        "C/dr-c-20261129-1828-08"
+      ],
+      "held": [
+        "DR-052-D05",
+        "DR-058-D02",
+        "DR-058-D05"
+      ]
     }
   ],
   "exam": {

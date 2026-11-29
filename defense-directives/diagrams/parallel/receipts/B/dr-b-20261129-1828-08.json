@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "generation": "dr-exam80-parallel-20261129-v1",
+  "worker_key": "B",
+  "batch_id": "dr-b-20261129-1828-08",
+  "status": "partially_accepted_for_render",
+  "run_id": "dr-20261129-1828-parallel-integrated",
+  "updated_at": "2026-11-29T18:28:01+09:00",
+  "lessons": [
+    {
+      "lesson_id": "DR-052",
+      "candidate_commit": "b064596b865303869bcdf0ad86fa9a82ddcb7c5e",
+      "candidate_blob": "8266da17281d1e6f23d699349ced5ad9f74dbd31",
+      "accepted": [
+        {
+          "id": "DR-052-D03",
+          "mode": "new",
+          "job_id": "DR-052-D03-parallel-1828-b"
+        },
+        {
+          "id": "DR-052-D04",
+          "mode": "new",
+          "job_id": "DR-052-D04-parallel-1828-b"
+        }
+      ],
+      "held": [
+        {
+          "id": "DR-052-D05",
+          "reason": "원고 89·91행 재부과 적용 부대의 구체적 범위 누락: 보완 필요"
+        }
+      ],
+      "final_qa": "pending"
+    }
+  ]
+}
