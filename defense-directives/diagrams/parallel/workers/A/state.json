@@ -2,15 +2,12 @@
   "schema_version": 1,
   "generation": "dr-exam80-parallel-20261129-v1",
   "worker_key": "A",
-  "state": "running",
-  "owner_run_id": "dr-a-20261129-1930-02",
-  "claimed_at": "2026-11-29T10:31:00.803Z",
-  "heartbeat_at": "2026-11-29T10:31:00.803Z",
-  "lease_expires_at": "2026-11-29T12:31:00.803Z",
-  "current_lesson_ids": [
-    "DR-019",
-    "DR-035"
-  ],
+  "state": "idle",
+  "owner_run_id": null,
+  "claimed_at": null,
+  "heartbeat_at": "2026-11-29T10:36:44.007Z",
+  "lease_expires_at": null,
+  "current_lesson_ids": [],
   "pending_batches": [
     {
       "batch_id": "dr-a-20261129-1825-01",
@@ -37,22 +34,55 @@
       "new_diagrams": 5,
       "modified_diagrams": 3,
       "render_status": "pending",
-      "visual_qa": "pending"
+      "visual_qa": "pending",
+      "coordinator_receipt_status": "accepted_for_render",
+      "coordinator_receipt_blob_sha": "d35602958436d37ee2ecaf920e367d56ffaa46b6",
+      "coordinator_receipt_path": "defense-directives/diagrams/parallel/receipts/A/dr-a-20261129-1825-01.json"
+    },
+    {
+      "batch_id": "dr-a-20261129-1930-02",
+      "commit_sha": "4736135de9aa617ec4c0036d5b9348d459351359",
+      "lesson_ids": [
+        "DR-019",
+        "DR-035"
+      ],
+      "candidates": [
+        {
+          "lesson_id": "DR-019",
+          "path": "defense-directives/diagrams/parallel/workers/A/batches/dr-a-20261129-1930-02/DR-019/candidate.json",
+          "commit_sha": "4736135de9aa617ec4c0036d5b9348d459351359",
+          "blob_sha": "80cf9e0132d6610a885b2b81ec99b62ae732b8a1"
+        },
+        {
+          "lesson_id": "DR-035",
+          "path": "defense-directives/diagrams/parallel/workers/A/batches/dr-a-20261129-1930-02/DR-035/candidate.json",
+          "commit_sha": "4736135de9aa617ec4c0036d5b9348d459351359",
+          "blob_sha": "e35c67bad05c263ca6c495d1bf553c09d57e183f"
+        }
+      ],
+      "status": "submitted_pending_coordinator",
+      "new_diagrams": 2,
+      "modified_diagrams": 2,
+      "render_status": "pending_canonical",
+      "visual_qa": "pending_canonical",
+      "local_preview_checked": 4
     }
   ],
   "last_checkpoint": {
-    "run_id": "dr-a-20261129-1825-01",
+    "run_id": "dr-a-20261129-1930-02",
     "submitted": [
-      "DR-059",
-      "DR-073"
-    ],
-    "remaining_review": [
       "DR-019",
       "DR-035"
     ],
+    "remaining_review": [],
     "coordinator_qa": [
-      "DR-031"
+      "DR-059",
+      "DR-073"
     ],
-    "note": "Eight structured source changes submitted; no canonical write or final image QA. DR-031 inherited QA not duplicated."
+    "coordinator_acceptance_pending": [
+      "DR-019",
+      "DR-035"
+    ],
+    "note": "Full scripts of DR-019 and DR-035 compared; 2 new and 2 revision deltas submitted. Local independent previews for 4 slides visually checked and PNG/WebP pixel parity confirmed. Canonical rendering and final QA pending. Prior A batch receipt checked; no duplicate production. DR-031 already canonical completed at base main."
   }
 }
