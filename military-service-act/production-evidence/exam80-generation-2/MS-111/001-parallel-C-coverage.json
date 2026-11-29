@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "worker_id": "C",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "lecture_id": "MS-111",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_72.txt",
+  "script_git_blob_sha": "bcf483b18b7dfe709396f1922fb32b1d0f4d3d9c",
+  "script_sha256": "1e6f0f1e874a2e9729e08e50ab451ac635e9acdb62ca12163f967c91c50924ed",
+  "base_main_commit": "38d8a53a8ce3505a35b6e09195c84aec0f8eab1b",
+  "lease_token": "C-20261129-2043-03-258aa1d06396",
+  "lease_claimed_at": "2026-11-29T11:43:59.960Z",
+  "lease_expires_at_at_seal": "2026-11-29T12:28:59.960Z",
+  "sealed_at": "2026-11-29T11:47:50.213Z",
+  "full_script_read": true,
+  "full_lecture_complete": true,
+  "ready_to_integrate": true,
+  "outcome": "reuse_existing",
+  "file_changes": [],
+  "editorial_fragment": [],
+  "coverage_evidence": {
+    "line_count": 109,
+    "existing_diagrams": [
+      {
+        "id": "MS-111-D01-editorial-v1",
+        "svg_git_blob_sha": "9dc59c4032cc86c2eecb37a621fa3a59aa02fb97",
+        "webp_git_blob_sha": "ea82347c422b12bbb39b95eba5af4caf17aa3f89",
+        "svg_sha256": "5aef0feb6997c788794bdd1a138885de011428886af4543c46afcdf77d703a6a",
+        "webp_sha256": "11c40958c81cfe68f82bec4d919319c7287ecf6077715e93f0bc8424efbcc1a1",
+        "manifest_git_blob_sha": "023b8aa0bfa8720713b12320465b4c740c2bac4f"
+      }
+    ],
+    "mapping": [
+      {
+        "source_line_spans": [
+          [
+            19,
+            49
+          ]
+        ],
+        "topic": "병·전시근로역·대체역 40세 및 예비역·보충역 간부 연령정년 연도",
+        "covered": "두 열의 종료 연령"
+      },
+      {
+        "source_line_spans": [
+          [
+            53,
+            65
+          ]
+        ],
+        "topic": "지원 예비역의 예외적 복무기간",
+        "covered": "하단 군인사법 제42조제3·4항 안내"
+      },
+      {
+        "source_line_spans": [
+          [
+            71,
+            95
+          ],
+          [
+            99,
+            104
+          ]
+        ],
+        "topic": "간부 퇴역, 병·대체역 면역 및 전역과 종료의 차이",
+        "covered": "종료 연령과 종료 후 신분 비교"
+      }
+    ],
+    "conclusion": "기존 1장은 세 항의 핵심 및 연령·역종 혼동 방지를 충분히 표현한다. 설명 예시와 이웃 조문 숫자는 보조 설명으로서 추가 도식이 필수적이지 않다."
+  },
+  "visual_qa": {
+    "status": "verified_existing_reuse",
+    "canvas": [
+      1600,
+      1120
+    ],
+    "lossless": true,
+    "actual_webp_visual_review": true,
+    "checks": [
+      "한글 단어 중간 잘림 없음",
+      "가독성 양호",
+      "두 열과 하단 예외 문구 구분",
+      "해시 manifest 일치"
+    ]
+  },
+  "bundle_commit": "ded82888e546338ebeb3b5356e8151413a68808d",
+  "bundle_path": "military-service-act/parallel/results/C/MS-111/C-20261129-2043-03/bundle.json",
+  "bundle_sha256": "badaea0c55e766fe953f4d118ae162aa1b4627af2801dd6a2d55329e285cb56d",
+  "publication_parent": "d5f2c42a5c7799ceda9d12a8af954e54d00e248f",
+  "coordinator_verification": "고정 원고 전문·Git blob·SHA256, 봉인 당시 C 임대 및 토큰, 현재 SVG·WebP SHA256·blob·1600×1120 VP8L·강의별/전체 manifest의 파일 정보 일치 확인. C의 기존 화면 검수 근거 재사용. 세 항의 핵심 비교는 현행 도식에 포함됨. 이미지 변경 없음."
+}

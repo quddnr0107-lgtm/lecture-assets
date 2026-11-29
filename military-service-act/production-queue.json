@@ -4145,8 +4145,8 @@
       "title": "병역법 제72조, 병역의무의 종료",
       "priority": 2,
       "generation": 2,
-      "status": "pending",
-      "script_alignment_status": "script_alignment_pending",
+      "status": "completed",
+      "script_alignment_status": "script_alignment_verified",
       "source": {
         "path": "docs/merged-lectures/병역법/본법_72.txt",
         "script_git_blob_sha": "bcf483b18b7dfe709396f1922fb32b1d0f4d3d9c"
@@ -4154,14 +4154,18 @@
       "existing_diagram_ids": [
         "MS-111-D01-editorial-v1"
       ],
-      "full_script_read": false,
+      "full_script_read": true,
       "lease": null,
       "checkpoint": 0,
-      "evidence_refs": [],
-      "outcome": null,
+      "evidence_refs": [
+        "military-service-act/production-evidence/exam80-generation-2/MS-111/001-parallel-C-coverage.json"
+      ],
+      "outcome": "reuse_existing",
       "changed_diagram_ids": [],
       "new_diagram_ids": [],
-      "previously_verified_existing_diagram_ids": [],
+      "previously_verified_existing_diagram_ids": [
+        "MS-111-D01-editorial-v1"
+      ],
       "published_diagram_claim_review": {
         "status": "verified",
         "reviewed_date_kst": "2026-11-28",
@@ -4169,7 +4173,18 @@
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-111-166.json",
         "full_script_coverage_completed_by_this_review": false
       },
-      "partition_id": "C"
+      "partition_id": "C",
+      "script_fulltext_retrieved": true,
+      "parallel_consumed_bundles": [
+        {
+          "worker_id": "C",
+          "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+          "bundle_commit": "ded82888e546338ebeb3b5356e8151413a68808d",
+          "bundle_path": "military-service-act/parallel/results/C/MS-111/C-20261129-2043-03/bundle.json",
+          "bundle_sha256": "badaea0c55e766fe953f4d118ae162aa1b4627af2801dd6a2d55329e285cb56d",
+          "publication_evidence": "military-service-act/production-evidence/exam80-generation-2/MS-111/001-parallel-C-coverage.json"
+        }
+      ]
     },
     {
       "lecture_id": "MS-112",
@@ -6175,16 +6190,16 @@
   "last_coverage_checkpoint": {
     "date_kst": "2026-11-29",
     "completed_lectures": [
-      "MS-155"
+      "MS-111"
     ],
     "evidence_refs": [
-      "military-service-act/production-evidence/exam80-generation-2/MS-155/001-parallel-D-coverage.json"
+      "military-service-act/production-evidence/exam80-generation-2/MS-111/001-parallel-C-coverage.json"
     ],
     "reviewed_published_pages": 1,
     "reused_pages": 1,
     "new_images": 0,
     "corrected_images": 0,
-    "publication_parent": "f09521856f208ea2c1e7ea65c40c1a311343ae3b"
+    "publication_parent": "d5f2c42a5c7799ceda9d12a8af954e54d00e248f"
   },
   "last_full_asset_audit": {
     "date_kst": "2026-11-28",
