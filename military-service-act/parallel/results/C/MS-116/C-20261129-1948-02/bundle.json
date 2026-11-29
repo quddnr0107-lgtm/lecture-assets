@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "worker_id": "C",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "lecture_id": "MS-116",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_74의4.txt",
+  "script_git_blob_sha": "e2ea83535b7474f52dfb5b202d166bcbe4d034af",
+  "script_sha256": "529b7065eeb66bbcaa583fe0444c218aa3b82d51e7254cf5a046b26e16ef0d6c",
+  "base_main_commit": "4741ab6dfab1f732a134cc4cc4b7516f4db63dd9",
+  "lease_token": "C-20261129-1948-02-9bd58f3c",
+  "lease_claimed_at": "2026-11-29T10:48:59.840Z",
+  "lease_expires_at_at_seal": "2026-11-29T11:33:59.840Z",
+  "sealed_at": "2026-11-29T10:56:15.428Z",
+  "full_script_read": true,
+  "full_lecture_complete": false,
+  "coverage_evidence": {
+    "existing_diagram_ids": [
+      "MS-116-D01-editorial-v1"
+    ],
+    "notes": "고정 원고 전문 및 기존 편집 데이터 대조; 확인한 누락 핵심에 대한 SVG 초안. 전체 범위·시각검수 미완료."
+  },
+  "outcome": "supplement_svg_drafts_webp_pending",
+  "file_changes": [
+    {
+      "staging_path": "military-service-act/parallel/results/C/MS-116/C-20261129-1948-02/MS-116-D02-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-116/diagrams/MS-116-D02-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "source_line_spans": [
+        [
+          67,
+          95
+        ]
+      ],
+      "stage": "svg_draft_webp_pending"
+    }
+  ],
+  "editorial_fragment": [
+    {
+      "id": "MS-116-D02-editorial-v1",
+      "lecture_id": "MS-116",
+      "title": "학교와 직장 보장 비교",
+      "subtitle": "병역법 제74조의3·제74조의4",
+      "layout": "compare",
+      "source_keys": [
+        "병역법|본법|74의4"
+      ],
+      "sections": [
+        {
+          "heading": "학교 · 제74조의3",
+          "items": [
+            {
+              "label": "의무 주체",
+              "text": "고등학교 이상의 학교의 장",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "대상",
+              "text": "의무를 이행하는 학생",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "금지",
+              "text": "소집된 기간 또는 검사일을\n결석으로 처리하거나 불리한 처우",
+              "ref": "제80회 강의 원고"
+            }
+          ]
+        },
+        {
+          "heading": "직장 · 제74조의4",
+          "items": [
+            {
+              "label": "의무 주체",
+              "text": "국가기관·지자체의 장 또는 고용주",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "대상",
+              "text": "소속 공무원·소속 임직원",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "금지",
+              "text": "소집된 기간 또는 검사일을\n휴무로 처리하거나 불리한 처우",
+              "ref": "제80회 강의 원고"
+            }
+          ]
+        }
+      ],
+      "takeaway": "예비군법 제10조도 동원·훈련 기간 휴무 처리 및 불리한 처우 금지",
+      "script_line_spans": [
+        [
+          67,
+          95
+        ]
+      ],
+      "content_authority": "existing_exam80_lecture_script"
+    }
+  ],
+  "visual_qa": {
+    "status": "pending_render",
+    "note": "실제 무손실 WebP 및 시각검수 전 정식 반영 금지"
+  },
+  "ready_to_integrate": false
+}

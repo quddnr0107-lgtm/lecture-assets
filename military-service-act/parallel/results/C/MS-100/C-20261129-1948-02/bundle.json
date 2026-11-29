@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "worker_id": "C",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "lecture_id": "MS-100",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_63의2.txt",
+  "script_git_blob_sha": "82a1eeadb3219091efbc40dfed1eee4fb48c1257",
+  "script_sha256": "54bf8b86eaab6514a0026ad841fce41a76203f3ea9d03bab05d15a7c038f768c",
+  "base_main_commit": "4741ab6dfab1f732a134cc4cc4b7516f4db63dd9",
+  "lease_token": "C-20261129-1948-02-9bd58f3c",
+  "lease_claimed_at": "2026-11-29T10:48:59.840Z",
+  "lease_expires_at_at_seal": "2026-11-29T11:33:59.840Z",
+  "sealed_at": "2026-11-29T10:56:15.428Z",
+  "full_script_read": true,
+  "full_lecture_complete": false,
+  "coverage_evidence": {
+    "existing_diagram_ids": [
+      "MS-100-D01-editorial-v1"
+    ],
+    "notes": "고정 원고 전문 및 기존 편집 데이터 대조; 확인한 누락 핵심에 대한 SVG 초안. 전체 범위·시각검수 미완료."
+  },
+  "outcome": "supplement_svg_drafts_webp_pending",
+  "file_changes": [
+    {
+      "staging_path": "military-service-act/parallel/results/C/MS-100/C-20261129-1948-02/MS-100-D02-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-100/diagrams/MS-100-D02-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "source_line_spans": [
+        [
+          21,
+          47
+        ],
+        [
+          51,
+          79
+        ]
+      ],
+      "stage": "svg_draft_webp_pending"
+    }
+  ],
+  "editorial_fragment": [
+    {
+      "id": "MS-100-D02-editorial-v1",
+      "lecture_id": "MS-100",
+      "title": "가사사정의 두 갈래",
+      "subtitle": "제62조제1항제1호와 제2호",
+      "layout": "compare",
+      "source_keys": [
+        "병역법|본법|63의2"
+      ],
+      "sections": [
+        {
+          "heading": "제1호 · 생계유지곤란",
+          "items": [
+            {
+              "label": "대체역",
+              "text": "본인이 아니면 가족의 생계를\n유지할 수 없는 경우",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "본인이 원하는 경우",
+              "text": "소집 전 → 소집 면제 가능\n복무 중 → 소집 해제 가능",
+              "ref": "제80회 강의 원고"
+            }
+          ]
+        },
+        {
+          "heading": "제2호 · 가족의 희생",
+          "items": [
+            {
+              "label": "가족 범위",
+              "text": "부모·배우자·형제자매",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "해당 사정",
+              "text": "전사·순직 또는\n전상·공상으로 장애",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "대체복무요원",
+              "text": "원하면 복무기간을 6개월로 단축\n복무기간을 마치면 소집 해제",
+              "ref": "제80회 강의 원고"
+            }
+          ]
+        }
+      ],
+      "takeaway": "6개월만큼이 아니라 6개월로 단축",
+      "script_line_spans": [
+        [
+          21,
+          47
+        ],
+        [
+          51,
+          79
+        ]
+      ],
+      "content_authority": "existing_exam80_lecture_script"
+    }
+  ],
+  "visual_qa": {
+    "status": "pending_render",
+    "note": "실제 무손실 WebP 및 시각검수 전 정식 반영 금지"
+  },
+  "ready_to_integrate": false
+}

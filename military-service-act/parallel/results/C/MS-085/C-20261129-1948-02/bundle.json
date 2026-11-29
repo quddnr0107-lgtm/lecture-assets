@@ -1,0 +1,241 @@
+{
+  "schema_version": 1,
+  "worker_id": "C",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "lecture_id": "MS-085",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_49.txt",
+  "script_git_blob_sha": "15c12400718f1229f90800dee34b2b6e45bef314",
+  "script_sha256": "bca7718484cee599736aa1c1524cbd95e7ef3b587d792e1422728c123f8929a7",
+  "base_main_commit": "4741ab6dfab1f732a134cc4cc4b7516f4db63dd9",
+  "lease_token": "C-20261129-1948-02-9bd58f3c",
+  "lease_claimed_at": "2026-11-29T10:48:59.840Z",
+  "lease_expires_at_at_seal": "2026-11-29T11:33:59.840Z",
+  "sealed_at": "2026-11-29T10:56:15.428Z",
+  "full_script_read": true,
+  "full_lecture_complete": false,
+  "coverage_evidence": {
+    "existing_diagram_ids": [
+      "MS-085-D01-editorial-v1"
+    ],
+    "notes": "고정 원고 전문 및 기존 편집 데이터 대조; 확인한 누락 핵심에 대한 SVG 초안. 전체 범위·시각검수 미완료."
+  },
+  "outcome": "supplement_svg_drafts_webp_pending",
+  "file_changes": [
+    {
+      "staging_path": "military-service-act/parallel/results/C/MS-085/C-20261129-1948-02/MS-085-D02-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-085/diagrams/MS-085-D02-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "source_line_spans": [
+        [
+          39,
+          86
+        ]
+      ],
+      "stage": "svg_draft_webp_pending"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/C/MS-085/C-20261129-1948-02/MS-085-D03-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-085/diagrams/MS-085-D03-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "source_line_spans": [
+        [
+          90,
+          104
+        ]
+      ],
+      "stage": "svg_draft_webp_pending"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/C/MS-085/C-20261129-1948-02/MS-085-D04-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-085/diagrams/MS-085-D04-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "source_line_spans": [
+        [
+          106,
+          116
+        ]
+      ],
+      "stage": "svg_draft_webp_pending"
+    }
+  ],
+  "editorial_fragment": [
+    {
+      "id": "MS-085-D02-editorial-v1",
+      "lecture_id": "MS-085",
+      "title": "동원훈련 면제의 주체",
+      "subtitle": "면제 기준과 신청 절차",
+      "layout": "compare",
+      "source_keys": [
+        "병역법|본법|49"
+      ],
+      "sections": [
+        {
+          "heading": "대통령령",
+          "items": [
+            {
+              "label": "면제 가능 대상",
+              "text": "예비역 진급교육 이수자\n특별재난지역 거주자 등",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "면제 연도",
+              "text": "해당 연도 또는 다음 연도\n면제할 수 있다",
+              "ref": "제80회 강의 원고"
+            }
+          ]
+        },
+        {
+          "heading": "신청과 절차",
+          "items": [
+            {
+              "label": "지방병무청장",
+              "text": "사실 확인 서류 제출\n직접 확인 가능 시 생략 가능",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "국방부장관",
+              "text": "면제 절차의 세부 사항을 정함",
+              "ref": "제80회 강의 원고"
+            }
+          ]
+        }
+      ],
+      "takeaway": "",
+      "script_line_spans": [
+        [
+          39,
+          86
+        ]
+      ],
+      "content_authority": "existing_exam80_lecture_script"
+    },
+    {
+      "id": "MS-085-D03-editorial-v1",
+      "lecture_id": "MS-085",
+      "title": "동원훈련 계획의 기한",
+      "subtitle": "정기 계획과 변경 계획",
+      "layout": "compare",
+      "source_keys": [
+        "병역법|본법|49"
+      ],
+      "sections": [
+        {
+          "heading": "정기 계획",
+          "items": [
+            {
+              "label": "10월 31일",
+              "text": "참모총장 → 국방부장관 승인",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "11월 20일",
+              "text": "장관 → 병무청장·참모총장",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "12월 10일",
+              "text": "병무청장 → 지방병무청장\n참모총장 → 입영부대장",
+              "ref": "제80회 강의 원고"
+            }
+          ]
+        },
+        {
+          "heading": "후속 및 변경",
+          "items": [
+            {
+              "label": "12월 31일",
+              "text": "지방병무청장 → 병무청장 보고\n입영부대의 장에게 송부",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "2월 말일",
+              "text": "세부 계획 → 입영부대장",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "변경 기한",
+              "text": "앞 3단계 60일·40일·30일 전\n12월 31일 단계는 지체 없이",
+              "ref": "제80회 강의 원고"
+            }
+          ]
+        }
+      ],
+      "takeaway": "불시훈련·점검은 기한 단축 가능",
+      "script_line_spans": [
+        [
+          90,
+          104
+        ]
+      ],
+      "content_authority": "existing_exam80_lecture_script"
+    },
+    {
+      "id": "MS-085-D04-editorial-v1",
+      "lecture_id": "MS-085",
+      "title": "훈련소집 명부와 입영 보고",
+      "subtitle": "시행규칙 제73조",
+      "layout": "compare",
+      "source_keys": [
+        "병역법|본법|49"
+      ],
+      "sections": [
+        {
+          "heading": "명부·통지",
+          "items": [
+            {
+              "label": "원칙",
+              "text": "병력동원소집자 명부",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "곤란한 경우",
+              "text": "별지 79호 훈련소집자 명부\n지방병무청장이 사용 가능",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "통지서",
+              "text": "별지 86호서식",
+              "ref": "제80회 강의 원고"
+            }
+          ]
+        },
+        {
+          "heading": "보고·공고",
+          "items": [
+            {
+              "label": "인도·인접 완료",
+              "text": "지체 없이 병무청장에게 보고",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "월별 종합",
+              "text": "말일 기준 별지 85호 현황서\n다음 달 10일까지 병무청장",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "공고 준용",
+              "text": "동원령 선포 → 훈련소집 발령\n대상자 명칭도 훈련소집으로",
+              "ref": "제80회 강의 원고"
+            }
+          ]
+        }
+      ],
+      "takeaway": "",
+      "script_line_spans": [
+        [
+          106,
+          116
+        ]
+      ],
+      "content_authority": "existing_exam80_lecture_script"
+    }
+  ],
+  "visual_qa": {
+    "status": "pending_render",
+    "note": "실제 무손실 WebP 및 시각검수 전 정식 반영 금지"
+  },
+  "ready_to_integrate": false
+}
