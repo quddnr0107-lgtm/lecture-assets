@@ -2,16 +2,13 @@
   "schema_version": 1,
   "worker_id": "B",
   "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
-  "status": "active",
+  "status": "idle",
   "owner_run_id": "B-20261129T124148-r3",
   "lease_token": "B-20261129T124148-r3-c4e7b19d",
   "claimed_at": "2026-11-29T12:42:51.786Z",
-  "heartbeat_at": "2026-11-29T12:52:26.150Z",
-  "expires_at": "2026-11-29T13:37:26.150Z",
-  "claimed_lecture_ids": [
-    "MS-053",
-    "MS-063"
-  ],
+  "heartbeat_at": "2026-11-29T12:52:53.820Z",
+  "expires_at": "2026-11-29T12:52:53.820Z",
+  "claimed_lecture_ids": [],
   "ready_bundle_refs": [
     {
       "lecture_id": "MS-065",
@@ -48,5 +45,20 @@
       "path": "military-service-act/parallel/results/B/MS-063/B-20261129T124148-r3/review.json",
       "status": "reviewed_correction_needed"
     }
-  ]
+  ],
+  "released_at": "2026-11-29T12:52:53.820Z",
+  "last_run_summary": {
+    "source_reviewed": [
+      "MS-046",
+      "MS-053",
+      "MS-058",
+      "MS-063"
+    ],
+    "staged_svg_count": 3,
+    "remote_webp_count": 0,
+    "new_ready_bundle_count": 0,
+    "main_completed_B": 4,
+    "remaining_B": 38,
+    "blocker": "Local WebP raster validated but binary remote transfer not performed; retain draft references, do not regenerate."
+  }
 }
