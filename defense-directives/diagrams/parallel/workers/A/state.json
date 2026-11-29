@@ -2,17 +2,54 @@
   "schema_version": 1,
   "generation": "dr-exam80-parallel-20261129-v1",
   "worker_key": "A",
-  "state": "running",
-  "owner_run_id": "dr-a-20261129-1825-01",
-  "claimed_at": "2026-11-29T18:25:00+09:00",
+  "state": "idle",
+  "owner_run_id": null,
+  "claimed_at": null,
   "heartbeat_at": "2026-11-29T18:25:00+09:00",
-  "lease_expires_at": "2026-11-29T20:25:00+09:00",
-  "current_lesson_ids": [
-    "DR-019",
-    "DR-035",
-    "DR-059",
-    "DR-073"
+  "lease_expires_at": null,
+  "current_lesson_ids": [],
+  "pending_batches": [
+    {
+      "batch_id": "dr-a-20261129-1825-01",
+      "commit_sha": "a309d58a23422d78145afba8c1b7c11fd7ddebcd",
+      "lesson_ids": [
+        "DR-059",
+        "DR-073"
+      ],
+      "candidates": [
+        {
+          "lesson_id": "DR-059",
+          "path": "defense-directives/diagrams/parallel/workers/A/batches/dr-a-20261129-1825-01/DR-059/candidate.json",
+          "commit_sha": "752f6933359ac7045e86d2dcaf71c8b543690a7f",
+          "blob_sha": "09b736c24e3ccc7e83462bdfd16a38ded4de4c7b"
+        },
+        {
+          "lesson_id": "DR-073",
+          "path": "defense-directives/diagrams/parallel/workers/A/batches/dr-a-20261129-1825-01/DR-073/candidate.json",
+          "commit_sha": "a309d58a23422d78145afba8c1b7c11fd7ddebcd",
+          "blob_sha": "55b2235f0be3decf1c4ca3b7c6a285e822f106ff"
+        }
+      ],
+      "status": "submitted_pending_coordinator",
+      "new_diagrams": 5,
+      "modified_diagrams": 3,
+      "render_status": "pending",
+      "visual_qa": "pending"
+    }
   ],
-  "pending_batches": [],
-  "last_checkpoint": "claimed; DR-031 reserved for coordinator visual QA"
+  "last_checkpoint": {
+    "run_id": "dr-a-20261129-1825-01",
+    "submitted": [
+      "DR-059",
+      "DR-073"
+    ],
+    "remaining_review": [
+      "DR-019",
+      "DR-035"
+    ],
+    "coordinator_qa": [
+      "DR-031"
+    ],
+    "note": "Eight structured source changes submitted; no canonical write or final image QA. DR-031 inherited QA not duplicated."
+  }
 }
