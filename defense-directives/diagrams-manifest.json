@@ -17,7 +17,7 @@
   "coverage": {
     "expected_lessons": 78,
     "included_lessons": 78,
-    "diagrams": 259,
+    "diagrams": 261,
     "missing_lessons": []
   },
   "law_versions": [
@@ -475,12 +475,13 @@
     {
       "id": "DR-035",
       "title": "예비군 조직·편성과 운영에 관한 훈령 제46조, 무기 및 탄약",
-      "diagram_count": 4,
+      "diagram_count": 5,
       "diagram_ids": [
         "DR-035-D01",
         "DR-035-D02",
         "DR-035-D03",
-        "DR-035-D04"
+        "DR-035-D04",
+        "DR-035-D05"
       ],
       "path": "defense-directives/lesson-035/diagrams/",
       "script_ref": "DR-035"
@@ -730,7 +731,7 @@
     {
       "id": "DR-057",
       "title": "예비군 교육훈련 훈령 제13조, 동원예비군훈련",
-      "diagram_count": 13,
+      "diagram_count": 14,
       "diagram_ids": [
         "DR-057-D01",
         "DR-057-D02",
@@ -744,7 +745,8 @@
         "DR-057-D10",
         "DR-057-D11",
         "DR-057-D12",
-        "DR-057-D13"
+        "DR-057-D13",
+        "DR-057-D14"
       ],
       "path": "defense-directives/lesson-057/diagrams/",
       "script_ref": "DR-057"
@@ -4536,28 +4538,40 @@
       "source_url": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000268674#J19-0:0",
       "source_version": "국방부훈령 제3104호",
       "effective_date": "2025-11-14",
-      "note": "",
+      "note": "부대 명칭: 특전예비군지역대 및 중대.",
       "width": 1600,
       "height": 1120,
       "body_font_size": 36,
       "files": {
         "svg": {
           "path": "defense-directives/lesson-019/diagrams/DR-019-D03-editorial-v1.svg",
-          "bytes": 5249,
-          "sha256": "385d795c28529efbef03d7f0ddaf26d1b42803cbac932ea98c10ab252932f6c2"
+          "bytes": 5639,
+          "sha256": "d9da9911e726b30b129c16f78aeb37c8cd096720602206b193803fa285ae936b"
         },
         "png": {
           "path": "defense-directives/lesson-019/diagrams/DR-019-D03-editorial-v1.png",
-          "bytes": 136095,
-          "sha256": "cbb3a11f7d0f1c38aa0f347057b4b2b64f643e75998ac8bea2d114b63db17047"
+          "bytes": 149089,
+          "sha256": "e55e73f4f1f33342a83744077107b277945fd235c591c4eef86ce0ec8f4d36b9"
         },
         "webp": {
           "path": "defense-directives/lesson-019/diagrams/DR-019-D03-editorial-v1.webp",
-          "bytes": 41688,
-          "sha256": "59ef8ab643cf1fec7b921626db46fbe811734119916161b01422e0f3b7c3d8ef"
+          "bytes": 45176,
+          "sha256": "bb0cce4d0221b77f4949bd3b63eacd8f30345c10912f7b08987082256bccfea9"
         }
       },
-      "script_ref": "DR-019"
+      "script_ref": "DR-019",
+      "script_evidence": {
+        "source_git_blob": "869f06a2c12804edccd9e7d040d3be5cb4d3273e",
+        "source_sha256": "2e4e1a2954909f14b34528887b7978d291991ce184e551bd371a97ef64e6608b",
+        "lines": [
+          65,
+          97,
+          105,
+          203,
+          227,
+          228
+        ]
+      }
     },
     {
       "id": "DR-019-D04",
@@ -6496,6 +6510,55 @@
       }
     },
     {
+      "id": "DR-035-D05",
+      "lecture_id": "DR-035",
+      "lesson_number": 35,
+      "title": "별표 20의 개인과 지휘관 기준",
+      "article": "조직·편성 훈령 제46조",
+      "article_key": "1-46",
+      "source_clauses": [
+        "제6항",
+        "별표 20"
+      ],
+      "source_url": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000268674#J46-0:0",
+      "source_version": "국방부훈령 제3104호",
+      "effective_date": "2025-11-14",
+      "note": "독립직장예비군소대장을 추가하는 규정이 아님.",
+      "width": 1600,
+      "height": 1120,
+      "body_font_size": 36,
+      "files": {
+        "svg": {
+          "path": "defense-directives/lesson-035/diagrams/DR-035-D05-editorial-v1.svg",
+          "bytes": 5929,
+          "sha256": "df382e4e5b11a519175ee6ce75f7c7de6851de2dab3b8b3243aa500d8d4d2428"
+        },
+        "png": {
+          "path": "defense-directives/lesson-035/diagrams/DR-035-D05-editorial-v1.png",
+          "bytes": 128407,
+          "sha256": "2ddb148bf31fad50160bd2970ce6aa50d4725ee4015c4165121b72df5e0dd48d"
+        },
+        "webp": {
+          "path": "defense-directives/lesson-035/diagrams/DR-035-D05-editorial-v1.webp",
+          "bytes": 39860,
+          "sha256": "a03f32d077cd669da970e7256a16f721bc9d7e944ef1341991d0ce9b933d1ce8"
+        }
+      },
+      "script_ref": "DR-035",
+      "script_evidence": {
+        "source_git_blob": "4fbb17daa28256cbe32c65d568ce9171fd0134b7",
+        "source_sha256": "f34aa53a8ce916322a4d0a4c6a8b03f1f69ab6fe537bfc57c560e841de6c4b21",
+        "lines": [
+          145,
+          149,
+          151,
+          153,
+          157,
+          184
+        ]
+      }
+    },
+    {
       "id": "DR-036-D01",
       "lecture_id": "DR-036",
       "lesson_number": 36,
@@ -6757,25 +6820,25 @@
       "source_url": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000268674#J49-0:0",
       "source_version": "국방부훈령 제3104호",
       "effective_date": "2025-11-14",
-      "note": "원고의 별표 설명에 따라 예비군기동대 방탄복 추가 내용도 확인.",
+      "note": "별표 24 비고: 예비군기동대 생존성 향상을 위해 방탄복 추가.",
       "width": 1600,
       "height": 1120,
       "body_font_size": 36,
       "files": {
         "svg": {
           "path": "defense-directives/lesson-038/diagrams/DR-038-D04-editorial-v1.svg",
-          "bytes": 6046,
-          "sha256": "706da6b539932c86edc02e3e8772f8920016cc2be99b0ca23ec8736f8c77125c"
+          "bytes": 6040,
+          "sha256": "23a1152ef2342a26eb4b6d8ab4a5b226b81fae94b89f03446302e6edab4d1c18"
         },
         "png": {
           "path": "defense-directives/lesson-038/diagrams/DR-038-D04-editorial-v1.png",
-          "bytes": 145692,
-          "sha256": "723a39cf5f956dd4349f0bf1d1205e4b7365cb08f346dace670beee8002f0474"
+          "bytes": 146193,
+          "sha256": "79ba6ebce4432ebda85e48dae4970253ca3aa8ccbf0de5a99e17c38c43917a83"
         },
         "webp": {
           "path": "defense-directives/lesson-038/diagrams/DR-038-D04-editorial-v1.webp",
-          "bytes": 43836,
-          "sha256": "98007bb3af7e2265fa738d18a0f4354f55200343366e93700fadb9d4ab2087e7"
+          "bytes": 45544,
+          "sha256": "2da63b38b91089ba2279f402064440464d5266dc0c93aa59c421bc615e18c4a1"
         }
       },
       "script_ref": "DR-038",
@@ -8985,25 +9048,25 @@
       "source_url": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000286712#J13-0:0",
       "source_version": "국방부훈령 제3216호",
       "effective_date": "2026-10-14",
-      "note": "장교·부사관·공군 병의 훈련은 수임군부대장 계획·실시, 세부사항 각 군 지침.",
+      "note": "여건 불가 시 병과부대가 교관조를 파견한다. 간부·공군 병 세부사항은 각 군 지침.",
       "width": 1600,
       "height": 1120,
       "body_font_size": 36,
       "files": {
         "svg": {
           "path": "defense-directives/lesson-057/diagrams/DR-057-D04-editorial-v1.svg",
-          "bytes": 6298,
-          "sha256": "83b2f540036a105e7cbe5ce56029b9de904ecdafb6a7018a21a2b1530767d260"
+          "bytes": 6285,
+          "sha256": "b00a52c6708a28de986a5fc6766da8b384250febc4a415b966ed0ef6de7f38b1"
         },
         "png": {
           "path": "defense-directives/lesson-057/diagrams/DR-057-D04-editorial-v1.png",
-          "bytes": 161712,
-          "sha256": "b25cc4e6a57664f6dd3e938abd30aa30fafcbed0e34fa5de0419f03841893591"
+          "bytes": 159367,
+          "sha256": "cff44c1a04fa139aa63db0d67b717cb1b527735a9c9292cfb22ffcccdddb8c3d"
         },
         "webp": {
           "path": "defense-directives/lesson-057/diagrams/DR-057-D04-editorial-v1.webp",
-          "bytes": 48352,
-          "sha256": "3a25ebf6c07ac63dc80cb14504bd71c8d75d45b9930b9fd019414c0c492c7eb6"
+          "bytes": 47586,
+          "sha256": "7b32bd28a26747f45657460f2413afde9191d0f6ad3005feaa3face25830f10d"
         }
       },
       "script_ref": "DR-057",
@@ -9373,18 +9436,18 @@
       "files": {
         "svg": {
           "path": "defense-directives/lesson-057/diagrams/DR-057-D12-editorial-v1.svg",
-          "bytes": 6061,
-          "sha256": "1b32aeb7ec224e222760596bb4e9eb54b19c967bab8e0300ce0eaf1f4246736f"
+          "bytes": 6269,
+          "sha256": "e2baf3c2db44b355c193383e774ef2c4b5ea11e8c1e0eaefe723dcb2f097928f"
         },
         "png": {
           "path": "defense-directives/lesson-057/diagrams/DR-057-D12-editorial-v1.png",
-          "bytes": 155036,
-          "sha256": "d3b3438235254ad4004c0dd6e79508a330e9abd261f56a0c75c843aa31d075e0"
+          "bytes": 167015,
+          "sha256": "85ca33e715624e0f63ff2425d8abae251d25eb5c0713f6aa80b90879f7f91396"
         },
         "webp": {
           "path": "defense-directives/lesson-057/diagrams/DR-057-D12-editorial-v1.webp",
-          "bytes": 46638,
-          "sha256": "e745f1cb48ba9d7c2f40eddfe1046e30fc08319bce6755a866bc1e93f2e87287"
+          "bytes": 50254,
+          "sha256": "b5461db0518f318cfc181d8181ea092e8689d5983a891322956af22473953ee8"
         }
       },
       "script_ref": "DR-057",
@@ -9396,7 +9459,7 @@
           69,
           71,
           115,
-          121
+          188
         ]
       }
     },
@@ -9440,6 +9503,50 @@
         "source_sha256": "1f0481d9cee437ba98d3d72508f5d33a7206185a6cea9cc82b2a6c1c7808f81c",
         "lines": [
           163
+        ]
+      }
+    },
+    {
+      "id": "DR-057-D14",
+      "lecture_id": "DR-057",
+      "lesson_number": 57,
+      "title": "Ⅱ형 간부·공군 병의 실시와 행정",
+      "article": "교육훈련 훈령 제13조",
+      "article_key": "2-13",
+      "source_clauses": [
+        "제4항제1호"
+      ],
+      "source_url": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000286712#J13-0:0",
+      "source_version": "국방부훈령 제3216호",
+      "effective_date": "2026-10-14",
+      "note": "",
+      "width": 1600,
+      "height": 1120,
+      "body_font_size": 36,
+      "files": {
+        "svg": {
+          "path": "defense-directives/lesson-057/diagrams/DR-057-D14-editorial-v1.svg",
+          "bytes": 5810,
+          "sha256": "4cbedcca96ccbe4c44448616ccd038f1b69bfbff1e813916e089c84513d5b1bb"
+        },
+        "png": {
+          "path": "defense-directives/lesson-057/diagrams/DR-057-D14-editorial-v1.png",
+          "bytes": 138278,
+          "sha256": "d13c8fe3095b434d703a1789be0cf8bd1a36f5bf3493c8821059acc112510db0"
+        },
+        "webp": {
+          "path": "defense-directives/lesson-057/diagrams/DR-057-D14-editorial-v1.webp",
+          "bytes": 42608,
+          "sha256": "16cf606e53c9cda8041b68d82c05818714bcbdf553191a43f63dae83f8ce66e2"
+        }
+      },
+      "script_ref": "DR-057",
+      "script_evidence": {
+        "source_git_blob": "ffc96c8e4216b282083166576b224cc1e7e1a741",
+        "source_sha256": "1f0481d9cee437ba98d3d72508f5d33a7206185a6cea9cc82b2a6c1c7808f81c",
+        "lines": [
+          173,
+          175
         ]
       }
     },
