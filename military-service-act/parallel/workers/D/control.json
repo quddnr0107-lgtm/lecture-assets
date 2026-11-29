@@ -2,29 +2,23 @@
   "schema_version": 1,
   "worker_id": "D",
   "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
-  "status": "active",
+  "status": "idle",
   "owner_run_id": "D-20261129T1043Z-run02",
   "lease_token": "D-20261129T1043Z-run02-94de21",
   "claimed_at": "2026-11-29T10:43:03.312Z",
-  "heartbeat_at": "2026-11-29T10:47:31.438Z",
-  "expires_at": "2026-11-29T11:32:31.438Z",
-  "claimed_lecture_ids": [
-    "MS-127",
-    "MS-132",
-    "MS-144",
-    "MS-151",
-    "MS-152",
-    "MS-153",
-    "MS-155",
-    "MS-161",
-    "MS-163",
-    "MS-166"
-  ],
+  "heartbeat_at": "2026-11-29T11:01:38.647Z",
+  "expires_at": "2026-11-29T11:01:38.647Z",
+  "claimed_lecture_ids": [],
   "ready_bundle_refs": [
     {
       "lecture_id": "MS-165",
       "path": "military-service-act/parallel/results/D/MS-165/D-20261129T094228Z/bundle.json",
       "bundle_commit": "8f8dc71f5eeec492ec20d1bbc0c0a20de5c730bd"
+    },
+    {
+      "lecture_id": "MS-155",
+      "path": "military-service-act/parallel/results/D/MS-155/D-20261129T1043Z-run02/bundle.json",
+      "commit_sha": "109e7ec73e3e2d5d96c5209d3d58088c019e0d5f"
     }
   ],
   "last_setup_at": "2026-11-29T09:10:05Z",
@@ -53,30 +47,72 @@
       "lecture_id": "MS-140",
       "path": "military-service-act/parallel/results/D/MS-140/D-20261129T094228Z/revision-02/draft.json",
       "state": "local_render_reviewed_remote_webp_pending"
+    },
+    {
+      "lecture_id": "MS-127",
+      "path": "military-service-act/parallel/results/D/MS-127/D-20261129T1043Z-run02/revision-02/draft.json",
+      "state": "local_render_reviewed_remote_webp_pending"
+    },
+    {
+      "lecture_id": "MS-132",
+      "path": "military-service-act/parallel/results/D/MS-132/D-20261129T1043Z-run02/draft.json",
+      "state": "editorial_fragment_pending_render"
+    },
+    {
+      "lecture_id": "MS-144",
+      "path": "military-service-act/parallel/results/D/MS-144/D-20261129T1043Z-run02/draft.json",
+      "state": "editorial_fragment_pending_render"
+    },
+    {
+      "lecture_id": "MS-151",
+      "path": "military-service-act/parallel/results/D/MS-151/D-20261129T1043Z-run02/draft.json",
+      "state": "editorial_fragment_pending_render"
+    },
+    {
+      "lecture_id": "MS-152",
+      "path": "military-service-act/parallel/results/D/MS-152/D-20261129T1043Z-run02/draft.json",
+      "state": "editorial_fragment_pending_render"
+    },
+    {
+      "lecture_id": "MS-153",
+      "path": "military-service-act/parallel/results/D/MS-153/D-20261129T1043Z-run02/draft.json",
+      "state": "editorial_fragment_pending_render"
+    },
+    {
+      "lecture_id": "MS-161",
+      "path": "military-service-act/parallel/results/D/MS-161/D-20261129T1043Z-run02/draft.json",
+      "state": "editorial_fragment_pending_render"
+    },
+    {
+      "lecture_id": "MS-163",
+      "path": "military-service-act/parallel/results/D/MS-163/D-20261129T1043Z-run02/draft.json",
+      "state": "editorial_fragment_pending_render"
+    },
+    {
+      "lecture_id": "MS-166",
+      "path": "military-service-act/parallel/results/D/MS-166/D-20261129T1043Z-run02/draft.json",
+      "state": "editorial_fragment_pending_render"
     }
   ],
-  "last_released_at": "2026-11-29T10:00:37.187Z",
+  "last_released_at": "2026-11-29T11:01:38.647Z",
   "last_run_checkpoint": {
-    "run_id": "D-20261129T094228Z",
-    "ready_lecture_ids": [
-      "MS-165"
-    ],
-    "draft_lecture_ids": [
-      "MS-128",
-      "MS-131",
-      "MS-133",
-      "MS-139",
-      "MS-140"
-    ],
-    "local_rendered_pages": 7,
-    "remote_webp_staged": 0,
-    "remaining_preliminary_reviews": [
+    "run_id": "D-20261129T1043Z-run02",
+    "reviewed_lecture_ids": [
       "MS-127",
       "MS-132",
       "MS-144",
+      "MS-151",
+      "MS-152",
+      "MS-153",
       "MS-161",
-      "MS-163"
+      "MS-163",
+      "MS-166",
+      "MS-155"
     ],
-    "note": "초안 후속 검수 및 바이너리 반영 필요. 중복 제작 방지. MS-131 원고 문구 기한 산입 불명확 기록 유지."
+    "editorial_fragment_count": 23,
+    "local_render_count": 3,
+    "ready_count": 1,
+    "remaining_remote_webp": true,
+    "at": "2026-11-29T11:01:38.647Z"
   }
 }
