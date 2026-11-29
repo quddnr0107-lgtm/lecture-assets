@@ -3,9 +3,9 @@
   "generation": "dr-exam80-parallel-20261129-v1",
   "worker_key": "A",
   "batch_id": "dr-a-20261129-1825-01",
-  "status": "accepted_for_render",
+  "status": "targeted_qa_checked_followups_pending",
   "run_id": "dr-20261129-1828-parallel-integrated",
-  "updated_at": "2026-11-29T18:28:01+09:00",
+  "updated_at": "2026-11-29T20:30:02+09:00",
   "lessons": [
     {
       "lesson_id": "DR-059",
@@ -15,21 +15,40 @@
         {
           "id": "DR-059-D01",
           "mode": "revision",
-          "job_id": "DR-059-D01-parallel-1828-a"
+          "job_id": "DR-059-D01-parallel-1828-a",
+          "final_qa": "passed_for_targeted_scope",
+          "visual_qa": "passed_no_clipping_overlap"
         },
         {
           "id": "DR-059-D03",
           "mode": "new",
-          "job_id": "DR-059-D03-parallel-1828-a"
+          "job_id": "DR-059-D03-parallel-1828-a",
+          "final_qa": "passed_for_targeted_scope",
+          "visual_qa": "passed_no_clipping_overlap"
         },
         {
           "id": "DR-059-D04",
           "mode": "new",
-          "job_id": "DR-059-D04-parallel-1828-a"
+          "job_id": "DR-059-D04-parallel-1828-a",
+          "final_qa": "passed_for_targeted_scope",
+          "visual_qa": "passed_no_clipping_overlap"
         }
       ],
-      "held": [],
-      "final_qa": "pending"
+      "held": [
+        {
+          "id": "DR-059-D02",
+          "reason": "기존 재사용 도식의 보수교육 대상 명칭 ‘군무원’, ‘직장 지휘관’은 원고 73·79·81·83행의 ‘예비전력관리 군무원’, ‘직장예비군지휘관’보다 넓게 읽힘. 정확한 명칭으로 보완 필요.",
+          "webp_git_blob": "3560881089b14b98dcf7350e437bddb06d337c5b",
+          "visual_review": "passed_no_clipping_overlap",
+          "source_lines": [
+            73,
+            79,
+            81,
+            83
+          ]
+        }
+      ],
+      "final_qa": "targeted_checked_followup_required"
     },
     {
       "lesson_id": "DR-073",
@@ -39,31 +58,42 @@
         {
           "id": "DR-073-D01",
           "mode": "revision",
-          "job_id": "DR-073-D01-parallel-1828-a"
+          "job_id": "DR-073-D01-parallel-1828-a",
+          "final_qa": "passed_for_targeted_scope",
+          "visual_qa": "passed_no_clipping_overlap"
         },
         {
           "id": "DR-073-D02",
           "mode": "revision",
-          "job_id": "DR-073-D02-parallel-1828-a"
+          "job_id": "DR-073-D02-parallel-1828-a",
+          "final_qa": "passed_for_targeted_scope",
+          "visual_qa": "passed_no_clipping_overlap"
         },
         {
           "id": "DR-073-D03",
           "mode": "new",
-          "job_id": "DR-073-D03-parallel-1828-a"
+          "job_id": "DR-073-D03-parallel-1828-a",
+          "final_qa": "passed_for_targeted_scope",
+          "visual_qa": "passed_no_clipping_overlap"
         },
         {
           "id": "DR-073-D04",
           "mode": "new",
-          "job_id": "DR-073-D04-parallel-1828-a"
+          "job_id": "DR-073-D04-parallel-1828-a",
+          "final_qa": "passed_for_targeted_scope",
+          "visual_qa": "passed_no_clipping_overlap"
         },
         {
           "id": "DR-073-D05",
           "mode": "new",
-          "job_id": "DR-073-D05-parallel-1828-a"
+          "job_id": "DR-073-D05-parallel-1828-a",
+          "final_qa": "passed_for_targeted_scope",
+          "visual_qa": "passed_no_clipping_overlap"
         }
       ],
       "held": [],
-      "final_qa": "pending"
+      "final_qa": "completed"
     }
-  ]
+  ],
+  "review_record": "defense-directives/diagrams/reviews/dr-20261129-2030-coordinator-visual.json"
 }

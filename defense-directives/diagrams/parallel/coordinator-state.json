@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
   "generation": "dr-exam80-parallel-20261129-v1",
-  "state": "running",
-  "owner_run_id": "dr-20261129-2030-coordinator",
-  "lease_expires_at": "2026-11-29T22:30:02+09:00",
+  "state": "idle",
+  "owner_run_id": null,
+  "lease_expires_at": null,
   "current_batch_ids": [
     "A/dr-a-20261129-1825-01",
     "B/dr-b-20261129-1828-08",
     "C/dr-c-20261129-1828-08"
   ],
-  "last_checkpoint": "dr-20261129-1828-parallel-integrated: 13 accepted for render; 3 held; final QA pending; B/C sequential role fallback",
+  "last_checkpoint": "dr-20261129-2030-coordinator-visual: 12 targeted final QA passes; DR-073 complete; 2 new precision followups; A second batch awaiting integration",
   "claimed_at": "2026-11-29T20:30:02+09:00",
-  "released_at": "2026-11-29T18:28:01+09:00",
+  "released_at": "2026-11-29T20:30:02+09:00",
   "heartbeat_at": "2026-11-29T20:30:02+09:00"
 }
