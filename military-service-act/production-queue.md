@@ -2,7 +2,7 @@
 
 내용 기준은 **기존 제80회(27년 전반기) 병역법 강의 대본 166편**입니다. 2027-02-02는 요청된 학습 법령 기준일이며, 확정 시험일을 뜻하지 않습니다.
 
-현재 **316장(기존283장+보완33장)이 공개된 상태**이며, 공개된 도식의 문구 대조·교정 검수는316장 모두 마쳤습니다. 대본 전문과의 일치 여부와 중요한 설명의 누락 여부를 확인하는 강의별 검토 166건 중 19강은 검토 완료, 147강은 대기 중입니다. 대본 전체 범위의 제작이 끝났다고 표시하지 않습니다.
+현재 **316장(기존283장+보완33장)이 공개된 상태**이며, 공개된 도식의 문구 대조·교정 검수는316장 모두 마쳤습니다. 대본 전문과의 일치 여부와 중요한 설명의 누락 여부를 확인하는 강의별 검토 166건 중 22강은 검토 완료, 144강은 미완료입니다. 대본 전체 범위의 제작이 끝났다고 표시하지 않습니다.
 
 ## 진행 방법
 
@@ -128,3 +128,9 @@
 - 94강 원고 305행과 기존7장·활성초안14장을 재대조. D10·D14·D17 문구 명확화 필요. 11장 정식 통합 대기. [근거](production-evidence/exam80-generation-2/MS-094/018-17bd5da595bfe18506623aab1b76c2a2a8e9035930b2442a2bcc26199b9f0654.json).
 - 16·133·148·166·151·162강의 원고 전문 대조 및 필요한 보완 기록. 148강 원고 내 두 번째 벌칙 조문 귀속 불명확 보류. [개별 근거](production-evidence/exam80-generation-2/MS-016/001-5f6b9305c7479fafef5dbbdbd588cd0cefd62545abb8f8cb1c3fa952b81fcaf8.json) 및 작업 큐 참조.
 - 만료 임대 복구. 신규·교정 정식 이미지 없음. 공개316장, 전체19강 완료·147강 미완료 유지.
+
+## 2026-11-29 원고 범위 검토 체크포인트 19
+- 14·123·147강: 기존 도식 각 1장 재사용 확정. [MS-014](production-evidence/exam80-generation-2/MS-014/001-coverage-review-20261129.json) · [MS-123](production-evidence/exam80-generation-2/MS-123/001-coverage-review-20261129.json) · [MS-147](production-evidence/exam80-generation-2/MS-147/001-coverage-review-20261129.json)
+- 100·116·146강: 원고 전문 대조와 보완 후보 기록. [MS-100](production-evidence/exam80-generation-2/MS-100/001-coverage-review-20261129.json) · [MS-116](production-evidence/exam80-generation-2/MS-116/001-coverage-review-20261129.json) · [MS-146](production-evidence/exam80-generation-2/MS-146/001-coverage-review-20261129.json)
+- 94강 D10·D14·D17: [교정 명세](production-evidence/exam80-generation-2/MS-094/019-correction-text-spec.json) 기록. 109강 D09 적용범위 불명확으로 보류 유지.
+- 공개 316장, 전체 22강 완료·144강 미완료. 재사용 3장, 교정·신규 정식 0장.

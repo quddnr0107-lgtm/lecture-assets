@@ -1,0 +1,80 @@
+{
+  "lecture_id": "MS-014",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_11의2.txt",
+  "script_git_blob_sha": "49906f083cdf92e629a90f605941d497156b1946",
+  "script_sha256": "b7f929fe17a585a99ef9ff117af64a82833d4ce70ae1c37f04f4ca82a176a7ad",
+  "full_script_read": true,
+  "script_line_count": 88,
+  "script_topic_mapping": [
+    {
+      "lines": [
+        19,
+        39
+      ],
+      "topic": "요구와 필요 판단의 주체·자료·권한",
+      "diagrams": [
+        "MS-014-D01-editorial-v1"
+      ]
+    },
+    {
+      "lines": [
+        41,
+        51
+      ],
+      "topic": "특별 사유 예외와 응답 의무",
+      "diagrams": [
+        "MS-014-D01-editorial-v1"
+      ]
+    },
+    {
+      "lines": [
+        53,
+        85
+      ],
+      "topic": "목적 외 사용 금지와 정리",
+      "diagrams": [
+        "MS-014-D01-editorial-v1"
+      ]
+    }
+  ],
+  "existing_diagram_ids": [
+    "MS-014-D01-editorial-v1"
+  ],
+  "decision": {
+    "outcome": "reuse_only",
+    "reason": "기존 한 장에서 주체·요건·자료·예외·금지를 모두 구분. 반복 비유는 별도 도식 불필요."
+  },
+  "changed_artifacts_and_hashes": [],
+  "verified_published_assets": [
+    {
+      "id": "MS-014-D01-editorial-v1",
+      "files": {
+        "svg": {
+          "path": "military-service-act/lesson-014/diagrams/MS-014-D01-editorial-v1.svg",
+          "sha256": "5cf59342a38ea3acc952abdd44af55226eb23ac28cffaaa7f6387cbaf9af9a2f",
+          "git_blob_sha": "5d305518f92e2b3d3ce4a197bbc5545d2c947d57"
+        },
+        "webp": {
+          "path": "military-service-act/lesson-014/diagrams/MS-014-D01-editorial-v1.webp",
+          "sha256": "56965499330600ca401f50326cc672139882c37b306993e848460e911f0c59b7",
+          "git_blob_sha": "0dbb85da3cfc5500067348592af45ba3f7d2af38"
+        }
+      },
+      "dimensions": [
+        1600,
+        1120
+      ],
+      "lossless": true,
+      "visual_review": "기존 2026-11-28 전수 시각검수 동일 해시 유지. 실제 공개 파일 SHA-256·VP8L·SVG 문구 재확인.",
+      "prior_visual_review": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/REPORT.md"
+    }
+  ],
+  "previous_evidence_sha256": null,
+  "publication_commit_or_null": null,
+  "publication_parent": "539dc3ec6fbc1281f679ce9982a1be50136ea369",
+  "reviewed_date_kst": "2026-11-29",
+  "full_lecture_complete": true
+}
