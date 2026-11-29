@@ -66,16 +66,7 @@
     ]
   },
   "state": {
-    "active_run": {
-      "id": "dr-20261129-162632",
-      "started_at": "2026-11-29T16:26:32+09:00",
-      "lease_expires_at": "2026-11-29T18:26:32+09:00",
-      "claimed_job_ids": [
-        "DR-068-D07-script-162632-precision",
-        "DR-075-D05-script-162632-precision"
-      ],
-      "mode": "single_coordinator_targeted_render"
-    },
+    "active_run": null,
     "last_successful_run": {
       "id": "dr-20261129-162632-visual",
       "status": "visual_checkpoint_completed",
@@ -111,7 +102,7 @@
     "coverage_reviews_queued": 14,
     "coverage_reviews_completed": 64,
     "confirmed_production_jobs": 244,
-    "diagrams_added_after_baseline": 83,
+    "diagrams_added_after_baseline": 85,
     "diagrams_revised_after_baseline": 159,
     "script_bindings_verified": 78,
     "last_correction": {
@@ -126,7 +117,7 @@
       "visual_review": "3 rendered PNGs visually checked: no clipping or overlap"
     },
     "production_jobs_queued": 0,
-    "production_jobs_qa": 0,
+    "production_jobs_qa": 2,
     "production_jobs_completed": 244,
     "production_jobs_running": 2,
     "full_audit": {
@@ -1947,14 +1938,15 @@
       "title": "예비군 교육훈련 훈령 제24조, 예비군훈련 연기",
       "priority": 33,
       "status": "queued",
-      "existing_diagram_count": 6,
+      "existing_diagram_count": 7,
       "existing_diagram_ids": [
         "DR-068-D01",
         "DR-068-D02",
         "DR-068-D03",
         "DR-068-D04",
         "DR-068-D05",
-        "DR-068-D06"
+        "DR-068-D06",
+        "DR-068-D07"
       ],
       "article_keys": [
         "2-24"
@@ -1992,12 +1984,13 @@
       "title": "예비군 교육훈련 훈령 제31조, 기타",
       "priority": 34,
       "status": "queued",
-      "existing_diagram_count": 4,
+      "existing_diagram_count": 5,
       "existing_diagram_ids": [
         "DR-075-D01",
         "DR-075-D02",
         "DR-075-D03",
-        "DR-075-D04"
+        "DR-075-D04",
+        "DR-075-D05"
       ],
       "article_keys": [
         "2-31"
@@ -17988,10 +17981,30 @@
           ]
         }
       ],
-      "status": "running",
-      "claimed_by": "dr-20261129-162632",
-      "claimed_at": "2026-11-29T16:26:32+09:00",
-      "lease_expires_at": "2026-11-29T18:26:32+09:00"
+      "status": "qa",
+      "claimed_by": null,
+      "claimed_at": null,
+      "lease_expires_at": null,
+      "outputs": [
+        {
+          "path": "defense-directives/lesson-068/diagrams/DR-068-D07-editorial-v1.svg",
+          "bytes": 6247,
+          "sha256": "80e5ad73c8c8447bc6d4595ed4ea7f34e47e4f76b61011f23c89aa82b7e2fd6d"
+        },
+        {
+          "path": "defense-directives/lesson-068/diagrams/DR-068-D07-editorial-v1.png",
+          "bytes": 155277,
+          "sha256": "9503d4fce50f72e41a16fc5330bf3eb40dbe03630c8cbfa6b9e10149f55d2364"
+        },
+        {
+          "path": "defense-directives/lesson-068/diagrams/DR-068-D07-editorial-v1.webp",
+          "bytes": 48798,
+          "sha256": "e1b20a04db66884d5d98c299f607974c44c649a3ec342a87aab736c5d73f627f"
+        }
+      ],
+      "layout_errors": [],
+      "png_webp_pixel_equal": true,
+      "visual_review": "pending"
     },
     {
       "id": "DR-075-D05-script-162632-precision",
@@ -18021,10 +18034,30 @@
           ]
         }
       ],
-      "status": "running",
-      "claimed_by": "dr-20261129-162632",
-      "claimed_at": "2026-11-29T16:26:32+09:00",
-      "lease_expires_at": "2026-11-29T18:26:32+09:00"
+      "status": "qa",
+      "claimed_by": null,
+      "claimed_at": null,
+      "lease_expires_at": null,
+      "outputs": [
+        {
+          "path": "defense-directives/lesson-075/diagrams/DR-075-D05-editorial-v1.svg",
+          "bytes": 6426,
+          "sha256": "c3de2f41379d7f9b77313a500adb5c17a68db056b09eb2fddf505eee042336ec"
+        },
+        {
+          "path": "defense-directives/lesson-075/diagrams/DR-075-D05-editorial-v1.png",
+          "bytes": 162654,
+          "sha256": "22ebf489b2eb90d4d6ccfb8f3c6884daa3f91c0cd52b12cbe34e468be4317c17"
+        },
+        {
+          "path": "defense-directives/lesson-075/diagrams/DR-075-D05-editorial-v1.webp",
+          "bytes": 49560,
+          "sha256": "73d76a773e40800e06ead5591d882ce67e1ed44ebda3ebb6877010d68ca19d5c"
+        }
+      ],
+      "layout_errors": [],
+      "png_webp_pixel_equal": true,
+      "visual_review": "pending"
     }
   ],
   "runs": [
@@ -19713,6 +19746,17 @@
         "DR-075-D05"
       ],
       "source_blobs_verified": true
+    },
+    {
+      "id": "dr-20261129-162632",
+      "status": "rendered_pending_visual_qa",
+      "new_diagrams": 2,
+      "revised_diagrams": 0,
+      "completed_reviews": 0,
+      "diagram_ids": [
+        "DR-068-D07",
+        "DR-075-D05"
+      ]
     }
   ],
   "exam": {

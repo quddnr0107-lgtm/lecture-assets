@@ -16485,6 +16485,77 @@
       }
     },
     {
+      "lessonId": "DR-068",
+      "articleKey": "2-24",
+      "title": "질병·위독·사망의 대상 조건",
+      "subtitle": "별표 7에서 질병 상태와 가족 범위를 구분한다.",
+      "layout": "equal",
+      "left": {
+        "title": "질병·심신장애",
+        "subtitle": "별표 7",
+        "items": [
+          {
+            "label": "상태",
+            "text": "훈련일 입원 중 또는 거동 불가",
+            "bold": true
+          },
+          {
+            "label": "보호",
+            "text": "보호가 필요한 정신질환",
+            "bold": true
+          },
+          {
+            "label": "명백한 질병",
+            "text": "훈련일이 포함된 진단서 제출",
+            "bold": true
+          }
+        ]
+      },
+      "right": {
+        "title": "위독·사망",
+        "subtitle": "별표 7",
+        "items": [
+          {
+            "label": "위독",
+            "text": "직계가족·배우자의 부모 / 본인 외 간호할 사람 없음",
+            "bold": true
+          },
+          {
+            "label": "사망",
+            "text": "위독보다 넓은 범위: 형제자매·큰아버지·고모·이모·외삼촌 등",
+            "bold": true
+          },
+          {
+            "label": "기간",
+            "text": "사망일부터 소집일 포함 7일까지 중복",
+            "bold": true
+          }
+        ]
+      },
+      "sourceClauses": [
+        "제7항",
+        "별표 7"
+      ],
+      "note": "사망 대상 예시는 원고에 제시된 범위이며 전체 목록이 아니다.",
+      "sourceArticle": "교육훈련 훈령 제24조",
+      "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000286712#J24-0:0",
+      "sourceVersion": "국방부훈령 제3216호",
+      "effectiveDate": "2026-10-14",
+      "scriptRef": "DR-068",
+      "scriptEvidence": {
+        "source_git_blob": "e5c42e57538e0dcee9e331e1e1037067afb6cb61",
+        "source_sha256": "809552e2e5aba26f46eefb75d70135eaa72585edcd7c05d737abb532812462cd",
+        "lines": [
+          161,
+          169,
+          171,
+          173,
+          175
+        ]
+      },
+      "evidence": []
+    },
+    {
       "lessonId": "DR-069",
       "articleKey": "2-25",
       "title": "훈련 지원요소의 관리",
@@ -17897,6 +17968,81 @@
           133
         ]
       }
+    },
+    {
+      "lessonId": "DR-075",
+      "articleKey": "2-31",
+      "title": "입·퇴소 수송 책임의 구분",
+      "subtitle": "소집부대의 호송 기준과 개별 이동 지원을 구분한다.",
+      "layout": "equal",
+      "left": {
+        "title": "수송·호송",
+        "subtitle": "제1항제1·2호",
+        "items": [
+          {
+            "label": "단체수송",
+            "text": "입소 시 차량수송한 경우 퇴소 차량도 부대 마련",
+            "bold": true
+          },
+          {
+            "label": "일반",
+            "text": "입·퇴소 모두 군부대~4차선 도로",
+            "bold": true
+          },
+          {
+            "label": "예외",
+            "text": "전방 군단·지역방위사단 지역은 국도 2차선까지",
+            "bold": true
+          }
+        ]
+      },
+      "right": {
+        "title": "소집부대·호송단",
+        "subtitle": "제1항제2·3호",
+        "items": [
+          {
+            "label": "개별 입·퇴소",
+            "text": "소집부대장 책임: 혼잡지역 안내, 가까운 역·터미널까지 군 차량 지원",
+            "bold": true
+          },
+          {
+            "label": "안전",
+            "text": "운행 감독관 탑승",
+            "bold": true
+          },
+          {
+            "label": "호송단",
+            "text": "집결지 질서유지·이동 안내",
+            "bold": true
+          }
+        ]
+      },
+      "sourceClauses": [
+        "제1항제1호",
+        "제1항제2호",
+        "제1항제3호"
+      ],
+      "note": "군·병무청 수송·호송 시범식 토의는 연 1회 이상.",
+      "sourceArticle": "교육훈련 훈령 제31조",
+      "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000286712#J31-0:0",
+      "sourceVersion": "국방부훈령 제3216호",
+      "effectiveDate": "2026-10-14",
+      "scriptRef": "DR-075",
+      "scriptEvidence": {
+        "source_git_blob": "bf26c40e283b35bc4cb110b897f77ee75f331c82",
+        "source_sha256": "cc78d9579f52efb7d62592a876d5d581628f6b00f51138dce2013c1d7fcac5be",
+        "lines": [
+          21,
+          25,
+          35,
+          39,
+          41,
+          45,
+          49,
+          51
+        ]
+      },
+      "evidence": []
     },
     {
       "lessonId": "DR-076",
