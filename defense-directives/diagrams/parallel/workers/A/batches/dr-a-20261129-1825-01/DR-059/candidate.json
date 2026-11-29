@@ -1,0 +1,414 @@
+{
+  "schema_version": 1,
+  "generation": "dr-exam80-parallel-20261129-v1",
+  "worker_key": "A",
+  "batch_id": "dr-a-20261129-1825-01",
+  "lesson_id": "DR-059",
+  "base_main_commit": "5cbe5a2b5cc03b81cb4032dfac54bac32e4d046b",
+  "script_git_blob_sha": "2c8e8e9e2688b980ded7df4f24b6e4ac21edb8b8",
+  "script_sha256": "c9cb3dcfabb360af5861983aeccbd4bb7a611f23babc26a52daec2c07e3d90a9",
+  "source_ranges": [
+    [
+      1,
+      137
+    ]
+  ],
+  "learning_purpose": "간부교육의 분류·통제·학급·대상·교육 유형의 원고 대응 보완",
+  "style_version": "editorial-v1",
+  "deduplication_key": "DR-059|c9cb3dcfabb360af5861983aeccbd4bb7a611f23babc26a52daec2c07e3d90a9|full|coverage-review|editorial-v1",
+  "existing_diagram_hashes": [
+    {
+      "diagram_id": "DR-059-D01",
+      "svg": "9ec7f4d72c08d251785c591b31a195200bac76a1d130abbe2f7ec06b52a2b9c7",
+      "png": "b29101bd05cada1bc0e7cdecb8a55d510b98091e2997342e4f3d3768f7918936",
+      "webp": "97f3de2e7a3394168290c5d658b709378b2b40ae715be230d05d6a1b440b4285"
+    },
+    {
+      "diagram_id": "DR-059-D02",
+      "svg": "a8141a77ce4dadcb706deb3a8812b8e067b9ad49f1255dfe6f1357e820e7281c",
+      "png": "9634a4a405484b263018eb7c07a94c0bf20abac651c595d2dd2b1e2f6bc4ebfd",
+      "webp": "8cfa60821a7f364520437517852d5c4644d6bd0456a7f30136774762fdc9350d"
+    }
+  ],
+  "existing_max": 2,
+  "changes": [
+    {
+      "diagram_id": "DR-059-D01",
+      "operation": "modify",
+      "source_ranges": [
+        [
+          15,
+          17
+        ],
+        [
+          25,
+          33
+        ],
+        [
+          55,
+          67
+        ]
+      ],
+      "learning_purpose": "부대교육과 학교교육의 통제·대상·방법 구분",
+      "deduplication_key": "DR-059|c9cb3dcfabb360af5861983aeccbd4bb7a611f23babc26a52daec2c07e3d90a9|15-17,25-33,55-67|부대교육과 학교교육의 통제·대상·방법 구분|editorial-v1",
+      "before": {
+        "title": "부대교육과 학교교육",
+        "subtitle": "간부교육은 대상과 방법에 따라 두 가지로 나뉜다.",
+        "left": {
+          "title": "부대교육",
+          "subtitle": "제2항",
+          "items": [
+            {
+              "label": "대상",
+              "text": "동원실무자·예비군지휘관·행정담당군무원·소대장",
+              "bold": false
+            },
+            {
+              "label": "소집교육",
+              "text": "군단장급 이하 부대장 통제, 훈련 개시 전 실시",
+              "bold": false
+            },
+            {
+              "label": "수시·기회교육",
+              "text": "각급 지휘관이 필요시 소집·방문 등으로 실시",
+              "bold": false
+            }
+          ]
+        },
+        "right": {
+          "title": "학교교육",
+          "subtitle": "제3항",
+          "items": [
+            {
+              "label": "통제",
+              "text": "각 군 참모총장·해병대사령관",
+              "bold": false
+            },
+            {
+              "label": "위탁 가능",
+              "text": "예비전력교육단 등 별도 교육기관에 위탁",
+              "bold": false
+            },
+            {
+              "label": "유형",
+              "text": "부임·보수·직무·양성교육",
+              "bold": false
+            }
+          ]
+        },
+        "note": ""
+      },
+      "source_delta": {
+        "lessonId": "DR-059",
+        "articleKey": "2-15",
+        "title": "부대교육과 학교교육",
+        "subtitle": "간부교육은 대상과 방법에 따라 두 가지로 나뉜다.",
+        "layout": "split",
+        "left": {
+          "title": "부대교육",
+          "subtitle": "제2항",
+          "items": [
+            {
+              "label": "대상",
+              "text": "동원실무자·예비군지휘관·행정담당군무원·소대장",
+              "bold": false
+            },
+            {
+              "label": "소집교육",
+              "text": "군단장급 이하 부대장 통제, 훈련개시 전 실시",
+              "bold": false
+            },
+            {
+              "label": "수시·기회교육",
+              "text": "각급 제대 지휘관이 필요하다고 인정할 때 소집·방문 등",
+              "bold": false
+            }
+          ]
+        },
+        "right": {
+          "title": "학교교육",
+          "subtitle": "제3항",
+          "items": [
+            {
+              "label": "통제",
+              "text": "각 군 참모총장 (해병대: 해병대사령관)",
+              "bold": false
+            },
+            {
+              "label": "위탁 가능",
+              "text": "별도 교육기관에 위탁 가능",
+              "bold": false
+            },
+            {
+              "label": "유형",
+              "text": "부임·보수·직무·양성교육",
+              "bold": false
+            }
+          ]
+        },
+        "sourceArticle": "교육훈련 훈령 제15조",
+        "sourceClauses": [
+          "제1항",
+          "제2항",
+          "제3항"
+        ],
+        "note": "",
+        "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000286712#J15-0:0",
+        "sourceVersion": "국방부훈령 제3216호",
+        "effectiveDate": "2026-10-14",
+        "scriptRef": "DR-059",
+        "scriptEvidence": {
+          "source_git_blob": "2c8e8e9e2688b980ded7df4f24b6e4ac21edb8b8",
+          "source_sha256": "c9cb3dcfabb360af5861983aeccbd4bb7a611f23babc26a52daec2c07e3d90a9",
+          "lines": [
+            15,
+            17,
+            25,
+            33,
+            55,
+            67
+          ],
+          "ranges": [
+            [
+              15,
+              17
+            ],
+            [
+              25,
+              33
+            ],
+            [
+              55,
+              67
+            ]
+          ]
+        }
+      },
+      "visual_qa": "pending"
+    },
+    {
+      "diagram_id": "DR-059-D03",
+      "operation": "add",
+      "source_ranges": [
+        [
+          33,
+          45
+        ],
+        [
+          53,
+          57
+        ],
+        [
+          125,
+          127
+        ]
+      ],
+      "learning_purpose": "소집교육의 학급 편성과 수시·기회교육 비교",
+      "deduplication_key": "DR-059|c9cb3dcfabb360af5861983aeccbd4bb7a611f23babc26a52daec2c07e3d90a9|33-45,53-57,125-127|소집교육의 학급 편성과 수시·기회교육 비교|editorial-v1",
+      "before": null,
+      "source_delta": {
+        "lessonId": "DR-059",
+        "articleKey": "2-15",
+        "layout": "split",
+        "sourceArticle": "교육훈련 훈령 제15조",
+        "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000286712#J15-0:0",
+        "sourceVersion": "국방부훈령 제3216호",
+        "effectiveDate": "2026-10-14",
+        "scriptRef": "DR-059",
+        "title": "소집교육과 수시·기회교육",
+        "subtitle": "직책별 학급·통제권자·실시 시점을 구분한다.",
+        "sourceClauses": [
+          "제2항제1호",
+          "제2항제2호"
+        ],
+        "left": {
+          "title": "소집교육",
+          "subtitle": "제2항제1호",
+          "items": [
+            {
+              "label": "학급",
+              "text": "직무교육반·소대장반·중대장반·대대장반 등",
+              "bold": false
+            },
+            {
+              "label": "통제",
+              "text": "군단장급 이하 부대장",
+              "bold": true
+            },
+            {
+              "label": "시점",
+              "text": "훈련개시 전",
+              "bold": true
+            }
+          ]
+        },
+        "right": {
+          "title": "수시·기회교육",
+          "subtitle": "제2항제2호",
+          "items": [
+            {
+              "label": "판단",
+              "text": "각급 제대 지휘관",
+              "bold": false
+            },
+            {
+              "label": "시점",
+              "text": "필요하다고 인정될 때",
+              "bold": true
+            },
+            {
+              "label": "방법",
+              "text": "소집·방문 등",
+              "bold": false
+            }
+          ]
+        },
+        "note": "소집교육의 시점은 혹한기·혹서기가 아니다.",
+        "scriptEvidence": {
+          "source_git_blob": "2c8e8e9e2688b980ded7df4f24b6e4ac21edb8b8",
+          "source_sha256": "c9cb3dcfabb360af5861983aeccbd4bb7a611f23babc26a52daec2c07e3d90a9",
+          "lines": [
+            33,
+            45,
+            53,
+            57,
+            125,
+            127
+          ],
+          "ranges": [
+            [
+              33,
+              45
+            ],
+            [
+              53,
+              57
+            ],
+            [
+              125,
+              127
+            ]
+          ]
+        }
+      },
+      "visual_qa": "pending"
+    },
+    {
+      "diagram_id": "DR-059-D04",
+      "operation": "add",
+      "source_ranges": [
+        [
+          89,
+          107
+        ],
+        [
+          109,
+          116
+        ],
+        [
+          131,
+          132
+        ]
+      ],
+      "learning_purpose": "직무교육과 양성교육 대상·목적·방법 비교",
+      "deduplication_key": "DR-059|c9cb3dcfabb360af5861983aeccbd4bb7a611f23babc26a52daec2c07e3d90a9|89-107,109-116,131-132|직무교육과 양성교육 대상·목적·방법 비교|editorial-v1",
+      "before": null,
+      "source_delta": {
+        "lessonId": "DR-059",
+        "articleKey": "2-15",
+        "layout": "split",
+        "sourceArticle": "교육훈련 훈령 제15조",
+        "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000286712#J15-0:0",
+        "sourceVersion": "국방부훈령 제3216호",
+        "effectiveDate": "2026-10-14",
+        "scriptRef": "DR-059",
+        "title": "직무교육과 양성교육",
+        "subtitle": "학교교육의 나머지 두 유형을 대상과 목적으로 구별한다.",
+        "sourceClauses": [
+          "제3항제3호",
+          "제3항제4호"
+        ],
+        "left": {
+          "title": "직무교육",
+          "subtitle": "제3항제3호",
+          "items": [
+            {
+              "label": "대상",
+              "text": "현역간부·예비군 지휘관·행정담당군무원",
+              "bold": true
+            },
+            {
+              "label": "목적",
+              "text": "동원 및 예비군 업무 이해 증진·업무수행 능력 함양",
+              "bold": false
+            }
+          ]
+        },
+        "right": {
+          "title": "양성교육",
+          "subtitle": "제3항제4호",
+          "items": [
+            {
+              "label": "대상",
+              "text": "현역간부·군무원",
+              "bold": true
+            },
+            {
+              "label": "목적",
+              "text": "동원 및 예비군 기본지식 함양",
+              "bold": false
+            },
+            {
+              "label": "방법",
+              "text": "양성교육 과정에 포함하여 실시할 수 있음",
+              "bold": false
+            }
+          ]
+        },
+        "note": "직무교육 대상에 분대장은 없다.",
+        "scriptEvidence": {
+          "source_git_blob": "2c8e8e9e2688b980ded7df4f24b6e4ac21edb8b8",
+          "source_sha256": "c9cb3dcfabb360af5861983aeccbd4bb7a611f23babc26a52daec2c07e3d90a9",
+          "lines": [
+            89,
+            107,
+            109,
+            116,
+            131,
+            132
+          ],
+          "ranges": [
+            [
+              89,
+              107
+            ],
+            [
+              109,
+              116
+            ],
+            [
+              131,
+              132
+            ]
+          ]
+        }
+      },
+      "visual_qa": "pending"
+    }
+  ],
+  "review_result": {
+    "script_blob_matches": true,
+    "content_review": "full_script_compared",
+    "existing_reuse": [
+      "DR-059-D02"
+    ],
+    "findings": [
+      "D01 통제 주체 표현 보완, 소집교육 학급 비교 및 직무·양성교육 누락 보완",
+      "D02 부임·보수교육 대상 및 주기 일치(69~85행)"
+    ],
+    "render_status": "pending",
+    "visual_qa": "pending",
+    "canonical_completion": false
+  },
+  "status": "candidate_submitted_pending_render"
+}
