@@ -9233,37 +9233,37 @@
     {
       "lessonId": "DR-044",
       "articleKey": "2-2",
-      "title": "보충훈련과 이월훈련",
-      "subtitle": "훈련의 차수와 훈련이 넘어가는 연도는 서로 다른 기준이다.",
+      "title": "보충훈련·위임훈련·이월훈련",
+      "subtitle": "미이수 훈련의 재부과와 권한 위임을 구분한다.",
       "layout": "equal",
       "left": {
-        "title": "보충훈련",
-        "subtitle": "제11호",
+        "title": "미이수 훈련",
+        "subtitle": "제11호·제13호",
         "items": [
           {
-            "label": "1차 미이수",
-            "text": "최초 부과된 훈련을 이수하지 못함",
-            "bold": false
+            "label": "보충훈련",
+            "text": "1차 미이수 시 2차 및 3차 부과",
+            "bold": true
           },
           {
-            "label": "2차 · 3차",
-            "text": "의무 이행을 위해 추가 부과하는 훈련",
-            "bold": false
+            "label": "연도 이월훈련",
+            "text": "해당 연도 미이수 → 다음 연도 부과",
+            "bold": true
           }
         ]
       },
       "right": {
-        "title": "이월훈련",
-        "subtitle": "제13호",
+        "title": "위임훈련",
+        "subtitle": "제12호",
         "items": [
           {
-            "label": "해당 연도 미이수",
-            "text": "그해에 이수하지 못한 훈련",
-            "bold": false
+            "label": "권한",
+            "text": "훈련시행의 권한을 예하부대에 위임",
+            "bold": true
           },
           {
-            "label": "다음 연도",
-            "text": "다음 해로 이월하여 부과",
+            "label": "구분",
+            "text": "미이수 여부와 관계없는 권한의 제도",
             "bold": false
           }
         ]
@@ -9271,23 +9271,301 @@
       "sourceArticle": "교육훈련 훈령 제2조",
       "sourceClauses": [
         "제11호",
+        "제12호",
         "제13호"
       ],
-      "note": "",
-      "evidence": [
-        {
-          "claim": "11. \"보충훈련\"",
-          "quote": "11. \"보충훈련\"이란 예비군에게 최초 부과되는 훈련인 1차 훈련을 이수하지 못하였을 경우 부과되는 2차 및 3차 훈련이다."
-        },
-        {
-          "claim": "13. \"연도 이월훈련\"",
-          "quote": "13. \"연도 이월훈련\"이란 해당 연도에 이수하지 못한 훈련이 다음연도로 이월되어 부과되는 훈련을 말한다. (이하 \"이월훈련\"이라고 한다.)"
-        }
-      ],
+      "note": "보충·이월은 훈련의 부과, 위임은 권한의 이동.",
+      "evidence": [],
       "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000286712#J2-0:0",
       "sourceVersion": "국방부훈령 제3216호",
       "effectiveDate": "2026-10-14",
-      "scriptRef": "DR-044"
+      "scriptRef": "DR-044",
+      "scriptEvidence": {
+        "source_git_blob": "2df67c82efdd9706bb32375ef99c6536575348de",
+        "source_sha256": "0206905eb062e524f80223e7a012eef9608ecf3d66b9d9d97cb9f52582b9a935",
+        "lines": [
+          165,
+          169,
+          173,
+          181,
+          185
+        ]
+      }
+    },
+    {
+      "lessonId": "DR-044",
+      "articleKey": "2-2",
+      "title": "교육훈련의 범위와 훈련 대상",
+      "subtitle": "교육훈련·동원·지역·간부교육의 기준을 구분한다.",
+      "layout": "equal",
+      "left": {
+        "title": "교육훈련·동원",
+        "subtitle": "제1호·제2호",
+        "items": [
+          {
+            "label": "교육훈련",
+            "text": "편성된 예비군 교육훈련 + 업무 종사자 간부교육",
+            "bold": false
+          },
+          {
+            "label": "동원예비군훈련",
+            "text": "간부 1~6년차 / 병 1~4년차",
+            "bold": true
+          }
+        ]
+      },
+      "right": {
+        "title": "지역훈련·간부교육",
+        "subtitle": "제3호·제4호",
+        "items": [
+          {
+            "label": "기본훈련",
+            "text": "예비군법에 따른 임무수행 필수과목",
+            "bold": false
+          },
+          {
+            "label": "작계훈련",
+            "text": "거주지나 직장일대",
+            "bold": true
+          },
+          {
+            "label": "간부교육",
+            "text": "직무수행 능력 향상: 부대 교육 및 학교 교육",
+            "bold": false
+          }
+        ]
+      },
+      "sourceArticle": "교육훈련 훈령 제2조",
+      "sourceClauses": [
+        "제1호",
+        "제2호",
+        "제3호",
+        "제4호"
+      ],
+      "note": "'직장일대'와 '부대 및 학교'를 구분한다.",
+      "evidence": [],
+      "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000286712#J2-0:0",
+      "sourceVersion": "국방부훈령 제3216호",
+      "effectiveDate": "2026-10-14",
+      "scriptRef": "DR-044",
+      "scriptEvidence": {
+        "source_git_blob": "2df67c82efdd9706bb32375ef99c6536575348de",
+        "source_sha256": "0206905eb062e524f80223e7a012eef9608ecf3d66b9d9d97cb9f52582b9a935",
+        "lines": [
+          23,
+          39,
+          51,
+          79,
+          89,
+          93,
+          103
+        ]
+      }
+    },
+    {
+      "lessonId": "DR-044",
+      "articleKey": "2-2",
+      "title": "수임군부대장과 훈련 선택제도",
+      "subtitle": "권한의 정의와 예비군이 선택하는 세 제도를 구분한다.",
+      "layout": "equal",
+      "left": {
+        "title": "수임군부대장",
+        "subtitle": "제7호",
+        "items": [
+          {
+            "label": "교육훈련 훈령",
+            "text": "국방부장관으로부터 관리·운용 권한을 위임받은 군 부대장",
+            "bold": true
+          },
+          {
+            "label": "조직·편성 훈령",
+            "text": "지휘·관리·운용",
+            "bold": false
+          }
+        ]
+      },
+      "right": {
+        "title": "선택제도",
+        "subtitle": "제8~10호",
+        "items": [
+          {
+            "label": "자율선택",
+            "text": "홈페이지·앱의 소속부대 공시 일정 중 일자 선택",
+            "bold": true
+          },
+          {
+            "label": "휴일훈련",
+            "text": "휴일에 훈련",
+            "bold": false
+          },
+          {
+            "label": "전국단위훈련",
+            "text": "전국에서 원하는 훈련장 신청",
+            "bold": true
+          }
+        ]
+      },
+      "sourceArticle": "교육훈련 훈령 제2조",
+      "sourceClauses": [
+        "제7호",
+        "제8호",
+        "제9호",
+        "제10호"
+      ],
+      "note": "자율선택은 소속부대 일정, 전국단위는 훈련장.",
+      "evidence": [],
+      "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000286712#J2-0:0",
+      "sourceVersion": "국방부훈령 제3216호",
+      "effectiveDate": "2026-10-14",
+      "scriptRef": "DR-044",
+      "scriptEvidence": {
+        "source_git_blob": "2df67c82efdd9706bb32375ef99c6536575348de",
+        "source_sha256": "0206905eb062e524f80223e7a012eef9608ecf3d66b9d9d97cb9f52582b9a935",
+        "lines": [
+          135,
+          139,
+          143,
+          145,
+          147,
+          149,
+          153,
+          157
+        ]
+      }
+    },
+    {
+      "lessonId": "DR-044",
+      "articleKey": "2-2",
+      "title": "자원관리부대·소집부대·원격교육",
+      "subtitle": "부대의 성격과 원격교육의 전제를 구분한다.",
+      "layout": "equal",
+      "left": {
+        "title": "부대의 정의",
+        "subtitle": "제14·15호",
+        "items": [
+          {
+            "label": "자원관리부대",
+            "text": "통상 수임군부대 예하의 대대급 관리부대",
+            "bold": true
+          },
+          {
+            "label": "소집부대",
+            "text": "동원 지정 보직에 따른 임무수행 단위부대",
+            "bold": false
+          }
+        ]
+      },
+      "right": {
+        "title": "구분 기준",
+        "subtitle": "제15·16호",
+        "items": [
+          {
+            "label": "소집부대 규모",
+            "text": "통상 전투부대 대대급 / 전투근무지원부대 중대급",
+            "bold": false
+          },
+          {
+            "label": "원격교육",
+            "text": "인터넷 등 기술 이용, 시간적·공간적 원격성",
+            "bold": true
+          }
+        ]
+      },
+      "sourceArticle": "교육훈련 훈령 제2조",
+      "sourceClauses": [
+        "제14호",
+        "제15호",
+        "제16호"
+      ],
+      "note": "원격성은 동시성이 아니다.",
+      "evidence": [],
+      "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000286712#J2-0:0",
+      "sourceVersion": "국방부훈령 제3216호",
+      "effectiveDate": "2026-10-14",
+      "scriptRef": "DR-044",
+      "scriptEvidence": {
+        "source_git_blob": "2df67c82efdd9706bb32375ef99c6536575348de",
+        "source_sha256": "0206905eb062e524f80223e7a012eef9608ecf3d66b9d9d97cb9f52582b9a935",
+        "lines": [
+          191,
+          201,
+          205,
+          213,
+          217,
+          227
+        ]
+      }
+    },
+    {
+      "lessonId": "DR-044",
+      "articleKey": "2-2",
+      "title": "상비예비군과 훈련 참가비",
+      "subtitle": "평시 소집의 기간 경계와 참가비 구성요소를 구분한다.",
+      "layout": "equal",
+      "left": {
+        "title": "상비예비군",
+        "subtitle": "제17호",
+        "items": [
+          {
+            "label": "선발·소집",
+            "text": "예비역 장교·준사관·부사관·병 중 선발, 평시 소집",
+            "bold": false
+          },
+          {
+            "label": "단기",
+            "text": "연간 30일 이내",
+            "bold": true
+          },
+          {
+            "label": "장기",
+            "text": "연간 30일 초과 180일 이내",
+            "bold": true
+          }
+        ]
+      },
+      "right": {
+        "title": "훈련 참가비",
+        "subtitle": "제18호",
+        "items": [
+          {
+            "label": "지급 대상",
+            "text": "훈련에 참석하는 개인",
+            "bold": false
+          },
+          {
+            "label": "포함 비용",
+            "text": "훈련비·급식비·교통비",
+            "bold": true
+          },
+          {
+            "label": "혼동 주의",
+            "text": "숙박비가 아님",
+            "bold": false
+          }
+        ]
+      },
+      "sourceArticle": "교육훈련 훈령 제2조",
+      "sourceClauses": [
+        "제17호",
+        "제18호"
+      ],
+      "note": "30일은 단기에 포함된다.",
+      "evidence": [],
+      "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000286712#J2-0:0",
+      "sourceVersion": "국방부훈령 제3216호",
+      "effectiveDate": "2026-10-14",
+      "scriptRef": "DR-044",
+      "scriptEvidence": {
+        "source_git_blob": "2df67c82efdd9706bb32375ef99c6536575348de",
+        "source_sha256": "0206905eb062e524f80223e7a012eef9608ecf3d66b9d9d97cb9f52582b9a935",
+        "lines": [
+          231,
+          235,
+          241,
+          251,
+          263
+        ]
+      }
     },
     {
       "lessonId": "DR-045",
@@ -10811,26 +11089,26 @@
       "lessonId": "DR-055",
       "articleKey": "2-11",
       "title": "성과위주 훈련과 권한 위임",
-      "subtitle": "평가·인센티브의 담당과 훈련 위임의 범위를 구분한다.",
-      "layout": "split",
+      "subtitle": "임무에 맞는 훈련과 성과평가·위임 권한을 연결한다.",
+      "layout": "equal",
       "left": {
-        "title": "성과위주 훈련",
-        "subtitle": "제2항",
+        "title": "훈련·성과 원칙",
+        "subtitle": "제1·2항",
         "items": [
           {
-            "label": "방법",
-            "text": "측정식 합격제·과학화 장비 활용 가능",
+            "label": "세부과제",
+            "text": "전·평시 임무에 맞게, 각 군 참모총장 선정",
             "bold": false
           },
           {
-            "label": "평가·인센티브",
-            "text": "객관적 기준 적용, 세부방법은 각 군에 위임",
+            "label": "성과·평가",
+            "text": "측정식 합격제·과학화 장비 가능, 평가·인센티브 각 군 위임",
             "bold": false
           },
           {
             "label": "일일훈련",
-            "text": "16:00 이전 퇴소를 지양",
-            "bold": false
+            "text": "16:00 이전 퇴소 지양",
+            "bold": true
           }
         ]
       },
@@ -10840,40 +11118,38 @@
         "items": [
           {
             "label": "권한자",
-            "text": "수임군부대장이 일부 또는 전부 위임 가능",
-            "bold": false
+            "text": "수임군부대장: 일부 또는 전부 위임 가능",
+            "bold": true
           },
           {
             "label": "제외",
-            "text": "입영훈련은 위임 대상에서 제외",
-            "bold": false
+            "text": "입영훈련 제외",
+            "bold": true
           }
         ]
       },
       "sourceArticle": "교육훈련 훈령 제11조",
       "sourceClauses": [
+        "제1항",
         "제2항",
         "제4항"
       ],
-      "note": "",
-      "evidence": [
-        {
-          "claim": "측정식 합격제",
-          "quote": "1. 실전적인 예비군훈련과 훈련의 성과를 극대화 하고, 예비군의 자발적인 훈련참여를 유도하기 위해 측정식 합격제 훈련 및 과학화 장비 등을 활용한 훈련을 실시할 수 있다."
-        },
-        {
-          "claim": "16:00 이전",
-          "quote": "2. 부대별 여건을 고려 객관적이고 투명한 평가기준을 적용하고, 평가방법 및 인센티브 부여는 각 군에 위임하며, 일일단위 훈련의 경우 16:00 이전 퇴소를 지양한다."
-        },
-        {
-          "claim": "④ 수임군부대장",
-          "quote": "④ 수임군부대장은 예비군부대의 훈련성과를 제고하기 위하여 입영훈련을 제외한 훈련에 대해 해당 부대의 예비군지휘관에게 일부 또는 전부의 훈련에 대한 권한을 위임하여 자율적으로 훈련을 실시할 수 있다."
-        }
-      ],
+      "note": "해병대의 세부과제는 해병대사령관이 선정.",
+      "evidence": [],
       "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000286712#J11-0:0",
       "sourceVersion": "국방부훈령 제3216호",
       "effectiveDate": "2026-10-14",
-      "scriptRef": "DR-055"
+      "scriptRef": "DR-055",
+      "scriptEvidence": {
+        "source_git_blob": "c7dfe75b40d8cda2f6bc6892e22bd692d36fd348",
+        "source_sha256": "4003dd22ad3f58e08c5f77da50ab1f13e8c0fc5f9c6ad3e50abe941f2e3a4fa5",
+        "lines": [
+          25,
+          41,
+          49,
+          134
+        ]
+      }
     },
     {
       "lessonId": "DR-055",
@@ -10948,46 +11224,46 @@
       "lessonId": "DR-055",
       "articleKey": "2-11",
       "title": "직장 위임훈련의 승인 흐름",
-      "subtitle": "위임심사·준비사열·연간계획 승인을 거쳐 지휘관 책임으로 시행한다.",
-      "layout": "split",
+      "subtitle": "심사 기준과 준비사열부터 승인 후 시행까지 구분한다.",
+      "layout": "equal",
       "left": {
         "title": "위임 결정까지",
-        "subtitle": "제4항제1호·제2호",
+        "subtitle": "제4항제1·2호",
         "items": [
           {
-            "label": "위임심사",
-            "text": "교관·조교, 교보재, 수용 가능한 훈련장 확보",
+            "label": "심사기준",
+            "text": "교관·조교, 교육장비·교보재, 수용 가능한 훈련장",
             "bold": false
           },
           {
-            "label": "준비사열",
-            "text": "훈련 개시 전 수임군부대장이 실시",
-            "bold": false
+            "label": "기준 결정·준비사열",
+            "text": "수임군부대장 / 해당 연도 훈련 개시 전",
+            "bold": true
           },
           {
             "label": "결정",
-            "text": "수임군부대장이 훈련 위임 여부 결정",
+            "text": "훈련 위임 여부 결정",
             "bold": false
           }
         ]
       },
       "right": {
         "title": "결정 후 시행",
-        "subtitle": "제4항제3호·제5항",
+        "subtitle": "제4항제3호가목",
         "items": [
           {
             "label": "연간계획",
-            "text": "수임군부대장 승인 후 시행",
+            "text": "위임직장부대 자체 수립 → 수임군부대장 승인",
             "bold": false
           },
           {
             "label": "시행 책임",
-            "text": "직장예비군 지휘관 책임 하 훈련",
-            "bold": false
+            "text": "직장예비군 지휘관",
+            "bold": true
           },
           {
-            "label": "제5항 원격교육",
-            "text": "시행 여부·대상·과목·시간은 국방부 지침",
+            "label": "교관",
+            "text": "과제별 교관 자체 양성·활용",
             "bold": false
           }
         ]
@@ -10996,32 +11272,211 @@
       "sourceClauses": [
         "제4항제1호",
         "제4항제2호",
-        "제4항제3호",
-        "제5항"
+        "제4항제3호가목"
       ],
-      "note": "",
-      "evidence": [
-        {
-          "claim": "훈련 준비사열",
-          "quote": "1. 직장 예비군부대가 예비군 교육훈련을 위임받고자 할 때는 위임심사 기준의 조건을 갖추어야 하며, 해당 연도 훈련 개시 전 수임군부대장에 의해 훈련 준비사열을 실시하여 훈련 위임여부를 결정한다."
-        },
-        {
-          "claim": "위임교육 심사기준",
-          "quote": "2. 직장 예비군부대 위임교육 심사기준은 우수한 교관 및 조교 확보 여부, 교육장비 및 교보재(교육용 보조재) 구비여부, 해 직장부대 훈련대상 인원을 수용 가능한 훈련장 확보 등을 포함하여 수임군부대장이 결정한다."
-        },
-        {
-          "claim": "위임직장부대는",
-          "quote": "3. 위임직장부대는 연간 훈련계획을 수립하여 수임군부대장의 승인 후에 훈련을 시행해야 한다."
-        },
-        {
-          "claim": "⑤ 예비군훈련의 전부",
-          "quote": "⑤ 예비군훈련의 전부(감염병 등 특수한 상황이 발생한 경우) 또는 일부를 원격교육으로 시행할 경우, 원격교육 시행여부, 교육대상, 과목 및 시간은 국방부 지침으로 정한다."
-        }
-      ],
+      "note": "직장의 장이 아닌 직장예비군 지휘관 책임.",
+      "evidence": [],
       "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000286712#J11-0:0",
       "sourceVersion": "국방부훈령 제3216호",
       "effectiveDate": "2026-10-14",
-      "scriptRef": "DR-055"
+      "scriptRef": "DR-055",
+      "scriptEvidence": {
+        "source_git_blob": "c7dfe75b40d8cda2f6bc6892e22bd692d36fd348",
+        "source_sha256": "4003dd22ad3f58e08c5f77da50ab1f13e8c0fc5f9c6ad3e50abe941f2e3a4fa5",
+        "lines": [
+          138,
+          152,
+          154,
+          158,
+          160,
+          164
+        ]
+      }
+    },
+    {
+      "lessonId": "DR-055",
+      "articleKey": "2-11",
+      "title": "동원훈련 입소시각의 예외",
+      "subtitle": "군별 시각과 입소하는 부대에 따른 예외를 구분한다.",
+      "layout": "equal",
+      "left": {
+        "title": "Ⅰ형 입소",
+        "subtitle": "제3항",
+        "items": [
+          {
+            "label": "육군 쪽",
+            "text": "12:00",
+            "bold": true
+          },
+          {
+            "label": "해·공군 쪽",
+            "text": "13:00",
+            "bold": true
+          }
+        ]
+      },
+      "right": {
+        "title": "예외",
+        "subtitle": "제3항제3·4호",
+        "items": [
+          {
+            "label": "국직부대",
+            "text": "12:00 / 해·공군 예비군도 동일",
+            "bold": false
+          },
+          {
+            "label": "육군 → 해·공군 부대",
+            "text": "해·공군 입소시각 적용",
+            "bold": true
+          },
+          {
+            "label": "간부·공군 병",
+            "text": "입·퇴소시간은 제13조제4항",
+            "bold": false
+          }
+        ]
+      },
+      "sourceArticle": "교육훈련 훈령 제11조",
+      "sourceClauses": [
+        "제3항",
+        "제3항제3호",
+        "제3항제4호"
+      ],
+      "note": "스크립트의 군별 입소 시각 및 국직부대 예외.",
+      "evidence": [],
+      "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000286712#J11-0:0",
+      "sourceVersion": "국방부훈령 제3216호",
+      "effectiveDate": "2026-10-14",
+      "scriptRef": "DR-055",
+      "scriptEvidence": {
+        "source_git_blob": "c7dfe75b40d8cda2f6bc6892e22bd692d36fd348",
+        "source_sha256": "4003dd22ad3f58e08c5f77da50ab1f13e8c0fc5f9c6ad3e50abe941f2e3a4fa5",
+        "lines": [
+          53,
+          77,
+          91,
+          93
+        ]
+      }
+    },
+    {
+      "lessonId": "DR-055",
+      "articleKey": "2-11",
+      "title": "직장 위임훈련의 책임과 통합",
+      "subtitle": "책임 주체와 동원훈련Ⅱ형 주특기 훈련 예외를 구분한다.",
+      "layout": "equal",
+      "left": {
+        "title": "직장 위임훈련",
+        "subtitle": "제4항제3호가·나목",
+        "items": [
+          {
+            "label": "훈련 책임",
+            "text": "직장예비군 지휘관",
+            "bold": false
+          },
+          {
+            "label": "안전·지도",
+            "text": "직장 지휘관 안전조치 / 수임군부대 지도·통제 강화",
+            "bold": true
+          }
+        ]
+      },
+      "right": {
+        "title": "Ⅱ형 주특기 훈련",
+        "subtitle": "제4항제3호다목",
+        "items": [
+          {
+            "label": "원칙",
+            "text": "자원관리부대 통합 실시",
+            "bold": true
+          },
+          {
+            "label": "불가능한 경우",
+            "text": "보병특기로 통합하여 직장 자체 실시 가능",
+            "bold": true
+          }
+        ]
+      },
+      "sourceArticle": "교육훈련 훈령 제11조",
+      "sourceClauses": [
+        "제4항제3호"
+      ],
+      "note": "Ⅰ형이 아닌 Ⅱ형의 주특기 훈련 기준.",
+      "evidence": [],
+      "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000286712#J11-0:0",
+      "sourceVersion": "국방부훈령 제3216호",
+      "effectiveDate": "2026-10-14",
+      "scriptRef": "DR-055",
+      "scriptEvidence": {
+        "source_git_blob": "c7dfe75b40d8cda2f6bc6892e22bd692d36fd348",
+        "source_sha256": "4003dd22ad3f58e08c5f77da50ab1f13e8c0fc5f9c6ad3e50abe941f2e3a4fa5",
+        "lines": [
+          164,
+          166,
+          168,
+          170
+        ]
+      }
+    },
+    {
+      "lessonId": "DR-055",
+      "articleKey": "2-11",
+      "title": "원격교육의 적용과 지침",
+      "subtitle": "전부와 일부 실시의 조건 및 결정 기준을 구분한다.",
+      "layout": "equal",
+      "left": {
+        "title": "실시 범위",
+        "subtitle": "제5항",
+        "items": [
+          {
+            "label": "전부",
+            "text": "감염병 등 특수한 상황 발생 시",
+            "bold": true
+          },
+          {
+            "label": "일부",
+            "text": "특수 상황 조건은 전부에 붙는 괄호",
+            "bold": false
+          }
+        ]
+      },
+      "right": {
+        "title": "결정 기준",
+        "subtitle": "제5항",
+        "items": [
+          {
+            "label": "지침",
+            "text": "국방부 지침",
+            "bold": true
+          },
+          {
+            "label": "결정 사항",
+            "text": "시행 여부·교육대상·과목·시간",
+            "bold": false
+          }
+        ]
+      },
+      "sourceArticle": "교육훈련 훈령 제11조",
+      "sourceClauses": [
+        "제5항"
+      ],
+      "note": "각 군 지침과 구분한다.",
+      "evidence": [],
+      "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000286712#J11-0:0",
+      "sourceVersion": "국방부훈령 제3216호",
+      "effectiveDate": "2026-10-14",
+      "scriptRef": "DR-055",
+      "scriptEvidence": {
+        "source_git_blob": "c7dfe75b40d8cda2f6bc6892e22bd692d36fd348",
+        "source_sha256": "4003dd22ad3f58e08c5f77da50ab1f13e8c0fc5f9c6ad3e50abe941f2e3a4fa5",
+        "lines": [
+          176,
+          178,
+          186,
+          194,
+          212
+        ]
+      }
     },
     {
       "lessonId": "DR-056",
@@ -14540,16 +14995,16 @@
       "lessonId": "DR-066",
       "articleKey": "2-22",
       "title": "훈련 일정조정 승인권한",
-      "subtitle": "계획된 일정의 변경과 실시 중 훈련종료는 권한자가 다르다.",
+      "subtitle": "계획된 일정의 변경과 실시 중 종료의 권한을 구분한다.",
       "layout": "equal",
       "left": {
         "title": "계획된 일정 조정",
-        "subtitle": "제1항제1호",
+        "subtitle": "제1호",
         "items": [
           {
             "label": "동원훈련Ⅰ형",
             "text": "국방부장관 승인",
-            "bold": false
+            "bold": true
           },
           {
             "label": "그 밖의 훈련",
@@ -14565,11 +15020,11 @@
       },
       "right": {
         "title": "훈련 지속 불가",
-        "subtitle": "제1항제2호·제4호",
+        "subtitle": "제2·4호",
         "items": [
           {
-            "label": "동원훈련Ⅰ형",
-            "text": "각 군 참모총장·해병대사령관 판단",
+            "label": "Ⅰ형",
+            "text": "각 군 참모총장(해병대사령관) 판단",
             "bold": false
           },
           {
@@ -14579,36 +15034,39 @@
           },
           {
             "label": "예비시간 사용",
-            "text": "국방부장관 승인 필요",
-            "bold": false
+            "text": "국방부장관 승인",
+            "bold": true
           }
         ]
       },
       "sourceArticle": "교육훈련 훈령 제22조",
       "sourceClauses": [
-        "제1항제1호",
-        "제1항제2호",
-        "제1항제4호"
+        "제1호",
+        "제2호",
+        "제4호"
       ],
-      "note": "간부·공군 병의 일정조정은 제13조제4항에 따른 별도 기준 적용.",
-      "evidence": [
-        {
-          "claim": "계획된 훈련의 일정",
-          "quote": "1. 계획된 훈련의 일정 조정은 훈련소집통지서 전달을 고려하여 충분한 시간을 두고 조정하고, 동원훈련Ⅰ형은 국방부 장관의 승인 하에 시행하며, 그 밖의 훈련은 수임군 부대장의 판단 하에 시행한다."
-        },
-        {
-          "claim": "훈련을 계속할 수 없을",
-          "quote": "2. 악천후, 재난 등으로 인해 훈련을 계속할 수 없을 때는 동원훈련Ⅰ형은 각 군 참모총장(해병대의 경우에는 해병대사령관을 말한다.), 동원훈련Ⅱ형, 지역예비군훈련은 수임군부대장 판단 하에 훈련을 종료하고, 잔여 훈련시간에 대한 이수처리는 동원훈련Ⅰ형 잔여 훈련시간 전체를, 동원훈련Ⅱ형 및 지역예비군훈련은 잔여 훈련시간을 1일 단위로 적용한다. 단, 간부 및 공군 병은 제13조 제4항을 따른다."
-        },
-        {
-          "claim": "예비시간은 국방부장관",
-          "quote": "4. 예비군훈련시간 중 예비시간은 국방부장관의 승인 하에 사용한다."
-        }
-      ],
+      "note": "재난지역선포·악천후·감염병 등 특별한 상황에 적용.",
+      "evidence": [],
       "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000286712#J22-0:0",
       "sourceVersion": "국방부훈령 제3216호",
       "effectiveDate": "2026-10-14",
-      "scriptRef": "DR-066"
+      "scriptRef": "DR-066",
+      "scriptEvidence": {
+        "source_git_blob": "7a6861a2a49919f2d1013dd304962eeaa598cc63",
+        "source_sha256": "fea4026adfc7f265f5f21826bb81c0c548a563d5d4293731ab4018031e627d7c",
+        "lines": [
+          15,
+          21,
+          25,
+          31,
+          35,
+          99,
+          105,
+          106,
+          107,
+          108
+        ]
+      }
     },
     {
       "lessonId": "DR-066",
@@ -14694,27 +15152,27 @@
       "lessonId": "DR-066",
       "articleKey": "2-22",
       "title": "훈련 중 종료와 잔여시간",
-      "subtitle": "악천후·재난 등으로 계속할 수 없을 때의 이수 처리다.",
+      "subtitle": "종료 판단권자와 잔여시간 처리 단위를 비교한다.",
       "layout": "equal",
       "left": {
         "title": "동원훈련Ⅰ형",
-        "subtitle": "제1항제2호",
+        "subtitle": "제2호",
         "items": [
           {
             "label": "종료 판단",
-            "text": "각 군 참모총장·해병대사령관",
-            "bold": false
+            "text": "각 군 참모총장(해병대사령관)",
+            "bold": true
           },
           {
             "label": "이수 처리",
             "text": "잔여 훈련시간 전체",
-            "bold": false
+            "bold": true
           }
         ]
       },
       "right": {
         "title": "Ⅱ형·지역훈련",
-        "subtitle": "제1항제2호",
+        "subtitle": "제2호",
         "items": [
           {
             "label": "종료 판단",
@@ -14723,26 +15181,115 @@
           },
           {
             "label": "이수 처리",
-            "text": "잔여 훈련시간을 1일 단위로 적용",
+            "text": "잔여 훈련시간 1일 단위",
+            "bold": true
+          },
+          {
+            "label": "단서",
+            "text": "간부 및 공군 병은 제13조제4항을 따름",
             "bold": false
           }
         ]
       },
       "sourceArticle": "교육훈련 훈령 제22조",
       "sourceClauses": [
-        "제1항제2호"
+        "제2호"
       ],
-      "note": "간부·공군 병의 입영훈련은 제13조제4항에 따른 Ⅰ형 절차 적용.",
-      "evidence": [
-        {
-          "claim": "잔여 훈련시간 전체를",
-          "quote": "2. 악천후, 재난 등으로 인해 훈련을 계속할 수 없을 때는 동원훈련Ⅰ형은 각 군 참모총장(해병대의 경우에는 해병대사령관을 말한다.), 동원훈련Ⅱ형, 지역예비군훈련은 수임군부대장 판단 하에 훈련을 종료하고, 잔여 훈련시간에 대한 이수처리는 동원훈련Ⅰ형 잔여 훈련시간 전체를, 동원훈련Ⅱ형 및 지역예비군훈련은 잔여 훈련시간을 1일 단위로 적용한다. 단, 간부 및 공군 병은 제13조 제4항을 따른다."
-        }
-      ],
+      "note": "훈련담당부대장의 판단이 아니다.",
+      "evidence": [],
       "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000286712#J22-0:0",
       "sourceVersion": "국방부훈령 제3216호",
       "effectiveDate": "2026-10-14",
-      "scriptRef": "DR-066"
+      "scriptRef": "DR-066",
+      "scriptEvidence": {
+        "source_git_blob": "7a6861a2a49919f2d1013dd304962eeaa598cc63",
+        "source_sha256": "fea4026adfc7f265f5f21826bb81c0c548a563d5d4293731ab4018031e627d7c",
+        "lines": [
+          31,
+          35,
+          49,
+          53,
+          118
+        ]
+      }
+    },
+    {
+      "lessonId": "DR-066",
+      "articleKey": "2-22",
+      "title": "사전 일정조정의 차감 예외",
+      "subtitle": "가목의 미인지 도착자와 차감 유형의 예외를 구분한다.",
+      "layout": "equal",
+      "left": {
+        "title": "가목 예외",
+        "subtitle": "제3호라목",
+        "items": [
+          {
+            "label": "원칙",
+            "text": "7일 전보다 앞서 통보: 차감 없음",
+            "bold": false
+          },
+          {
+            "label": "조정 사실 미인지·도착",
+            "text": "훈련장에 입소하러 온 경우 4시간 차감",
+            "bold": true
+          },
+          {
+            "label": "적용 제외",
+            "text": "나목·다목에 추가 적용하지 않음",
+            "bold": false
+          }
+        ]
+      },
+      "right": {
+        "title": "차감 적용",
+        "subtitle": "제3호마~사목",
+        "items": [
+          {
+            "label": "Ⅱ형",
+            "text": "1일차에서 차감",
+            "bold": false
+          },
+          {
+            "label": "동일 훈련유형 원칙",
+            "text": "그 외: 수임군부대 판단 후 각 군 승인",
+            "bold": true
+          },
+          {
+            "label": "조정 전 연기",
+            "text": "이수처리 제외",
+            "bold": false
+          }
+        ]
+      },
+      "sourceArticle": "교육훈련 훈령 제22조",
+      "sourceClauses": [
+        "제3호라목",
+        "제3호마목",
+        "제3호바목",
+        "제3호사목"
+      ],
+      "note": "6시간이 아닌 4시간. 다른 차감과 중복 적용하지 않는다.",
+      "evidence": [],
+      "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000286712#J22-0:0",
+      "sourceVersion": "국방부훈령 제3216호",
+      "effectiveDate": "2026-10-14",
+      "scriptRef": "DR-066",
+      "scriptEvidence": {
+        "source_git_blob": "7a6861a2a49919f2d1013dd304962eeaa598cc63",
+        "source_sha256": "fea4026adfc7f265f5f21826bb81c0c548a563d5d4293731ab4018031e627d7c",
+        "lines": [
+          63,
+          65,
+          67,
+          69,
+          73,
+          83,
+          87,
+          91,
+          93,
+          95
+        ]
+      }
     },
     {
       "lessonId": "DR-067",
