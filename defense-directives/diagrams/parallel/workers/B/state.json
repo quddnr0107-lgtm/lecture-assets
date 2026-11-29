@@ -2,14 +2,23 @@
   "schema_version": 1,
   "generation": "dr-exam80-parallel-20261129-v1",
   "worker_key": "B",
-  "state": "running",
-  "owner_run_id": "dr-b-20261129-1828-08",
+  "state": "idle",
+  "owner_run_id": null,
   "claimed_at": "2026-11-29T18:28:01+09:00",
   "heartbeat_at": "2026-11-29T18:28:01+09:00",
-  "lease_expires_at": "2026-11-29T20:28:01+09:00",
-  "current_lesson_ids": [
-    "DR-052"
+  "lease_expires_at": null,
+  "current_lesson_ids": [],
+  "pending_batches": [
+    {
+      "batch_id": "dr-b-20261129-1828-08",
+      "lesson_ids": [
+        "DR-052"
+      ],
+      "commit": "b064596b865303869bcdf0ad86fa9a82ddcb7c5e",
+      "path": "defense-directives/diagrams/parallel/workers/B/batches/dr-b-20261129-1828-08/DR-052/candidate.json",
+      "candidate_git_blob": "8266da17281d1e6f23d699349ced5ad9f74dbd31",
+      "status": "submitted_render_pending"
+    }
   ],
-  "pending_batches": [],
-  "last_checkpoint": "sequential worker-role fallback; source and existing diagrams comparison"
+  "last_checkpoint": "DR-052 3 source deltas submitted; actual render and independent final QA pending"
 }
