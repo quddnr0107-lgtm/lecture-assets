@@ -6,8 +6,8 @@
   "owner_run_id": "B-20261129T124148-r3",
   "lease_token": "B-20261129T124148-r3-c4e7b19d",
   "claimed_at": "2026-11-29T12:42:51.786Z",
-  "heartbeat_at": "2026-11-29T12:42:51.786Z",
-  "expires_at": "2026-11-29T13:27:51.786Z",
+  "heartbeat_at": "2026-11-29T12:48:12.802Z",
+  "expires_at": "2026-11-29T13:33:12.802Z",
   "claimed_lecture_ids": [
     "MS-046",
     "MS-058"
@@ -20,5 +20,21 @@
       "full_lecture_complete": false
     }
   ],
-  "last_setup_at": "2026-11-29T09:10:05Z"
+  "last_setup_at": "2026-11-29T09:10:05Z",
+  "draft_refs": [
+    {
+      "lecture_id": "MS-046",
+      "path": "military-service-act/parallel/results/B/MS-046/B-20261129T124148-r3/draft.json",
+      "status": "in_progress",
+      "svg_git_blob_sha": "9441af20610d3339ffdea68a7a6b6a320429f684",
+      "webp_git_blob_sha": "9ef06150c2f29691e6f0fd2924589b5f9e514462"
+    },
+    {
+      "lecture_id": "MS-058",
+      "path": "military-service-act/parallel/results/B/MS-058/B-20261129T124148-r3/draft.json",
+      "status": "in_progress",
+      "svg_git_blob_sha": "e57adc2c259df204d910b80d39dba7a7da6b3a77",
+      "webp_git_blob_sha": "6bac9f821fb32424977617523dc3952ce1f72543"
+    }
+  ]
 }
