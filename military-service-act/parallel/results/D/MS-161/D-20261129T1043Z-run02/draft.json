@@ -1,0 +1,173 @@
+{
+  "schema_version": 1,
+  "worker_id": "D",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "lecture_id": "MS-161",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_93.txt",
+  "script_git_blob_sha": "9f8b8ea18ae6082642f17674e6b16f46d2a3dbf8",
+  "script_sha256": "7b4011f2a4f482e20d66adff6a32e5337457db2c4bc04ae5d43eb194103326f3",
+  "base_main_commit": "4741ab6dfab1f732a134cc4cc4b7516f4db63dd9",
+  "lease_token": "D-20261129T1043Z-run02-94de21",
+  "lease_claimed_at": "2026-11-29T10:43:03.312Z",
+  "lease_expires_at_at_checkpoint": "2026-11-29T11:32:31.438Z",
+  "checkpoint_at": "2026-11-29T10:53:58.011Z",
+  "full_script_read": true,
+  "script_line_count": 143,
+  "existing_diagram_ids": [
+    "MS-161-D01-editorial-v1"
+  ],
+  "coverage_evidence": [
+    {
+      "source_lines": [
+        [
+          19,
+          43
+        ],
+        [
+          51,
+          67
+        ],
+        [
+          93,
+          119
+        ]
+      ],
+      "topic": "고용금지·복학·복직 비교",
+      "proposed_diagram_id": "MS-161-D02-editorial-v1"
+    },
+    {
+      "source_lines": [
+        [
+          73,
+          89
+        ],
+        [
+          93,
+          119
+        ]
+      ],
+      "topic": "점검 불참과 불리한 처우",
+      "proposed_diagram_id": "MS-161-D03-editorial-v1"
+    }
+  ],
+  "outcome": "editorial_fragment_draft",
+  "file_changes": [],
+  "editorial_fragment": [
+    {
+      "lecture_id": "MS-161",
+      "diagram_id": "MS-161-D02-editorial-v1",
+      "title": "고용금지·복학·복직 비교",
+      "subtitle": "행위에 해당하는 조문을 연결",
+      "layout": "compare",
+      "source_keys": [
+        "병역법|본법|93"
+      ],
+      "sections": [
+        {
+          "heading": "제93조 제1항",
+          "items": [
+            {
+              "label": "고용금지",
+              "text": "고용주: 미이행자 채용 또는 미해직",
+              "ref": "법 제76조①·⑤"
+            },
+            {
+              "label": "형",
+              "text": "6개월 이하 징역 또는 200만원 이상 2천만원 이하 벌금",
+              "ref": "법 제93조①"
+            }
+          ]
+        },
+        {
+          "heading": "제93조 제2·3항",
+          "items": [
+            {
+              "label": "복학·복직 거부",
+              "text": "학교의 장 또는 고용주가 정당한 사유 없이 거부: 제1항과 같은 형",
+              "ref": "법 제73조·74조①"
+            },
+            {
+              "label": "불리한 처우",
+              "text": "고용주가 정당한 사유 없이 미산정·불리한 처우: 300만원 이상 3천만원 이하 벌금",
+              "ref": "법 제74조②·③"
+            }
+          ]
+        }
+      ],
+      "script_line_spans": [
+        [
+          19,
+          43
+        ],
+        [
+          51,
+          67
+        ],
+        [
+          93,
+          119
+        ]
+      ]
+    },
+    {
+      "lecture_id": "MS-161",
+      "diagram_id": "MS-161-D03-editorial-v1",
+      "title": "점검 불참과 불리한 처우",
+      "subtitle": "이웃 벌칙과 적용 범위",
+      "layout": "compare",
+      "source_keys": [
+        "병역법|본법|93"
+      ],
+      "sections": [
+        {
+          "heading": "전시근로소집 대비 점검",
+          "items": [
+            {
+              "label": "요건",
+              "text": "제53조② 점검통지를 받은 사람이 정당한 사유 없이 지정일시 불참",
+              "ref": "법 제88조① 단서"
+            },
+            {
+              "label": "형",
+              "text": "6개월 이하 징역이나 500만원 이하 벌금 또는 구류",
+              "ref": "법 제88조① 단서"
+            }
+          ]
+        },
+        {
+          "heading": "불리한 처우",
+          "items": [
+            {
+              "label": "시기",
+              "text": "병역의무 이행할 것·이행 중·이행하였던 것을 이유로 불리한 처우",
+              "ref": "법 제93조③"
+            },
+            {
+              "label": "이행 중 범위",
+              "text": "재직하면서 승선근무예비역 또는 보충역 복무하는 사람만",
+              "ref": "법 제93조③"
+            }
+          ]
+        }
+      ],
+      "script_line_spans": [
+        [
+          73,
+          89
+        ],
+        [
+          93,
+          119
+        ]
+      ]
+    }
+  ],
+  "visual_qa": {
+    "status": "not_rendered",
+    "note": "편집 데이터 초안만 저장. 기존 빌더로 SVG·WebP 생성 및 시각검수 필요."
+  },
+  "ready_to_integrate": false
+}

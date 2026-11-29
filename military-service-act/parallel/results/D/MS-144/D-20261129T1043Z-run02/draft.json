@@ -1,0 +1,215 @@
+{
+  "schema_version": 1,
+  "worker_id": "D",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "lecture_id": "MS-144",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_84.txt",
+  "script_git_blob_sha": "810f2a08477ca6c50ee4fd7fa29c71773b18edd2",
+  "script_sha256": "c9a368dfc13ecae544a04abb8c6d3f5164bb84db03e9ce163f37a6eea88df27c",
+  "base_main_commit": "4741ab6dfab1f732a134cc4cc4b7516f4db63dd9",
+  "lease_token": "D-20261129T1043Z-run02-94de21",
+  "lease_claimed_at": "2026-11-29T10:43:03.312Z",
+  "lease_expires_at_at_checkpoint": "2026-11-29T11:32:31.438Z",
+  "checkpoint_at": "2026-11-29T10:53:57.578Z",
+  "full_script_read": true,
+  "script_line_count": 163,
+  "existing_diagram_ids": [
+    "MS-144-D01-editorial-v1"
+  ],
+  "coverage_evidence": [
+    {
+      "source_lines": [
+        [
+          25,
+          49
+        ],
+        [
+          57,
+          81
+        ]
+      ],
+      "topic": "신상변동 통보와 전입신고",
+      "proposed_diagram_id": "MS-144-D02-editorial-v1"
+    },
+    {
+      "source_lines": [
+        [
+          83,
+          117
+        ]
+      ],
+      "topic": "병역지정업체 선정취소 ①",
+      "proposed_diagram_id": "MS-144-D03-editorial-v1"
+    },
+    {
+      "source_lines": [
+        [
+          119,
+          145
+        ]
+      ],
+      "topic": "병역지정업체 선정취소 ②",
+      "proposed_diagram_id": "MS-144-D04-editorial-v1"
+    }
+  ],
+  "outcome": "editorial_fragment_draft",
+  "file_changes": [],
+  "editorial_fragment": [
+    {
+      "lecture_id": "MS-144",
+      "diagram_id": "MS-144-D02-editorial-v1",
+      "title": "신상변동 통보와 전입신고",
+      "subtitle": "14일 기한과 주체 비교",
+      "layout": "compare",
+      "source_keys": [
+        "병역법|본법|84"
+      ],
+      "sections": [
+        {
+          "heading": "고용주·기관의 장",
+          "items": [
+            {
+              "label": "고용주",
+              "text": "제23조의3·40조·67조②의 신상변동 통보: 14일",
+              "ref": "법 제84조①1호"
+            },
+            {
+              "label": "공공단체·사회복지시설",
+              "text": "제32조①·② 통보: 14일. 시설장은 시장·군수·구청장을 거침",
+              "ref": "법 제84조①2호"
+            }
+          ]
+        },
+        {
+          "heading": "병역의무자",
+          "items": [
+            {
+              "label": "전입신고",
+              "text": "이사한 경우 주민등록법에 따른 14일 이내 신고",
+              "ref": "법 제69조①"
+            },
+            {
+              "label": "제외",
+              "text": "현역·대체복무요원 제외. 위반시 벌금 상한 200만원 또는 구류",
+              "ref": "법 제84조②"
+            }
+          ]
+        }
+      ],
+      "script_line_spans": [
+        [
+          25,
+          49
+        ],
+        [
+          57,
+          81
+        ]
+      ]
+    },
+    {
+      "lecture_id": "MS-144",
+      "diagram_id": "MS-144-D03-editorial-v1",
+      "title": "병역지정업체 선정취소 ①",
+      "subtitle": "필수 취소와 영업·자격 상실",
+      "layout": "compare",
+      "source_keys": [
+        "병역법|본법|84"
+      ],
+      "sections": [
+        {
+          "heading": "필수 취소",
+          "items": [
+            {
+              "label": "제1호",
+              "text": "거짓·부정한 방법으로 선정",
+              "ref": "영 제76조①"
+            },
+            {
+              "label": "결정 주체",
+              "text": "병무청장. 제1호 외에는 취소할 수 있음",
+              "ref": "영 제76조①"
+            }
+          ]
+        },
+        {
+          "heading": "영업·자격 상실",
+          "items": [
+            {
+              "label": "제2·3호",
+              "text": "폐업·부도로 조업 중단, 6개월 이상 휴업 또는 영업정지",
+              "ref": "영 제76조①"
+            },
+            {
+              "label": "제4·5호",
+              "text": "연구소 인정·지정 등 취소, 연구기관 위촉 해지·방위산업체 지정 취소",
+              "ref": "영 제76조①"
+            }
+          ]
+        }
+      ],
+      "script_line_spans": [
+        [
+          83,
+          117
+        ]
+      ]
+    },
+    {
+      "lecture_id": "MS-144",
+      "diagram_id": "MS-144-D04-editorial-v1",
+      "title": "병역지정업체 선정취소 ②",
+      "subtitle": "인원·선정기준·형 확정·추천권자",
+      "layout": "compare",
+      "source_keys": [
+        "병역법|본법|84"
+      ],
+      "sections": [
+        {
+          "heading": "인원·선정기준",
+          "items": [
+            {
+              "label": "제6·7호",
+              "text": "배정·채용 없이 2년 이상 또는 선정기준 미달 후 1년 경과, 요원 미복무",
+              "ref": "영 제76조①"
+            },
+            {
+              "label": "제8호",
+              "text": "법 제84조①1호·85조·92조①~③·93조③·96조1호: 벌금 이상 형 확정",
+              "ref": "영 제76조①"
+            }
+          ]
+        },
+        {
+          "heading": "근로기준 및 통보",
+          "items": [
+            {
+              "label": "제9호",
+              "text": "장 또는 복무관리 담당자의 요원 대상 근로기준법 위반: 벌금 이상 형 확정",
+              "ref": "영 제76조①"
+            },
+            {
+              "label": "추천권자",
+              "text": "폐업·선정기준 미달 발생일부터 30일 이내 병무청장 통보",
+              "ref": "영 제76조②"
+            }
+          ]
+        }
+      ],
+      "script_line_spans": [
+        [
+          119,
+          145
+        ]
+      ]
+    }
+  ],
+  "visual_qa": {
+    "status": "not_rendered",
+    "note": "편집 데이터 초안만 저장. 기존 빌더로 SVG·WebP 생성 및 시각검수 필요."
+  },
+  "ready_to_integrate": false
+}

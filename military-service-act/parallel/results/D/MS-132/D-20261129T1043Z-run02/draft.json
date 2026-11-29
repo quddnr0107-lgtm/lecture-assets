@@ -1,0 +1,207 @@
+{
+  "schema_version": 1,
+  "worker_id": "D",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "lecture_id": "MS-132",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_80.txt",
+  "script_git_blob_sha": "4190c3975928822d7e5b80444326e0ee778928ba",
+  "script_sha256": "ec196e61c36608d7b9326e098594341b1208f29b3b71682541a997d447bbf90f",
+  "base_main_commit": "4741ab6dfab1f732a134cc4cc4b7516f4db63dd9",
+  "lease_token": "D-20261129T1043Z-run02-94de21",
+  "lease_claimed_at": "2026-11-29T10:43:03.312Z",
+  "lease_expires_at_at_checkpoint": "2026-11-29T11:32:31.438Z",
+  "checkpoint_at": "2026-11-29T10:53:57.106Z",
+  "full_script_read": true,
+  "script_line_count": 139,
+  "existing_diagram_ids": [
+    "MS-132-D01-editorial-v1"
+  ],
+  "coverage_evidence": [
+    {
+      "source_lines": [
+        [
+          49,
+          87
+        ]
+      ],
+      "topic": "민감정보 처리 주체",
+      "proposed_diagram_id": "MS-132-D02-editorial-v1"
+    },
+    {
+      "source_lines": [
+        [
+          65,
+          75
+        ]
+      ],
+      "topic": "정보 처리의 대상 사무",
+      "proposed_diagram_id": "MS-132-D03-editorial-v1"
+    },
+    {
+      "source_lines": [
+        [
+          89,
+          119
+        ]
+      ],
+      "topic": "병역판정검사업무 종결",
+      "proposed_diagram_id": "MS-132-D04-editorial-v1"
+    }
+  ],
+  "outcome": "editorial_fragment_draft",
+  "file_changes": [],
+  "editorial_fragment": [
+    {
+      "lecture_id": "MS-132",
+      "diagram_id": "MS-132-D02-editorial-v1",
+      "title": "민감정보 처리 주체",
+      "subtitle": "불가피한 경우에 처리 가능한 자료",
+      "layout": "compare",
+      "source_keys": [
+        "병역법|본법|80"
+      ],
+      "sections": [
+        {
+          "heading": "국방부장관",
+          "items": [
+            {
+              "label": "선발 사무",
+              "text": "군종·의무·법무·수의 분야 현역장교와 군종사관후보생 선발",
+              "ref": "영 제157조①"
+            },
+            {
+              "label": "자료",
+              "text": "주민등록번호 포함 자료",
+              "ref": "영 제157조①"
+            }
+          ]
+        },
+        {
+          "heading": "병무행정 및 협조",
+          "items": [
+            {
+              "label": "병무행정관서의 장",
+              "text": "건강정보·범죄경력자료·주민등록번호·여권번호·외국인등록번호",
+              "ref": "영 제157조②"
+            },
+            {
+              "label": "요청받은 기관의 장",
+              "text": "법 제80조② 협조 또는 제81조② 후단 자료제공에 불가피한 경우 제2항 자료 처리",
+              "ref": "영 제157조③"
+            }
+          ]
+        }
+      ],
+      "script_line_spans": [
+        [
+          49,
+          87
+        ]
+      ]
+    },
+    {
+      "lecture_id": "MS-132",
+      "diagram_id": "MS-132-D03-editorial-v1",
+      "title": "정보 처리의 대상 사무",
+      "subtitle": "병역준비역부터 병역명문가 선정까지",
+      "layout": "compare",
+      "source_keys": [
+        "병역법|본법|80"
+      ],
+      "sections": [
+        {
+          "heading": "편입·검사·입영",
+          "items": [
+            {
+              "label": "편입·검사",
+              "text": "병역준비역 편입·병역판정검사(재병역판정·확인신체검사 포함)·입영판정검사",
+              "ref": "영 제157조②"
+            },
+            {
+              "label": "인원 확보",
+              "text": "징집·모집·소집·입영",
+              "ref": "영 제157조②"
+            }
+          ]
+        },
+        {
+          "heading": "복무 이후",
+          "items": [
+            {
+              "label": "복무·전역",
+              "text": "복무 및 전역",
+              "ref": "영 제157조②"
+            },
+            {
+              "label": "추가 사무",
+              "text": "공직자 등의 병적 관리·병역명문가 선정 등",
+              "ref": "영 제157조②"
+            }
+          ]
+        }
+      ],
+      "script_line_spans": [
+        [
+          65,
+          75
+        ]
+      ]
+    },
+    {
+      "lecture_id": "MS-132",
+      "diagram_id": "MS-132-D04-editorial-v1",
+      "title": "병역판정검사업무 종결",
+      "subtitle": "종료일부터 2개월",
+      "layout": "compare",
+      "source_keys": [
+        "병역법|본법|80"
+      ],
+      "sections": [
+        {
+          "heading": "종결 대상과 기한",
+          "items": [
+            {
+              "label": "대상",
+              "text": "현역병입영 대상자 및 보충역 편입자 명부 작성 등",
+              "ref": "영 제18조①"
+            },
+            {
+              "label": "기한",
+              "text": "병역판정검사 기간이 끝난 날부터 2개월 이내",
+              "ref": "영 제18조①"
+            }
+          ]
+        },
+        {
+          "heading": "종결 방법",
+          "items": [
+            {
+              "label": "결정 주체",
+              "text": "병무청장",
+              "ref": "영 제18조②"
+            },
+            {
+              "label": "함정",
+              "text": "3개월 또는 지방병무청장이 아님",
+              "ref": "원고 비교"
+            }
+          ]
+        }
+      ],
+      "script_line_spans": [
+        [
+          89,
+          119
+        ]
+      ]
+    }
+  ],
+  "visual_qa": {
+    "status": "not_rendered",
+    "note": "편집 데이터 초안만 저장. 기존 빌더로 SVG·WebP 생성 및 시각검수 필요."
+  },
+  "ready_to_integrate": false
+}

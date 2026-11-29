@@ -1,0 +1,215 @@
+{
+  "schema_version": 1,
+  "worker_id": "D",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "lecture_id": "MS-127",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_77의5.txt",
+  "script_git_blob_sha": "450302a453f57d757dc169f0d4572524f6e76f31",
+  "script_sha256": "805e87d02d243c941116bac70a0b6f7e100c0fb7369942df82e2a2a966ee7e9f",
+  "base_main_commit": "4741ab6dfab1f732a134cc4cc4b7516f4db63dd9",
+  "lease_token": "D-20261129T1043Z-run02-94de21",
+  "lease_claimed_at": "2026-11-29T10:43:03.312Z",
+  "lease_expires_at_at_checkpoint": "2026-11-29T11:32:31.438Z",
+  "checkpoint_at": "2026-11-29T10:53:56.741Z",
+  "full_script_read": true,
+  "script_line_count": 128,
+  "existing_diagram_ids": [
+    "MS-127-D01-editorial-v1"
+  ],
+  "coverage_evidence": [
+    {
+      "source_lines": [
+        [
+          65,
+          87
+        ]
+      ],
+      "topic": "기록 수집과 증명 신청",
+      "proposed_diagram_id": "MS-127-D02-editorial-v1"
+    },
+    {
+      "source_lines": [
+        [
+          51,
+          63
+        ],
+        [
+          89,
+          103
+        ]
+      ],
+      "topic": "위임의 층과 보존",
+      "proposed_diagram_id": "MS-127-D03-editorial-v1"
+    },
+    {
+      "source_lines": [
+        [
+          105,
+          109
+        ]
+      ],
+      "topic": "주민등록번호 처리",
+      "proposed_diagram_id": "MS-127-D04-editorial-v1"
+    }
+  ],
+  "outcome": "editorial_fragment_draft",
+  "file_changes": [],
+  "editorial_fragment": [
+    {
+      "lecture_id": "MS-127",
+      "diagram_id": "MS-127-D02-editorial-v1",
+      "title": "기록 수집과 증명 신청",
+      "subtitle": "영 제155조의6·7",
+      "layout": "compare",
+      "source_keys": [
+        "병역법|본법|77의5"
+      ],
+      "sections": [
+        {
+          "heading": "기록의 수집",
+          "items": [
+            {
+              "label": "복무 완료 기록",
+              "text": "병적관리기관의 장에게서 복무·교육·수련 기록을 송부받아 관리",
+              "ref": "영 제155조의6①"
+            },
+            {
+              "label": "전산 관리",
+              "text": "운영·처리절차는 병무청장이 정함",
+              "ref": "영 제155조의6②"
+            }
+          ]
+        },
+        {
+          "heading": "신청과 발급",
+          "items": [
+            {
+              "label": "신청 경로",
+              "text": "지방병무청장에게 신청. 재외국민·재외동포는 통합 민원시스템",
+              "ref": "영 제155조의7①"
+            },
+            {
+              "label": "발급",
+              "text": "병적증명서 또는 병적기록표",
+              "ref": "영 제155조의7②"
+            }
+          ]
+        }
+      ],
+      "script_line_spans": [
+        [
+          65,
+          87
+        ]
+      ]
+    },
+    {
+      "lecture_id": "MS-127",
+      "diagram_id": "MS-127-D03-editorial-v1",
+      "title": "위임의 층과 보존",
+      "subtitle": "기록·발급·운영·보존 결정 주체",
+      "layout": "compare",
+      "source_keys": [
+        "병역법|본법|77의5"
+      ],
+      "sections": [
+        {
+          "heading": "위임의 층",
+          "items": [
+            {
+              "label": "큰 틀",
+              "text": "기록·관리·확인·출력·증명과 프로그램 구축·운영: 대통령령",
+              "ref": "법 제77조의5③"
+            },
+            {
+              "label": "신청·발급",
+              "text": "국방부령",
+              "ref": "영 제155조의7③"
+            }
+          ]
+        },
+        {
+          "heading": "운영과 보존",
+          "items": [
+            {
+              "label": "결정 주체",
+              "text": "프로그램 운영·처리절차 및 보존·보존기간: 병무청장",
+              "ref": "영 제155조의6②·규칙 제114조의2②"
+            },
+            {
+              "label": "보존 범위",
+              "text": "전자적 정보저장매체에 수록·보존 가능. 재검사·확인신체검사 및 대체복무 소집면제·해제 포함",
+              "ref": "규칙 제114조의2①"
+            }
+          ]
+        }
+      ],
+      "script_line_spans": [
+        [
+          51,
+          63
+        ],
+        [
+          89,
+          103
+        ]
+      ]
+    },
+    {
+      "lecture_id": "MS-127",
+      "diagram_id": "MS-127-D04-editorial-v1",
+      "title": "주민등록번호 처리",
+      "subtitle": "불가피한 경우, 네 가지 사무",
+      "layout": "compare",
+      "source_keys": [
+        "병역법|본법|77의5"
+      ],
+      "sections": [
+        {
+          "heading": "처리 주체",
+          "items": [
+            {
+              "label": "행정기관",
+              "text": "각 군 참모총장·병무청장·지방병무청장",
+              "ref": "규칙 제115조의2"
+            },
+            {
+              "label": "기관의 장",
+              "text": "복무기관의 장 및 대체역 소관중앙행정기관의 장",
+              "ref": "규칙 제115조의2"
+            }
+          ]
+        },
+        {
+          "heading": "네 사무",
+          "items": [
+            {
+              "label": "기록·지원",
+              "text": "병적기록표 및 의무·법무·군종·수의사관후보생 지원",
+              "ref": "규칙 제115조의2"
+            },
+            {
+              "label": "진단·고발",
+              "text": "병무용진단서 제출 및 병역기피자 등 고발",
+              "ref": "규칙 제115조의2"
+            }
+          ]
+        }
+      ],
+      "script_line_spans": [
+        [
+          105,
+          109
+        ]
+      ]
+    }
+  ],
+  "visual_qa": {
+    "status": "not_rendered",
+    "note": "편집 데이터 초안만 저장. 기존 빌더로 SVG·WebP 생성 및 시각검수 필요."
+  },
+  "ready_to_integrate": false
+}
