@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "worker_id": "A",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "lecture_id": "MS-022",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_15.txt",
+  "script_git_blob_sha": "f038e322bdb1929d53e4c8b0053695229294f1dc",
+  "base_main_commit": "4741ab6dfab1f732a134cc4cc4b7516f4db63dd9",
+  "lease_token": "A-20261129T104136Z-4-66d03016",
+  "lease_claimed_at": "2026-11-29T10:42:11.309Z",
+  "reviewed_at": "2026-11-29T10:54:05.379Z",
+  "full_script_read": true,
+  "existing_diagram_ids": [
+    "MS-022-D01-editorial-v1"
+  ],
+  "coverage_evidence": [
+    {
+      "diagram_id": "MS-022-D02-editorial-v1",
+      "source_line_spans": [
+        [
+          67,
+          81
+        ],
+        [
+          97,
+          109
+        ],
+        [
+          115,
+          121
+        ]
+      ]
+    }
+  ],
+  "file_changes": [
+    {
+      "diagram_id": "MS-022-D02-editorial-v1",
+      "staging_path": "military-service-act/parallel/results/A/MS-022/A-20261129T104136Z/MS-022-D02-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-022/diagrams/MS-022-D02-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_git_blob_sha": "ccc630d64688707c13d1db8f21d6a96a54dc042f",
+      "after_sha256": "edeb4b2488cae4a569aec2782a24a068de92d2729b982c990c8ff4dfce5585ee",
+      "local_webp_sha256": "1c36fa88a4aee7872d6a38b15b57f2e567bf44411407ea9c6401f6f10d9d363b",
+      "local_webp_bytes": 41740,
+      "remote_webp_status": "pending_transfer",
+      "source_line_spans": [
+        [
+          67,
+          81
+        ],
+        [
+          97,
+          109
+        ],
+        [
+          115,
+          121
+        ]
+      ]
+    }
+  ],
+  "editorial_fragment": [
+    {
+      "diagram_id": "MS-022-D02-editorial-v1",
+      "lecture_id": "MS-022",
+      "title": "징집순서 시험 구분과 명부",
+      "subtitle": "병역법 제15조 · 시행규칙 제17조",
+      "layout": "compare",
+      "sections": [
+        {
+          "heading": "결정기준",
+          "items": [
+            {
+              "label": "고려 요소",
+              "text": "신체등급·학력·연령 등 자질",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "시험 함정",
+              "text": "희망시기·생년월일이 아님",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "정확한 명칭",
+              "text": "징집순서 결정의 기준\n입영순서가 아님",
+              "ref": "제80회 강의 원고"
+            }
+          ]
+        },
+        {
+          "heading": "명부 관리",
+          "items": [
+            {
+              "label": "작성·보관 주체",
+              "text": "지방병무청장",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "별지 제17호서식",
+              "text": "현역병입영 대상자 명부",
+              "ref": "제80회 강의 원고"
+            }
+          ]
+        }
+      ],
+      "takeaway": "순서 결정과 명부 관리: 지방병무청장 / 기준: 병무청장",
+      "source_line_spans": [
+        [
+          67,
+          81
+        ],
+        [
+          97,
+          109
+        ],
+        [
+          115,
+          121
+        ]
+      ]
+    }
+  ],
+  "visual_qa": {
+    "status": "local_render_reviewed",
+    "canvas": [
+      1600,
+      1120
+    ],
+    "lossless_webp_verified": true,
+    "word_width_checked": true,
+    "contact_sheet_reviewed": true,
+    "remote_webp_verified": false,
+    "svg_git_blobs_match_local": true
+  },
+  "outcome": "draft_missing_coverage",
+  "ready_to_integrate": false,
+  "remaining": [
+    "원격 무손실 WebP 저장 및 해시 검증",
+    "기존 D01 페이지 분모 갱신 검토",
+    "정식 bundle 봉인 및 공용 목록 통합"
+  ],
+  "previous_checkpoint": "military-service-act/parallel/results/A/MS-022/A-20261129T094719Z/coverage-draft.json"
+}
