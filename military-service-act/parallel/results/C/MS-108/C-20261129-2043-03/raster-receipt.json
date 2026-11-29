@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "worker_id": "C",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "lecture_id": "MS-108",
+  "script_git_blob_sha": "85b83060d121991e30b00928df236c342cce22d9",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "base_bundle_commit": "69d27641770a8f6f7217214bca56e715d47c37a7",
+  "base_bundle_git_blob_sha": "b1d9f1e606f95890ebe4f4a51b07df268e7130bb",
+  "lease_token": "C-20261129-2043-03-258aa1d06396",
+  "recorded_at": "2026-11-29T11:54:28.873Z",
+  "ready_to_integrate": false,
+  "local_archive_name": "exam80-ms-C-20261129-2043-6-drafts.zip",
+  "visual_qa": "local actual render checked; not published; SVG was byte-for-byte reproduced from remote draft hash",
+  "pages": [
+    {
+      "id": "MS-108-D02-editorial-v1",
+      "staging_svg_path": "military-service-act/parallel/results/C/MS-108/C-20261129-2043-03/MS-108-D02-editorial-v1.svg",
+      "svg_sha256": "4afb49c9b64019ca4622b7cfe93a37e68a640ac0f1aed91e09462a5a4680bb0c",
+      "webp_sha256": "b43fe735339eb1c5297ee1f418142860706c7b52396e20ca69fddd3c7fb7cbf3",
+      "svg_bytes": 5590,
+      "webp_bytes": 47856,
+      "width": 1600,
+      "height": 1120,
+      "lossless": true,
+      "webp_remote_verified": false,
+      "local_visual_review": "실제 로컬 무손실 WebP 800×560 축소 검토 화면에서 글자·두 열·하단 문구가 잘리지 않고 한글 단어 줄바꿈 및 겹침 없음.",
+      "status": "local_webp_rendered_remote_pending"
+    },
+    {
+      "id": "MS-108-D03-editorial-v1",
+      "staging_svg_path": "military-service-act/parallel/results/C/MS-108/C-20261129-2043-03/MS-108-D03-editorial-v1.svg",
+      "svg_sha256": "d5414b32467a1fff131223d412f53dc3d033ddd954eb8b739b23908b1d7d980f",
+      "webp_sha256": "49c116ae5e46fbc2e67e71c348237f246430ced21ed64a7d0615051bd5b43159",
+      "svg_bytes": 5730,
+      "webp_bytes": 49000,
+      "width": 1600,
+      "height": 1120,
+      "lossless": true,
+      "webp_remote_verified": false,
+      "local_visual_review": "실제 로컬 무손실 WebP 800×560 축소 검토 화면에서 글자·두 열·하단 문구가 잘리지 않고 한글 단어 줄바꿈 및 겹침 없음.",
+      "status": "local_webp_rendered_remote_pending"
+    }
+  ],
+  "blocker": "로컬 파일의 WebP 바이트를 GitHub 커넥터로 전달하는 연결 미확보. 컨테이너 직접 GitHub 접속은 DNS 실패. WebP 저장 및 원격 해시 재검증 전 통합 금지."
+}

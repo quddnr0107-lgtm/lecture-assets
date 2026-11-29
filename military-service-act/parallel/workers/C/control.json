@@ -2,18 +2,13 @@
   "schema_version": 1,
   "worker_id": "C",
   "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
-  "status": "active",
-  "owner_run_id": "C-20261129-2043-03",
-  "lease_token": "C-20261129-2043-03-258aa1d06396",
+  "status": "idle",
+  "owner_run_id": null,
+  "lease_token": null,
   "claimed_at": "2026-11-29T11:43:59.960Z",
-  "heartbeat_at": "2026-11-29T11:48:34.255Z",
-  "expires_at": "2026-11-29T12:33:34.255Z",
-  "claimed_lecture_ids": [
-    "MS-105",
-    "MS-108",
-    "MS-115",
-    "MS-114"
-  ],
+  "heartbeat_at": "2026-11-29T11:54:28.873Z",
+  "expires_at": null,
+  "claimed_lecture_ids": [],
   "ready_bundle_refs": [
     {
       "lecture_id": "MS-094",
@@ -138,13 +133,40 @@
       "path": "military-service-act/parallel/results/C/MS-094/C-20261129-1948-02/raster-receipt.json",
       "state": "local_webp_rendered_remote_pending",
       "pages": 3
+    },
+    {
+      "lecture_id": "MS-105",
+      "path": "military-service-act/parallel/results/C/MS-105/C-20261129-2043-03/raster-receipt.json",
+      "state": "local_webp_rendered_remote_pending",
+      "pages": 2
+    },
+    {
+      "lecture_id": "MS-108",
+      "path": "military-service-act/parallel/results/C/MS-108/C-20261129-2043-03/raster-receipt.json",
+      "state": "local_webp_rendered_remote_pending",
+      "pages": 2
+    },
+    {
+      "lecture_id": "MS-115",
+      "path": "military-service-act/parallel/results/C/MS-115/C-20261129-2043-03/raster-receipt.json",
+      "state": "local_webp_rendered_remote_pending",
+      "pages": 1
+    },
+    {
+      "lecture_id": "MS-114",
+      "path": "military-service-act/parallel/results/C/MS-114/C-20261129-2043-03/raster-receipt.json",
+      "state": "local_webp_rendered_remote_pending",
+      "pages": 1
     }
   ],
   "last_run_summary": {
     "run_id": "C-20261129-2043-03",
+    "full_script_reviewed": 5,
     "svg_new": 5,
     "svg_corrected": 1,
+    "local_rasters": 6,
+    "main_completed": 2,
     "ready_to_integrate_new": 1,
-    "notes": "MS-111 재사용 봉인. 추가 SVG와 교정 SVG를 저장. 실제 WebP 렌더와 원격 전송 전까지 완료 제외."
+    "notes": "111강 기존 1장 재사용 봉인 및 통합 요청. 105·108·115강 5장 추가,114강 기존 D01 교정 1장 SVG 원격 저장. 동일 SHA SVG의 실제 무손실 WebP 6장 로컬 제작 및 화면 검수. WebP 원격 전송 필요."
   }
 }

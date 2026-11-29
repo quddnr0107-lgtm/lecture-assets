@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "worker_id": "C",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "lecture_id": "MS-114",
+  "script_git_blob_sha": "529730a8934031994b89d980a727bcb11f97c574",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "base_bundle_commit": "69d27641770a8f6f7217214bca56e715d47c37a7",
+  "base_bundle_git_blob_sha": "3a07614d2172e8a272d5aa34e060962df5094f2d",
+  "lease_token": "C-20261129-2043-03-258aa1d06396",
+  "recorded_at": "2026-11-29T11:54:28.873Z",
+  "ready_to_integrate": false,
+  "local_archive_name": "exam80-ms-C-20261129-2043-6-drafts.zip",
+  "visual_qa": "local actual render checked; not published; SVG was byte-for-byte reproduced from remote draft hash",
+  "pages": [
+    {
+      "id": "MS-114-D01-editorial-v1",
+      "staging_svg_path": "military-service-act/parallel/results/C/MS-114/C-20261129-2043-03/MS-114-D01-editorial-v1.svg",
+      "svg_sha256": "662fbcfc07c04966fc4e926d426a076bf8544b2ae35934ddcd76316e314974d9",
+      "webp_sha256": "7368ca0a00d5c673511c7ab3026f21d985ae38139ad81e3bcb3ee6c97f7e0663",
+      "svg_bytes": 5317,
+      "webp_bytes": 43282,
+      "width": 1600,
+      "height": 1120,
+      "lossless": true,
+      "webp_remote_verified": false,
+      "local_visual_review": "실제 로컬 무손실 WebP 800×560 축소 검토 화면에서 글자·두 열·하단 문구가 잘리지 않고 한글 단어 줄바꿈 및 겹침 없음.",
+      "status": "local_webp_rendered_remote_pending"
+    }
+  ],
+  "blocker": "로컬 파일의 WebP 바이트를 GitHub 커넥터로 전달하는 연결 미확보. 컨테이너 직접 GitHub 접속은 DNS 실패. WebP 저장 및 원격 해시 재검증 전 통합 금지."
+}
