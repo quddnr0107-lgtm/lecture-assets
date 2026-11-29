@@ -5205,6 +5205,159 @@
       }
     },
     {
+      "lessonId": "DR-019",
+      "articleKey": "1-19",
+      "title": "특전예비군 해체 판단 기준",
+      "subtitle": "여성예비군부대의 해체 절차를 동일하게 적용한다.",
+      "layout": "equal",
+      "left": {
+        "title": "해체 판단 사유",
+        "subtitle": "제3항 · 제18조 절차 준용",
+        "items": [
+          {
+            "label": "사회적 물의",
+            "text": "사회적 물의가 있을 때",
+            "bold": false
+          },
+          {
+            "label": "훈련",
+            "text": "군기 저하 또는 참석률 저조",
+            "bold": false
+          },
+          {
+            "label": "편성기준",
+            "text": "부족한 기간이 1년 이상 지속",
+            "bold": true
+          },
+          {
+            "label": "그 밖의 사유",
+            "text": "그 밖에 필요하다고 판단할 때",
+            "bold": false
+          }
+        ]
+      },
+      "right": {
+        "title": "승인과 통보",
+        "subtitle": "수임군부대장의 판단",
+        "items": [
+          {
+            "label": "보고·승인",
+            "text": "수임군부대장 → 각 군 참모총장",
+            "bold": true
+          },
+          {
+            "label": "해체 결과",
+            "text": "승인 후 해체, 지방병무청장·지방자치단체장에게 통보",
+            "bold": false
+          }
+        ]
+      },
+      "sourceArticle": "조직·편성 훈령 제19조",
+      "sourceClauses": [
+        "제3항"
+      ],
+      "note": "창설·해체 승인: 모두 각 군 참모총장.",
+      "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000268674#J19-0:0",
+      "sourceVersion": "국방부훈령 제3104호",
+      "effectiveDate": "2025-11-14",
+      "evidence": [],
+      "scriptRef": "DR-019",
+      "scriptEvidence": {
+        "source_git_blob": "869f06a2c12804edccd9e7d040d3be5cb4d3273e",
+        "source_sha256": "2e4e1a2954909f14b34528887b7978d291991ce184e551bd371a97ef64e6608b",
+        "lines": [
+          203,
+          207,
+          211,
+          215
+        ],
+        "ranges": [
+          [
+            203,
+            207
+          ],
+          [
+            211,
+            215
+          ]
+        ]
+      }
+    },
+    {
+      "lessonId": "DR-019",
+      "articleKey": "1-19",
+      "title": "지역대 본부와 중대의 인원 편성",
+      "subtitle": "별표 16의 직책별 인원과 인원 부족 시 편성을 비교한다.",
+      "layout": "equal",
+      "left": {
+        "title": "지역대 본부 7명",
+        "subtitle": "지휘부 2 · 지원반 3 · 통신반 2",
+        "items": [
+          {
+            "label": "지휘부",
+            "text": "지역대장: 소령·대위 / 부지역대장: 중위·대위",
+            "bold": false
+          },
+          {
+            "label": "지원반",
+            "text": "지원담당관 1명(원사·상사), 특전부사관 2명(중사·상사)",
+            "bold": false
+          },
+          {
+            "label": "통신반",
+            "text": "특전부사관 2명(중사·상사)",
+            "bold": false
+          }
+        ]
+      },
+      "right": {
+        "title": "중대 8~12명",
+        "subtitle": "인원이 부족한 경우",
+        "items": [
+          {
+            "label": "중대장 계급",
+            "text": "대위·중위 또는 원사·상사",
+            "bold": false
+          },
+          {
+            "label": "팀장·부팀장 외",
+            "text": "6~10명, 지원자 주특기 고려",
+            "bold": true
+          },
+          {
+            "label": "융통성 있는 편성",
+            "text": "특전반 2~6명, 의무반 1~2명, 통신반 1~2명",
+            "bold": false
+          }
+        ]
+      },
+      "sourceArticle": "조직·편성 훈령 제19조",
+      "sourceClauses": [
+        "제1항제5호",
+        "별표 16"
+      ],
+      "note": "계급 자원이 부족하면 지역대·중대 모두 2단계 아래 계급까지 편성 가능.",
+      "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000268674#J19-0:0",
+      "sourceVersion": "국방부훈령 제3104호",
+      "effectiveDate": "2025-11-14",
+      "evidence": [],
+      "scriptRef": "DR-019",
+      "scriptEvidence": {
+        "source_git_blob": "869f06a2c12804edccd9e7d040d3be5cb4d3273e",
+        "source_sha256": "2e4e1a2954909f14b34528887b7978d291991ce184e551bd371a97ef64e6608b",
+        "lines": [
+          83,
+          93
+        ],
+        "ranges": [
+          [
+            83,
+            93
+          ]
+        ]
+      }
+    },
+    {
       "lessonId": "DR-020",
       "articleKey": "1-20",
       "title": "예비군 추가 편성의 연령 기준",
@@ -7712,7 +7865,7 @@
       "layout": "split",
       "left": {
         "title": "탄약 소모보충",
-        "subtitle": "전·평시 작전의 기본휴대량",
+        "subtitle": "전·평시 작전으로 인한 기본휴대량 소모",
         "items": [
           {
             "label": "제1항제1호 · 보급",
@@ -7728,7 +7881,7 @@
       },
       "right": {
         "title": "원거리 작전",
-        "subtitle": "수임군부대에서 멀리 떨어진 경우",
+        "subtitle": "수임군부대와 원거리에 위치하여 작전하는 예비군",
         "items": [
           {
             "label": "제1항제2호 · 통제권",
@@ -7755,7 +7908,27 @@
       "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000268674#J46-0:0",
       "sourceVersion": "국방부훈령 제3104호",
       "effectiveDate": "2025-11-14",
-      "scriptRef": "DR-035"
+      "scriptRef": "DR-035",
+      "scriptEvidence": {
+        "source_git_blob": "4fbb17daa28256cbe32c65d568ce9171fd0134b7",
+        "source_sha256": "f34aa53a8ce916322a4d0a4c6a8b03f1f69ab6fe537bfc57c560e841de6c4b21",
+        "lines": [
+          21,
+          35,
+          37,
+          49
+        ],
+        "ranges": [
+          [
+            21,
+            35
+          ],
+          [
+            37,
+            49
+          ]
+        ]
+      }
     },
     {
       "lessonId": "DR-035",
@@ -7845,7 +8018,7 @@
           },
           {
             "label": "제3항제1호 · 긴급",
-            "text": "시간적 여유가 없으면 관리책임자가 책임지고 출고 후 대여할 수 있다.",
+            "text": "긴급사태 발생 등으로 시간적 여유가 없으면 관리책임자 책임으로 출고 후 대여 가능",
             "bold": false
           },
           {
@@ -7857,7 +8030,7 @@
       },
       "right": {
         "title": "회수",
-        "subtitle": "목적이 종료되면 즉시",
+        "subtitle": "목적사항이 종료되었을 때 즉시",
         "items": [
           {
             "label": "제3항제2호 · 점검",
@@ -7866,7 +8039,7 @@
           },
           {
             "label": "제3항제2호 · 입고",
-            "text": "이상 없음을 확인한 뒤 대장에 기록하고 입고한다.",
+            "text": "이상 없음을 확인한 후 대장에 기록하고 입고 조치하여야 한다.",
             "bold": true
           }
         ]
@@ -7893,7 +8066,21 @@
       "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000268674#J46-0:0",
       "sourceVersion": "국방부훈령 제3104호",
       "effectiveDate": "2025-11-14",
-      "scriptRef": "DR-035"
+      "scriptRef": "DR-035",
+      "scriptEvidence": {
+        "source_git_blob": "4fbb17daa28256cbe32c65d568ce9171fd0134b7",
+        "source_sha256": "f34aa53a8ce916322a4d0a4c6a8b03f1f69ab6fe537bfc57c560e841de6c4b21",
+        "lines": [
+          91,
+          107
+        ],
+        "ranges": [
+          [
+            91,
+            107
+          ]
+        ]
+      }
     },
     {
       "lessonId": "DR-035",
