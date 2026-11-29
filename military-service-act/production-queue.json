@@ -88,13 +88,7 @@
     "parallelism": "maximum_actual_available",
     "worker_limit": "현재 런타임에서 실제로 허용되는 가용 슬롯 수",
     "coordinator": "single_writer",
-    "coordinator_lease": {
-      "owner": "exam80-20261129-1645",
-      "claimed_at": "2026-11-29T07:49:05Z",
-      "expires_at": "2026-11-29T08:29:05Z",
-      "generation": 2,
-      "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee"
-    },
+    "coordinator_lease": null,
     "priority_lectures": [
       "MS-077",
       "MS-094",
@@ -754,7 +748,7 @@
       "title": "병역법 제12조의2, 군의관의 파견",
       "priority": 2,
       "generation": 2,
-      "status": "claimed",
+      "status": "pending",
       "script_alignment_status": "script_alignment_pending",
       "source": {
         "path": "docs/merged-lectures/병역법/본법_12의2.txt",
@@ -763,18 +757,12 @@
       "existing_diagram_ids": [
         "MS-016-D01-editorial-v1"
       ],
-      "full_script_read": false,
-      "lease": {
-        "run_id": "exam80-20261129-1645",
-        "owner": "coordinator",
-        "coordinator": "exam80-20261129-1645",
-        "claimed_at": "2026-11-29T07:49:05Z",
-        "expires_at": "2026-11-29T08:29:05Z",
-        "generation": 2,
-        "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee"
-      },
-      "checkpoint": 0,
-      "evidence_refs": [],
+      "full_script_read": true,
+      "lease": null,
+      "checkpoint": 1,
+      "evidence_refs": [
+        "military-service-act/production-evidence/exam80-generation-2/MS-016/001-5f6b9305c7479fafef5dbbdbd588cd0cefd62545abb8f8cb1c3fa952b81fcaf8.json"
+      ],
       "outcome": null,
       "changed_diagram_ids": [],
       "new_diagram_ids": [],
@@ -785,7 +773,10 @@
         "page_count": 1,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-001-055.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "script_fulltext_retrieved": true,
+      "evidence_sha256": "5f6b9305c7479fafef5dbbdbd588cd0cefd62545abb8f8cb1c3fa952b81fcaf8",
+      "coverage_review_ref": "military-service-act/production-evidence/exam80-generation-2/MS-016/001-5f6b9305c7479fafef5dbbdbd588cd0cefd62545abb8f8cb1c3fa952b81fcaf8.json"
     },
     {
       "lecture_id": "MS-017",
@@ -3295,7 +3286,7 @@
       "title": "병역법 제58조, 의무·법무·군종·수의장교 등의 병적 편입",
       "priority": 1,
       "generation": 2,
-      "status": "claimed",
+      "status": "pending",
       "script_alignment_status": "script_alignment_pending",
       "source": {
         "path": "docs/merged-lectures/병역법/본법_58.txt",
@@ -3306,22 +3297,15 @@
         "MS-094-D02-editorial-v1"
       ],
       "full_script_read": true,
-      "lease": {
-        "run_id": "exam80-20261129-1645",
-        "owner": "coordinator",
-        "coordinator": "exam80-20261129-1645",
-        "claimed_at": "2026-11-29T07:49:05Z",
-        "expires_at": "2026-11-29T08:29:05Z",
-        "generation": 2,
-        "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee"
-      },
-      "checkpoint": 17,
+      "lease": null,
+      "checkpoint": 18,
       "evidence_refs": [
         "military-service-act/production-evidence/exam80-generation-2/MS-094/002-publication-review.json",
         "military-service-act/production-evidence/exam80-generation-2/draft-batches/20261127-02/checkpoint-04-visual-review.json",
         "military-service-act/production-evidence/exam80-generation-2/draft-batches/20261127-02/checkpoint-05-corrected-drafts.json",
         "military-service-act/production-evidence/exam80-generation-2/MS-094/006-publication-review.json",
-        "military-service-act/production-evidence/exam80-generation-2/draft-batches/20261128-11/checkpoint-17-MS-094-coverage-drafts.json"
+        "military-service-act/production-evidence/exam80-generation-2/draft-batches/20261128-11/checkpoint-17-MS-094-coverage-drafts.json",
+        "military-service-act/production-evidence/exam80-generation-2/MS-094/018-17bd5da595bfe18506623aab1b76c2a2a8e9035930b2442a2bcc26199b9f0654.json"
       ],
       "outcome": null,
       "changed_diagram_ids": [],
@@ -3391,7 +3375,38 @@
         "full_script_coverage_completed_by_this_review": false
       },
       "current_draft_snapshot": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/active-drafts-current.json",
-      "draft_snapshot_instruction": "Use this current content/hash snapshot before older draft checkpoints; old checkpoints are historical."
+      "draft_snapshot_instruction": "Use this current content/hash snapshot before older draft checkpoints; old checkpoints are historical.",
+      "evidence_sha256": "17bd5da595bfe18506623aab1b76c2a2a8e9035930b2442a2bcc26199b9f0654",
+      "latest_coverage_review_ref": "military-service-act/production-evidence/exam80-generation-2/MS-094/018-17bd5da595bfe18506623aab1b76c2a2a8e9035930b2442a2bcc26199b9f0654.json",
+      "draft_recheck_holds": [
+        {
+          "lines": [
+            58,
+            64
+          ],
+          "topic": "장교 편입 직접 지원",
+          "draft": "MS-094-D10-editorial-v1",
+          "gap": "자격 증빙은 자격사항이 있는 경우만 첨부. 전자문서 포함 및 대체 편입 희망 대상 구체화."
+        },
+        {
+          "lines": [
+            168,
+            176
+          ],
+          "topic": "제적·군전공의 예외",
+          "draft": "MS-094-D14-editorial-v1",
+          "gap": "허가 없는 수련기관 변경과 수련기관 퇴직의 조건 분리."
+        },
+        {
+          "lines": [
+            270,
+            270
+          ],
+          "topic": "위원 구성",
+          "draft": "MS-094-D17-editorial-v1",
+          "gap": "대령 이상 현역장교·4급 이상 공무원의 직종 명시."
+        }
+      ]
     },
     {
       "lecture_id": "MS-095",
@@ -3821,7 +3836,7 @@
       "title": "병역법 제70조, 국외여행의 허가 및 취소",
       "priority": 1,
       "generation": 2,
-      "status": "claimed",
+      "status": "pending",
       "script_alignment_status": "script_alignment_pending",
       "source": {
         "path": "docs/merged-lectures/병역법/본법_70.txt",
@@ -3833,15 +3848,7 @@
         "MS-109-D03-editorial-v1"
       ],
       "full_script_read": true,
-      "lease": {
-        "run_id": "exam80-20261129-1645",
-        "owner": "coordinator",
-        "coordinator": "exam80-20261129-1645",
-        "claimed_at": "2026-11-29T07:49:05Z",
-        "expires_at": "2026-11-29T08:29:05Z",
-        "generation": 2,
-        "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee"
-      },
+      "lease": null,
       "checkpoint": 14,
       "evidence_refs": [
         "military-service-act/production-evidence/exam80-generation-2/MS-109/002-publication-review.json",
@@ -4638,7 +4645,7 @@
       "title": "병역법 제80조의2, 가족관계등록 전산정보의 공동이용",
       "priority": 2,
       "generation": 2,
-      "status": "claimed",
+      "status": "pending",
       "script_alignment_status": "script_alignment_pending",
       "source": {
         "path": "docs/merged-lectures/병역법/본법_80의2.txt",
@@ -4647,18 +4654,12 @@
       "existing_diagram_ids": [
         "MS-133-D01-editorial-v1"
       ],
-      "full_script_read": false,
-      "lease": {
-        "run_id": "exam80-20261129-1645",
-        "owner": "coordinator",
-        "coordinator": "exam80-20261129-1645",
-        "claimed_at": "2026-11-29T07:49:05Z",
-        "expires_at": "2026-11-29T08:29:05Z",
-        "generation": 2,
-        "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee"
-      },
-      "checkpoint": 0,
-      "evidence_refs": [],
+      "full_script_read": true,
+      "lease": null,
+      "checkpoint": 1,
+      "evidence_refs": [
+        "military-service-act/production-evidence/exam80-generation-2/MS-133/001-a0050d72d9379f447a307fd6f169ae1ecba4a425c5b5f75b17c0860936c4f279.json"
+      ],
       "outcome": null,
       "changed_diagram_ids": [],
       "new_diagram_ids": [],
@@ -4669,7 +4670,10 @@
         "page_count": 1,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-111-166.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "script_fulltext_retrieved": true,
+      "evidence_sha256": "a0050d72d9379f447a307fd6f169ae1ecba4a425c5b5f75b17c0860936c4f279",
+      "coverage_review_ref": "military-service-act/production-evidence/exam80-generation-2/MS-133/001-a0050d72d9379f447a307fd6f169ae1ecba4a425c5b5f75b17c0860936c4f279.json"
     },
     {
       "lecture_id": "MS-134",
@@ -5132,7 +5136,7 @@
       "title": "병역법 제87조의2, 병역의무 기피ㆍ감면 등 관련 정보의 게시ㆍ유통금지 위반",
       "priority": 2,
       "generation": 2,
-      "status": "claimed",
+      "status": "blocked",
       "script_alignment_status": "script_alignment_pending",
       "source": {
         "path": "docs/merged-lectures/병역법/본법_87의2.txt",
@@ -5141,18 +5145,12 @@
       "existing_diagram_ids": [
         "MS-148-D01-editorial-v1"
       ],
-      "full_script_read": false,
-      "lease": {
-        "run_id": "exam80-20261129-1645",
-        "owner": "coordinator",
-        "coordinator": "exam80-20261129-1645",
-        "claimed_at": "2026-11-29T07:49:05Z",
-        "expires_at": "2026-11-29T08:29:05Z",
-        "generation": 2,
-        "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee"
-      },
-      "checkpoint": 0,
-      "evidence_refs": [],
+      "full_script_read": true,
+      "lease": null,
+      "checkpoint": 1,
+      "evidence_refs": [
+        "military-service-act/production-evidence/exam80-generation-2/MS-148/001-bbbd1da53540017879f59f4b75985487865bb2c04d5dae86ec9171a195d625f5.json"
+      ],
       "outcome": null,
       "changed_diagram_ids": [],
       "new_diagram_ids": [],
@@ -5163,7 +5161,11 @@
         "page_count": 1,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-111-166.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "script_fulltext_retrieved": true,
+      "evidence_sha256": "bbbd1da53540017879f59f4b75985487865bb2c04d5dae86ec9171a195d625f5",
+      "coverage_review_ref": "military-service-act/production-evidence/exam80-generation-2/MS-148/001-bbbd1da53540017879f59f4b75985487865bb2c04d5dae86ec9171a195d625f5.json",
+      "blocked_reason": "원고 내 두 번째 벌칙 문장의 조문 귀속 불명확. 추정하지 않음."
     },
     {
       "lecture_id": "MS-149",
@@ -5240,7 +5242,7 @@
       "title": "병역법 제89조, 사회복무요원 등의 대리복무",
       "priority": 2,
       "generation": 2,
-      "status": "claimed",
+      "status": "pending",
       "script_alignment_status": "script_alignment_pending",
       "source": {
         "path": "docs/merged-lectures/병역법/본법_89.txt",
@@ -5249,18 +5251,12 @@
       "existing_diagram_ids": [
         "MS-151-D01-editorial-v1"
       ],
-      "full_script_read": false,
-      "lease": {
-        "run_id": "exam80-20261129-1645",
-        "owner": "coordinator",
-        "coordinator": "exam80-20261129-1645",
-        "claimed_at": "2026-11-29T07:49:05Z",
-        "expires_at": "2026-11-29T08:29:05Z",
-        "generation": 2,
-        "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee"
-      },
-      "checkpoint": 0,
-      "evidence_refs": [],
+      "full_script_read": true,
+      "lease": null,
+      "checkpoint": 1,
+      "evidence_refs": [
+        "military-service-act/production-evidence/exam80-generation-2/MS-151/001-01e14884eae10b11aabec5c2622175dc92aaf8437d12396248129d5b911173c2.json"
+      ],
       "outcome": null,
       "changed_diagram_ids": [],
       "new_diagram_ids": [],
@@ -5271,7 +5267,10 @@
         "page_count": 1,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-111-166.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "script_fulltext_retrieved": true,
+      "evidence_sha256": "01e14884eae10b11aabec5c2622175dc92aaf8437d12396248129d5b911173c2",
+      "coverage_review_ref": "military-service-act/production-evidence/exam80-generation-2/MS-151/001-01e14884eae10b11aabec5c2622175dc92aaf8437d12396248129d5b911173c2.json"
     },
     {
       "lecture_id": "MS-152",
@@ -5626,7 +5625,7 @@
       "title": "병역법 제93조의2, 병력동원소집등 관련 학업 및 직장 보장의 위반",
       "priority": 2,
       "generation": 2,
-      "status": "claimed",
+      "status": "pending",
       "script_alignment_status": "script_alignment_pending",
       "source": {
         "path": "docs/merged-lectures/병역법/본법_93의2.txt",
@@ -5635,18 +5634,12 @@
       "existing_diagram_ids": [
         "MS-162-D01-editorial-v1"
       ],
-      "full_script_read": false,
-      "lease": {
-        "run_id": "exam80-20261129-1645",
-        "owner": "coordinator",
-        "coordinator": "exam80-20261129-1645",
-        "claimed_at": "2026-11-29T07:49:05Z",
-        "expires_at": "2026-11-29T08:29:05Z",
-        "generation": 2,
-        "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee"
-      },
-      "checkpoint": 0,
-      "evidence_refs": [],
+      "full_script_read": true,
+      "lease": null,
+      "checkpoint": 1,
+      "evidence_refs": [
+        "military-service-act/production-evidence/exam80-generation-2/MS-162/001-453e5b667a58ef4e8a197065dc2de05ea8bccab9508d7052b9d500f5a5813e68.json"
+      ],
       "outcome": null,
       "changed_diagram_ids": [],
       "new_diagram_ids": [],
@@ -5657,7 +5650,10 @@
         "page_count": 1,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-111-166.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "script_fulltext_retrieved": true,
+      "evidence_sha256": "453e5b667a58ef4e8a197065dc2de05ea8bccab9508d7052b9d500f5a5813e68",
+      "coverage_review_ref": "military-service-act/production-evidence/exam80-generation-2/MS-162/001-453e5b667a58ef4e8a197065dc2de05ea8bccab9508d7052b9d500f5a5813e68.json"
     },
     {
       "lecture_id": "MS-163",
@@ -5756,7 +5752,7 @@
       "title": "병역법 제97조, 전시 등에서의 형의 가중",
       "priority": 2,
       "generation": 2,
-      "status": "claimed",
+      "status": "pending",
       "script_alignment_status": "script_alignment_pending",
       "source": {
         "path": "docs/merged-lectures/병역법/본법_97.txt",
@@ -5765,18 +5761,12 @@
       "existing_diagram_ids": [
         "MS-166-D01-editorial-v1"
       ],
-      "full_script_read": false,
-      "lease": {
-        "run_id": "exam80-20261129-1645",
-        "owner": "coordinator",
-        "coordinator": "exam80-20261129-1645",
-        "claimed_at": "2026-11-29T07:49:05Z",
-        "expires_at": "2026-11-29T08:29:05Z",
-        "generation": 2,
-        "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee"
-      },
-      "checkpoint": 0,
-      "evidence_refs": [],
+      "full_script_read": true,
+      "lease": null,
+      "checkpoint": 1,
+      "evidence_refs": [
+        "military-service-act/production-evidence/exam80-generation-2/MS-166/001-d48aa2484dcbc8a865aaa440552082dcd5463144f262835f746c8b88220438aa.json"
+      ],
       "outcome": null,
       "changed_diagram_ids": [],
       "new_diagram_ids": [],
@@ -5787,7 +5777,10 @@
         "page_count": 1,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-111-166.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "script_fulltext_retrieved": true,
+      "evidence_sha256": "d48aa2484dcbc8a865aaa440552082dcd5463144f262835f746c8b88220438aa",
+      "coverage_review_ref": "military-service-act/production-evidence/exam80-generation-2/MS-166/001-d48aa2484dcbc8a865aaa440552082dcd5463144f262835f746c8b88220438aa.json"
     }
   ],
   "existing_diagram_support_review": {
@@ -5921,9 +5914,42 @@
     "initial_completed_lectures": 19,
     "initial_published_pages": 316,
     "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
-    "claim_expires_at": "2026-11-29T08:29:05Z",
-    "status": "reading_and_producing",
+    "claim_expires_at": null,
+    "status": "coverage_checkpoint_published",
     "recovered_expired_lecture_leases": 147,
-    "previous_owner_pass": "owner-pass-20261128-1040"
+    "previous_owner_pass": "owner-pass-20261128-1040",
+    "reviewed_pending_lectures": [
+      "MS-016",
+      "MS-133",
+      "MS-148",
+      "MS-166",
+      "MS-151",
+      "MS-162",
+      "MS-094"
+    ]
+  },
+  "last_pending_coverage_checkpoint": {
+    "date_kst": "2026-11-29",
+    "lecture_ids": [
+      "MS-016",
+      "MS-133",
+      "MS-148",
+      "MS-166",
+      "MS-151",
+      "MS-162",
+      "MS-094"
+    ],
+    "evidence_refs": [
+      "military-service-act/production-evidence/exam80-generation-2/MS-016/001-5f6b9305c7479fafef5dbbdbd588cd0cefd62545abb8f8cb1c3fa952b81fcaf8.json",
+      "military-service-act/production-evidence/exam80-generation-2/MS-133/001-a0050d72d9379f447a307fd6f169ae1ecba4a425c5b5f75b17c0860936c4f279.json",
+      "military-service-act/production-evidence/exam80-generation-2/MS-148/001-bbbd1da53540017879f59f4b75985487865bb2c04d5dae86ec9171a195d625f5.json",
+      "military-service-act/production-evidence/exam80-generation-2/MS-166/001-d48aa2484dcbc8a865aaa440552082dcd5463144f262835f746c8b88220438aa.json",
+      "military-service-act/production-evidence/exam80-generation-2/MS-151/001-01e14884eae10b11aabec5c2622175dc92aaf8437d12396248129d5b911173c2.json",
+      "military-service-act/production-evidence/exam80-generation-2/MS-162/001-453e5b667a58ef4e8a197065dc2de05ea8bccab9508d7052b9d500f5a5813e68.json",
+      "military-service-act/production-evidence/exam80-generation-2/MS-094/018-17bd5da595bfe18506623aab1b76c2a2a8e9035930b2442a2bcc26199b9f0654.json"
+    ],
+    "full_lecture_complete": false,
+    "new_images": 0,
+    "corrected_images": 0
   }
 }

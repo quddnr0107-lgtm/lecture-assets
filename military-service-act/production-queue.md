@@ -123,3 +123,8 @@
 - 활성초안17장도 확인하여65·94강 내용4장과109강 글자크기1장을 교정했습니다. 초안은 정식 수량에 추가하지 않았습니다.
 - [전체 보고서](production-evidence/exam80-generation-2/full-audit-20261128/REPORT.md) · [최신 초안 내용·해시](production-evidence/exam80-generation-2/full-audit-20261128/active-drafts-current.json). 이후 작업자는 옛 체크포인트보다 최신 초안 스냅샷의 교정을 우선합니다.
 - 이번 검수로 강의 원고 전체 범위 완료를 추가 인정하지 않았습니다. **19강 완료·147강 대기 유지**.
+
+## 2026-11-29 원고 범위 검토 체크포인트 18
+- 94강 원고 305행과 기존7장·활성초안14장을 재대조. D10·D14·D17 문구 명확화 필요. 11장 정식 통합 대기. [근거](production-evidence/exam80-generation-2/MS-094/018-17bd5da595bfe18506623aab1b76c2a2a8e9035930b2442a2bcc26199b9f0654.json).
+- 16·133·148·166·151·162강의 원고 전문 대조 및 필요한 보완 기록. 148강 원고 내 두 번째 벌칙 조문 귀속 불명확 보류. [개별 근거](production-evidence/exam80-generation-2/MS-016/001-5f6b9305c7479fafef5dbbdbd588cd0cefd62545abb8f8cb1c3fa952b81fcaf8.json) 및 작업 큐 참조.
+- 만료 임대 복구. 신규·교정 정식 이미지 없음. 공개316장, 전체19강 완료·147강 미완료 유지.
