@@ -1,0 +1,191 @@
+{
+  "run_id": "dr-20261129-172608-visual",
+  "checked_at": "2026-11-29T17:26:08+09:00",
+  "exam": 80,
+  "asset_commit": "3ca57782e2918697bccf8f060b050c233c970ada",
+  "source_basis": "existing_exam80_scripts",
+  "design_reference_blob": "b39fee251c63b33ebaaba935f6624f22c2e36b3d",
+  "catalog_check": {
+    "current_blob": "9389d38bdcebf3b1f1b36aa14a6ef79565888558",
+    "mapping_blob": "60713fd9daf2462aa9560547192167481233d47d",
+    "exam_blob": "4173a05235b571c36d77e5f7fd88be510bde6943"
+  },
+  "source_blobs_verified": {
+    "DR-068": "e5c42e57538e0dcee9e331e1e1037067afb6cb61",
+    "DR-075": "bf26c40e283b35bc4cb110b897f77ee75f331c82",
+    "DR-029": "35e5ee3a4fa7c181534c640b1bdc6019692b4bce",
+    "DR-031": "d7cec5dc40fa6283bb0b71e5f41df47cf6458291"
+  },
+  "visual_reviewed": [
+    "DR-068-D07",
+    "DR-075-D05",
+    "DR-029-D01",
+    "DR-029-D02",
+    "DR-031-D01",
+    "DR-031-D02"
+  ],
+  "webp_git_blobs": {
+    "DR-068-D07": "518ccf8b68629deb1122fc75f5db56eadd6c4eef",
+    "DR-075-D05": "74be00e6fd766134d815c578c4ceef0afd449255",
+    "DR-029-D01": "e2c5b4c2d444772b5f9f2f3342e666680c000a57",
+    "DR-029-D02": "4d55739b74eb994967c127f87cfb649c8f465974",
+    "DR-031-D01": "0fe2e234bdc3d91ed510b0506b1d8b357cff35fc",
+    "DR-031-D02": "77dd4da8d70618caca3622d05dbb7c46c5912bcd"
+  },
+  "previous_visuals_reused": "defense-directives/diagrams/reviews/dr-20261129-162632-visual.json",
+  "records": [
+    {
+      "id": "DR-075-D05",
+      "job_id": "DR-075-D05-script-162632-precision",
+      "mode": "new",
+      "webp_git_blob": "74be00e6fd766134d815c578c4ceef0afd449255",
+      "visual_review": "passed_no_clipping_overlap",
+      "content_review": "passed_for_targeted_scope",
+      "notes": "제1항 수송·호송 범위 및 책임 구분 일치. 이전 D01~D04 실물 검수 기록의 WebP blob 불변.",
+      "script_evidence": {
+        "source_path": "docs/merged-lectures/훈령/본훈_2-31.txt",
+        "source_git_blob": "bf26c40e283b35bc4cb110b897f77ee75f331c82",
+        "source_sha256": "cc78d9579f52efb7d62592a876d5d581628f6b00f51138dce2013c1d7fcac5be",
+        "line_numbers": [
+          21,
+          25,
+          35,
+          39,
+          41,
+          45,
+          49,
+          51
+        ]
+      },
+      "files": [
+        {
+          "path": "defense-directives/lesson-075/diagrams/DR-075-D05-editorial-v1.svg",
+          "bytes": 6426,
+          "sha256": "c3de2f41379d7f9b77313a500adb5c17a68db056b09eb2fddf505eee042336ec"
+        },
+        {
+          "path": "defense-directives/lesson-075/diagrams/DR-075-D05-editorial-v1.png",
+          "bytes": 162654,
+          "sha256": "22ebf489b2eb90d4d6ccfb8f3c6884daa3f91c0cd52b12cbe34e468be4317c17"
+        },
+        {
+          "path": "defense-directives/lesson-075/diagrams/DR-075-D05-editorial-v1.webp",
+          "bytes": 49560,
+          "sha256": "73d76a773e40800e06ead5591d882ce67e1ed44ebda3ebb6877010d68ca19d5c"
+        }
+      ],
+      "renderer_pixel_equality": true
+    },
+    {
+      "id": "DR-068-D07",
+      "job_id": "DR-068-D07-script-162632-precision",
+      "mode": "new",
+      "webp_git_blob": "518ccf8b68629deb1122fc75f5db56eadd6c4eef",
+      "visual_review": "passed_no_clipping_overlap",
+      "content_review": "precision_followup_required",
+      "notes": "171행의 겉으로 보아 훈련이 어려울 만큼 명백한 질병이라는 조건을 진단서 제출과 함께 더 명시해야 함.",
+      "script_evidence": {
+        "source_path": "docs/merged-lectures/훈령/본훈_2-24.txt",
+        "source_git_blob": "e5c42e57538e0dcee9e331e1e1037067afb6cb61",
+        "source_sha256": "809552e2e5aba26f46eefb75d70135eaa72585edcd7c05d737abb532812462cd",
+        "line_numbers": [
+          161,
+          169,
+          171,
+          173,
+          175
+        ]
+      },
+      "files": [
+        {
+          "path": "defense-directives/lesson-068/diagrams/DR-068-D07-editorial-v1.svg",
+          "bytes": 6247,
+          "sha256": "80e5ad73c8c8447bc6d4595ed4ea7f34e47e4f76b61011f23c89aa82b7e2fd6d"
+        },
+        {
+          "path": "defense-directives/lesson-068/diagrams/DR-068-D07-editorial-v1.png",
+          "bytes": 155277,
+          "sha256": "9503d4fce50f72e41a16fc5330bf3eb40dbe03630c8cbfa6b9e10149f55d2364"
+        },
+        {
+          "path": "defense-directives/lesson-068/diagrams/DR-068-D07-editorial-v1.webp",
+          "bytes": 48798,
+          "sha256": "e1b20a04db66884d5d98c299f607974c44c649a3ec342a87aab736c5d73f627f"
+        }
+      ],
+      "renderer_pixel_equality": true
+    }
+  ],
+  "completed_lessons": [
+    "DR-075"
+  ],
+  "followups": [
+    {
+      "id": "DR-068-D07",
+      "reason": "별표 7 명백한 질병의 인정 조건을 진단서와 함께 명시",
+      "source_lines": [
+        161,
+        171,
+        173
+      ]
+    },
+    {
+      "id": "DR-029-D02",
+      "reason": "기존 스크립트의 RSOI·NEO 약어 뜻과 적용 기준 연결",
+      "source_lines": [
+        55,
+        59,
+        61,
+        63,
+        79,
+        85,
+        101,
+        111
+      ]
+    },
+    {
+      "id": "DR-031-D01",
+      "reason": "지역·직장 운용 범위를 분리하고 지역예비군 목적·조건 보완",
+      "source_lines": [
+        47,
+        53,
+        57,
+        65,
+        69,
+        85,
+        89,
+        95
+      ]
+    },
+    {
+      "id": "DR-031-D02",
+      "reason": "의결 주체와 지원 주체를 지역·직장별로 정확히 구분",
+      "source_lines": [
+        101,
+        107,
+        113,
+        117,
+        123,
+        127,
+        131,
+        133,
+        137
+      ]
+    },
+    {
+      "id": "DR-031-D03",
+      "reason": "모든 예비군에 적용되는 지휘권한 위임·위탁의 주체 구분",
+      "source_lines": [
+        17,
+        21,
+        25,
+        27,
+        31,
+        39,
+        41
+      ]
+    }
+  ],
+  "scope": "직전 신규 렌더 2장 및 신규 검토 29·31강 기존 4장 실제 WebP 직접 확인. 전회 검수 대상 68·75강 10장 WebP blob 동일 확인. 75강 완료; 68·29·31강 보완 필요.",
+  "execution": "single coordinator; parallel repository reads; existing renderer 3 workers"
+}
