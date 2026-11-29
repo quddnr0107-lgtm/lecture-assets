@@ -2,17 +2,13 @@
   "schema_version": 1,
   "worker_id": "D",
   "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
-  "status": "active",
+  "status": "idle",
   "owner_run_id": "D-20261129T1250Z-run04",
   "lease_token": "D-20261129T1250Z-run04-a60f49c2",
   "claimed_at": "2026-11-29T12:51:16.185Z",
-  "heartbeat_at": "2026-11-29T13:03:31.197Z",
-  "expires_at": "2026-11-29T13:48:31.197Z",
-  "claimed_lecture_ids": [
-    "MS-129",
-    "MS-130",
-    "MS-134"
-  ],
+  "heartbeat_at": "2026-11-29T13:04:03.689Z",
+  "expires_at": "2026-11-29T13:04:03.689Z",
+  "claimed_lecture_ids": [],
   "ready_bundle_refs": [
     {
       "lecture_id": "MS-165",
@@ -133,7 +129,7 @@
       "state": "local_render_reviewed_remote_webp_pending"
     }
   ],
-  "last_released_at": "2026-11-29T12:06:51.182Z",
+  "last_released_at": "2026-11-29T13:04:03.689Z",
   "last_run_checkpoint": {
     "run_id": "D-20261129T1250Z-run04",
     "reviewed_lecture_ids": [
@@ -145,6 +141,9 @@
     "local_render_count": 12,
     "ready_count": 0,
     "remaining_remote_webp": true,
-    "at": "2026-11-29T13:03:31.197Z"
+    "at": "2026-11-29T13:03:31.197Z",
+    "verified_remote_svg_count": 12,
+    "verified_checkpoint_commit": "998a575698191f7b4e4346f80cf05e8c270bda8f",
+    "remote_webp_pending": 12
   }
 }
