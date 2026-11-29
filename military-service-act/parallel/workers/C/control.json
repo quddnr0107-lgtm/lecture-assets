@@ -2,24 +2,13 @@
   "schema_version": 1,
   "worker_id": "C",
   "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
-  "status": "active",
-  "owner_run_id": "C-20261129-1841-01",
-  "lease_token": "C-20261129-1841-01-ef1caff5fd89",
+  "status": "idle",
+  "owner_run_id": null,
+  "lease_token": null,
   "claimed_at": "2026-11-29T09:41:44.254Z",
-  "heartbeat_at": "2026-11-29T09:51:42.377Z",
-  "expires_at": "2026-11-29T10:36:42.377Z",
-  "claimed_lecture_ids": [
-    "MS-109",
-    "MS-085",
-    "MS-086",
-    "MS-087",
-    "MS-088",
-    "MS-089",
-    "MS-090",
-    "MS-100",
-    "MS-116",
-    "MS-094"
-  ],
+  "heartbeat_at": "2026-11-29T09:52:39.167Z",
+  "expires_at": null,
+  "claimed_lecture_ids": [],
   "ready_bundle_refs": [
     {
       "lecture_id": "MS-094",
@@ -31,5 +20,18 @@
       "bundle_git_blob_sha": "27d41f7276ff39129f796fff7ade63096176841a"
     }
   ],
-  "last_setup_at": "2026-11-29T09:10:05Z"
+  "last_setup_at": "2026-11-29T09:10:05Z",
+  "draft_bundle_refs": [
+    {
+      "lecture_id": "MS-094",
+      "path": "military-service-act/parallel/results/C/MS-094/C-20261129-1841-01-r2/bundle.json",
+      "state": "webp_pending",
+      "pages": 3
+    },
+    {
+      "lecture_id": "MS-109",
+      "path": "military-service-act/parallel/results/C/MS-109/C-20261129-1841-01/bundle.json",
+      "state": "held_source_scope_ambiguity"
+    }
+  ]
 }
