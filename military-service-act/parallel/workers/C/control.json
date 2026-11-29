@@ -6,8 +6,8 @@
   "owner_run_id": "C-20261129-2149-04",
   "lease_token": "C-20261129-2149-04-8e9a7bd2",
   "claimed_at": "2026-11-29T12:49:52.243Z",
-  "heartbeat_at": "2026-11-29T12:49:52.243Z",
-  "expires_at": "2026-11-29T13:34:52.243Z",
+  "heartbeat_at": "2026-11-29T12:56:30.658Z",
+  "expires_at": "2026-11-29T13:41:30.658Z",
   "claimed_lecture_ids": [
     "MS-086",
     "MS-087",
@@ -99,6 +99,24 @@
       "path": "military-service-act/parallel/results/C/MS-114/C-20261129-2043-03/bundle.json",
       "state": "webp_pending",
       "pages": 1
+    },
+    {
+      "lecture_id": "MS-086",
+      "path": "military-service-act/parallel/results/C/MS-086/C-20261129-2149-04/bundle.json",
+      "state": "webp_pending",
+      "pages": 2
+    },
+    {
+      "lecture_id": "MS-087",
+      "path": "military-service-act/parallel/results/C/MS-087/C-20261129-2149-04/bundle.json",
+      "state": "webp_pending",
+      "pages": 1
+    },
+    {
+      "lecture_id": "MS-088",
+      "path": "military-service-act/parallel/results/C/MS-088/C-20261129-2149-04/bundle.json",
+      "state": "webp_pending",
+      "pages": 1
     }
   ],
   "raster_receipt_refs": [
@@ -164,13 +182,12 @@
     }
   ],
   "last_run_summary": {
-    "run_id": "C-20261129-2043-03",
-    "full_script_reviewed": 5,
-    "svg_new": 5,
-    "svg_corrected": 1,
-    "local_rasters": 6,
-    "main_completed": 2,
-    "ready_to_integrate_new": 1,
-    "notes": "111강 기존 1장 재사용 봉인 및 통합 요청. 105·108·115강 5장 추가,114강 기존 D01 교정 1장 SVG 원격 저장. 동일 SHA SVG의 실제 무손실 WebP 6장 로컬 제작 및 화면 검수. WebP 원격 전송 필요."
+    "run_id": "C-20261129-2149-04",
+    "full_script_reviewed": 3,
+    "svg_new": 4,
+    "local_rasters": 4,
+    "ready_to_integrate_new": 0,
+    "main_completed": 3,
+    "notes": "SVG 원격 blob 및 로컬 무손실 WebP 검증. 바이너리 원격 저장 미완료."
   }
 }

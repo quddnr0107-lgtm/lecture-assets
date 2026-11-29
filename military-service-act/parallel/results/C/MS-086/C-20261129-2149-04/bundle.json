@@ -1,0 +1,173 @@
+{
+  "schema_version": 1,
+  "worker_id": "C",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "lecture_id": "MS-086",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_50.txt",
+  "script_git_blob_sha": "c82b9c3e4132fee9a1dcdf65def36dc6c07f636c",
+  "base_main_commit": "068b8fec446322660860bbcf65583be8b72077aa",
+  "lease_token": "C-20261129-2149-04-8e9a7bd2",
+  "lease_claimed_at": "2026-11-29T12:49:52.243Z",
+  "lease_expires_at_at_seal": null,
+  "sealed_at": null,
+  "full_script_read": true,
+  "coverage_evidence": {
+    "existing_reviewed": [
+      {
+        "diagram_id": "MS-086-D01-editorial-v1",
+        "git_blob_sha": "6dd197132ebd3f864745ac601d86b76d37ddf0b6"
+      },
+      {
+        "diagram_id": "MS-086-D02-editorial-v1",
+        "git_blob_sha": "e7ed6c79c7056114b0853e958ec35745d83e694a"
+      }
+    ],
+    "new": [
+      {
+        "diagram_id": "MS-086-D03-editorial-v1",
+        "source_line_spans": [
+          [
+            39,
+            57
+          ],
+          [
+            69,
+            111
+          ]
+        ],
+        "summary": "훈련 통지서와 공고의 차이"
+      },
+      {
+        "diagram_id": "MS-086-D04-editorial-v1",
+        "source_line_spans": [
+          [
+            159,
+            159
+          ]
+        ],
+        "summary": "입영사무소 설치와 인계"
+      }
+    ],
+    "limitations": [
+      "제101조 제2항 단서의 대상·주체 정밀화 추가 검토 필요"
+    ]
+  },
+  "outcome": "new_svg_local_webp_remote_pending",
+  "file_changes": [
+    {
+      "staging_path": "military-service-act/parallel/results/C/MS-086/C-20261129-2149-04/MS-086-D03-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-086/diagrams/MS-086-D03-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "0be2174ce61e79b9538f895294bea2ab36389671caa126a9272724344120aa65",
+      "bytes": 5812,
+      "git_blob_sha": "24caa3fc51224401e55222793573d05b33b21c3c"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/C/MS-086/C-20261129-2149-04/MS-086-D04-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-086/diagrams/MS-086-D04-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "fa44da0e9fc87a9fdd930aacf91cda96a719f2ed9c2bd1d803bc76be5b9c18a7",
+      "bytes": 4685,
+      "git_blob_sha": "30b17f7a6405f760720b921fcb03c2a9a808176d"
+    }
+  ],
+  "editorial_fragment": [
+    {
+      "diagram_id": "MS-086-D03-editorial-v1",
+      "title": "훈련 통지서와 공고의 차이",
+      "subtitle": "법 제50조 제2항 후단·제4항·제5항",
+      "columns": [
+        [
+          "사전 송달·절차 점검",
+          "사전 송달된 훈련 통지서",
+          [
+            "병무청장이 공고하는 일시에 입영",
+            "법 제46조 제2항 후단 준용"
+          ],
+          "절차 점검",
+          [
+            "긴급사태 대비: 지방병무청장 실시",
+            "훈련 통지서는 교부하지 않음",
+            "미리 받은 병력동원소집 통지서 사용",
+            "병무청장: 신문·텔레비전·라디오 등",
+            "공고하는 일시에 입영"
+          ]
+        ],
+        [
+          "예고 없는 비상대비훈련",
+          "협조 요청",
+          [
+            "비상대비에 관한 법률 제14조",
+            "지방병무청장 → 시장·군수·구청장",
+            "통지서 교부와 입영 독려 목적",
+            "특별자치시장·특별자치도지사 포함"
+          ],
+          "지원 및 비용",
+          [
+            "요청받은 시장·군수·구청장: 지원 의무",
+            "지방병무청장이 협의하여 비용 지원 가능"
+          ]
+        ]
+      ],
+      "summary": "안 주는 것은 훈련 통지서, 사용하는 것은 소집 통지서.",
+      "svg_path": "military-service-act/lesson-086/diagrams/MS-086-D03-editorial-v1.svg",
+      "webp_path": "military-service-act/lesson-086/diagrams/MS-086-D03-editorial-v1.webp",
+      "local_webp_sha256": "d0f108120ef086a77bbde9896b59207f7dede576addd4ae9294f4b54fa10f39e",
+      "local_webp_bytes": 61418
+    },
+    {
+      "diagram_id": "MS-086-D04-editorial-v1",
+      "title": "입영사무소 설치와 인계",
+      "subtitle": "시행령 제102조 · 제97조 준용",
+      "columns": [
+        [
+          "인계 장소와 설치 주체",
+          "입영부대에서 인계",
+          [
+            "입영부대의 장이 지방병무청장과",
+            "협의하여 인계 장소를 정함",
+            "입영사무소 설치"
+          ],
+          "부대 밖에서 인계",
+          [
+            "해당 지방병무청장이",
+            "입영사무소 설치"
+          ]
+        ],
+        [
+          "인계 시간과 절차",
+          "결정 주체",
+          [
+            "병무청장"
+          ],
+          "협의 상대",
+          [
+            "각 군 참모총장",
+            "훈련소집에도 같은 입영사무 적용"
+          ]
+        ]
+      ],
+      "summary": "훈련소집 입영사무에는 병력동원소집의 규정을 준용한다.",
+      "svg_path": "military-service-act/lesson-086/diagrams/MS-086-D04-editorial-v1.svg",
+      "webp_path": "military-service-act/lesson-086/diagrams/MS-086-D04-editorial-v1.webp",
+      "local_webp_sha256": "1ef1fa4f99dedf703ab63a61518dbac11defa243d316f8243b568ca1a89cf2c3",
+      "local_webp_bytes": 43386
+    }
+  ],
+  "visual_qa": {
+    "status": "local_render_reviewed",
+    "size": [
+      1600,
+      1120
+    ],
+    "lossless_pixel_match": true,
+    "renderer": "Inkscape + Pillow",
+    "contact_sheet_review": "4장 확인; 글자·줄바꿈·겹침·잘림 점검",
+    "mobile_note": "800×560 축소 확인; 실기기 검증 미실시",
+    "remote_webp_verified": false
+  },
+  "ready_to_integrate": false
+}

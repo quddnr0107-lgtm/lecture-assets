@@ -1,0 +1,112 @@
+{
+  "schema_version": 1,
+  "worker_id": "C",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "lecture_id": "MS-088",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_52.txt",
+  "script_git_blob_sha": "593f65425a8ca7f8d58d83e510b6f1ea2960c02e",
+  "base_main_commit": "068b8fec446322660860bbcf65583be8b72077aa",
+  "lease_token": "C-20261129-2149-04-8e9a7bd2",
+  "lease_claimed_at": "2026-11-29T12:49:52.243Z",
+  "lease_expires_at_at_seal": null,
+  "sealed_at": null,
+  "full_script_read": true,
+  "coverage_evidence": {
+    "existing_reviewed": [
+      {
+        "diagram_id": "MS-088-D01-editorial-v1",
+        "git_blob_sha": "36d98be71439162bc935d96fbf6b73e2de60a63c"
+      },
+      {
+        "diagram_id": "MS-088-D02-editorial-v1",
+        "git_blob_sha": "01099f1b43a767fa3eb4c217c50815f49c08f6d3"
+      }
+    ],
+    "new": [
+      {
+        "diagram_id": "MS-088-D03-editorial-v1",
+        "source_line_spans": [
+          [
+            19,
+            45
+          ],
+          [
+            73,
+            87
+          ],
+          [
+            89,
+            125
+          ]
+        ],
+        "summary": "실제 동원과 훈련 복무 비교"
+      }
+    ],
+    "limitations": []
+  },
+  "outcome": "new_svg_local_webp_remote_pending",
+  "file_changes": [
+    {
+      "staging_path": "military-service-act/parallel/results/C/MS-088/C-20261129-2149-04/MS-088-D03-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-088/diagrams/MS-088-D03-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "dfbc80688dfe15e6b1c9789661dcd08542104bc2b593a16d3513ac6a01b4dd14",
+      "bytes": 4361,
+      "git_blob_sha": "fbf6daca16e6e0693485373547ab3b0083deaa15"
+    }
+  ],
+  "editorial_fragment": [
+    {
+      "diagram_id": "MS-088-D03-editorial-v1",
+      "title": "실제 동원과 훈련 복무 비교",
+      "subtitle": "법 제48조 · 제52조 제1항·제3항",
+      "columns": [
+        [
+          "병력동원소집",
+          "복무와 처우",
+          [
+            "현역과 같이 한다."
+          ],
+          "급식·실비",
+          [
+            "제48조에는 별도 규정 없음"
+          ]
+        ],
+        [
+          "병력동원훈련소집",
+          "복무와 지원",
+          [
+            "현역에 준하여 복무",
+            "예산 범위에서 급식 또는 실비 지급 등 가능"
+          ],
+          "해제의 위임",
+          [
+            "해제에 필요한 사항은 대통령령",
+            "실제 해제 주체: 소속 군부대의 장"
+          ]
+        ]
+      ],
+      "summary": "현역과 같이 / 현역에 준하여 · 위임은 대통령령.",
+      "svg_path": "military-service-act/lesson-088/diagrams/MS-088-D03-editorial-v1.svg",
+      "webp_path": "military-service-act/lesson-088/diagrams/MS-088-D03-editorial-v1.webp",
+      "local_webp_sha256": "725953ea21ff43b67b74bd62b79bbd14ed2cadf6c9d93195ec34e136376cb7df",
+      "local_webp_bytes": 38764
+    }
+  ],
+  "visual_qa": {
+    "status": "local_render_reviewed",
+    "size": [
+      1600,
+      1120
+    ],
+    "lossless_pixel_match": true,
+    "renderer": "Inkscape + Pillow",
+    "contact_sheet_review": "4장 확인; 글자·줄바꿈·겹침·잘림 점검",
+    "mobile_note": "800×560 축소 확인; 실기기 검증 미실시",
+    "remote_webp_verified": false
+  },
+  "ready_to_integrate": false
+}
