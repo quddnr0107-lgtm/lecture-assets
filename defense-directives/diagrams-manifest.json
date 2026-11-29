@@ -17,7 +17,7 @@
   "coverage": {
     "expected_lessons": 78,
     "included_lessons": 78,
-    "diagrams": 275,
+    "diagrams": 276,
     "missing_lessons": []
   },
   "law_versions": [
@@ -430,10 +430,11 @@
     {
       "id": "DR-031",
       "title": "예비군 조직·편성과 운영에 관한 훈령 제31조, 운용방법",
-      "diagram_count": 2,
+      "diagram_count": 3,
       "diagram_ids": [
         "DR-031-D01",
-        "DR-031-D02"
+        "DR-031-D02",
+        "DR-031-D03"
       ],
       "path": "defense-directives/lesson-031/diagrams/",
       "script_ref": "DR-031"
@@ -5748,28 +5749,42 @@
       "source_url": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000268674#J29-0:0",
       "source_version": "국방부훈령 제3104호",
       "effective_date": "2025-11-14",
-      "note": "",
+      "note": "RSOI: 수용·대기·전방이동·통합(전시증원연습) / NEO: 비전투원후송작전",
       "width": 1600,
       "height": 1120,
       "body_font_size": 36,
       "files": {
         "svg": {
           "path": "defense-directives/lesson-029/diagrams/DR-029-D02-editorial-v1.svg",
-          "bytes": 5617,
-          "sha256": "56a51161f6dc41e39b1a07ca107989a0c3227d51c5b2965022b030fb69ec2b33"
+          "bytes": 5863,
+          "sha256": "d0879063c3d27a241c0bf27a7d61c81edcf7aa943ddc3dc7e353fa20e4acc739"
         },
         "png": {
           "path": "defense-directives/lesson-029/diagrams/DR-029-D02-editorial-v1.png",
-          "bytes": 159551,
-          "sha256": "224a0e65ae33e685b22313a7ce966eab7934bf7535467974202baa89a7f614be"
+          "bytes": 175122,
+          "sha256": "32631b6f5556948bccfea4da134f80f3184b101dc92a7c0283d088b9cb0130b8"
         },
         "webp": {
           "path": "defense-directives/lesson-029/diagrams/DR-029-D02-editorial-v1.webp",
-          "bytes": 48316,
-          "sha256": "735ba7bcef8ae6ee9e750fa4a7740b42e117435fcd828e779317016cee2317e3"
+          "bytes": 54992,
+          "sha256": "75a5d329c0b1b5978c9a8231193d0cc086bd858824bd64ce51ed348b37ef6b73"
         }
       },
-      "script_ref": "DR-029"
+      "script_ref": "DR-029",
+      "script_evidence": {
+        "source_git_blob": "35e5ee3a4fa7c181534c640b1bdc6019692b4bce",
+        "source_sha256": "b82e86926c45c0d6f6bf0cf0149863fed8351d1cf35db82c8a2dd843138e65c0",
+        "lines": [
+          55,
+          59,
+          61,
+          63,
+          79,
+          85,
+          101,
+          111
+        ]
+      }
     },
     {
       "id": "DR-030-D01",
@@ -5991,35 +6006,48 @@
       "article": "조직·편성 훈령 제31조",
       "article_key": "1-31",
       "source_clauses": [
-        "제1항",
         "제2항",
         "제3항"
       ],
       "source_url": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000268674#J31-0:0",
       "source_version": "국방부훈령 제3104호",
       "effective_date": "2025-11-14",
-      "note": "",
+      "note": "제1항의 공통 지휘권한은 별도 도식 DR-031-D03에서 확인한다.",
       "width": 1600,
       "height": 1120,
-      "body_font_size": 35,
+      "body_font_size": 36,
       "files": {
         "svg": {
           "path": "defense-directives/lesson-031/diagrams/DR-031-D01-editorial-v1.svg",
-          "bytes": 6218,
-          "sha256": "3cd60738dc4b07a51852876054c7e540f94b0abacdc426620494045612c2b8e1"
+          "bytes": 6456,
+          "sha256": "9fdb75eff484c899883d96f69f0b2c749a4f1c99a5ca9a2e49e21e0f34d3b632"
         },
         "png": {
           "path": "defense-directives/lesson-031/diagrams/DR-031-D01-editorial-v1.png",
-          "bytes": 184216,
-          "sha256": "a2a642ff223e02fdc69dcbdfe0a0c3c9cd3fa4594b5e01ae048843a125815cbd"
+          "bytes": 197437,
+          "sha256": "3d7c7d3d85b248f47bfae4449d31f5cda0099fca90447ff346b20dfc4e3b4349"
         },
         "webp": {
           "path": "defense-directives/lesson-031/diagrams/DR-031-D01-editorial-v1.webp",
-          "bytes": 54810,
-          "sha256": "672876825128c4341f1a82d635535ad24724d9ae5b3584f55b57605f334b1da2"
+          "bytes": 59750,
+          "sha256": "3aebcf68bd5bcc99e36ae2995533ce8132cb5208e0692915fad828083776cab1"
         }
       },
-      "script_ref": "DR-031"
+      "script_ref": "DR-031",
+      "script_evidence": {
+        "source_git_blob": "d7cec5dc40fa6283bb0b71e5f41df47cf6458291",
+        "source_sha256": "b22c5b364f05fa5370b5b151a121d5d57babbf26f8707e6c1a608bb388075bb1",
+        "lines": [
+          47,
+          53,
+          57,
+          65,
+          69,
+          85,
+          89,
+          95
+        ]
+      }
     },
     {
       "id": "DR-031-D02",
@@ -6036,28 +6064,92 @@
       "source_url": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000268674#J31-0:0",
       "source_version": "국방부훈령 제3104호",
       "effective_date": "2025-11-14",
-      "note": "",
+      "note": "제6항: 재난 시 동원 등 명시되지 않은 사항은 「국방동원업무에 관한 훈령」 적용.",
       "width": 1600,
       "height": 1120,
       "body_font_size": 36,
       "files": {
         "svg": {
           "path": "defense-directives/lesson-031/diagrams/DR-031-D02-editorial-v1.svg",
-          "bytes": 6397,
-          "sha256": "4dfc3528ce372ab9b064d5d15f55a2b6d595863569c89f0106c738401b2f34e6"
+          "bytes": 6112,
+          "sha256": "a7c842b1e7b329702a3777081d23faaa6726c9d9648f9f65ac7a1f51df75b89c"
         },
         "png": {
           "path": "defense-directives/lesson-031/diagrams/DR-031-D02-editorial-v1.png",
-          "bytes": 193710,
-          "sha256": "cd5a2c55a8ec232b706647ca7d1b0bf5d4aa5977aafabb13f1760ac42a991870"
+          "bytes": 187601,
+          "sha256": "165d264653313b3a6192dcaa9ce4a2e6887c44b1defe9dc454c64d7a8eb1cdf0"
         },
         "webp": {
           "path": "defense-directives/lesson-031/diagrams/DR-031-D02-editorial-v1.webp",
-          "bytes": 58338,
-          "sha256": "2db95b887d27c1a3fa7686169b812fc27476e1b33f4788991f62221010bbfb73"
+          "bytes": 56146,
+          "sha256": "4938ec5829b894c734a03af60765ecf4803115c828b7418737bf57d1e36d5af5"
         }
       },
-      "script_ref": "DR-031"
+      "script_ref": "DR-031",
+      "script_evidence": {
+        "source_git_blob": "d7cec5dc40fa6283bb0b71e5f41df47cf6458291",
+        "source_sha256": "b22c5b364f05fa5370b5b151a121d5d57babbf26f8707e6c1a608bb388075bb1",
+        "lines": [
+          101,
+          107,
+          113,
+          117,
+          123,
+          127,
+          131,
+          133,
+          137
+        ]
+      }
+    },
+    {
+      "id": "DR-031-D03",
+      "lecture_id": "DR-031",
+      "lesson_number": 31,
+      "title": "예비군 지휘권한: 위임과 위탁",
+      "article": "조직·편성 훈령 제31조",
+      "article_key": "1-31",
+      "source_clauses": [
+        "제1항"
+      ],
+      "source_url": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000268674#J31-0:0",
+      "source_version": "국방부훈령 제3104호",
+      "effective_date": "2025-11-14",
+      "note": "원고의 시험 핵심: 지방병무청장이 아님. 원문은 ‘지휘를 받아’ 운용한다.",
+      "width": 1600,
+      "height": 1120,
+      "body_font_size": 36,
+      "files": {
+        "svg": {
+          "path": "defense-directives/lesson-031/diagrams/DR-031-D03-editorial-v1.svg",
+          "bytes": 5196,
+          "sha256": "5fda0dcc75cc080227437255dd3f37d6584b30cec7c3a08aeb00ade7fb0e5231"
+        },
+        "png": {
+          "path": "defense-directives/lesson-031/diagrams/DR-031-D03-editorial-v1.png",
+          "bytes": 117302,
+          "sha256": "863393fd6fd3d960c0de1a7d1a26fdb35a1e85f513c1fc6215c4ac1b7ac86e78"
+        },
+        "webp": {
+          "path": "defense-directives/lesson-031/diagrams/DR-031-D03-editorial-v1.webp",
+          "bytes": 36228,
+          "sha256": "e1de1b996e380a976b277f8d5e1e34933008eccc1bfc8e565384891e844634ba"
+        }
+      },
+      "script_ref": "DR-031",
+      "script_evidence": {
+        "source_git_blob": "d7cec5dc40fa6283bb0b71e5f41df47cf6458291",
+        "source_sha256": "b22c5b364f05fa5370b5b151a121d5d57babbf26f8707e6c1a608bb388075bb1",
+        "lines": [
+          17,
+          21,
+          25,
+          27,
+          31,
+          39,
+          41
+        ]
+      }
     },
     {
       "id": "DR-032-D01",
@@ -12296,18 +12388,18 @@
       "files": {
         "svg": {
           "path": "defense-directives/lesson-068/diagrams/DR-068-D07-editorial-v1.svg",
-          "bytes": 6247,
-          "sha256": "80e5ad73c8c8447bc6d4595ed4ea7f34e47e4f76b61011f23c89aa82b7e2fd6d"
+          "bytes": 6432,
+          "sha256": "54f92a565f0af9f3039ba651a79c0f2bcf3c6c3ca71ecd7bdac0c3b99caef717"
         },
         "png": {
           "path": "defense-directives/lesson-068/diagrams/DR-068-D07-editorial-v1.png",
-          "bytes": 155277,
-          "sha256": "9503d4fce50f72e41a16fc5330bf3eb40dbe03630c8cbfa6b9e10149f55d2364"
+          "bytes": 161546,
+          "sha256": "a4ef84294c1c5a34b082dd102f285b904cf53a14e0b6c870870da3e9175b1deb"
         },
         "webp": {
           "path": "defense-directives/lesson-068/diagrams/DR-068-D07-editorial-v1.webp",
-          "bytes": 48798,
-          "sha256": "e1b20a04db66884d5d98c299f607974c44c649a3ec342a87aab736c5d73f627f"
+          "bytes": 48548,
+          "sha256": "b59dafa7670920e029048aa866c673b17ae672da043756185df0de38e72b8bf7"
         }
       },
       "script_ref": "DR-068",
@@ -12316,10 +12408,8 @@
         "source_sha256": "809552e2e5aba26f46eefb75d70135eaa72585edcd7c05d737abb532812462cd",
         "lines": [
           161,
-          169,
           171,
-          173,
-          175
+          173
         ]
       }
     },
