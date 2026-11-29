@@ -1,0 +1,99 @@
+{
+  "schema_version": 1,
+  "worker_id": "D",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "lecture_id": "MS-165",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_96.txt",
+  "script_git_blob_sha": "1cd232b4adde19303279166646f7d5ef7c0dee4e",
+  "script_sha256": "5da331b10275482dfa13ffa724bcd43130910bd583f0000044bd627399f05721",
+  "base_main_commit": "e8941acb6499e0312bea4ec0f7c2809221c1bbb1",
+  "lease_token": "D-20261129T094228Z-512ef79265d3",
+  "lease_claimed_at": "2026-11-29T09:43:13.207Z",
+  "lease_expires_at_at_seal": "2026-11-29T10:33:27.671Z",
+  "sealed_at": "2026-11-29T09:48:27.671Z",
+  "full_script_read": true,
+  "script_line_count": 140,
+  "coverage_evidence": [
+    {
+      "source_lines": [
+        19,
+        57
+      ],
+      "covered_by": "MS-165-D01-editorial-v1",
+      "topic": "법인 업무 관련 행위자와 법인 병과, 법인 벌금 하한·상한"
+    },
+    {
+      "source_lines": [
+        59,
+        77
+      ],
+      "covered_by": "MS-165-D01-editorial-v1",
+      "topic": "상당한 주의·감독을 게을리하지 않으면 법인 면책, 행위자 처벌은 유지"
+    },
+    {
+      "source_lines": [
+        79,
+        103
+      ],
+      "covered_by": "MS-165-D01-editorial-v1",
+      "topic": "고용주·병역지정업체장 적용 조문 84①1호·92①~③·93"
+    },
+    {
+      "source_lines": [
+        105,
+        124
+      ],
+      "covered_by": "MS-165-D01-editorial-v1",
+      "topic": "공공단체·사회복지시설장 적용 조문 84①2호·92의2"
+    },
+    {
+      "source_lines": [
+        126,
+        135
+      ],
+      "covered_by": "MS-165-D01-editorial-v1",
+      "topic": "강의 최종정리와 기존 도식의 핵심 일치"
+    }
+  ],
+  "outcome": "reuse_existing",
+  "reused_diagram_ids": [
+    "MS-165-D01-editorial-v1"
+  ],
+  "reason_no_supplement": "원고의 세 핵심 줄기와 두 적용호, 병과·법인 벌금 및 감독 면책이 한 장에 모두 표현됨. 설명용 비유와 반복 오답 예시는 별도 도식 불필요.",
+  "file_changes": [],
+  "editorial_fragment": [],
+  "existing_assets": [
+    {
+      "id": "MS-165-D01-editorial-v1",
+      "svg": {
+        "path": "military-service-act/lesson-165/diagrams/MS-165-D01-editorial-v1.svg",
+        "bytes": 6543,
+        "sha256": "264ee3e3275ab2f6c515077ce3f15209f5a976728874616a0ffcf06186ded007",
+        "git_blob_sha": "1a9d82a5b181d52f3cdd803e7a0d6a54cccfb1ab"
+      },
+      "webp": {
+        "path": "military-service-act/lesson-165/diagrams/MS-165-D01-editorial-v1.webp",
+        "bytes": 55236,
+        "sha256": "59ed703be14e3054be39b3fef9447e06bc7472a77197fd3567e044668cab77a8",
+        "git_blob_sha": "b77d58794c1fc23f08c55e1837bf196df177baff"
+      }
+    }
+  ],
+  "visual_qa": {
+    "status": "unchanged_asset_reuse",
+    "new_render_required": false,
+    "actual_webp_header": "VP8L",
+    "dimensions": [
+      1600,
+      1120
+    ],
+    "hashes_match_manifest": true,
+    "previous_claim_audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-111-166.json",
+    "fresh_visual_inspection": false,
+    "note": "기존 자산 바이트·SVG 본문 일치 검증. 변경 없음. 기존 렌더 화면 신규 확인을 주장하지 않음."
+  },
+  "ready_to_integrate": true
+}
