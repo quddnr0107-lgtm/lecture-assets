@@ -2,20 +2,13 @@
   "schema_version": 1,
   "worker_id": "C",
   "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
-  "status": "active",
-  "owner_run_id": "C-20261129-1948-02",
-  "lease_token": "C-20261129-1948-02-9bd58f3c",
+  "status": "idle",
+  "owner_run_id": null,
+  "lease_token": null,
   "claimed_at": "2026-11-29T10:48:59.840Z",
-  "heartbeat_at": "2026-11-29T10:56:15.428Z",
-  "expires_at": "2026-11-29T11:41:15.647Z",
-  "claimed_lecture_ids": [
-    "MS-094",
-    "MS-100",
-    "MS-116",
-    "MS-085",
-    "MS-089",
-    "MS-095"
-  ],
+  "heartbeat_at": "2026-11-29T11:02:53.859Z",
+  "expires_at": null,
+  "claimed_lecture_ids": [],
   "ready_bundle_refs": [
     {
       "lecture_id": "MS-094",
@@ -70,5 +63,51 @@
       "state": "webp_pending",
       "pages": 1
     }
-  ]
+  ],
+  "raster_receipt_refs": [
+    {
+      "lecture_id": "MS-085",
+      "path": "military-service-act/parallel/results/C/MS-085/C-20261129-1948-02/raster-receipt.json",
+      "state": "local_webp_rendered_remote_pending",
+      "pages": 3
+    },
+    {
+      "lecture_id": "MS-089",
+      "path": "military-service-act/parallel/results/C/MS-089/C-20261129-1948-02/raster-receipt.json",
+      "state": "local_webp_rendered_remote_pending",
+      "pages": 2
+    },
+    {
+      "lecture_id": "MS-095",
+      "path": "military-service-act/parallel/results/C/MS-095/C-20261129-1948-02/raster-receipt.json",
+      "state": "local_webp_rendered_remote_pending",
+      "pages": 4
+    },
+    {
+      "lecture_id": "MS-100",
+      "path": "military-service-act/parallel/results/C/MS-100/C-20261129-1948-02/raster-receipt.json",
+      "state": "local_webp_rendered_remote_pending",
+      "pages": 1
+    },
+    {
+      "lecture_id": "MS-116",
+      "path": "military-service-act/parallel/results/C/MS-116/C-20261129-1948-02/raster-receipt.json",
+      "state": "local_webp_rendered_remote_pending",
+      "pages": 1
+    },
+    {
+      "lecture_id": "MS-094",
+      "path": "military-service-act/parallel/results/C/MS-094/C-20261129-1948-02/raster-receipt.json",
+      "state": "local_webp_rendered_remote_pending",
+      "pages": 3
+    }
+  ],
+  "last_run_summary": {
+    "run_id": "C-20261129-1948-02",
+    "svg_new": 11,
+    "local_rasters": 14,
+    "main_completed": 2,
+    "ready_to_integrate_new": 0,
+    "notes": "94강 기존 11장 main 반영 확인. 3장 후속 로컬 렌더. 109강 원고 불명확 보류 유지."
+  }
 }
