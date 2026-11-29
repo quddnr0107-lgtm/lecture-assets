@@ -1,0 +1,370 @@
+{
+  "schema_version": 1,
+  "worker_id": "D",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "lecture_id": "MS-130",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_79.txt",
+  "script_git_blob_sha": "e4472f8d666b774f937309369a43c320d7c00659",
+  "base_main_commit": "068b8fec446322660860bbcf65583be8b72077aa",
+  "lease_token": "D-20261129T1250Z-run04-a60f49c2",
+  "lease_claimed_at": "2026-11-29T12:51:16.185Z",
+  "lease_expires_at_at_checkpoint": "2026-11-29T13:36:16.185Z",
+  "checkpoint_at": "2026-11-29T13:03:31.196Z",
+  "full_script_read": true,
+  "coverage_evidence": {
+    "script_lines": 140,
+    "reused_existing_diagram_ids": [
+      "MS-130-D01-editorial-v1",
+      "MS-130-D02-editorial-v1"
+    ],
+    "existing_svg_blobs": [
+      "64fd36e9eae372a254c8ee92549b052c97e11b7d",
+      "921121e452b57bc180d185cce900dc379a0d0980"
+    ],
+    "added_coverage": [
+      {
+        "id": "MS-130-D03-editorial-v1",
+        "script_line_span": [
+          47,
+          55
+        ],
+        "topic": "재신체검사·재검사의 여비"
+      },
+      {
+        "id": "MS-130-D04-editorial-v1",
+        "script_line_span": [
+          41,
+          119
+        ],
+        "topic": "비용 지급 기준과 환수 주체"
+      },
+      {
+        "id": "MS-130-D05-editorial-v1",
+        "script_line_span": [
+          65,
+          93
+        ],
+        "topic": "피복·급식과 위탁검사 비용"
+      }
+    ],
+    "scope": "existing script only; full coverage not certified until integration review"
+  },
+  "outcome": "added_missing",
+  "file_changes": [
+    {
+      "id": "MS-130-D03-editorial-v1",
+      "svg": {
+        "staging_path": "military-service-act/parallel/results/D/MS-130/D-20261129T1250Z-run04/MS-130-D03-editorial-v1.svg",
+        "target_path": "military-service-act/lesson-130/diagrams/MS-130-D03-editorial-v1.svg",
+        "before_git_blob_sha": null,
+        "after_sha256": "5e4cc3094d02734e96f6d09339d5e93c1f753a905b82f8fa75b243496e4ad641",
+        "git_blob_sha": "c47c73b3b5a014f4364807cf856872c51800b942",
+        "bytes": 4508
+      },
+      "webp": {
+        "staging_path": "military-service-act/parallel/results/D/MS-130/D-20261129T1250Z-run04/MS-130-D03-editorial-v1.webp",
+        "target_path": "military-service-act/lesson-130/diagrams/MS-130-D03-editorial-v1.webp",
+        "before_git_blob_sha": null,
+        "after_sha256": "540fb1184bb8a7742b463eb1325aac11af7850cac8959cd56432b3d079b1ea36",
+        "bytes": 40372,
+        "remote_verified": false,
+        "local_lossless_pixel_exact": true
+      }
+    },
+    {
+      "id": "MS-130-D04-editorial-v1",
+      "svg": {
+        "staging_path": "military-service-act/parallel/results/D/MS-130/D-20261129T1250Z-run04/MS-130-D04-editorial-v1.svg",
+        "target_path": "military-service-act/lesson-130/diagrams/MS-130-D04-editorial-v1.svg",
+        "before_git_blob_sha": null,
+        "after_sha256": "5c878356df5806e30f8cd6ec7ad3ad223a9144af91f30c384c59da04493ae2fc",
+        "git_blob_sha": "2c03613bc84a45ed6e65c6ba97a8c73c604640b6",
+        "bytes": 4917
+      },
+      "webp": {
+        "staging_path": "military-service-act/parallel/results/D/MS-130/D-20261129T1250Z-run04/MS-130-D04-editorial-v1.webp",
+        "target_path": "military-service-act/lesson-130/diagrams/MS-130-D04-editorial-v1.webp",
+        "before_git_blob_sha": null,
+        "after_sha256": "5c9c0234b841bd1825f3d3478cfee82f1b5a44312603cf9620538cc57cda72ea",
+        "bytes": 44436,
+        "remote_verified": false,
+        "local_lossless_pixel_exact": true
+      }
+    },
+    {
+      "id": "MS-130-D05-editorial-v1",
+      "svg": {
+        "staging_path": "military-service-act/parallel/results/D/MS-130/D-20261129T1250Z-run04/MS-130-D05-editorial-v1.svg",
+        "target_path": "military-service-act/lesson-130/diagrams/MS-130-D05-editorial-v1.svg",
+        "before_git_blob_sha": null,
+        "after_sha256": "ddfc23aaa7b9c7625bbfaea2807293568ca8ff28ecdac793834b760e475cccd3",
+        "git_blob_sha": "a2a6a6b974ba90853fd01447b51185975f3bf65b",
+        "bytes": 4920
+      },
+      "webp": {
+        "staging_path": "military-service-act/parallel/results/D/MS-130/D-20261129T1250Z-run04/MS-130-D05-editorial-v1.webp",
+        "target_path": "military-service-act/lesson-130/diagrams/MS-130-D05-editorial-v1.webp",
+        "before_git_blob_sha": null,
+        "after_sha256": "d5210466136c4153e715f36f3815a978e0fa3dc2ec0257333b10f98f08a32bf8",
+        "bytes": 44356,
+        "remote_verified": false,
+        "local_lossless_pixel_exact": true
+      }
+    }
+  ],
+  "editorial_fragment": [
+    {
+      "id": "MS-130-D03-editorial-v1",
+      "lecture_id": "MS-130",
+      "diagram_number": 3,
+      "title": "재신체검사·재검사의 여비",
+      "subtitle": "시행령이 정하는 여섯 갈래",
+      "source_keys": [
+        "병역법|시행령|158"
+      ],
+      "script_line_span": [
+        47,
+        55
+      ],
+      "layout": "compare",
+      "sections": [
+        {
+          "heading": "1~3호",
+          "items": [
+            {
+              "text": "7급 재신체검사",
+              "ref": "영 제158조제1항"
+            },
+            {
+              "text": "입영판정검사 관련 재신체검사",
+              "ref": "영 제158조제1항"
+            },
+            {
+              "text": "입영신체검사 귀가 후 재검사",
+              "ref": "영 제158조제1항"
+            }
+          ]
+        },
+        {
+          "heading": "4~5호",
+          "items": [
+            {
+              "text": "병력동원소집 등 귀가 후 재검사",
+              "ref": "영 제158조제1항"
+            },
+            {
+              "text": "법 제58조 귀가 후 재신체검사",
+              "ref": "영 제158조제1항"
+            }
+          ]
+        },
+        {
+          "heading": "6호: 처분변경 신체검사",
+          "items": [
+            {
+              "text": "수급권자 및 차상위계층",
+              "ref": "영 제158조제1항"
+            },
+            {
+              "text": "한부모가족 지원대상자",
+              "ref": "영 제158조제1항"
+            }
+          ]
+        },
+        {
+          "heading": "또 하나의 지급 대상",
+          "items": [
+            {
+              "text": "검사 결과 실제로",
+              "ref": "영 제158조제1항"
+            },
+            {
+              "text": "병역처분이 변경된 사람",
+              "ref": "영 제158조제1항"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "MS-130-D04-editorial-v1",
+      "lecture_id": "MS-130",
+      "diagram_number": 4,
+      "title": "비용 지급 기준과 환수 주체",
+      "subtitle": "지급 기준과 환수 의무를 구분",
+      "source_keys": [
+        "병역법|본법|79",
+        "병역법|시행령|158"
+      ],
+      "script_line_span": [
+        41,
+        119
+      ],
+      "layout": "compare",
+      "sections": [
+        {
+          "heading": "병무청장",
+          "items": [
+            {
+              "text": "예산 범위 실비 지급",
+              "ref": "법 제79조제2~4항·영 제158조제2항"
+            },
+            {
+              "text": "지급 범위·액수·시기·방법·절차",
+              "ref": "법 제79조제2~4항·영 제158조제2항"
+            },
+            {
+              "text": "전형 응시 여비 횟수 제한 가능",
+              "ref": "법 제79조제2~4항·영 제158조제2항"
+            }
+          ]
+        },
+        {
+          "heading": "각 군 참모총장",
+          "items": [
+            {
+              "text": "각 군 모집으로 선발된",
+              "ref": "법 제79조제2~4항·영 제158조제2항"
+            },
+            {
+              "text": "입영자·귀가자의 여비 기준에 한정",
+              "ref": "법 제79조제2~4항·영 제158조제2항"
+            }
+          ]
+        },
+        {
+          "heading": "환수 의무 기관",
+          "items": [
+            {
+              "text": "지방병무청장·병무지청장",
+              "ref": "법 제79조제2~4항·영 제158조제2항"
+            },
+            {
+              "text": "신체등급판정 담당",
+              "ref": "법 제79조제2~4항·영 제158조제2항"
+            },
+            {
+              "text": "병무청 소속기관의 장",
+              "ref": "법 제79조제2~4항·영 제158조제2항"
+            }
+          ]
+        },
+        {
+          "heading": "환수 범위",
+          "items": [
+            {
+              "text": "법정 사유에 해당하면",
+              "ref": "법 제79조제2~4항·영 제158조제2항"
+            },
+            {
+              "text": "전부 또는 일부 환수해야 함",
+              "ref": "법 제79조제2~4항·영 제158조제2항"
+            },
+            {
+              "text": "구체 기준·절차: 대통령령",
+              "ref": "법 제79조제2~4항·영 제158조제2항"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "MS-130-D05-editorial-v1",
+      "lecture_id": "MS-130",
+      "diagram_number": 5,
+      "title": "피복·급식과 위탁검사 비용",
+      "subtitle": "국방부장관과 국민건강보험법",
+      "source_keys": [
+        "병역법|시행령|158"
+      ],
+      "script_line_span": [
+        65,
+        93
+      ],
+      "layout": "compare",
+      "sections": [
+        {
+          "heading": "피복 지급 가능 대상",
+          "items": [
+            {
+              "text": "병력동원훈련소집·군사교육소집 입영자",
+              "ref": "영 제158조제3~5항"
+            },
+            {
+              "text": "재학 중 입영교육을 받는",
+              "ref": "영 제158조제3~5항"
+            },
+            {
+              "text": "학군 군간부후보생",
+              "ref": "영 제158조제3~5항"
+            }
+          ]
+        },
+        {
+          "heading": "피복 기준",
+          "items": [
+            {
+              "text": "종류·범위·기준·절차",
+              "ref": "영 제158조제3~5항"
+            },
+            {
+              "text": "국방부장관이 정함",
+              "ref": "영 제158조제3~5항"
+            },
+            {
+              "text": "국방부령이 아님",
+              "ref": "영 제158조제3~5항"
+            }
+          ]
+        },
+        {
+          "heading": "급식·실비 변상",
+          "items": [
+            {
+              "text": "같은 대상에게 예산 범위 내 가능",
+              "ref": "영 제158조제3~5항"
+            },
+            {
+              "text": "급식은 군인 급식 규정 준용",
+              "ref": "영 제158조제3~5항"
+            }
+          ]
+        },
+        {
+          "heading": "의료기관 위탁검사",
+          "items": [
+            {
+              "text": "국민건강보험법 제45조제4항",
+              "ref": "영 제158조제3~5항"
+            },
+            {
+              "text": "범위 이내(군인연금법 아님)",
+              "ref": "영 제158조제3~5항"
+            },
+            {
+              "text": "미포함 사항·절차: 병무청장",
+              "ref": "영 제158조제3~5항"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "visual_qa": {
+    "canvas": [
+      1600,
+      1120
+    ],
+    "local_svg_rendered": true,
+    "local_webp_lossless": true,
+    "local_contact_sheet_reviewed": true,
+    "remote_webp_verified": false,
+    "layout": "four-quadrant monochrome editorial",
+    "note": "SVG Git blob matches local rendered source; WebP local only."
+  },
+  "ready_to_integrate": false,
+  "state": "local_render_reviewed_remote_webp_pending"
+}
