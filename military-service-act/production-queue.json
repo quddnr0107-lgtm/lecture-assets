@@ -88,7 +88,13 @@
     "parallelism": "maximum_actual_available",
     "worker_limit": "현재 런타임에서 실제로 허용되는 가용 슬롯 수",
     "coordinator": "single_writer",
-    "coordinator_lease": null,
+    "coordinator_lease": {
+      "run_id": "exam80-20261129-1749",
+      "claimed_at": "2026-11-29T17:49:21+09:00",
+      "expires_at": "2026-11-29T18:40:00+09:00",
+      "generation": 2,
+      "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee"
+    },
     "priority_lectures": [
       "MS-077",
       "MS-094",
@@ -687,7 +693,7 @@
       "title": "병역법 제11조의2, 자료의 제출 요구 등",
       "priority": 2,
       "generation": 2,
-      "status": "pending",
+      "status": "claimed",
       "script_alignment_status": "script_alignment_pending",
       "source": {
         "path": "docs/merged-lectures/병역법/본법_11의2.txt",
@@ -697,7 +703,13 @@
         "MS-014-D01-editorial-v1"
       ],
       "full_script_read": false,
-      "lease": null,
+      "lease": {
+        "run_id": "exam80-20261129-1749",
+        "claimed_at": "2026-11-29T17:49:21+09:00",
+        "expires_at": "2026-11-29T18:40:00+09:00",
+        "generation": 2,
+        "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee"
+      },
       "checkpoint": 0,
       "evidence_refs": [],
       "outcome": null,
@@ -3286,7 +3298,7 @@
       "title": "병역법 제58조, 의무·법무·군종·수의장교 등의 병적 편입",
       "priority": 1,
       "generation": 2,
-      "status": "pending",
+      "status": "claimed",
       "script_alignment_status": "script_alignment_pending",
       "source": {
         "path": "docs/merged-lectures/병역법/본법_58.txt",
@@ -3297,7 +3309,13 @@
         "MS-094-D02-editorial-v1"
       ],
       "full_script_read": true,
-      "lease": null,
+      "lease": {
+        "run_id": "exam80-20261129-1749",
+        "claimed_at": "2026-11-29T17:49:21+09:00",
+        "expires_at": "2026-11-29T18:40:00+09:00",
+        "generation": 2,
+        "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee"
+      },
       "checkpoint": 18,
       "evidence_refs": [
         "military-service-act/production-evidence/exam80-generation-2/MS-094/002-publication-review.json",
@@ -3563,7 +3581,7 @@
       "title": "병역법 제63조의2, 가사사정으로 인한 대체역의 소집해제 등",
       "priority": 2,
       "generation": 2,
-      "status": "pending",
+      "status": "claimed",
       "script_alignment_status": "script_alignment_pending",
       "source": {
         "path": "docs/merged-lectures/병역법/본법_63의2.txt",
@@ -3573,7 +3591,13 @@
         "MS-100-D01-editorial-v1"
       ],
       "full_script_read": false,
-      "lease": null,
+      "lease": {
+        "run_id": "exam80-20261129-1749",
+        "claimed_at": "2026-11-29T17:49:21+09:00",
+        "expires_at": "2026-11-29T18:40:00+09:00",
+        "generation": 2,
+        "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee"
+      },
       "checkpoint": 0,
       "evidence_refs": [],
       "outcome": null,
@@ -3836,7 +3860,7 @@
       "title": "병역법 제70조, 국외여행의 허가 및 취소",
       "priority": 1,
       "generation": 2,
-      "status": "pending",
+      "status": "claimed",
       "script_alignment_status": "script_alignment_pending",
       "source": {
         "path": "docs/merged-lectures/병역법/본법_70.txt",
@@ -3848,7 +3872,13 @@
         "MS-109-D03-editorial-v1"
       ],
       "full_script_read": true,
-      "lease": null,
+      "lease": {
+        "run_id": "exam80-20261129-1749",
+        "claimed_at": "2026-11-29T17:49:21+09:00",
+        "expires_at": "2026-11-29T18:40:00+09:00",
+        "generation": 2,
+        "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee"
+      },
       "checkpoint": 14,
       "evidence_refs": [
         "military-service-act/production-evidence/exam80-generation-2/MS-109/002-publication-review.json",
@@ -4105,7 +4135,7 @@
       "title": "병역법 제74조의4, 병력동원소집등 관련 직장 보장",
       "priority": 2,
       "generation": 2,
-      "status": "pending",
+      "status": "claimed",
       "script_alignment_status": "script_alignment_pending",
       "source": {
         "path": "docs/merged-lectures/병역법/본법_74의4.txt",
@@ -4115,7 +4145,13 @@
         "MS-116-D01-editorial-v1"
       ],
       "full_script_read": false,
-      "lease": null,
+      "lease": {
+        "run_id": "exam80-20261129-1749",
+        "claimed_at": "2026-11-29T17:49:21+09:00",
+        "expires_at": "2026-11-29T18:40:00+09:00",
+        "generation": 2,
+        "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee"
+      },
       "checkpoint": 0,
       "evidence_refs": [],
       "outcome": null,
@@ -4339,7 +4375,7 @@
       "title": "병역법 제77조, 병무행정의 주관",
       "priority": 2,
       "generation": 2,
-      "status": "pending",
+      "status": "claimed",
       "script_alignment_status": "script_alignment_pending",
       "source": {
         "path": "docs/merged-lectures/병역법/본법_77.txt",
@@ -4349,7 +4385,13 @@
         "MS-123-D01-editorial-v1"
       ],
       "full_script_read": false,
-      "lease": null,
+      "lease": {
+        "run_id": "exam80-20261129-1749",
+        "claimed_at": "2026-11-29T17:49:21+09:00",
+        "expires_at": "2026-11-29T18:40:00+09:00",
+        "generation": 2,
+        "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee"
+      },
       "checkpoint": 0,
       "evidence_refs": [],
       "outcome": null,
@@ -5076,7 +5118,7 @@
       "title": "병역법 제86조, 도망·신체손상 등",
       "priority": 2,
       "generation": 2,
-      "status": "pending",
+      "status": "claimed",
       "script_alignment_status": "script_alignment_pending",
       "source": {
         "path": "docs/merged-lectures/병역법/본법_86.txt",
@@ -5086,7 +5128,13 @@
         "MS-146-D01-editorial-v1"
       ],
       "full_script_read": false,
-      "lease": null,
+      "lease": {
+        "run_id": "exam80-20261129-1749",
+        "claimed_at": "2026-11-29T17:49:21+09:00",
+        "expires_at": "2026-11-29T18:40:00+09:00",
+        "generation": 2,
+        "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee"
+      },
       "checkpoint": 0,
       "evidence_refs": [],
       "outcome": null,
@@ -5106,7 +5154,7 @@
       "title": "병역법 제87조, 병역판정검사의 기피 등",
       "priority": 2,
       "generation": 2,
-      "status": "pending",
+      "status": "claimed",
       "script_alignment_status": "script_alignment_pending",
       "source": {
         "path": "docs/merged-lectures/병역법/본법_87.txt",
@@ -5116,7 +5164,13 @@
         "MS-147-D01-editorial-v1"
       ],
       "full_script_read": false,
-      "lease": null,
+      "lease": {
+        "run_id": "exam80-20261129-1749",
+        "claimed_at": "2026-11-29T17:49:21+09:00",
+        "expires_at": "2026-11-29T18:40:00+09:00",
+        "generation": 2,
+        "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee"
+      },
       "checkpoint": 0,
       "evidence_refs": [],
       "outcome": null,
@@ -5895,37 +5949,22 @@
     "current_draft_snapshot": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/active-drafts-current.json"
   },
   "active_owner_pass": {
-    "run_id": "exam80-20261129-1645",
-    "goal": "Recover expired leases; verify current priority drafts and selected full scripts",
-    "workers": {
-      "priority": [
-        "MS-094",
-        "MS-109"
-      ],
-      "coverage": [
-        "MS-016",
-        "MS-133",
-        "MS-148",
-        "MS-166",
-        "MS-151",
-        "MS-162"
-      ]
-    },
+    "run_id": "exam80-20261129-1749",
+    "goal": "우선 강의 보류 근거 재확인 및 단일 도식 강의 재사용 검토",
     "initial_completed_lectures": 19,
     "initial_published_pages": 316,
     "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
-    "claim_expires_at": null,
-    "status": "coverage_checkpoint_published",
-    "recovered_expired_lecture_leases": 147,
-    "previous_owner_pass": "owner-pass-20261128-1040",
-    "reviewed_pending_lectures": [
-      "MS-016",
-      "MS-133",
-      "MS-148",
-      "MS-166",
-      "MS-151",
-      "MS-162",
-      "MS-094"
+    "claim_expires_at": "2026-11-29T18:40:00+09:00",
+    "status": "claimed",
+    "workers": [
+      "MS-014",
+      "MS-147",
+      "MS-123",
+      "MS-094",
+      "MS-109",
+      "MS-100",
+      "MS-146",
+      "MS-116"
     ]
   },
   "last_pending_coverage_checkpoint": {
