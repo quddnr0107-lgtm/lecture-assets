@@ -1,0 +1,42 @@
+{
+  "timestamp": "2026-11-29T15:30:30+09:00",
+  "prior_head": "bbe74dca80321b518afb828ee7cc71aeb1c4b943",
+  "prior_workflow_run": 46229823430,
+  "prior_job": 141242909057,
+  "diagnosis": "active_run was null; seven running jobs had claimed_by without -next suffix",
+  "repair": "restore matching active_run and claims atomically; keep request content and all existing images unchanged",
+  "run_id": "dr-20261129-142720-next",
+  "checks": [
+    {
+      "lesson": "DR-055",
+      "sourceMatch": true,
+      "hashMatch": true,
+      "maxMatch": true,
+      "modeMatch": true
+    },
+    {
+      "lesson": "DR-068",
+      "sourceMatch": true,
+      "hashMatch": true,
+      "maxMatch": true,
+      "modeMatch": true
+    },
+    {
+      "lesson": "DR-075",
+      "sourceMatch": true,
+      "hashMatch": true,
+      "maxMatch": true,
+      "modeMatch": true
+    }
+  ],
+  "diagram_ids": [
+    "DR-055-D01",
+    "DR-055-D02",
+    "DR-068-D04",
+    "DR-068-D05",
+    "DR-068-D06",
+    "DR-075-D03",
+    "DR-075-D04"
+  ],
+  "visual_review": "not yet performed"
+}
