@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "generation": "dr-exam80-parallel-20261129-v1",
+  "worker_key": "A",
+  "batch_id": "dr-a-20261129-1930-02",
+  "status": "accepted_for_render",
+  "run_id": "dr-20261129-2128-parallel-integrated",
+  "updated_at": "2026-11-29T21:28:19+09:00",
+  "lessons": [
+    {
+      "lesson_id": "DR-019",
+      "candidate_commit": "4736135de9aa617ec4c0036d5b9348d459351359",
+      "candidate_blob": "80cf9e0132d6610a885b2b81ec99b62ae732b8a1",
+      "accepted": [
+        {
+          "id": "DR-019-D06",
+          "mode": "new",
+          "job_id": "DR-019-D06-parallel-2128-a",
+          "final_qa": "pending_canonical_render"
+        },
+        {
+          "id": "DR-019-D07",
+          "mode": "new",
+          "job_id": "DR-019-D07-parallel-2128-a",
+          "final_qa": "pending_canonical_render"
+        }
+      ],
+      "held": [],
+      "source_validation": {
+        "script_git_blob": "869f06a2c12804edccd9e7d040d3be5cb4d3273e",
+        "existing_manifest_hashes_match": true,
+        "existing_asset_git_blobs_match_base": true,
+        "source_range_review": "matched",
+        "duplicate_keys": 0
+      }
+    },
+    {
+      "lesson_id": "DR-035",
+      "candidate_commit": "4736135de9aa617ec4c0036d5b9348d459351359",
+      "candidate_blob": "e35c67bad05c263ca6c495d1bf553c09d57e183f",
+      "accepted": [
+        {
+          "id": "DR-035-D01",
+          "mode": "revision",
+          "job_id": "DR-035-D01-parallel-2128-a",
+          "final_qa": "pending_canonical_render"
+        },
+        {
+          "id": "DR-035-D03",
+          "mode": "revision",
+          "job_id": "DR-035-D03-parallel-2128-a",
+          "final_qa": "pending_canonical_render"
+        }
+      ],
+      "held": [],
+      "source_validation": {
+        "script_git_blob": "4fbb17daa28256cbe32c65d568ce9171fd0134b7",
+        "existing_manifest_hashes_match": true,
+        "existing_asset_git_blobs_match_base": true,
+        "source_range_review": "matched",
+        "duplicate_keys": 0
+      }
+    }
+  ]
+}

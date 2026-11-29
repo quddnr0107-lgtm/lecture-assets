@@ -1,1101 +1,345 @@
 {
   "schema_version": 2,
   "exam": 80,
-  "run_id": "dr-20261129-1828-parallel-integrated",
+  "run_id": "dr-20261129-2128-parallel-integrated",
   "groups": [
     {
-      "lesson_id": "DR-059",
-      "expected_source_blob": "2c8e8e9e2688b980ded7df4f24b6e4ac21edb8b8",
-      "expected_script_sha256": "c9cb3dcfabb360af5861983aeccbd4bb7a611f23babc26a52daec2c07e3d90a9",
-      "existing_max": 2,
+      "lesson_id": "DR-019",
+      "expected_source_blob": "869f06a2c12804edccd9e7d040d3be5cb4d3273e",
+      "expected_script_sha256": "2e4e1a2954909f14b34528887b7978d291991ce184e551bd371a97ef64e6608b",
+      "existing_max": 5,
       "items": [
         {
-          "id": "DR-059-D01",
-          "job_id": "DR-059-D01-parallel-1828-a",
-          "mode": "revision",
+          "id": "DR-019-D06",
+          "job_id": "DR-019-D06-parallel-2128-a",
+          "mode": "new",
           "slide": {
-            "lessonId": "DR-059",
-            "articleKey": "2-15",
-            "title": "부대교육과 학교교육",
-            "subtitle": "간부교육은 대상과 방법에 따라 두 가지로 나뉜다.",
-            "layout": "split",
+            "lessonId": "DR-019",
+            "articleKey": "1-19",
+            "title": "특전예비군 해체 판단 기준",
+            "subtitle": "여성예비군부대의 해체 절차를 동일하게 적용한다.",
+            "layout": "equal",
             "left": {
-              "title": "부대교육",
-              "subtitle": "제2항",
+              "title": "해체 판단 사유",
+              "subtitle": "제3항 · 제18조 절차 준용",
               "items": [
                 {
-                  "label": "대상",
-                  "text": "동원실무자·예비군지휘관·행정담당군무원·소대장",
+                  "label": "사회적 물의",
+                  "text": "사회적 물의가 있을 때",
                   "bold": false
                 },
                 {
-                  "label": "소집교육",
-                  "text": "군단장급 이하 부대장 통제, 훈련개시 전 실시",
+                  "label": "훈련",
+                  "text": "군기 저하 또는 참석률 저조",
                   "bold": false
                 },
                 {
-                  "label": "수시·기회교육",
-                  "text": "각급 제대 지휘관이 필요하다고 인정할 때 소집·방문 등",
+                  "label": "편성기준",
+                  "text": "부족한 기간이 1년 이상 지속",
+                  "bold": true
+                },
+                {
+                  "label": "그 밖의 사유",
+                  "text": "그 밖에 필요하다고 판단할 때",
                   "bold": false
                 }
               ]
             },
             "right": {
-              "title": "학교교육",
-              "subtitle": "제3항",
+              "title": "승인과 통보",
+              "subtitle": "수임군부대장의 판단",
               "items": [
                 {
-                  "label": "통제",
-                  "text": "각 군 참모총장 (해병대: 해병대사령관)",
-                  "bold": false
+                  "label": "보고·승인",
+                  "text": "수임군부대장 → 각 군 참모총장",
+                  "bold": true
                 },
                 {
-                  "label": "위탁 가능",
-                  "text": "별도 교육기관에 위탁 가능",
-                  "bold": false
-                },
-                {
-                  "label": "유형",
-                  "text": "부임·보수·직무·양성교육",
+                  "label": "해체 결과",
+                  "text": "승인 후 해체, 지방병무청장·지방자치단체장에게 통보",
                   "bold": false
                 }
               ]
             },
-            "sourceArticle": "교육훈련 훈령 제15조",
+            "sourceArticle": "조직·편성 훈령 제19조",
             "sourceClauses": [
-              "제1항",
-              "제2항",
               "제3항"
             ],
-            "note": "",
-            "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000286712#J15-0:0",
-            "sourceVersion": "국방부훈령 제3216호",
-            "effectiveDate": "2026-10-14",
-            "scriptRef": "DR-059",
+            "note": "창설·해체 승인: 모두 각 군 참모총장.",
+            "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000268674#J19-0:0",
+            "sourceVersion": "국방부훈령 제3104호",
+            "effectiveDate": "2025-11-14",
+            "evidence": [],
+            "scriptRef": "DR-019",
             "scriptEvidence": {
-              "source_git_blob": "2c8e8e9e2688b980ded7df4f24b6e4ac21edb8b8",
-              "source_sha256": "c9cb3dcfabb360af5861983aeccbd4bb7a611f23babc26a52daec2c07e3d90a9",
+              "source_git_blob": "869f06a2c12804edccd9e7d040d3be5cb4d3273e",
+              "source_sha256": "2e4e1a2954909f14b34528887b7978d291991ce184e551bd371a97ef64e6608b",
               "lines": [
-                15,
-                17,
-                25,
-                33,
-                55,
-                67
+                203,
+                207,
+                211,
+                215
               ],
               "ranges": [
                 [
-                  15,
-                  17
+                  203,
+                  207
                 ],
                 [
-                  25,
-                  33
-                ],
-                [
-                  55,
-                  67
+                  211,
+                  215
                 ]
               ]
-            },
-            "evidence": []
+            }
           }
         },
         {
-          "id": "DR-059-D03",
-          "job_id": "DR-059-D03-parallel-1828-a",
+          "id": "DR-019-D07",
+          "job_id": "DR-019-D07-parallel-2128-a",
           "mode": "new",
           "slide": {
-            "lessonId": "DR-059",
-            "articleKey": "2-15",
-            "layout": "split",
-            "sourceArticle": "교육훈련 훈령 제15조",
-            "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000286712#J15-0:0",
-            "sourceVersion": "국방부훈령 제3216호",
-            "effectiveDate": "2026-10-14",
-            "scriptRef": "DR-059",
-            "title": "소집교육과 수시·기회교육",
-            "subtitle": "직책별 학급·통제권자·실시 시점을 구분한다.",
-            "sourceClauses": [
-              "제2항제1호",
-              "제2항제2호"
-            ],
+            "lessonId": "DR-019",
+            "articleKey": "1-19",
+            "title": "지역대 본부와 중대의 인원 편성",
+            "subtitle": "별표 16의 직책별 인원과 인원 부족 시 편성을 비교한다.",
+            "layout": "equal",
             "left": {
-              "title": "소집교육",
-              "subtitle": "제2항제1호",
+              "title": "지역대 본부 7명",
+              "subtitle": "지휘부 2 · 지원반 3 · 통신반 2",
               "items": [
                 {
-                  "label": "학급",
-                  "text": "직무교육반·소대장반·중대장반·대대장반 등",
+                  "label": "지휘부",
+                  "text": "지역대장: 소령·대위 / 부지역대장: 중위·대위",
                   "bold": false
                 },
                 {
-                  "label": "통제",
-                  "text": "군단장급 이하 부대장",
-                  "bold": true
-                },
-                {
-                  "label": "시점",
-                  "text": "훈련개시 전",
-                  "bold": true
-                }
-              ]
-            },
-            "right": {
-              "title": "수시·기회교육",
-              "subtitle": "제2항제2호",
-              "items": [
-                {
-                  "label": "판단",
-                  "text": "각급 제대 지휘관",
+                  "label": "지원반",
+                  "text": "지원담당관 1명(원사·상사), 특전부사관 2명(중사·상사)",
                   "bold": false
                 },
                 {
-                  "label": "시점",
-                  "text": "필요하다고 인정될 때",
-                  "bold": true
-                },
-                {
-                  "label": "방법",
-                  "text": "소집·방문 등",
-                  "bold": false
-                }
-              ]
-            },
-            "note": "소집교육의 시점은 혹한기·혹서기가 아니다.",
-            "scriptEvidence": {
-              "source_git_blob": "2c8e8e9e2688b980ded7df4f24b6e4ac21edb8b8",
-              "source_sha256": "c9cb3dcfabb360af5861983aeccbd4bb7a611f23babc26a52daec2c07e3d90a9",
-              "lines": [
-                33,
-                45,
-                53,
-                57,
-                125,
-                127
-              ],
-              "ranges": [
-                [
-                  33,
-                  45
-                ],
-                [
-                  53,
-                  57
-                ],
-                [
-                  125,
-                  127
-                ]
-              ]
-            },
-            "evidence": []
-          }
-        },
-        {
-          "id": "DR-059-D04",
-          "job_id": "DR-059-D04-parallel-1828-a",
-          "mode": "new",
-          "slide": {
-            "lessonId": "DR-059",
-            "articleKey": "2-15",
-            "layout": "split",
-            "sourceArticle": "교육훈련 훈령 제15조",
-            "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000286712#J15-0:0",
-            "sourceVersion": "국방부훈령 제3216호",
-            "effectiveDate": "2026-10-14",
-            "scriptRef": "DR-059",
-            "title": "직무교육과 양성교육",
-            "subtitle": "학교교육의 나머지 두 유형을 대상과 목적으로 구별한다.",
-            "sourceClauses": [
-              "제3항제3호",
-              "제3항제4호"
-            ],
-            "left": {
-              "title": "직무교육",
-              "subtitle": "제3항제3호",
-              "items": [
-                {
-                  "label": "대상",
-                  "text": "현역간부·예비군 지휘관·행정담당군무원",
-                  "bold": true
-                },
-                {
-                  "label": "목적",
-                  "text": "동원 및 예비군 업무 이해 증진·업무수행 능력 함양",
+                  "label": "통신반",
+                  "text": "특전부사관 2명(중사·상사)",
                   "bold": false
                 }
               ]
             },
             "right": {
-              "title": "양성교육",
-              "subtitle": "제3항제4호",
+              "title": "중대 8~12명",
+              "subtitle": "인원이 부족한 경우",
               "items": [
                 {
-                  "label": "대상",
-                  "text": "현역간부·군무원",
-                  "bold": true
-                },
-                {
-                  "label": "목적",
-                  "text": "동원 및 예비군 기본지식 함양",
+                  "label": "중대장 계급",
+                  "text": "대위·중위 또는 원사·상사",
                   "bold": false
                 },
                 {
-                  "label": "방법",
-                  "text": "양성교육 과정에 포함하여 실시할 수 있음",
+                  "label": "팀장·부팀장 외",
+                  "text": "6~10명, 지원자 주특기 고려",
+                  "bold": true
+                },
+                {
+                  "label": "융통성 있는 편성",
+                  "text": "특전반 2~6명, 의무반 1~2명, 통신반 1~2명",
                   "bold": false
                 }
               ]
             },
-            "note": "직무교육 대상에 분대장은 없다.",
+            "sourceArticle": "조직·편성 훈령 제19조",
+            "sourceClauses": [
+              "제1항제5호",
+              "별표 16"
+            ],
+            "note": "계급 자원이 부족하면 지역대·중대 모두 2단계 아래 계급까지 편성 가능.",
+            "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000268674#J19-0:0",
+            "sourceVersion": "국방부훈령 제3104호",
+            "effectiveDate": "2025-11-14",
+            "evidence": [],
+            "scriptRef": "DR-019",
             "scriptEvidence": {
-              "source_git_blob": "2c8e8e9e2688b980ded7df4f24b6e4ac21edb8b8",
-              "source_sha256": "c9cb3dcfabb360af5861983aeccbd4bb7a611f23babc26a52daec2c07e3d90a9",
+              "source_git_blob": "869f06a2c12804edccd9e7d040d3be5cb4d3273e",
+              "source_sha256": "2e4e1a2954909f14b34528887b7978d291991ce184e551bd371a97ef64e6608b",
               "lines": [
-                89,
-                107,
-                109,
-                116,
-                131,
-                132
+                83,
+                93
               ],
               "ranges": [
                 [
-                  89,
-                  107
-                ],
-                [
-                  109,
-                  116
-                ],
-                [
-                  131,
-                  132
+                  83,
+                  93
                 ]
               ]
-            },
-            "evidence": []
+            }
           }
         }
       ]
     },
     {
-      "lesson_id": "DR-073",
-      "expected_source_blob": "9776ef16467a9445834c85721c20b5d79e01f11c",
-      "expected_script_sha256": "2bc24bc7b68b8a99a27a9b91bcbdb50b62a61ea9b437c34dbd93be785caf62fa",
-      "existing_max": 2,
+      "lesson_id": "DR-035",
+      "expected_source_blob": "4fbb17daa28256cbe32c65d568ce9171fd0134b7",
+      "expected_script_sha256": "f34aa53a8ce916322a4d0a4c6a8b03f1f69ab6fe537bfc57c560e841de6c4b21",
+      "existing_max": 5,
       "items": [
         {
-          "id": "DR-073-D01",
-          "job_id": "DR-073-D01-parallel-1828-a",
+          "id": "DR-035-D01",
+          "job_id": "DR-035-D01-parallel-2128-a",
           "mode": "revision",
           "slide": {
-            "lessonId": "DR-073",
-            "articleKey": "2-29",
-            "title": "훈련 안전과 보상·치료",
-            "subtitle": "사전 위험관리와 사고 이후 적용 훈령을 함께 정리한다.",
+            "lessonId": "DR-035",
+            "articleKey": "1-46",
+            "title": "탄약 보충과 원거리 통제",
+            "subtitle": "군수참모·작전참모·각 군의 역할과 통제권 위임 범위를 확인한다.",
             "layout": "split",
             "left": {
-              "title": "사전 안전대책",
-              "subtitle": "제2호",
+              "title": "탄약 소모보충",
+              "subtitle": "전·평시 작전으로 인한 기본휴대량 소모",
               "items": [
                 {
-                  "label": "시설·물자",
-                  "text": "수임군부대별 시설 안전진단·연간 정비계획·주기 점검",
-                  "bold": false
-                },
-                {
-                  "label": "차량·장비 이동",
-                  "text": "훈련소집부대장 책임 하 차량점검·교통통제·훈련군기 확립",
+                  "label": "제1항제1호 · 보급",
+                  "text": "수임군부대 군수참모가 작전참모의 협조를 받아 보급한다.",
                   "bold": true
                 },
                 {
-                  "label": "입소 시",
-                  "text": "신검반 운용·훈련 가능 여부 사전 판단·응급후송 대책",
+                  "label": "제1항제1호 · 재고부족",
+                  "text": "재고가 부족하면 각 군에서 조치한다.",
                   "bold": false
                 }
               ]
             },
             "right": {
-              "title": "보상·치료 기준",
-              "subtitle": "제1호",
+              "title": "원거리 작전",
+              "subtitle": "수임군부대와 원거리에 위치하여 작전하는 예비군",
               "items": [
                 {
-                  "label": "휴업·치료",
-                  "text": "예비군 휴업 보상과 치료 등에 관한 훈령",
-                  "bold": false
-                },
-                {
-                  "label": "환자 관리",
-                  "text": "국방 환자관리 훈령",
-                  "bold": false
+                  "label": "제1항제2호 · 통제권",
+                  "text": "가장 가까운 여단(연대)급 이상 부대장에게 통제권을 위임할 수 있다.",
+                  "bold": true
                 }
               ]
             },
-            "sourceArticle": "교육훈련 훈령 제29조",
+            "sourceArticle": "조직·편성 훈령 제46조",
             "sourceClauses": [
-              "제1호",
-              "제2호가목",
-              "제2호나목",
-              "제2호다목"
+              "제1항"
             ],
-            "note": "제2호 예방 대책의 수립·시행: 각 군 참모총장(해병대: 해병대사령관).",
-            "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000286712#J29-0:0",
-            "sourceVersion": "국방부훈령 제3216호",
-            "effectiveDate": "2026-10-14",
-            "scriptRef": "DR-073",
+            "note": "",
+            "evidence": [
+              {
+                "claim": "탄약 소모보충 주체",
+                "quote": "1. 전ㆍ평시 작전으로 인한 탄약 기본휴대량의 소모보충은 수임군부대의 군수참모가 작전참모의 협조를 받아 보급하고, 재고부족 시는 각 군에서 조치한다."
+              },
+              {
+                "claim": "원거리 통제권 위임 가능",
+                "quote": "2. 수임군부대와 원거리에 위치하여 작전하는 예비군은 가장 가까운 여단(연대)급 이상 부대장에게 통제권을 위임할 수 있다."
+              }
+            ],
+            "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000268674#J46-0:0",
+            "sourceVersion": "국방부훈령 제3104호",
+            "effectiveDate": "2025-11-14",
+            "scriptRef": "DR-035",
             "scriptEvidence": {
-              "source_git_blob": "9776ef16467a9445834c85721c20b5d79e01f11c",
-              "source_sha256": "2bc24bc7b68b8a99a27a9b91bcbdb50b62a61ea9b437c34dbd93be785caf62fa",
+              "source_git_blob": "4fbb17daa28256cbe32c65d568ce9171fd0134b7",
+              "source_sha256": "f34aa53a8ce916322a4d0a4c6a8b03f1f69ab6fe537bfc57c560e841de6c4b21",
               "lines": [
-                15,
-                29,
-                33,
-                55,
-                59,
-                87
+                21,
+                35,
+                37,
+                49
               ],
               "ranges": [
                 [
-                  15,
-                  29
+                  21,
+                  35
                 ],
                 [
-                  33,
-                  55
-                ],
-                [
-                  59,
-                  87
+                  37,
+                  49
                 ]
               ]
-            },
-            "evidence": []
+            }
           }
         },
         {
-          "id": "DR-073-D02",
-          "job_id": "DR-073-D02-parallel-1828-a",
+          "id": "DR-035-D03",
+          "job_id": "DR-035-D03-parallel-2128-a",
           "mode": "revision",
           "slide": {
-            "lessonId": "DR-073",
-            "articleKey": "2-29",
-            "title": "응급처치요원 활용 기준",
-            "subtitle": "예비역 군의관과 의사 출신 보충역을 활용할 수 있다.",
+            "lessonId": "DR-035",
+            "articleKey": "1-46",
+            "title": "무기의 출고와 즉시 회수",
+            "subtitle": "출고 명령권자·긴급 예외·목적 종료 후 점검절차를 비교한다.",
             "layout": "split",
             "left": {
-              "title": "활용 인원",
-              "subtitle": "제2호라목",
+              "title": "출고",
+              "subtitle": "무기고 관리책임자가 수행",
               "items": [
                 {
-                  "label": "예비역 군의관",
-                  "text": "동원훈련Ⅱ형을 희망하는 예비역 군의관 운용 가능",
+                  "label": "제3항제1호 · 원칙",
+                  "text": "관리대대장, 위탁 시 경찰서장의 명을 받아 출고한다.",
+                  "bold": true
+                },
+                {
+                  "label": "제3항제1호 · 긴급",
+                  "text": "긴급사태 발생 등으로 시간적 여유가 없으면 관리책임자 책임으로 출고 후 대여 가능",
                   "bold": false
                 },
                 {
-                  "label": "보충역",
-                  "text": "공중보건의·병역판정검사 전담의사 출신",
-                  "bold": false
-                },
-                {
-                  "label": "소집 판단",
-                  "text": "대대장급 지휘관 판단 하 응소 가능 여부 파악 후 소집통지서 교부",
+                  "label": "제3항제3호 · 일상",
+                  "text": "일상경비근무·정기 손질용 무기는 해당 무기고 관리책임자가 출고한다.",
                   "bold": false
                 }
               ]
             },
             "right": {
-              "title": "보충역 훈련",
-              "subtitle": "제2호라목2)",
+              "title": "회수",
+              "subtitle": "목적사항이 종료되었을 때 즉시",
               "items": [
                 {
-                  "label": "1~4년차",
-                  "text": "동원훈련Ⅱ형 적용",
+                  "label": "제3항제2호 · 점검",
+                  "text": "회수 후 고장·파손·망실품·손질상태를 점검한다.",
                   "bold": false
                 },
                 {
-                  "label": "5~6년차",
-                  "text": "기본훈련 1일(8시간) + 작계훈련 2회(12시간)",
+                  "label": "제3항제2호 · 입고",
+                  "text": "이상 없음을 확인한 후 대장에 기록하고 입고 조치하여야 한다.",
                   "bold": true
                 }
               ]
             },
-            "sourceArticle": "교육훈련 훈령 제29조",
+            "sourceArticle": "조직·편성 훈령 제46조",
             "sourceClauses": [
-              "제2호라목"
+              "제3항"
             ],
-            "note": "예비역 군의관에게 동미참훈련 28시간을 적용한다는 규정은 없다.",
-            "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000286712#J29-0:0",
-            "sourceVersion": "국방부훈령 제3216호",
-            "effectiveDate": "2026-10-14",
-            "scriptRef": "DR-073",
+            "note": "",
+            "evidence": [
+              {
+                "claim": "무기출고 원칙과 긴급 예외",
+                "quote": "1. 무기의 출고는 무기고 관리 책임자가 관리대대장(위탁 시 경찰서장)의 명을받아 출고한다. 다만, 긴급사태 발생 등으로 인하여 시간적 여유가 없을 때에는무기고 관리책임자가 책임을 지고 출고 후 대여할 수 있다."
+              },
+              {
+                "claim": "목적종료 즉시회수",
+                "quote": "2. 무기를 출고한 후 그 목적사항이 종료되었을 때 즉시 회수하여 고장, 파손여부, 망실품의 유무 및 손질상태를 점검하고 이상 없음을 확인한 후 대장에기록하고 입고 조치하여야 한다."
+              },
+              {
+                "claim": "일상출고",
+                "quote": "3. 일상경비근무용 무기와 정기적인 손질을 위한 무기의 출고는 위 조항에 불구하고 해당 무기고 관리책임자가 행한다."
+              }
+            ],
+            "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000268674#J46-0:0",
+            "sourceVersion": "국방부훈령 제3104호",
+            "effectiveDate": "2025-11-14",
+            "scriptRef": "DR-035",
             "scriptEvidence": {
-              "source_git_blob": "9776ef16467a9445834c85721c20b5d79e01f11c",
-              "source_sha256": "2bc24bc7b68b8a99a27a9b91bcbdb50b62a61ea9b437c34dbd93be785caf62fa",
+              "source_git_blob": "4fbb17daa28256cbe32c65d568ce9171fd0134b7",
+              "source_sha256": "f34aa53a8ce916322a4d0a4c6a8b03f1f69ab6fe537bfc57c560e841de6c4b21",
               "lines": [
                 91,
-                105,
-                109,
-                143
+                107
               ],
               "ranges": [
                 [
                   91,
-                  105
-                ],
-                [
-                  109,
-                  143
+                  107
                 ]
-              ]
-            },
-            "evidence": []
-          }
-        },
-        {
-          "id": "DR-073-D03",
-          "job_id": "DR-073-D03-parallel-1828-a",
-          "mode": "new",
-          "slide": {
-            "lessonId": "DR-073",
-            "articleKey": "2-29",
-            "layout": "split",
-            "sourceArticle": "교육훈련 훈령 제29조",
-            "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000286712#J29-0:0",
-            "sourceVersion": "국방부훈령 제3216호",
-            "effectiveDate": "2026-10-14",
-            "scriptRef": "DR-073",
-            "title": "응급처치요원 소집과 활용",
-            "subtitle": "응소 가능 여부를 먼저 파악하고 소집통지서를 교부한다.",
-            "sourceClauses": [
-              "제2호라목3)"
-            ],
-            "left": {
-              "title": "소집 순서",
-              "subtitle": "대대장급 지휘관 판단 하",
-              "items": [
-                {
-                  "label": "먼저",
-                  "text": "응소 가능 여부 파악",
-                  "bold": true
-                },
-                {
-                  "label": "그다음",
-                  "text": "소집통지서 교부",
-                  "bold": true
-                }
-              ]
-            },
-            "right": {
-              "title": "활용 훈련",
-              "subtitle": "제2호라목3)",
-              "items": [
-                {
-                  "label": "유형",
-                  "text": "동원훈련Ⅱ형·기본훈련·작계훈련",
-                  "bold": false
-                },
-                {
-                  "label": "보충",
-                  "text": "유형별 보충훈련 (2차 및 3차 훈련)",
-                  "bold": true
-                }
-              ]
-            },
-            "note": "확인 → 통지서 교부 순서.",
-            "scriptEvidence": {
-              "source_git_blob": "9776ef16467a9445834c85721c20b5d79e01f11c",
-              "source_sha256": "2bc24bc7b68b8a99a27a9b91bcbdb50b62a61ea9b437c34dbd93be785caf62fa",
-              "lines": [
-                135,
-                143,
-                214
-              ],
-              "ranges": [
-                [
-                  135,
-                  143
-                ],
-                [
-                  214,
-                  214
-                ]
-              ]
-            },
-            "evidence": []
-          }
-        },
-        {
-          "id": "DR-073-D04",
-          "job_id": "DR-073-D04-parallel-1828-a",
-          "mode": "new",
-          "slide": {
-            "lessonId": "DR-073",
-            "articleKey": "2-29",
-            "layout": "split",
-            "sourceArticle": "교육훈련 훈령 제29조",
-            "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000286712#J29-0:0",
-            "sourceVersion": "국방부훈령 제3216호",
-            "effectiveDate": "2026-10-14",
-            "scriptRef": "DR-073",
-            "title": "민원·흡연 예방과 잔여시간 교육",
-            "subtitle": "제3호부터 제5호의 조치와 적용 조건을 구별한다.",
-            "sourceClauses": [
-              "제3호",
-              "제4호",
-              "제5호"
-            ],
-            "left": {
-              "title": "사전 예방",
-              "subtitle": "제3호·제4호",
-              "items": [
-                {
-                  "label": "민원예상 지역",
-                  "text": "지역주민과 협조하여 민원 및 위험요인을 사전에 제거",
-                  "bold": false
-                },
-                {
-                  "label": "훈련장 및 훈련시설 등",
-                  "text": "금연구역·흡연 장소를 지정·게시하여 운영하여야 함",
-                  "bold": false
-                }
-              ]
-            },
-            "right": {
-              "title": "잔여시간 교육",
-              "subtitle": "제5호",
-              "items": [
-                {
-                  "label": "선행 조건",
-                  "text": "해당 연도 기타 예비군훈련 일부 이수",
-                  "bold": false
-                },
-                {
-                  "label": "소집·희망",
-                  "text": "동원훈련Ⅰ형 소집 + 입영훈련 희망",
-                  "bold": false
-                },
-                {
-                  "label": "조치",
-                  "text": "잔여시간 교육",
-                  "bold": true
-                }
-              ]
-            },
-            "note": "제5호의 두 선행 조건과 입영훈련 희망을 모두 유지한다.",
-            "scriptEvidence": {
-              "source_git_blob": "9776ef16467a9445834c85721c20b5d79e01f11c",
-              "source_sha256": "2bc24bc7b68b8a99a27a9b91bcbdb50b62a61ea9b437c34dbd93be785caf62fa",
-              "lines": [
-                147,
-                173,
-                215,
-                217
-              ],
-              "ranges": [
-                [
-                  147,
-                  173
-                ],
-                [
-                  215,
-                  217
-                ]
-              ]
-            },
-            "evidence": []
-          }
-        },
-        {
-          "id": "DR-073-D05",
-          "job_id": "DR-073-D05-parallel-1828-a",
-          "mode": "new",
-          "slide": {
-            "lessonId": "DR-073",
-            "articleKey": "2-29",
-            "layout": "split",
-            "sourceArticle": "교육훈련 훈령 제29조",
-            "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000286712#J29-0:0",
-            "sourceVersion": "국방부훈령 제3216호",
-            "effectiveDate": "2026-10-14",
-            "scriptRef": "DR-073",
-            "title": "안전 책임 주체를 구별하라",
-            "subtitle": "시설과 이동, 동원훈련Ⅰ형 입영병력 수송 사고를 구분한다.",
-            "sourceClauses": [
-              "본문",
-              "제2호",
-              "제2호가목",
-              "제2호나목",
-              "제6호"
-            ],
-            "left": {
-              "title": "안전사고 예방",
-              "subtitle": "제2호",
-              "items": [
-                {
-                  "label": "시설·물자",
-                  "text": "수임군부대별 안전진단·정비계획·점검",
-                  "bold": false
-                },
-                {
-                  "label": "차량·장비 이동",
-                  "text": "훈련소집부대장 책임",
-                  "bold": true
-                }
-              ]
-            },
-            "right": {
-              "title": "수송 중 사고",
-              "subtitle": "제6호",
-              "items": [
-                {
-                  "label": "조건",
-                  "text": "동원훈련Ⅰ형 입영병력 차량수송 중 사고 발생",
-                  "bold": false
-                },
-                {
-                  "label": "협조 주체",
-                  "text": "해당 지방병무청 + 사고지역 관할 수임군부대",
-                  "bold": true
-                },
-                {
-                  "label": "조치",
-                  "text": "사고 조치에 필요한 사항 상호 협조·지원",
-                  "bold": false
-                }
-              ]
-            },
-            "note": "본문의 조치 의무: 각 군 참모총장(해병대사령관)과 병무청장.",
-            "scriptEvidence": {
-              "source_git_blob": "9776ef16467a9445834c85721c20b5d79e01f11c",
-              "source_sha256": "2bc24bc7b68b8a99a27a9b91bcbdb50b62a61ea9b437c34dbd93be785caf62fa",
-              "lines": [
-                15,
-                29,
-                43,
-                75,
-                177,
-                201,
-                205,
-                209,
-                218
-              ],
-              "ranges": [
-                [
-                  15,
-                  29
-                ],
-                [
-                  43,
-                  75
-                ],
-                [
-                  177,
-                  201
-                ],
-                [
-                  205,
-                  209
-                ],
-                [
-                  218,
-                  218
-                ]
-              ]
-            },
-            "evidence": []
-          }
-        }
-      ]
-    },
-    {
-      "lesson_id": "DR-052",
-      "expected_source_blob": "59dae998b4bb42f2b72e76a1b1c9a5da317a691b",
-      "expected_script_sha256": "09fa7f04a92f047298b141b2659a4bf4ebfb5260a8e6f9fffcb3606ec610763e",
-      "existing_max": 2,
-      "items": [
-        {
-          "id": "DR-052-D03",
-          "job_id": "DR-052-D03-parallel-1828-b",
-          "mode": "new",
-          "slide": {
-            "lessonId": "DR-052",
-            "articleKey": "2-8",
-            "title": "병 1~4년차 동원훈련 시간",
-            "subtitle": "별표 3: 소집 대상 여부와 숙영 여부를 구별한다.",
-            "layout": "equal",
-            "left": {
-              "title": "동원훈련Ⅰ형",
-              "subtitle": "병력동원소집 대상자",
-              "items": [
-                {
-                  "label": "시간",
-                  "text": "28시간 · 2박 3일",
-                  "bold": true
-                },
-                {
-                  "label": "방식",
-                  "text": "숙영훈련",
-                  "bold": true
-                }
-              ]
-            },
-            "right": {
-              "title": "동원훈련Ⅱ형",
-              "subtitle": "병력동원소집 미대상자",
-              "items": [
-                {
-                  "label": "원칙",
-                  "text": "32시간 · 4일 (비숙영)",
-                  "bold": true
-                },
-                {
-                  "label": "공군 병 예외",
-                  "text": "28시간 · 2박 3일 (숙영)",
-                  "bold": true
-                }
-              ]
-            },
-            "sourceArticle": "교육훈련 훈령 제8조",
-            "sourceClauses": [
-              "제2항",
-              "별표 3"
-            ],
-            "note": "Ⅰ형 미참석자의 재부과는 별도 도식에서 확인한다.",
-            "evidence": [],
-            "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000286712#J8-0:0",
-            "sourceVersion": "국방부훈령 제3216호",
-            "effectiveDate": "2026-10-14",
-            "scriptRef": "DR-052",
-            "scriptEvidence": {
-              "source_git_blob": "59dae998b4bb42f2b72e76a1b1c9a5da317a691b",
-              "source_sha256": "09fa7f04a92f047298b141b2659a4bf4ebfb5260a8e6f9fffcb3606ec610763e",
-              "lines": [
-                39,
-                45,
-                49,
-                51,
-                55,
-                69,
-                81,
-                146,
-                147
-              ]
-            }
-          }
-        },
-        {
-          "id": "DR-052-D04",
-          "job_id": "DR-052-D04-parallel-1828-b",
-          "mode": "new",
-          "slide": {
-            "lessonId": "DR-052",
-            "articleKey": "2-8",
-            "title": "연차·신분별 훈련 구분",
-            "subtitle": "별표 3: 신규 전역자, 지역훈련, 미이수 훈련을 구분한다.",
-            "layout": "equal",
-            "left": {
-              "title": "병",
-              "subtitle": "연차별 기준",
-              "items": [
-                {
-                  "label": "전역 당해 연도",
-                  "text": "신규 전역자: 부과 없음",
-                  "bold": true
-                },
-                {
-                  "label": "5~6년차",
-                  "text": "기본훈련 8시간 · 작계훈련 12시간",
-                  "bold": true
-                },
-                {
-                  "label": "7~8년차",
-                  "text": "미이수 훈련",
-                  "bold": true
-                }
-              ]
-            },
-            "right": {
-              "title": "간부",
-              "subtitle": "연차별 기준",
-              "items": [
-                {
-                  "label": "전역 당해 연도",
-                  "text": "신규 전역자: 부과 없음",
-                  "bold": true
-                },
-                {
-                  "label": "1~6년차",
-                  "text": "Ⅰ형 대상 / Ⅱ형 미대상: 각각 28시간 · 2박 3일",
-                  "bold": true
-                },
-                {
-                  "label": "7년차~연령정년",
-                  "text": "미이수 훈련",
-                  "bold": true
-                }
-              ]
-            },
-            "sourceArticle": "교육훈련 훈령 제8조",
-            "sourceClauses": [
-              "제2항",
-              "별표 3"
-            ],
-            "note": "간부의 Ⅱ형은 예외적 숙영훈련이다.",
-            "evidence": [],
-            "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000286712#J8-0:0",
-            "sourceVersion": "국방부훈령 제3216호",
-            "effectiveDate": "2026-10-14",
-            "scriptRef": "DR-052",
-            "scriptEvidence": {
-              "source_git_blob": "59dae998b4bb42f2b72e76a1b1c9a5da317a691b",
-              "source_sha256": "09fa7f04a92f047298b141b2659a4bf4ebfb5260a8e6f9fffcb3606ec610763e",
-              "lines": [
-                47,
-                57,
-                59,
-                61,
-                69,
-                145,
-                147,
-                148,
-                149
-              ]
-            }
-          }
-        }
-      ]
-    },
-    {
-      "lesson_id": "DR-058",
-      "expected_source_blob": "ed736f79b3265ee998f543622d310d467876b545",
-      "expected_script_sha256": "182a21b7ac545d1ae91da0c880653391950036b8677ec8d6793278a7bf6a21c9",
-      "existing_max": 2,
-      "items": [
-        {
-          "id": "DR-058-D01",
-          "job_id": "DR-058-D01-parallel-1828-c",
-          "mode": "revision",
-          "slide": {
-            "lessonId": "DR-058",
-            "articleKey": "2-14",
-            "title": "기본훈련과 작계훈련",
-            "subtitle": "5~6년차 예비군의 훈련 중점과 과제를 비교한다.",
-            "layout": "equal",
-            "left": {
-              "title": "기본훈련",
-              "subtitle": "제1호",
-              "items": [
-                {
-                  "label": "중점·대상",
-                  "text": "개인 기본전투기술 숙달 · 5~6년차",
-                  "bold": true
-                },
-                {
-                  "label": "일반",
-                  "text": "안보교육·사격·기타과제(수임군부대장 판단)",
-                  "bold": true
-                },
-                {
-                  "label": "학생 보류자",
-                  "text": "전시임무에 부합된 안보교육·사격·전술훈련과제",
-                  "bold": true
-                }
-              ]
-            },
-            "right": {
-              "title": "작계훈련",
-              "subtitle": "제2호 가목",
-              "items": [
-                {
-                  "label": "중점·대상",
-                  "text": "지역방위작전수행능력 배양 · 5~6년차",
-                  "bold": true
-                },
-                {
-                  "label": "횟수·시간",
-                  "text": "전·후반기 연 2회 · 연간 12시간",
-                  "bold": true
-                },
-                {
-                  "label": "책임·장소",
-                  "text": "수임군부대장(작전통제부대장) 책임 하 작계지역",
-                  "bold": true
-                }
-              ]
-            },
-            "sourceArticle": "교육훈련 훈령 제14조",
-            "sourceClauses": [
-              "제1호",
-              "제2호가목"
-            ],
-            "note": "일반의 기타과제와 학생 보류자의 전술훈련과제를 바꾸지 않는다.",
-            "evidence": [],
-            "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000286712#J14-0:0",
-            "sourceVersion": "국방부훈령 제3216호",
-            "effectiveDate": "2026-10-14",
-            "scriptRef": "DR-058",
-            "scriptEvidence": {
-              "source_git_blob": "ed736f79b3265ee998f543622d310d467876b545",
-              "source_sha256": "182a21b7ac545d1ae91da0c880653391950036b8677ec8d6793278a7bf6a21c9",
-              "lines": [
-                21,
-                27,
-                37,
-                39,
-                47,
-                51,
-                57,
-                59,
-                61,
-                63
-              ]
-            }
-          }
-        },
-        {
-          "id": "DR-058-D03",
-          "job_id": "DR-058-D03-parallel-1828-c",
-          "mode": "new",
-          "slide": {
-            "lessonId": "DR-058",
-            "articleKey": "2-14",
-            "title": "반기 작계훈련시간의 조정",
-            "subtitle": "제2호 나목: 부대 간 통제와 전입자 개인 조정을 구분한다.",
-            "layout": "equal",
-            "left": {
-              "title": "부대 간 시간 차이",
-              "subtitle": "나목 1)",
-              "items": [
-                {
-                  "label": "주체",
-                  "text": "각 군 참모총장(해병대: 해병대사령관)",
-                  "bold": true
-                },
-                {
-                  "label": "목적",
-                  "text": "전·출입 혼란 최소화",
-                  "bold": true
-                },
-                {
-                  "label": "조치",
-                  "text": "반기 작계훈련시간 통제 등 필요한 조치",
-                  "bold": true
-                }
-              ]
-            },
-            "right": {
-              "title": "전입자 잔여시간 차이",
-              "subtitle": "나목 2)",
-              "items": [
-                {
-                  "label": "조건",
-                  "text": "잔여시간과 전입 부대 편성시간이 다른 경우",
-                  "bold": true
-                },
-                {
-                  "label": "주체",
-                  "text": "수임군부대장 판단",
-                  "bold": true
-                },
-                {
-                  "label": "방법",
-                  "text": "선소집 또는 별도 편성 등",
-                  "bold": true
-                }
-              ]
-            },
-            "sourceArticle": "교육훈련 훈령 제14조",
-            "sourceClauses": [
-              "제2호나목1)",
-              "제2호나목2)"
-            ],
-            "note": "전체 시간 통제와 개별 전입자의 판단 주체를 바꾸지 않는다.",
-            "evidence": [],
-            "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000286712#J14-0:0",
-            "sourceVersion": "국방부훈령 제3216호",
-            "effectiveDate": "2026-10-14",
-            "scriptRef": "DR-058",
-            "scriptEvidence": {
-              "source_git_blob": "ed736f79b3265ee998f543622d310d467876b545",
-              "source_sha256": "182a21b7ac545d1ae91da0c880653391950036b8677ec8d6793278a7bf6a21c9",
-              "lines": [
-                69,
-                73,
-                75,
-                79,
-                85,
-                87,
-                200
-              ]
-            }
-          }
-        },
-        {
-          "id": "DR-058-D04",
-          "job_id": "DR-058-D04-parallel-1828-c",
-          "mode": "new",
-          "slide": {
-            "lessonId": "DR-058",
-            "articleKey": "2-14",
-            "title": "예비군중대장 위임훈련",
-            "subtitle": "제2호 라목: 대상·규모·예외를 함께 기억한다.",
-            "layout": "equal",
-            "left": {
-              "title": "원칙",
-              "subtitle": "훈련성과와 통제능력 고려",
-              "items": [
-                {
-                  "label": "대상",
-                  "text": "작전통제부대장 통제훈련 미참가 예비군소대",
-                  "bold": true
-                },
-                {
-                  "label": "규모",
-                  "text": "1일 1~2개 소대 규모 단위",
-                  "bold": true
-                }
-              ]
-            },
-            "right": {
-              "title": "조정 및 연계",
-              "subtitle": "예외와 재난훈련",
-              "items": [
-                {
-                  "label": "자원과다부대",
-                  "text": "수임군부대장이 여건 고려, 훈련방법과 시간 조정 가능",
-                  "bold": true
-                },
-                {
-                  "label": "필요 시",
-                  "text": "지역단위 행정관서 협조, 민방위훈련 연계 재난 극복 훈련 가능",
-                  "bold": true
-                }
-              ]
-            },
-            "sourceArticle": "교육훈련 훈령 제14조",
-            "sourceClauses": [
-              "제2호라목"
-            ],
-            "note": "라목은 방법과 시간, 마목은 장소 및 방법.",
-            "evidence": [],
-            "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000286712#J14-0:0",
-            "sourceVersion": "국방부훈령 제3216호",
-            "effectiveDate": "2026-10-14",
-            "scriptRef": "DR-058",
-            "scriptEvidence": {
-              "source_git_blob": "ed736f79b3265ee998f543622d310d467876b545",
-              "source_sha256": "182a21b7ac545d1ae91da0c880653391950036b8677ec8d6793278a7bf6a21c9",
-              "lines": [
-                119,
-                121,
-                123,
-                129,
-                131,
-                133,
-                135,
-                137
               ]
             }
           }

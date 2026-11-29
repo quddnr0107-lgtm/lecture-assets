@@ -3,7 +3,7 @@
   "subject": "defense-directives",
   "subject_name": "훈령",
   "created_at": "2026-11-27T10:25:00+09:00",
-  "updated_at": "2026-11-29T20:30:02+09:00",
+  "updated_at": "2026-11-29T21:28:19+09:00",
   "purpose": "제80회 기존 강의 스크립트 78편에 도식을 맞추고, 스크립트에 있는 학습 목적 중 필요한 내용만 보강한다.",
   "baseline": {
     "status": "files_completed",
@@ -66,7 +66,22 @@
     ]
   },
   "state": {
-    "active_run": null,
+    "active_run": {
+      "id": "dr-20261129-2128-parallel-integrated",
+      "status": "rendering_requested",
+      "started_at": "2026-11-29T21:28:19+09:00",
+      "lease_expires_at": "2026-11-29T23:28:19+09:00",
+      "lesson_ids": [
+        "DR-019",
+        "DR-035"
+      ],
+      "diagram_ids": [
+        "DR-019-D06",
+        "DR-019-D07",
+        "DR-035-D01",
+        "DR-035-D03"
+      ]
+    },
     "last_successful_run": {
       "id": "dr-20261129-2030-coordinator-visual",
       "status": "visual_checkpoint_completed_with_precision_followups",
@@ -120,7 +135,7 @@
     "production_jobs_queued": 0,
     "production_jobs_qa": 1,
     "production_jobs_completed": 262,
-    "production_jobs_running": 0,
+    "production_jobs_running": 4,
     "full_audit": {
       "id": "dr-full-audit-20261128",
       "status": "in_progress",
@@ -961,7 +976,23 @@
       "claimed_at": null,
       "lease_expires_at": null,
       "completed_at": null,
-      "result": null,
+      "result": {
+        "scope": "candidate_source_delta_accepted_render_pending",
+        "candidate_commit": "4736135de9aa617ec4c0036d5b9348d459351359",
+        "candidate_batch": "dr-a-20261129-1930-02",
+        "worker_key": "A",
+        "accepted_diagram_ids": [
+          "DR-035-D01",
+          "DR-035-D03"
+        ],
+        "pending_production_job_ids": [
+          "DR-035-D01-parallel-2128-a",
+          "DR-035-D03-parallel-2128-a"
+        ],
+        "held_candidates": [],
+        "script_sha256": "f34aa53a8ce916322a4d0a4c6a8b03f1f69ab6fe537bfc57c560e841de6c4b21",
+        "full_review_complete": false
+      },
       "script_ref": "DR-035",
       "script_sha256": "f34aa53a8ce916322a4d0a4c6a8b03f1f69ab6fe537bfc57c560e841de6c4b21"
     },
@@ -1552,7 +1583,23 @@
       "claimed_at": null,
       "lease_expires_at": null,
       "completed_at": null,
-      "result": null,
+      "result": {
+        "scope": "candidate_source_delta_accepted_render_pending",
+        "candidate_commit": "4736135de9aa617ec4c0036d5b9348d459351359",
+        "candidate_batch": "dr-a-20261129-1930-02",
+        "worker_key": "A",
+        "accepted_diagram_ids": [
+          "DR-019-D06",
+          "DR-019-D07"
+        ],
+        "pending_production_job_ids": [
+          "DR-019-D06-parallel-2128-a",
+          "DR-019-D07-parallel-2128-a"
+        ],
+        "held_candidates": [],
+        "script_sha256": "2e4e1a2954909f14b34528887b7978d291991ce184e551bd371a97ef64e6608b",
+        "full_review_complete": false
+      },
       "script_ref": "DR-019",
       "script_sha256": "2e4e1a2954909f14b34528887b7978d291991ce184e551bd371a97ef64e6608b"
     },
@@ -19320,6 +19367,142 @@
       "webp_git_blob": "f67385701a9399884b475690626bebbab479de7d",
       "content_review": "passed_for_targeted_scope",
       "completed_at": "2026-11-29T20:30:02+09:00"
+    },
+    {
+      "id": "DR-019-D06-parallel-2128-a",
+      "lesson_id": "DR-019",
+      "type": "script_coverage_gap",
+      "diagram_id": "DR-019-D06",
+      "learning_objective": "해체 판단 사유와 1년 기준 및 승인·통보 구분",
+      "script_ref": "DR-019",
+      "script_section": "203-207,211-215",
+      "script_sha256": "2e4e1a2954909f14b34528887b7978d291991ce184e551bd371a97ef64e6608b",
+      "design_version": "editorial-v1",
+      "deduplication_key": "DR-019|2e4e1a2954909f14b34528887b7978d291991ce184e551bd371a97ef64e6608b|203-207,211-215|해체 판단 사유와 1년 기준 및 승인·통보 구분|editorial-v1",
+      "evidence": [
+        {
+          "source_git_blob": "869f06a2c12804edccd9e7d040d3be5cb4d3273e",
+          "source_sha256": "2e4e1a2954909f14b34528887b7978d291991ce184e551bd371a97ef64e6608b",
+          "ranges": [
+            [
+              203,
+              207
+            ],
+            [
+              211,
+              215
+            ]
+          ]
+        }
+      ],
+      "status": "running",
+      "claimed_by": "dr-20261129-2128-parallel-integrated",
+      "claimed_at": "2026-11-29T21:28:19+09:00",
+      "lease_expires_at": "2026-11-29T23:28:19+09:00",
+      "outputs": [],
+      "candidate_commit": "4736135de9aa617ec4c0036d5b9348d459351359",
+      "candidate_batch": "dr-a-20261129-1930-02",
+      "worker_key": "A"
+    },
+    {
+      "id": "DR-019-D07-parallel-2128-a",
+      "lesson_id": "DR-019",
+      "type": "script_coverage_gap",
+      "diagram_id": "DR-019-D07",
+      "learning_objective": "별표 16 지역대 본부 직책과 중대 인원 부족 시 편성 비교",
+      "script_ref": "DR-019",
+      "script_section": "83-93",
+      "script_sha256": "2e4e1a2954909f14b34528887b7978d291991ce184e551bd371a97ef64e6608b",
+      "design_version": "editorial-v1",
+      "deduplication_key": "DR-019|2e4e1a2954909f14b34528887b7978d291991ce184e551bd371a97ef64e6608b|83-93|별표 16 지역대 본부 직책과 중대 인원 부족 시 편성 비교|editorial-v1",
+      "evidence": [
+        {
+          "source_git_blob": "869f06a2c12804edccd9e7d040d3be5cb4d3273e",
+          "source_sha256": "2e4e1a2954909f14b34528887b7978d291991ce184e551bd371a97ef64e6608b",
+          "ranges": [
+            [
+              83,
+              93
+            ]
+          ]
+        }
+      ],
+      "status": "running",
+      "claimed_by": "dr-20261129-2128-parallel-integrated",
+      "claimed_at": "2026-11-29T21:28:19+09:00",
+      "lease_expires_at": "2026-11-29T23:28:19+09:00",
+      "outputs": [],
+      "candidate_commit": "4736135de9aa617ec4c0036d5b9348d459351359",
+      "candidate_batch": "dr-a-20261129-1930-02",
+      "worker_key": "A"
+    },
+    {
+      "id": "DR-035-D01-parallel-2128-a",
+      "lesson_id": "DR-035",
+      "type": "script_precision_correction",
+      "diagram_id": "DR-035-D01",
+      "learning_objective": "탄약 보충 조건과 원거리 작전 예비군의 적용 범위 명확화",
+      "script_ref": "DR-035",
+      "script_section": "21-35,37-49",
+      "script_sha256": "f34aa53a8ce916322a4d0a4c6a8b03f1f69ab6fe537bfc57c560e841de6c4b21",
+      "design_version": "editorial-v1",
+      "deduplication_key": "DR-035|f34aa53a8ce916322a4d0a4c6a8b03f1f69ab6fe537bfc57c560e841de6c4b21|21-35,37-49|탄약 보충 조건과 원거리 작전 예비군의 적용 범위 명확화|editorial-v1",
+      "evidence": [
+        {
+          "source_git_blob": "4fbb17daa28256cbe32c65d568ce9171fd0134b7",
+          "source_sha256": "f34aa53a8ce916322a4d0a4c6a8b03f1f69ab6fe537bfc57c560e841de6c4b21",
+          "ranges": [
+            [
+              21,
+              35
+            ],
+            [
+              37,
+              49
+            ]
+          ]
+        }
+      ],
+      "status": "running",
+      "claimed_by": "dr-20261129-2128-parallel-integrated",
+      "claimed_at": "2026-11-29T21:28:19+09:00",
+      "lease_expires_at": "2026-11-29T23:28:19+09:00",
+      "outputs": [],
+      "candidate_commit": "4736135de9aa617ec4c0036d5b9348d459351359",
+      "candidate_batch": "dr-a-20261129-1930-02",
+      "worker_key": "A"
+    },
+    {
+      "id": "DR-035-D03-parallel-2128-a",
+      "lesson_id": "DR-035",
+      "type": "script_precision_correction",
+      "diagram_id": "DR-035-D03",
+      "learning_objective": "긴급 예외의 발생 조건 및 회수·입고 의무 표현 명확화",
+      "script_ref": "DR-035",
+      "script_section": "91-107",
+      "script_sha256": "f34aa53a8ce916322a4d0a4c6a8b03f1f69ab6fe537bfc57c560e841de6c4b21",
+      "design_version": "editorial-v1",
+      "deduplication_key": "DR-035|f34aa53a8ce916322a4d0a4c6a8b03f1f69ab6fe537bfc57c560e841de6c4b21|91-107|긴급 예외의 발생 조건 및 회수·입고 의무 표현 명확화|editorial-v1",
+      "evidence": [
+        {
+          "source_git_blob": "4fbb17daa28256cbe32c65d568ce9171fd0134b7",
+          "source_sha256": "f34aa53a8ce916322a4d0a4c6a8b03f1f69ab6fe537bfc57c560e841de6c4b21",
+          "ranges": [
+            [
+              91,
+              107
+            ]
+          ]
+        }
+      ],
+      "status": "running",
+      "claimed_by": "dr-20261129-2128-parallel-integrated",
+      "claimed_at": "2026-11-29T21:28:19+09:00",
+      "lease_expires_at": "2026-11-29T23:28:19+09:00",
+      "outputs": [],
+      "candidate_commit": "4736135de9aa617ec4c0036d5b9348d459351359",
+      "candidate_batch": "dr-a-20261129-1930-02",
+      "worker_key": "A"
     }
   ],
   "runs": [
@@ -21182,6 +21365,26 @@
         "DR-052-D04",
         "DR-059-D02"
       ]
+    },
+    {
+      "id": "dr-20261129-2128-parallel-integrated",
+      "status": "rendering_requested",
+      "started_at": "2026-11-29T21:28:19+09:00",
+      "lease_expires_at": "2026-11-29T23:28:19+09:00",
+      "lesson_ids": [
+        "DR-019",
+        "DR-035"
+      ],
+      "diagram_ids": [
+        "DR-019-D06",
+        "DR-019-D07",
+        "DR-035-D01",
+        "DR-035-D03"
+      ],
+      "worker_batches": [
+        "A/dr-a-20261129-1930-02"
+      ],
+      "held": []
     }
   ],
   "exam": {
