@@ -1,0 +1,99 @@
+{
+  "schema_version": 1,
+  "worker_id": "D",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "lecture_id": "MS-151",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_89.txt",
+  "script_git_blob_sha": "c401f2c22ad1d83466e6ebff00cecd7283c8a9e8",
+  "script_sha256": "631deed800ba46017601521785f1aba3bbb3875954125c6022f41d331bac199b",
+  "base_main_commit": "4741ab6dfab1f732a134cc4cc4b7516f4db63dd9",
+  "lease_token": "D-20261129T1043Z-run02-94de21",
+  "lease_claimed_at": "2026-11-29T10:43:03.312Z",
+  "lease_expires_at_at_checkpoint": "2026-11-29T11:32:31.438Z",
+  "checkpoint_at": "2026-11-29T10:56:05.877Z",
+  "full_script_read": true,
+  "script_line_count": 99,
+  "existing_diagram_ids": [
+    "MS-151-D01-editorial-v1"
+  ],
+  "coverage_evidence": [
+    {
+      "source_lines": [
+        [
+          45,
+          47
+        ],
+        [
+          69,
+          79
+        ]
+      ],
+      "topic": "대리자와 기피 목적의 본인",
+      "proposed_diagram_id": "MS-151-D02-editorial-v1"
+    }
+  ],
+  "outcome": "editorial_fragment_draft",
+  "file_changes": [],
+  "editorial_fragment": [
+    {
+      "lecture_id": "MS-151",
+      "diagram_id": "MS-151-D02-editorial-v1",
+      "title": "대리자와 기피 목적의 본인",
+      "subtitle": "대리복무의 형량과 이웃 조문 비교",
+      "layout": "compare",
+      "source_keys": [
+        "병역법|본법|89"
+      ],
+      "sections": [
+        {
+          "heading": "대리자",
+          "items": [
+            {
+              "label": "검사·입영·복무",
+              "text": "검사 대리, 입영·소집 대리, 복무 대리",
+              "ref": "법 제87조·88조②·89조"
+            },
+            {
+              "label": "형",
+              "text": "1년 이상 3년 이하의 징역. 벌금 없음",
+              "ref": "원고 비교"
+            }
+          ]
+        },
+        {
+          "heading": "기피 목적의 본인",
+          "items": [
+            {
+              "label": "도망·속임수 등",
+              "text": "병역 기피·감면 목적의 도망·행방감춤·신체손상·속임수",
+              "ref": "법 제86조"
+            },
+            {
+              "label": "형",
+              "text": "1년 이상 5년 이하의 징역",
+              "ref": "원고 비교"
+            }
+          ]
+        }
+      ],
+      "script_line_spans": [
+        [
+          45,
+          47
+        ],
+        [
+          69,
+          79
+        ]
+      ]
+    }
+  ],
+  "visual_qa": {
+    "status": "not_rendered",
+    "note": "편집 데이터 초안만 저장. 기존 빌더로 SVG·WebP 생성 및 시각검수 필요."
+  },
+  "ready_to_integrate": false
+}

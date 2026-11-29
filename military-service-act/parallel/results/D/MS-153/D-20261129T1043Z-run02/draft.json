@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "worker_id": "D",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "lecture_id": "MS-153",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_89의3.txt",
+  "script_git_blob_sha": "355e32173269b62f3a246c44a66b2c3bacceecc9",
+  "script_sha256": "08dea23f72cb2f7c77f55bb0f3f5fe321c8001a12b474db21f7975f433e02d6f",
+  "base_main_commit": "4741ab6dfab1f732a134cc4cc4b7516f4db63dd9",
+  "lease_token": "D-20261129T1043Z-run02-94de21",
+  "lease_claimed_at": "2026-11-29T10:43:03.312Z",
+  "lease_expires_at_at_checkpoint": "2026-11-29T11:32:31.438Z",
+  "checkpoint_at": "2026-11-29T10:56:06.812Z",
+  "full_script_read": true,
+  "script_line_count": 157,
+  "existing_diagram_ids": [
+    "MS-153-D01-editorial-v1"
+  ],
+  "coverage_evidence": [
+    {
+      "source_lines": [
+        [
+          21,
+          25
+        ],
+        [
+          77,
+          89
+        ],
+        [
+          137,
+          152
+        ]
+      ],
+      "topic": "경고처분 횟수와 대상 복무유형",
+      "proposed_diagram_id": "MS-153-D02-editorial-v1"
+    }
+  ],
+  "outcome": "editorial_fragment_draft",
+  "file_changes": [],
+  "editorial_fragment": [
+    {
+      "lecture_id": "MS-153",
+      "diagram_id": "MS-153-D02-editorial-v1",
+      "title": "경고처분 횟수와 대상 복무유형",
+      "subtitle": "경고 누적과 3회 특례",
+      "layout": "compare",
+      "source_keys": [
+        "병역법|본법|89의3"
+      ],
+      "sections": [
+        {
+          "heading": "처벌 대상",
+          "items": [
+            {
+              "label": "세 복무유형",
+              "text": "사회복무요원·예술·체육요원·대체복무요원",
+              "ref": "법 제89조의3"
+            },
+            {
+              "label": "세는 단위",
+              "text": "행위 횟수가 아닌 경고처분 횟수. 형은 1년 이하 징역",
+              "ref": "원고 정리"
+            }
+          ]
+        },
+        {
+          "heading": "4회 및 3회 특례",
+          "items": [
+            {
+              "label": "4회",
+              "text": "정치운동·가혹행위·복무 관련 영리·허가 없는 겸직 등",
+              "ref": "법 제89조의3 제2호"
+            },
+            {
+              "label": "3회",
+              "text": "제33조②3호의2 포함: 사회서비스 이용자 폭력·가혹행위",
+              "ref": "법 제89조의3 제2호 단서"
+            }
+          ]
+        }
+      ],
+      "script_line_spans": [
+        [
+          21,
+          25
+        ],
+        [
+          77,
+          89
+        ],
+        [
+          137,
+          152
+        ]
+      ]
+    }
+  ],
+  "visual_qa": {
+    "status": "not_rendered",
+    "note": "편집 데이터 초안만 저장. 기존 빌더로 SVG·WebP 생성 및 시각검수 필요."
+  },
+  "ready_to_integrate": false
+}

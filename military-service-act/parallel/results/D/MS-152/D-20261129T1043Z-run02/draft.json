@@ -1,0 +1,340 @@
+{
+  "schema_version": 1,
+  "worker_id": "D",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "lecture_id": "MS-152",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_89의2.txt",
+  "script_git_blob_sha": "dc4792a290d2bb7029eda74493ed7decffa69f80",
+  "script_sha256": "3c7484b32085fb0878310384dab43a97eceed08fd07b6fb7b3c947d0f339ca3b",
+  "base_main_commit": "4741ab6dfab1f732a134cc4cc4b7516f4db63dd9",
+  "lease_token": "D-20261129T1043Z-run02-94de21",
+  "lease_claimed_at": "2026-11-29T10:43:03.312Z",
+  "lease_expires_at_at_checkpoint": "2026-11-29T11:32:31.438Z",
+  "checkpoint_at": "2026-11-29T10:56:06.444Z",
+  "full_script_read": true,
+  "script_line_count": 176,
+  "existing_diagram_ids": [
+    "MS-152-D01-editorial-v1",
+    "MS-152-D02-editorial-v1"
+  ],
+  "coverage_evidence": [
+    {
+      "source_lines": [
+        [
+          99,
+          105
+        ],
+        [
+          127,
+          133
+        ]
+      ],
+      "topic": "고발 이후 복무중단 기준",
+      "proposed_diagram_id": "MS-152-D03-editorial-v1"
+    },
+    {
+      "source_lines": [
+        [
+          107,
+          113
+        ],
+        [
+          127,
+          131
+        ]
+      ],
+      "topic": "복무 재개와 중단기간 인정",
+      "proposed_diagram_id": "MS-152-D04-editorial-v1"
+    },
+    {
+      "source_lines": [
+        [
+          115,
+          125
+        ]
+      ],
+      "topic": "복무기관 재지정 이의신청",
+      "proposed_diagram_id": "MS-152-D05-editorial-v1"
+    },
+    {
+      "source_lines": [
+        [
+          135,
+          147
+        ]
+      ],
+      "topic": "공익복무시간과 전문직 복무중단",
+      "proposed_diagram_id": "MS-152-D06-editorial-v1"
+    },
+    {
+      "source_lines": [
+        [
+          137,
+          153
+        ]
+      ],
+      "topic": "전문직별 고발 주체와 잔여 복무",
+      "proposed_diagram_id": "MS-152-D07-editorial-v1"
+    }
+  ],
+  "outcome": "editorial_fragment_draft",
+  "file_changes": [],
+  "editorial_fragment": [
+    {
+      "lecture_id": "MS-152",
+      "diagram_id": "MS-152-D03-editorial-v1",
+      "title": "고발 이후 복무중단 기준",
+      "subtitle": "8일 이탈과 고발 뒤 3일 비교",
+      "layout": "compare",
+      "source_keys": [
+        "병역법|본법|89의2"
+      ],
+      "sections": [
+        {
+          "heading": "사회복무요원",
+          "items": [
+            {
+              "label": "고발 주체",
+              "text": "복무기관의 장 → 수사기관의 장",
+              "ref": "영 제66조①"
+            },
+            {
+              "label": "중단 조건",
+              "text": "구속, 형 선고(집행·선고유예 제외), 고발 뒤 처분 전 통틀어 3일 이상 이탈",
+              "ref": "영 제66조①"
+            }
+          ]
+        },
+        {
+          "heading": "예술·체육요원",
+          "items": [
+            {
+              "label": "고발 주체",
+              "text": "문화체육관광부장관",
+              "ref": "영 제68조의19①"
+            },
+            {
+              "label": "중단 조건",
+              "text": "구속·실형 선고 또는 고발 뒤 통틀어 3일 이상 이탈",
+              "ref": "영 제68조의19①"
+            }
+          ]
+        }
+      ],
+      "script_line_spans": [
+        [
+          99,
+          105
+        ],
+        [
+          127,
+          133
+        ]
+      ]
+    },
+    {
+      "lecture_id": "MS-152",
+      "diagram_id": "MS-152-D04-editorial-v1",
+      "title": "복무 재개와 중단기간 인정",
+      "subtitle": "통지 기한과 형 선고 이후 처리",
+      "layout": "compare",
+      "source_keys": [
+        "병역법|본법|89의2"
+      ],
+      "sections": [
+        {
+          "heading": "사회복무요원",
+          "items": [
+            {
+              "label": "형 집행 종료·유예·면제",
+              "text": "복무기관의 장이 복무통지서를 근무시작일 7일 전까지 통지",
+              "ref": "영 제66조②"
+            },
+            {
+              "label": "형 선고하지 않기로 확정",
+              "text": "지방병무청장이 같은 기한에 통지, 남은 의무복무기간 복무",
+              "ref": "영 제66조④"
+            }
+          ]
+        },
+        {
+          "heading": "예술·체육요원",
+          "items": [
+            {
+              "label": "형 집행 종료·유예·면제",
+              "text": "지방병무청장이 편입취소 후 현역병 입영 또는 사회복무요원 소집",
+              "ref": "영 제68조의19"
+            },
+            {
+              "label": "형 선고하지 않기로 확정",
+              "text": "남은 기간 해당 분야 복무. 무혐의·무죄 등은 중단기간 복무 인정",
+              "ref": "원고 비교"
+            }
+          ]
+        }
+      ],
+      "script_line_spans": [
+        [
+          107,
+          113
+        ],
+        [
+          127,
+          131
+        ]
+      ]
+    },
+    {
+      "lecture_id": "MS-152",
+      "diagram_id": "MS-152-D05-editorial-v1",
+      "title": "복무기관 재지정 이의신청",
+      "subtitle": "신청 불가 사유와 결정 기한",
+      "layout": "compare",
+      "source_keys": [
+        "병역법|본법|89의2"
+      ],
+      "sections": [
+        {
+          "heading": "신청 제한",
+          "items": [
+            {
+              "label": "복무·처분",
+              "text": "복무이탈로 복무중단, 고발 후 형사처분 미종결",
+              "ref": "영 제65조의4①"
+            },
+            {
+              "label": "잔여기간",
+              "text": "소집해제까지 3개월 이하(자살·폭력 등 사고 우려 제외)",
+              "ref": "영 제65조의4①"
+            }
+          ]
+        },
+        {
+          "heading": "신청과 결정",
+          "items": [
+            {
+              "label": "주체·창구",
+              "text": "사회복무요원 → 지방병무청장",
+              "ref": "영 제65조의4①"
+            },
+            {
+              "label": "처리",
+              "text": "접수일부터 30일 이내 결정·통보. 부득이하면 30일 범위 연장, 나머지는 국방부령",
+              "ref": "영 제65조의4②·③"
+            }
+          ]
+        }
+      ],
+      "script_line_spans": [
+        [
+          115,
+          125
+        ]
+      ]
+    },
+    {
+      "lecture_id": "MS-152",
+      "diagram_id": "MS-152-D06-editorial-v1",
+      "title": "공익복무시간과 전문직 복무중단",
+      "subtitle": "예술·체육 및 의사·법무관·수의사",
+      "layout": "compare",
+      "source_keys": [
+        "병역법|본법|89의2"
+      ],
+      "sections": [
+        {
+          "heading": "예술·체육요원",
+          "items": [
+            {
+              "label": "공익복무",
+              "text": "복무 1개월마다 16시간, 부족한 16시간마다 1개월 차감",
+              "ref": "영 제68조의19④"
+            },
+            {
+              "label": "부족시간",
+              "text": "8시간 이상은 16시간, 8시간 미만 및 소수점 아래 미계산",
+              "ref": "영 제68조의19④"
+            }
+          ]
+        },
+        {
+          "heading": "전문직",
+          "items": [
+            {
+              "label": "고발 시",
+              "text": "고발하면 복무중단",
+              "ref": "영 제70조의2①"
+            },
+            {
+              "label": "편입취소 이후",
+              "text": "병무청장→지방병무청장 통보, 현역병 입영 또는 사회복무요원 소집",
+              "ref": "영 제70조의2②·③"
+            }
+          ]
+        }
+      ],
+      "script_line_spans": [
+        [
+          135,
+          147
+        ]
+      ]
+    },
+    {
+      "lecture_id": "MS-152",
+      "diagram_id": "MS-152-D07-editorial-v1",
+      "title": "전문직별 고발 주체와 잔여 복무",
+      "subtitle": "영 제70조의2 개별 처리",
+      "layout": "compare",
+      "source_keys": [
+        "병역법|본법|89의2"
+      ],
+      "sections": [
+        {
+          "heading": "고발 주체",
+          "items": [
+            {
+              "label": "의사",
+              "text": "공중보건의사: 보건복지부장관, 병역판정전담의사: 병무청장",
+              "ref": "영 제70조의2①"
+            },
+            {
+              "label": "법무관·수의사",
+              "text": "공익법무관: 법무부장관, 공중방역수의사: 농림축산식품부장관",
+              "ref": "영 제70조의2①"
+            }
+          ]
+        },
+        {
+          "heading": "잔여 복무",
+          "items": [
+            {
+              "label": "기간 산정",
+              "text": "정해진 방식, 소수점 아래 미계산. 무혐의·무죄 등 중단기간 복무 인정",
+              "ref": "영 제70조의2⑤"
+            },
+            {
+              "label": "6개월 미만",
+              "text": "제5항제1호 계산방식의 남은 복무기간 6개월 미만",
+              "ref": "영 제70조의2⑥"
+            }
+          ]
+        }
+      ],
+      "script_line_spans": [
+        [
+          137,
+          153
+        ]
+      ]
+    }
+  ],
+  "visual_qa": {
+    "status": "not_rendered",
+    "note": "편집 데이터 초안만 저장. 기존 빌더로 SVG·WebP 생성 및 시각검수 필요."
+  },
+  "ready_to_integrate": false
+}

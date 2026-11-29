@@ -1,0 +1,99 @@
+{
+  "schema_version": 1,
+  "worker_id": "D",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "lecture_id": "MS-166",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_97.txt",
+  "script_git_blob_sha": "5f611f7f719bd79b89bbba97bc474a9f4c0cd60e",
+  "script_sha256": "814eb0e9f6e2476ceb79fdfb8ad5e6ba9f12ca4b3a7af605b6c8d6c1305d47e8",
+  "base_main_commit": "4741ab6dfab1f732a134cc4cc4b7516f4db63dd9",
+  "lease_token": "D-20261129T1043Z-run02-94de21",
+  "lease_claimed_at": "2026-11-29T10:43:03.312Z",
+  "lease_expires_at_at_checkpoint": "2026-11-29T11:32:31.438Z",
+  "checkpoint_at": "2026-11-29T10:56:07.739Z",
+  "full_script_read": true,
+  "script_line_count": 97,
+  "existing_diagram_ids": [
+    "MS-166-D01-editorial-v1"
+  ],
+  "coverage_evidence": [
+    {
+      "source_lines": [
+        [
+          23,
+          51
+        ],
+        [
+          55,
+          80
+        ]
+      ],
+      "topic": "전시 형 가중 계산과 특례",
+      "proposed_diagram_id": "MS-166-D02-editorial-v1"
+    }
+  ],
+  "outcome": "editorial_fragment_draft",
+  "file_changes": [],
+  "editorial_fragment": [
+    {
+      "lecture_id": "MS-166",
+      "diagram_id": "MS-166-D02-editorial-v1",
+      "title": "전시 형 가중 계산과 특례",
+      "subtitle": "일반 상한과 제88조제1항 본문 비교",
+      "layout": "compare",
+      "source_keys": [
+        "병역법|본법|97"
+      ],
+      "sections": [
+        {
+          "heading": "일반 원칙",
+          "items": [
+            {
+              "label": "계산 예시",
+              "text": "3년 + 장기의 1/2(1년 6개월) = 최대 4년 6개월",
+              "ref": "법 제97조 본문"
+            },
+            {
+              "label": "주의",
+              "text": "단기가 아닌 장기, 반드시 절반이 아니라 절반까지",
+              "ref": "원고 핵심"
+            }
+          ]
+        },
+        {
+          "heading": "입영·소집 기피",
+          "items": [
+            {
+              "label": "특례",
+              "text": "평시 3년 이하 → 전시 7년 이하. 정당한 사유 없이 기한 경과 후 불응",
+              "ref": "법 제97조 단서"
+            },
+            {
+              "label": "기한",
+              "text": "현역입영·사회복무·군사교육소집 3일, 병력동원·전시근로소집 2일",
+              "ref": "원고 비교"
+            }
+          ]
+        }
+      ],
+      "script_line_spans": [
+        [
+          23,
+          51
+        ],
+        [
+          55,
+          80
+        ]
+      ]
+    }
+  ],
+  "visual_qa": {
+    "status": "not_rendered",
+    "note": "편집 데이터 초안만 저장. 기존 빌더로 SVG·WebP 생성 및 시각검수 필요."
+  },
+  "ready_to_integrate": false
+}
