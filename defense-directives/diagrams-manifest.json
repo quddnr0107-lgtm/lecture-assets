@@ -17,7 +17,7 @@
   "coverage": {
     "expected_lessons": 78,
     "included_lessons": 78,
-    "diagrams": 269,
+    "diagrams": 273,
     "missing_lessons": []
   },
   "law_versions": [
@@ -895,11 +895,14 @@
     {
       "id": "DR-068",
       "title": "예비군 교육훈련 훈령 제24조, 예비군훈련 연기",
-      "diagram_count": 3,
+      "diagram_count": 6,
       "diagram_ids": [
         "DR-068-D01",
         "DR-068-D02",
-        "DR-068-D03"
+        "DR-068-D03",
+        "DR-068-D04",
+        "DR-068-D05",
+        "DR-068-D06"
       ],
       "path": "defense-directives/lesson-068/diagrams/",
       "script_ref": "DR-068"
@@ -976,11 +979,12 @@
     {
       "id": "DR-075",
       "title": "예비군 교육훈련 훈령 제31조, 기타",
-      "diagram_count": 3,
+      "diagram_count": 4,
       "diagram_ids": [
         "DR-075-D01",
         "DR-075-D02",
-        "DR-075-D03"
+        "DR-075-D03",
+        "DR-075-D04"
       ],
       "path": "defense-directives/lesson-075/diagrams/",
       "script_ref": "DR-075"
@@ -8679,18 +8683,18 @@
       "files": {
         "svg": {
           "path": "defense-directives/lesson-055/diagrams/DR-055-D01-editorial-v1.svg",
-          "bytes": 5704,
-          "sha256": "8050492e71609821fc4e9ee02e2022ae59656caf50316f31f2d54c27fcbf0df6"
+          "bytes": 5906,
+          "sha256": "4cdc155683389fe08a95f35b03624114d077e308ba38d15d9d58847d3f39fd84"
         },
         "png": {
           "path": "defense-directives/lesson-055/diagrams/DR-055-D01-editorial-v1.png",
-          "bytes": 149815,
-          "sha256": "a798eb9d0a62c76249693bf4db14e2a2f8d918b75112a7db91c1f36513c31821"
+          "bytes": 159608,
+          "sha256": "503b9a2a32614400f7f1939711b31d056850e86ccc362e626264103d3e1cf440"
         },
         "webp": {
           "path": "defense-directives/lesson-055/diagrams/DR-055-D01-editorial-v1.webp",
-          "bytes": 46682,
-          "sha256": "b768e83d7b28c238f18a336560ec8684d454ad78599a997b5d5dca5bd7682b02"
+          "bytes": 48300,
+          "sha256": "cbc39157da1e7d1bea1c7f9230ff9aec7fcafc64f3087aa0fec9c4d2c860d3b5"
         }
       },
       "script_ref": "DR-055",
@@ -8698,10 +8702,11 @@
         "source_git_blob": "c7dfe75b40d8cda2f6bc6892e22bd692d36fd348",
         "source_sha256": "4003dd22ad3f58e08c5f77da50ab1f13e8c0fc5f9c6ad3e50abe941f2e3a4fa5",
         "lines": [
-          25,
+          15,
+          31,
           41,
-          49,
-          134
+          43,
+          122
         ]
       }
     },
@@ -8727,18 +8732,18 @@
       "files": {
         "svg": {
           "path": "defense-directives/lesson-055/diagrams/DR-055-D02-editorial-v1.svg",
-          "bytes": 6567,
-          "sha256": "ed7518a53b9b9d89b645affca44cffc2c49a85319e5fd6387e15485ca7825517"
+          "bytes": 6614,
+          "sha256": "47ffd346a06e8f8d711742e8ec33cd8325a747d77d9e0207493b24b1f71853e9"
         },
         "png": {
           "path": "defense-directives/lesson-055/diagrams/DR-055-D02-editorial-v1.png",
-          "bytes": 196019,
-          "sha256": "03300e032f300118a15f796c329e97efe5374fa93aac859bfb854d9c2faa387c"
+          "bytes": 204109,
+          "sha256": "db6280c8da37ac0b559448df246f5a4ab6623ab032bf8decac1b7cc87a9c7cdc"
         },
         "webp": {
           "path": "defense-directives/lesson-055/diagrams/DR-055-D02-editorial-v1.webp",
-          "bytes": 59368,
-          "sha256": "addee72da61ed7a43d06def91c9f685bce04bffb2784d16110f15b6c58aeb4b3"
+          "bytes": 61832,
+          "sha256": "b5c9ba1d7e0ab5da60f13ae7c8db3e24d13079c7d0ce458b07d95a7c08eb09ba"
         }
       },
       "script_ref": "DR-055",
@@ -8748,10 +8753,8 @@
         "lines": [
           57,
           61,
-          63,
           67,
           71,
-          73,
           97,
           101,
           111
@@ -12116,6 +12119,161 @@
       "script_ref": "DR-068"
     },
     {
+      "id": "DR-068-D04",
+      "lecture_id": "DR-068",
+      "lesson_number": 68,
+      "title": "연기 신청과 예외 처리",
+      "article": "교육훈련 훈령 제24조",
+      "article_key": "2-24",
+      "source_clauses": [
+        "제1항",
+        "제3항"
+      ],
+      "source_url": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000286712#J24-0:0",
+      "source_version": "국방부훈령 제3216호",
+      "effective_date": "2026-10-14",
+      "note": "각종 시험응시의 서명 생략으로 바꾸면 안 된다.",
+      "width": 1600,
+      "height": 1120,
+      "body_font_size": 36,
+      "files": {
+        "svg": {
+          "path": "defense-directives/lesson-068/diagrams/DR-068-D04-editorial-v1.svg",
+          "bytes": 5843,
+          "sha256": "4d67b2a9521e5e7d630b58bf12e54080b052809ec1a3dbe4e01e0bfee1144d2a"
+        },
+        "png": {
+          "path": "defense-directives/lesson-068/diagrams/DR-068-D04-editorial-v1.png",
+          "bytes": 147092,
+          "sha256": "fc957a6691ff4aa3499bd143e11cbb2d24ac01362c9bde258a83015b9fb653b6"
+        },
+        "webp": {
+          "path": "defense-directives/lesson-068/diagrams/DR-068-D04-editorial-v1.webp",
+          "bytes": 43534,
+          "sha256": "022fca9bf5a618b042e97cb1645e075e91c1552e53fc6d78c93c2c60ca58a418"
+        }
+      },
+      "script_ref": "DR-068",
+      "script_evidence": {
+        "source_git_blob": "e5c42e57538e0dcee9e331e1e1037067afb6cb61",
+        "source_sha256": "809552e2e5aba26f46eefb75d70135eaa72585edcd7c05d737abb532812462cd",
+        "lines": [
+          23,
+          31,
+          37,
+          39,
+          43,
+          51,
+          55,
+          57,
+          105,
+          107
+        ]
+      }
+    },
+    {
+      "id": "DR-068-D05",
+      "lecture_id": "DR-068",
+      "lesson_number": 68,
+      "title": "연기 횟수 제한과 확인서",
+      "article": "교육훈련 훈령 제24조",
+      "article_key": "2-24",
+      "source_clauses": [
+        "제7항",
+        "별표 7",
+        "별지 1"
+      ],
+      "source_url": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000286712#J24-0:0",
+      "source_version": "국방부훈령 제3216호",
+      "effective_date": "2026-10-14",
+      "note": "연기 사유·서류는 별표 7이다.",
+      "width": 1600,
+      "height": 1120,
+      "body_font_size": 36,
+      "files": {
+        "svg": {
+          "path": "defense-directives/lesson-068/diagrams/DR-068-D05-editorial-v1.svg",
+          "bytes": 5549,
+          "sha256": "8aee099eead005290851958ef0902bf92c9d3d96d4cb6e386bd70272fa0039ba"
+        },
+        "png": {
+          "path": "defense-directives/lesson-068/diagrams/DR-068-D05-editorial-v1.png",
+          "bytes": 148131,
+          "sha256": "6b5b4f361ccca6bba4c2fc012a7f3a31d6b5dc6db620e2a881ab24e8736daa2b"
+        },
+        "webp": {
+          "path": "defense-directives/lesson-068/diagrams/DR-068-D05-editorial-v1.webp",
+          "bytes": 46118,
+          "sha256": "8e23f9d435f78158b87edfa51fbf656426f140c3132914eead5568b1c79a9b56"
+        }
+      },
+      "script_ref": "DR-068",
+      "script_evidence": {
+        "source_git_blob": "e5c42e57538e0dcee9e331e1e1037067afb6cb61",
+        "source_sha256": "809552e2e5aba26f46eefb75d70135eaa72585edcd7c05d737abb532812462cd",
+        "lines": [
+          161,
+          179,
+          185,
+          187,
+          191,
+          193,
+          197
+        ]
+      }
+    },
+    {
+      "id": "DR-068-D06",
+      "lecture_id": "DR-068",
+      "lesson_number": 68,
+      "title": "연기 사유별 기간과 조건",
+      "article": "교육훈련 훈령 제24조",
+      "article_key": "2-24",
+      "source_clauses": [
+        "제7항",
+        "별표 7"
+      ],
+      "source_url": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000286712#J24-0:0",
+      "source_version": "국방부훈령 제3216호",
+      "effective_date": "2026-10-14",
+      "note": "구체적 증빙서류와 조건은 기존 별표 7 원고 기준.",
+      "width": 1600,
+      "height": 1120,
+      "body_font_size": 36,
+      "files": {
+        "svg": {
+          "path": "defense-directives/lesson-068/diagrams/DR-068-D06-editorial-v1.svg",
+          "bytes": 6585,
+          "sha256": "6c068c6b0323c0853dd4fe5869775aff82d7565009f57b574bb23a135642ad10"
+        },
+        "png": {
+          "path": "defense-directives/lesson-068/diagrams/DR-068-D06-editorial-v1.png",
+          "bytes": 165131,
+          "sha256": "e90078c7ba9814f3bf8b113f5a4bdbaf5d955560da9e0bafb61e8eeee5516252"
+        },
+        "webp": {
+          "path": "defense-directives/lesson-068/diagrams/DR-068-D06-editorial-v1.webp",
+          "bytes": 49944,
+          "sha256": "ef480001c14584c29063d3574a2063f10142054ecf1e27a59c75d86e76601b40"
+        }
+      },
+      "script_ref": "DR-068",
+      "script_evidence": {
+        "source_git_blob": "e5c42e57538e0dcee9e331e1e1037067afb6cb61",
+        "source_sha256": "809552e2e5aba26f46eefb75d70135eaa72585edcd7c05d737abb532812462cd",
+        "lines": [
+          171,
+          173,
+          175,
+          177,
+          179,
+          181,
+          183,
+          189
+        ]
+      }
+    },
+    {
       "id": "DR-069-D01",
       "lecture_id": "DR-069",
       "lesson_number": 69,
@@ -12910,28 +13068,88 @@
       "source_url": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000286712#J31-0:0",
       "source_version": "국방부훈령 제3216호",
       "effective_date": "2026-10-14",
-      "note": "",
+      "note": "SNS·전화·안내문 등으로 확인·최신화한다.",
       "width": 1600,
       "height": 1120,
       "body_font_size": 36,
       "files": {
         "svg": {
           "path": "defense-directives/lesson-075/diagrams/DR-075-D03-editorial-v1.svg",
-          "bytes": 5490,
-          "sha256": "e2e662dd4d238aee5073a1f43bec8e8c389698709518671a29a88dbf8bfe0c09"
+          "bytes": 6418,
+          "sha256": "ec0aa1735fbd403a8537b62111b70b56db8cfbf3154668e81f53747c464c929c"
         },
         "png": {
           "path": "defense-directives/lesson-075/diagrams/DR-075-D03-editorial-v1.png",
-          "bytes": 134489,
-          "sha256": "285ba9aa477b7b2f83826a298138ea3ae3e13bd42176b588b8b0bb1dfa80911a"
+          "bytes": 163777,
+          "sha256": "454b3aea4048a100b77428e7bdac73801a346c7ed9874899591feee2481dfaea"
         },
         "webp": {
           "path": "defense-directives/lesson-075/diagrams/DR-075-D03-editorial-v1.webp",
-          "bytes": 40254,
-          "sha256": "0f942716ebe0d1ca8a15819137ba360306d0e34b458f7981e793a7cd1e25501b"
+          "bytes": 49260,
+          "sha256": "6e87bfc395a8bf793ba68443033033722019c80496768527bf5a8c7c7ec1a92f"
         }
       },
-      "script_ref": "DR-075"
+      "script_ref": "DR-075",
+      "script_evidence": {
+        "source_git_blob": "bf26c40e283b35bc4cb110b897f77ee75f331c82",
+        "source_sha256": "cc78d9579f52efb7d62592a876d5d581628f6b00f51138dce2013c1d7fcac5be",
+        "lines": [
+          65,
+          69,
+          81,
+          83,
+          97,
+          109,
+          121
+        ]
+      }
+    },
+    {
+      "id": "DR-075-D04",
+      "lecture_id": "DR-075",
+      "lesson_number": 75,
+      "title": "소속 변경과 훈련참여 보장",
+      "article": "교육훈련 훈령 제31조",
+      "article_key": "2-31",
+      "source_clauses": [
+        "제4항",
+        "제5항"
+      ],
+      "source_url": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000286712#J31-0:0",
+      "source_version": "국방부훈령 제3216호",
+      "effective_date": "2026-10-14",
+      "note": "원소속부대에서 훈련하고 현 소속부대로 결과를 통보한다.",
+      "width": 1600,
+      "height": 1120,
+      "body_font_size": 36,
+      "files": {
+        "svg": {
+          "path": "defense-directives/lesson-075/diagrams/DR-075-D04-editorial-v1.svg",
+          "bytes": 5680,
+          "sha256": "9bcfcbaafea02a2dad39020b848ac31be760712ab1cdacd27dc1e2c48f68c077"
+        },
+        "png": {
+          "path": "defense-directives/lesson-075/diagrams/DR-075-D04-editorial-v1.png",
+          "bytes": 138502,
+          "sha256": "f603e3ef62a9544bf3a7fa34366956ebd618ab8840c09fdd5659443857bb0615"
+        },
+        "webp": {
+          "path": "defense-directives/lesson-075/diagrams/DR-075-D04-editorial-v1.webp",
+          "bytes": 42828,
+          "sha256": "fa7838038c5728d068792bbeb79d021e2dbbaea798d8fe9b4f3a25560699d3bf"
+        }
+      },
+      "script_ref": "DR-075",
+      "script_evidence": {
+        "source_git_blob": "bf26c40e283b35bc4cb110b897f77ee75f331c82",
+        "source_sha256": "cc78d9579f52efb7d62592a876d5d581628f6b00f51138dce2013c1d7fcac5be",
+        "lines": [
+          125,
+          127,
+          131,
+          133
+        ]
+      }
     },
     {
       "id": "DR-076-D01",
