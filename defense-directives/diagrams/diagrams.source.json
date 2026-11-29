@@ -11206,14 +11206,14 @@
             "bold": false
           },
           {
-            "label": "기간",
-            "text": "지정된 훈련장에서 2박 3일 숙영 또는 4일 비숙영",
+            "label": "장소",
+            "text": "동원훈련장·지역예비군훈련장 등 지정 훈련장",
             "bold": false
           },
           {
-            "label": "신분별 예외",
-            "text": "간부·공군 병은 제4항 적용",
-            "bold": false
+            "label": "기간",
+            "text": "2박 3일 숙영 또는 4일 비숙영",
+            "bold": true
           }
         ]
       },
@@ -11222,21 +11222,8 @@
         "제1항",
         "제4항"
       ],
-      "note": "",
-      "evidence": [
-        {
-          "claim": "① 동원예비군훈련",
-          "quote": "제13조 (동원예비군훈련) ① 동원예비군훈련은 간부 1∼6년차와 병 1∼4년차를 대상으로 실시하는 동원훈련Ⅰ형과 동원훈련Ⅱ형으로 구분하며, 세부내용은 아래 각 호에 따른다."
-        },
-        {
-          "claim": "1. 동원훈련Ⅰ형은",
-          "quote": "1. 동원훈련Ⅰ형은 병력동원소집 대상자가 병력동원소집부대 또는 동원훈련장에서 2박 3일(28H, 숙영) 동안 숙영하며 훈련을 실시한다."
-        },
-        {
-          "claim": "2. 동원훈련Ⅱ형은",
-          "quote": "2. 동원훈련Ⅱ형은 병력동원소집 미대상자와 동원훈련Ⅰ형을 미이수한 예비군이 동원훈련장 또는 지역예비군훈련장 등 지정된 훈련장에서 숙영(2박 3일) 또는 비숙영(4일) 훈련을 실시한다."
-        }
-      ],
+      "note": "간부·공군 병의 세부 방법은 제4항 적용.",
+      "evidence": [],
       "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000286712#J13-0:0",
       "sourceVersion": "국방부훈령 제3216호",
       "effectiveDate": "2026-10-14",
@@ -11248,9 +11235,8 @@
           15,
           17,
           21,
-          23,
-          183,
-          184
+          37,
+          173
         ]
       }
     },
@@ -11273,27 +11259,27 @@
             "label": "파견명령",
             "text": "명령 발행부대에 파견명령 의뢰",
             "bold": false
-          },
-          {
-            "label": "도착 기한",
-            "text": "전시직책에 따라 훈련 1일 전 12:00까지 도착·준비",
-            "bold": false
           }
         ]
       },
       "right": {
-        "title": "요원 소속부대장",
+        "title": "소속부대장·전환요원",
         "subtitle": "제2항제7호",
         "items": [
           {
-            "label": "참가 책임",
+            "label": "소속부대장 · 참가 책임",
             "text": "소집부대장 요청 시 참가시킬 책임",
             "bold": false
           },
           {
-            "label": "인원 변경",
-            "text": "전환요원 변경 시 소집부대에 즉시 명단 통보",
+            "label": "소속부대장 · 인원 변경",
+            "text": "변경 시 소집부대에 즉시 명단 통보",
             "bold": false
+          },
+          {
+            "label": "전시전환요원 · 도착 기한",
+            "text": "훈련 1일 전 12:00까지 도착·준비",
+            "bold": true
           }
         ]
       },
@@ -11560,7 +11546,7 @@
           },
           {
             "label": "통신수단",
-            "text": "연락처가 있으면 문자·전자우편 최대한 활용",
+            "text": "휴대전화 번호·전자메일 주소가 있는 사람: 문자·전자우편 최대 활용",
             "bold": false
           },
           {
@@ -11571,8 +11557,8 @@
         ]
       },
       "right": {
-        "title": "학생예비군",
-        "subtitle": "제2항제14호",
+        "title": "학생예비군 수송",
+        "subtitle": "제2항제14호 · 동원보충대대훈련",
         "items": [
           {
             "label": "원칙",
@@ -11596,7 +11582,7 @@
         "제2항제13호",
         "제2항제14호"
       ],
-      "note": "",
+      "note": "2차 명부 확인 목적: 동원훈련Ⅰ형 비대상자 발송 방지.",
       "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000286712#J13-0:0",
       "sourceVersion": "국방부훈령 제3216호",
       "effectiveDate": "2026-10-14",
@@ -11746,6 +11732,151 @@
         "source_sha256": "1f0481d9cee437ba98d3d72508f5d33a7206185a6cea9cc82b2a6c1c7808f81c",
         "lines": [
           175
+        ]
+      }
+    },
+    {
+      "lessonId": "DR-057",
+      "articleKey": "2-13",
+      "title": "Ⅰ형의 책임과 훈련단위",
+      "subtitle": "제2항의 원칙과 예외를 비교한다.",
+      "layout": "equal",
+      "left": {
+        "title": "책임과 대상",
+        "subtitle": "제2항제1호",
+        "items": [
+          {
+            "label": "원칙",
+            "text": "소집부대장 책임 하 소속 편제 유지 훈련",
+            "bold": false
+          },
+          {
+            "label": "예외",
+            "text": "해병 6여단·연평부대는 부대장 책임 가능",
+            "bold": false
+          },
+          {
+            "label": "방침일부보류",
+            "text": "직종에 따른 훈련유형과 시간 적용",
+            "bold": false
+          }
+        ]
+      },
+      "right": {
+        "title": "훈련단위",
+        "subtitle": "제2항제3호",
+        "items": [
+          {
+            "label": "원칙",
+            "text": "대대~전방군단, 함대사·비행단",
+            "bold": true
+          },
+          {
+            "label": "예외",
+            "text": "기간편성·작전지속지원부대는 통제능력 고려 중대단위 가능",
+            "bold": false
+          },
+          {
+            "label": "세부지침",
+            "text": "각 군에서 정립·시행",
+            "bold": true
+          }
+        ]
+      },
+      "sourceArticle": "교육훈련 훈령 제13조",
+      "sourceClauses": [
+        "제2항제1호",
+        "제2항제3호"
+      ],
+      "note": "해군·공군은 해작사·공작사에서 전비태세검열 또는 이에 준하는 방법으로 통제·평가.",
+      "evidence": [],
+      "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000286712#J13-0:0",
+      "sourceVersion": "국방부훈령 제3216호",
+      "effectiveDate": "2026-10-14",
+      "scriptRef": "DR-057",
+      "scriptEvidence": {
+        "source_git_blob": "ffc96c8e4216b282083166576b224cc1e7e1a741",
+        "source_sha256": "1f0481d9cee437ba98d3d72508f5d33a7206185a6cea9cc82b2a6c1c7808f81c",
+        "lines": [
+          41,
+          43,
+          45,
+          53,
+          55,
+          57,
+          61,
+          185,
+          186
+        ]
+      }
+    },
+    {
+      "lessonId": "DR-057",
+      "articleKey": "2-13",
+      "title": "Ⅰ형과 Ⅱ형의 훈련 중점",
+      "subtitle": "부대 중심과 개인 중심의 학습 목적을 구분한다.",
+      "layout": "equal",
+      "left": {
+        "title": "Ⅰ형",
+        "subtitle": "제2항제2·3호",
+        "items": [
+          {
+            "label": "중점",
+            "text": "증·창설절차 숙달 및 전시 직책수행 능력 배양",
+            "bold": false
+          },
+          {
+            "label": "개인·직책 훈련",
+            "text": "특기·직책별 학급 구분",
+            "bold": false
+          },
+          {
+            "label": "작계시행훈련 등",
+            "text": "기간편성·전시전환요원·동원예비군 통합 부대단위",
+            "bold": true
+          }
+        ]
+      },
+      "right": {
+        "title": "Ⅱ형",
+        "subtitle": "제3항제1호",
+        "items": [
+          {
+            "label": "중점",
+            "text": "개인 기본전투기술",
+            "bold": true
+          },
+          {
+            "label": "능력 향상",
+            "text": "병과·주특기 능력",
+            "bold": false
+          },
+          {
+            "label": "목적",
+            "text": "임무수행에 필요한 능력 배양",
+            "bold": false
+          }
+        ]
+      },
+      "sourceArticle": "교육훈련 훈령 제13조",
+      "sourceClauses": [
+        "제2항제2호",
+        "제2항제3호",
+        "제3항제1호"
+      ],
+      "note": "Ⅰ형의 중점에는 전술 및 작계시행 능력 구비도 포함.",
+      "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000286712#J13-0:0",
+      "sourceVersion": "국방부훈령 제3216호",
+      "effectiveDate": "2026-10-14",
+      "evidence": [],
+      "scriptRef": "DR-057",
+      "scriptEvidence": {
+        "source_git_blob": "ffc96c8e4216b282083166576b224cc1e7e1a741",
+        "source_sha256": "1f0481d9cee437ba98d3d72508f5d33a7206185a6cea9cc82b2a6c1c7808f81c",
+        "lines": [
+          47,
+          49,
+          161
         ]
       }
     },

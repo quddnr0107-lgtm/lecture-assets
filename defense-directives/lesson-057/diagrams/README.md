@@ -1,6 +1,6 @@
 # DR-057 · 예비군 교육훈련 훈령 제13조, 동원예비군훈련
 
-도식 **8장** · 1600 × 1120 · 흑백 편집형 디자인
+도식 **10장** · 1600 × 1120 · 흑백 편집형 디자인
 
 [훈령 전체 목록](../../README.md) · [전체 매니페스트](../../diagrams-manifest.json)
 
@@ -72,6 +72,24 @@
 [WebP](DR-057-D08-editorial-v1.webp) · [PNG](DR-057-D08-editorial-v1.png) · [SVG 원본](DR-057-D08-editorial-v1.svg)
 
 ![Ⅱ형 대상 통보와 결과 확인](DR-057-D08-editorial-v1.webp)
+
+근거: [교육훈련 훈령 제13조](https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000286712#J13-0:0) · 국방부훈령 제3216호
+
+
+## DR-057-D09 · Ⅰ형의 책임과 훈련단위
+
+[WebP](DR-057-D09-editorial-v1.webp) · [PNG](DR-057-D09-editorial-v1.png) · [SVG 원본](DR-057-D09-editorial-v1.svg)
+
+![Ⅰ형의 책임과 훈련단위](DR-057-D09-editorial-v1.webp)
+
+근거: [교육훈련 훈령 제13조](https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000286712#J13-0:0) · 국방부훈령 제3216호
+
+
+## DR-057-D10 · Ⅰ형과 Ⅱ형의 훈련 중점
+
+[WebP](DR-057-D10-editorial-v1.webp) · [PNG](DR-057-D10-editorial-v1.png) · [SVG 원본](DR-057-D10-editorial-v1.svg)
+
+![Ⅰ형과 Ⅱ형의 훈련 중점](DR-057-D10-editorial-v1.webp)
 
 근거: [교육훈련 훈령 제13조](https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000286712#J13-0:0) · 국방부훈령 제3216호
 
