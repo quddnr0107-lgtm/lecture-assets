@@ -2,16 +2,13 @@
   "schema_version": 1,
   "worker_id": "A",
   "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
-  "status": "active",
+  "status": "idle",
   "owner_run_id": "A-20261129T124504Z-r5",
   "lease_token": "A-20261129T124504Z-r5-lease-91b2",
   "claimed_at": "2026-11-29T12:45:04.000Z",
-  "heartbeat_at": "2026-11-29T12:51:35Z",
-  "expires_at": "2026-11-29T13:36:35Z",
-  "claimed_lecture_ids": [
-    "MS-016",
-    "MS-017"
-  ],
+  "heartbeat_at": "2026-11-29T12:53:27Z",
+  "expires_at": "2026-11-29T12:53:27Z",
+  "claimed_lecture_ids": [],
   "ready_bundle_refs": [],
   "last_setup_at": "2026-11-29T09:10:05Z",
   "coverage_checkpoint_refs": [
@@ -65,5 +62,18 @@
       "status": "local_render_reviewed_remote_webp_pending",
       "candidate_count": 2
     }
-  ]
+  ],
+  "last_released_at": "2026-11-29T12:53:27Z",
+  "last_run_checkpoint": {
+    "run_id": "A-20261129T124504Z-r5",
+    "integrated_lectures": [
+      "MS-111"
+    ],
+    "new_svg_count": 3,
+    "local_render_count": 3,
+    "ready_count": 0,
+    "remaining_remote_webp": true,
+    "completed_main_count": 25,
+    "at": "2026-11-29T12:53:27Z"
+  }
 }
