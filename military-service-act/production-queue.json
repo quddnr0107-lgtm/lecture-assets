@@ -100,15 +100,19 @@
       "lecture_id_ascending"
     ],
     "coordinator_only": [
-      "강의 작업 임대·상태 갱신",
-      "새 도식 번호 예약",
-      "도식·근거·목록 통합",
+      "공용 작업 큐·완료 상태 갱신",
+      "전 구간 봉인 결과의 원고·도식·검수 검증",
+      "공용 편집 데이터·manifest·문서·갤러리 통합",
       "generation·대본 기준·최신 main 확인",
-      "원자적 공개"
+      "expected HEAD를 사용하는 원자적 공개"
     ],
-    "worker_output": "격리된 강의별 대본 대응 결과·교정안·필요한 추가 도식·검수 근거만 반환한다. 공용 큐·manifest·ref를 직접 변경하지 않는다.",
-    "overlap_policy": "같은 generation·대본 기준의 활성 임대가 있는 강의는 중복 처리하지 않는다. 만료 임대는 저장된 근거를 확인하여 복구한다. 서로 다른 generation의 결과를 합치지 않는다.",
-    "scheduling_claim": "이 파일은 작업계획이다. 예약 설정이나 실행 완료를 주장하지 않으며 외부 실행 식별자를 포함하지 않는다."
+    "worker_output": "고정 담당 강의만 검토·제작하고 전용 브랜치에 강의별 불변 bundle을 저장한다. 공용 큐·manifest·main은 A 통합자만 변경한다. 각 제작자는 자신의 branch control 임대·점유와 해당 강의의 후속 번호만 관리한다.",
+    "overlap_policy": "parallel/plan.json의 고정 구간 소유권+원격 branch 임대를 적용한다. 다른 구간을 가져오지 않으며 같은 구간의 유효 임대가 있으면 중복 실행하지 않는다. 모든 저장 전 epoch/token/expiry를 확인하고 expected_sha로 저장한다.",
+    "scheduling_claim": "parallel/plan.json에 등록한 네 예약의 구간·시각을 기록한다. 예약 등록은 실제 작업 실행·완료나 동시 시작을 뜻하지 않는다.",
+    "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+    "partition_plan_path": "military-service-act/parallel/plan.json",
+    "partition_count": 4,
+    "main_publication_writer": "A"
   },
   "job_policy": {
     "initial_status": "pending",
@@ -168,7 +172,11 @@
       "script_git_blob_sha": "current_queue.jobs[lecture_id].source.script_git_blob_sha"
     },
     "source_index_guard": "공개 출처 인덱스의 source_commit과 해당 lecture_id의 path·script_git_blob_sha가 현재 큐 기준 및 작업과 모두 일치해야 한다.",
-    "mismatch_action": "조건 하나라도 불일치하면 결과를 게시하거나 완료로 기록하지 않는다. 이전 generation의 결과를 새 작업으로 재분류하지 않는다."
+    "mismatch_action": "조건 하나라도 불일치하면 결과를 게시하거나 완료로 기록하지 않는다. 이전 generation의 결과를 새 작업으로 재분류하지 않는다.",
+    "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+    "require_current_partition_plan_re_read": true,
+    "require_partition_owner_match": true,
+    "claim_validation": "새 병렬 bundle은 생성·봉인 당시 worker branch 임대가 유효했음을 확인하고 현재 A의 통합 임대를 요구한다. 봉인 후 종료·만료된 worker 임대 자체는 유효하게 봉인된 bundle을 무효화하지 않는다. 예전 완료 상태·근거는 그대로 보존한다."
   },
   "assets": {
     "style": "editorial-monochrome-v1",
@@ -182,7 +190,7 @@
     ],
     "existing_reuse": "일치하는 기존 283개 도식의 ID·경로를 유지한다.",
     "correction": "대본과 불일치한 부분은 기존 ID에서 교정하고 이전 파일 해시·대본 근거·수정 이유를 남긴다.",
-    "new_ids": "강의별 현재 최대 D번호 다음 번호를 조정자가 예약한다. 근거 없는 번호 예약이나 다른 강의와의 ID 재사용은 하지 않는다.",
+    "new_ids": "고정 담당 제작자가 자기 강의의 main·기존 초안·미통합 bundle에서 최대 D번호 다음을 정하고 임대 내에서 예약한다. A가 통합 직전 기존 경로·번호 충돌을 재검증한다. 다른 강의의 번호는 사용하지 않는다.",
     "validation": "대본의 주체·조건·및/또는·기산점·기간·예외·의무/재량을 보존한다. 글자 잘림·겹침·한글·축소 가독성·픽셀 크기·WebP 무손실을 확인한다."
   },
   "publication_dependencies": {
@@ -282,7 +290,8 @@
         "page_count": 2,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-001-055.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "A"
     },
     {
       "lecture_id": "MS-002",
@@ -314,7 +323,8 @@
         "page_count": 3,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-001-055.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "A"
     },
     {
       "lecture_id": "MS-003",
@@ -345,7 +355,8 @@
         "page_count": 2,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-001-055.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "A"
     },
     {
       "lecture_id": "MS-004",
@@ -383,7 +394,8 @@
         "page_count": 1,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-001-055.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "A"
     },
     {
       "lecture_id": "MS-005",
@@ -415,7 +427,8 @@
         "page_count": 3,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-001-055.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "A"
     },
     {
       "lecture_id": "MS-006",
@@ -446,7 +459,8 @@
         "page_count": 2,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-001-055.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "A"
     },
     {
       "lecture_id": "MS-007",
@@ -478,7 +492,8 @@
         "page_count": 3,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-001-055.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "A"
     },
     {
       "lecture_id": "MS-008",
@@ -509,7 +524,8 @@
         "page_count": 2,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-001-055.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "A"
     },
     {
       "lecture_id": "MS-009",
@@ -540,7 +556,8 @@
         "page_count": 2,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-001-055.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "A"
     },
     {
       "lecture_id": "MS-010",
@@ -586,7 +603,8 @@
         "page_count": 2,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-001-055.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "A"
     },
     {
       "lecture_id": "MS-011",
@@ -617,7 +635,8 @@
         "page_count": 2,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-001-055.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "A"
     },
     {
       "lecture_id": "MS-012",
@@ -648,7 +667,8 @@
         "page_count": 2,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-001-055.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "A"
     },
     {
       "lecture_id": "MS-013",
@@ -680,7 +700,8 @@
         "page_count": 3,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-001-055.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "A"
     },
     {
       "lecture_id": "MS-014",
@@ -716,7 +737,8 @@
         "full_script_coverage_completed_by_this_review": false
       },
       "script_fulltext_retrieved": true,
-      "coverage_review_ref": "military-service-act/production-evidence/exam80-generation-2/MS-014/001-coverage-review-20261129.json"
+      "coverage_review_ref": "military-service-act/production-evidence/exam80-generation-2/MS-014/001-coverage-review-20261129.json",
+      "partition_id": "A"
     },
     {
       "lecture_id": "MS-015",
@@ -747,7 +769,8 @@
         "page_count": 2,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-001-055.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "A"
     },
     {
       "lecture_id": "MS-016",
@@ -782,7 +805,8 @@
       },
       "script_fulltext_retrieved": true,
       "evidence_sha256": "5f6b9305c7479fafef5dbbdbd588cd0cefd62545abb8f8cb1c3fa952b81fcaf8",
-      "coverage_review_ref": "military-service-act/production-evidence/exam80-generation-2/MS-016/001-5f6b9305c7479fafef5dbbdbd588cd0cefd62545abb8f8cb1c3fa952b81fcaf8.json"
+      "coverage_review_ref": "military-service-act/production-evidence/exam80-generation-2/MS-016/001-5f6b9305c7479fafef5dbbdbd588cd0cefd62545abb8f8cb1c3fa952b81fcaf8.json",
+      "partition_id": "A"
     },
     {
       "lecture_id": "MS-017",
@@ -813,7 +837,8 @@
         "page_count": 2,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-001-055.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "A"
     },
     {
       "lecture_id": "MS-018",
@@ -851,7 +876,8 @@
         "page_count": 1,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-001-055.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "A"
     },
     {
       "lecture_id": "MS-019",
@@ -883,7 +909,8 @@
         "page_count": 3,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-001-055.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "A"
     },
     {
       "lecture_id": "MS-020",
@@ -914,7 +941,8 @@
         "page_count": 2,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-001-055.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "A"
     },
     {
       "lecture_id": "MS-021",
@@ -947,7 +975,8 @@
         "page_count": 4,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-001-055.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "A"
     },
     {
       "lecture_id": "MS-022",
@@ -977,7 +1006,8 @@
         "page_count": 1,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-001-055.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "A"
     },
     {
       "lecture_id": "MS-023",
@@ -1009,7 +1039,8 @@
         "page_count": 3,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-001-055.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "A"
     },
     {
       "lecture_id": "MS-024",
@@ -1042,7 +1073,8 @@
         "page_count": 4,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-001-055.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "A"
     },
     {
       "lecture_id": "MS-025",
@@ -1073,7 +1105,8 @@
         "page_count": 2,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-001-055.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "A"
     },
     {
       "lecture_id": "MS-026",
@@ -1104,7 +1137,8 @@
         "page_count": 2,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-001-055.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "A"
     },
     {
       "lecture_id": "MS-027",
@@ -1134,7 +1168,8 @@
         "page_count": 1,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-001-055.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "A"
     },
     {
       "lecture_id": "MS-028",
@@ -1164,7 +1199,8 @@
         "page_count": 1,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-001-055.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "A"
     },
     {
       "lecture_id": "MS-029",
@@ -1202,7 +1238,8 @@
         "page_count": 1,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-001-055.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "A"
     },
     {
       "lecture_id": "MS-030",
@@ -1233,7 +1270,8 @@
         "page_count": 2,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-001-055.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "A"
     },
     {
       "lecture_id": "MS-031",
@@ -1265,7 +1303,8 @@
         "page_count": 3,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-001-055.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "A"
     },
     {
       "lecture_id": "MS-032",
@@ -1296,7 +1335,8 @@
         "page_count": 2,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-001-055.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "A"
     },
     {
       "lecture_id": "MS-033",
@@ -1328,7 +1368,8 @@
         "page_count": 3,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-001-055.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "A"
     },
     {
       "lecture_id": "MS-034",
@@ -1360,7 +1401,8 @@
         "page_count": 3,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-001-055.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "A"
     },
     {
       "lecture_id": "MS-035",
@@ -1393,7 +1435,8 @@
         "page_count": 4,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-001-055.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "A"
     },
     {
       "lecture_id": "MS-036",
@@ -1424,7 +1467,8 @@
         "page_count": 2,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-001-055.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "A"
     },
     {
       "lecture_id": "MS-037",
@@ -1454,7 +1498,8 @@
         "page_count": 1,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-001-055.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "A"
     },
     {
       "lecture_id": "MS-038",
@@ -1487,7 +1532,8 @@
         "page_count": 4,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-001-055.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "A"
     },
     {
       "lecture_id": "MS-039",
@@ -1520,7 +1566,8 @@
         "page_count": 4,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-001-055.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "A"
     },
     {
       "lecture_id": "MS-040",
@@ -1551,7 +1598,8 @@
         "page_count": 2,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-001-055.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "A"
     },
     {
       "lecture_id": "MS-041",
@@ -1581,7 +1629,8 @@
         "page_count": 1,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-001-055.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "A"
     },
     {
       "lecture_id": "MS-042",
@@ -1611,7 +1660,8 @@
         "page_count": 1,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-001-055.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "A"
     },
     {
       "lecture_id": "MS-043",
@@ -1642,7 +1692,8 @@
         "page_count": 2,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-001-055.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "B"
     },
     {
       "lecture_id": "MS-044",
@@ -1672,7 +1723,8 @@
         "page_count": 1,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-001-055.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "B"
     },
     {
       "lecture_id": "MS-045",
@@ -1704,7 +1756,8 @@
         "page_count": 3,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-001-055.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "B"
     },
     {
       "lecture_id": "MS-046",
@@ -1734,7 +1787,8 @@
         "page_count": 1,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-001-055.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "B"
     },
     {
       "lecture_id": "MS-047",
@@ -1766,7 +1820,8 @@
         "page_count": 3,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-001-055.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "B"
     },
     {
       "lecture_id": "MS-048",
@@ -1811,7 +1866,8 @@
         "page_count": 1,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-001-055.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "B"
     },
     {
       "lecture_id": "MS-049",
@@ -1853,7 +1909,8 @@
         "page_count": 1,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-001-055.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "B"
     },
     {
       "lecture_id": "MS-050",
@@ -1886,7 +1943,8 @@
         "page_count": 4,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-001-055.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "B"
     },
     {
       "lecture_id": "MS-051",
@@ -1918,7 +1976,8 @@
         "page_count": 3,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-001-055.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "B"
     },
     {
       "lecture_id": "MS-052",
@@ -1956,7 +2015,8 @@
         "page_count": 1,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-001-055.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "B"
     },
     {
       "lecture_id": "MS-053",
@@ -1987,7 +2047,8 @@
         "page_count": 2,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-001-055.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "B"
     },
     {
       "lecture_id": "MS-054",
@@ -2020,7 +2081,8 @@
         "page_count": 4,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-001-055.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "B"
     },
     {
       "lecture_id": "MS-055",
@@ -2054,7 +2116,8 @@
         "page_count": 5,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-001-055.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "B"
     },
     {
       "lecture_id": "MS-056",
@@ -2086,7 +2149,8 @@
         "page_count": 3,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-056-110.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "B"
     },
     {
       "lecture_id": "MS-057",
@@ -2117,7 +2181,8 @@
         "page_count": 2,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-056-110.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "B"
     },
     {
       "lecture_id": "MS-058",
@@ -2147,7 +2212,8 @@
         "page_count": 1,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-056-110.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "B"
     },
     {
       "lecture_id": "MS-059",
@@ -2178,7 +2244,8 @@
         "page_count": 2,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-056-110.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "B"
     },
     {
       "lecture_id": "MS-060",
@@ -2208,7 +2275,8 @@
         "page_count": 1,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-056-110.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "B"
     },
     {
       "lecture_id": "MS-061",
@@ -2238,7 +2306,8 @@
         "page_count": 1,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-056-110.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "B"
     },
     {
       "lecture_id": "MS-062",
@@ -2268,7 +2337,8 @@
         "page_count": 1,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-056-110.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "B"
     },
     {
       "lecture_id": "MS-063",
@@ -2299,7 +2369,8 @@
         "page_count": 2,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-056-110.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "B"
     },
     {
       "lecture_id": "MS-064",
@@ -2330,7 +2401,8 @@
         "page_count": 2,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-056-110.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "B"
     },
     {
       "lecture_id": "MS-065",
@@ -2383,7 +2455,8 @@
         "full_script_coverage_completed_by_this_review": false
       },
       "current_draft_snapshot": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/active-drafts-current.json",
-      "draft_snapshot_instruction": "Use this current content/hash snapshot before older draft checkpoints; old checkpoints are historical."
+      "draft_snapshot_instruction": "Use this current content/hash snapshot before older draft checkpoints; old checkpoints are historical.",
+      "partition_id": "B"
     },
     {
       "lecture_id": "MS-066",
@@ -2413,7 +2486,8 @@
         "page_count": 1,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-056-110.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "B"
     },
     {
       "lecture_id": "MS-067",
@@ -2443,7 +2517,8 @@
         "page_count": 1,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-056-110.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "B"
     },
     {
       "lecture_id": "MS-068",
@@ -2473,7 +2548,8 @@
         "page_count": 1,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-056-110.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "B"
     },
     {
       "lecture_id": "MS-069",
@@ -2503,7 +2579,8 @@
         "page_count": 1,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-056-110.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "B"
     },
     {
       "lecture_id": "MS-070",
@@ -2533,7 +2610,8 @@
         "page_count": 1,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-056-110.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "B"
     },
     {
       "lecture_id": "MS-071",
@@ -2563,7 +2641,8 @@
         "page_count": 1,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-056-110.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "B"
     },
     {
       "lecture_id": "MS-072",
@@ -2594,7 +2673,8 @@
         "page_count": 2,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-056-110.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "B"
     },
     {
       "lecture_id": "MS-073",
@@ -2624,7 +2704,8 @@
         "page_count": 1,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-056-110.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "B"
     },
     {
       "lecture_id": "MS-074",
@@ -2654,7 +2735,8 @@
         "page_count": 1,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-056-110.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "B"
     },
     {
       "lecture_id": "MS-075",
@@ -2685,7 +2767,8 @@
         "page_count": 2,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-056-110.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "B"
     },
     {
       "lecture_id": "MS-076",
@@ -2715,7 +2798,8 @@
         "page_count": 1,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-056-110.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "B"
     },
     {
       "lecture_id": "MS-077",
@@ -2800,7 +2884,8 @@
         "page_count": 14,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-056-110.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "B"
     },
     {
       "lecture_id": "MS-078",
@@ -2830,7 +2915,8 @@
         "page_count": 1,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-056-110.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "B"
     },
     {
       "lecture_id": "MS-079",
@@ -2860,7 +2946,8 @@
         "page_count": 1,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-056-110.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "B"
     },
     {
       "lecture_id": "MS-080",
@@ -2892,7 +2979,8 @@
         "page_count": 3,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-056-110.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "B"
     },
     {
       "lecture_id": "MS-081",
@@ -2922,7 +3010,8 @@
         "page_count": 1,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-056-110.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "B"
     },
     {
       "lecture_id": "MS-082",
@@ -2952,7 +3041,8 @@
         "page_count": 1,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-056-110.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "B"
     },
     {
       "lecture_id": "MS-083",
@@ -2982,7 +3072,8 @@
         "page_count": 1,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-056-110.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "B"
     },
     {
       "lecture_id": "MS-084",
@@ -3012,7 +3103,8 @@
         "page_count": 1,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-056-110.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "B"
     },
     {
       "lecture_id": "MS-085",
@@ -3042,7 +3134,8 @@
         "page_count": 1,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-056-110.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "C"
     },
     {
       "lecture_id": "MS-086",
@@ -3073,7 +3166,8 @@
         "page_count": 2,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-056-110.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "C"
     },
     {
       "lecture_id": "MS-087",
@@ -3103,7 +3197,8 @@
         "page_count": 1,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-056-110.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "C"
     },
     {
       "lecture_id": "MS-088",
@@ -3134,7 +3229,8 @@
         "page_count": 2,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-056-110.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "C"
     },
     {
       "lecture_id": "MS-089",
@@ -3164,7 +3260,8 @@
         "page_count": 1,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-056-110.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "C"
     },
     {
       "lecture_id": "MS-090",
@@ -3194,7 +3291,8 @@
         "page_count": 1,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-056-110.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "C"
     },
     {
       "lecture_id": "MS-091",
@@ -3225,7 +3323,8 @@
         "page_count": 2,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-056-110.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "C"
     },
     {
       "lecture_id": "MS-092",
@@ -3255,7 +3354,8 @@
         "page_count": 1,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-056-110.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "C"
     },
     {
       "lecture_id": "MS-093",
@@ -3285,7 +3385,8 @@
         "page_count": 1,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-056-110.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "C"
     },
     {
       "lecture_id": "MS-094",
@@ -3414,7 +3515,8 @@
           "gap": "대령 이상 현역장교·4급 이상 공무원의 직종 명시."
         }
       ],
-      "correction_text_spec": "military-service-act/production-evidence/exam80-generation-2/MS-094/019-correction-text-spec.json"
+      "correction_text_spec": "military-service-act/production-evidence/exam80-generation-2/MS-094/019-correction-text-spec.json",
+      "partition_id": "C"
     },
     {
       "lecture_id": "MS-095",
@@ -3444,7 +3546,8 @@
         "page_count": 1,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-056-110.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "C"
     },
     {
       "lecture_id": "MS-096",
@@ -3474,7 +3577,8 @@
         "page_count": 1,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-056-110.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "C"
     },
     {
       "lecture_id": "MS-097",
@@ -3504,7 +3608,8 @@
         "page_count": 1,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-056-110.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "C"
     },
     {
       "lecture_id": "MS-098",
@@ -3534,7 +3639,8 @@
         "page_count": 1,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-056-110.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "C"
     },
     {
       "lecture_id": "MS-099",
@@ -3564,7 +3670,8 @@
         "page_count": 1,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-056-110.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "C"
     },
     {
       "lecture_id": "MS-100",
@@ -3598,7 +3705,8 @@
         "full_script_coverage_completed_by_this_review": false
       },
       "script_fulltext_retrieved": true,
-      "coverage_review_ref": "military-service-act/production-evidence/exam80-generation-2/MS-100/001-coverage-review-20261129.json"
+      "coverage_review_ref": "military-service-act/production-evidence/exam80-generation-2/MS-100/001-coverage-review-20261129.json",
+      "partition_id": "C"
     },
     {
       "lecture_id": "MS-101",
@@ -3628,7 +3736,8 @@
         "page_count": 1,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-056-110.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "C"
     },
     {
       "lecture_id": "MS-102",
@@ -3660,7 +3769,8 @@
         "page_count": 3,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-056-110.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "C"
     },
     {
       "lecture_id": "MS-103",
@@ -3690,7 +3800,8 @@
         "page_count": 1,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-056-110.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "C"
     },
     {
       "lecture_id": "MS-104",
@@ -3721,7 +3832,8 @@
         "page_count": 2,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-056-110.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "C"
     },
     {
       "lecture_id": "MS-105",
@@ -3751,7 +3863,8 @@
         "page_count": 1,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-056-110.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "C"
     },
     {
       "lecture_id": "MS-106",
@@ -3781,7 +3894,8 @@
         "page_count": 1,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-056-110.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "C"
     },
     {
       "lecture_id": "MS-107",
@@ -3811,7 +3925,8 @@
         "page_count": 1,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-056-110.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "C"
     },
     {
       "lecture_id": "MS-108",
@@ -3841,7 +3956,8 @@
         "page_count": 1,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-056-110.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "C"
     },
     {
       "lecture_id": "MS-109",
@@ -3928,7 +4044,8 @@
         "full_script_coverage_completed_by_this_review": false
       },
       "current_draft_snapshot": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/active-drafts-current.json",
-      "draft_snapshot_instruction": "Use this current content/hash snapshot before older draft checkpoints; old checkpoints are historical."
+      "draft_snapshot_instruction": "Use this current content/hash snapshot before older draft checkpoints; old checkpoints are historical.",
+      "partition_id": "C"
     },
     {
       "lecture_id": "MS-110",
@@ -3958,7 +4075,8 @@
         "page_count": 1,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-056-110.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "C"
     },
     {
       "lecture_id": "MS-111",
@@ -3988,7 +4106,8 @@
         "page_count": 1,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-111-166.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "C"
     },
     {
       "lecture_id": "MS-112",
@@ -4019,7 +4138,8 @@
         "page_count": 2,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-111-166.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "C"
     },
     {
       "lecture_id": "MS-113",
@@ -4050,7 +4170,8 @@
         "page_count": 2,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-111-166.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "C"
     },
     {
       "lecture_id": "MS-114",
@@ -4080,7 +4201,8 @@
         "page_count": 1,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-111-166.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "C"
     },
     {
       "lecture_id": "MS-115",
@@ -4110,7 +4232,8 @@
         "page_count": 1,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-111-166.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "C"
     },
     {
       "lecture_id": "MS-116",
@@ -4144,7 +4267,8 @@
         "full_script_coverage_completed_by_this_review": false
       },
       "script_fulltext_retrieved": true,
-      "coverage_review_ref": "military-service-act/production-evidence/exam80-generation-2/MS-116/001-coverage-review-20261129.json"
+      "coverage_review_ref": "military-service-act/production-evidence/exam80-generation-2/MS-116/001-coverage-review-20261129.json",
+      "partition_id": "C"
     },
     {
       "lecture_id": "MS-117",
@@ -4190,7 +4314,8 @@
         "page_count": 2,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-111-166.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "C"
     },
     {
       "lecture_id": "MS-118",
@@ -4220,7 +4345,8 @@
         "page_count": 1,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-111-166.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "C"
     },
     {
       "lecture_id": "MS-119",
@@ -4252,7 +4378,8 @@
         "page_count": 3,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-111-166.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "C"
     },
     {
       "lecture_id": "MS-120",
@@ -4284,7 +4411,8 @@
         "page_count": 3,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-111-166.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "C"
     },
     {
       "lecture_id": "MS-121",
@@ -4315,7 +4443,8 @@
         "page_count": 2,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-111-166.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "C"
     },
     {
       "lecture_id": "MS-122",
@@ -4348,7 +4477,8 @@
         "page_count": 4,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-111-166.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "C"
     },
     {
       "lecture_id": "MS-123",
@@ -4384,7 +4514,8 @@
         "full_script_coverage_completed_by_this_review": false
       },
       "script_fulltext_retrieved": true,
-      "coverage_review_ref": "military-service-act/production-evidence/exam80-generation-2/MS-123/001-coverage-review-20261129.json"
+      "coverage_review_ref": "military-service-act/production-evidence/exam80-generation-2/MS-123/001-coverage-review-20261129.json",
+      "partition_id": "C"
     },
     {
       "lecture_id": "MS-124",
@@ -4415,7 +4546,8 @@
         "page_count": 2,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-111-166.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "C"
     },
     {
       "lecture_id": "MS-125",
@@ -4446,7 +4578,8 @@
         "page_count": 2,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-111-166.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "C"
     },
     {
       "lecture_id": "MS-126",
@@ -4478,7 +4611,8 @@
         "page_count": 3,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-111-166.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "D"
     },
     {
       "lecture_id": "MS-127",
@@ -4508,7 +4642,8 @@
         "page_count": 1,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-111-166.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "D"
     },
     {
       "lecture_id": "MS-128",
@@ -4538,7 +4673,8 @@
         "page_count": 1,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-111-166.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "D"
     },
     {
       "lecture_id": "MS-129",
@@ -4569,7 +4705,8 @@
         "page_count": 2,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-111-166.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "D"
     },
     {
       "lecture_id": "MS-130",
@@ -4600,7 +4737,8 @@
         "page_count": 2,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-111-166.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "D"
     },
     {
       "lecture_id": "MS-131",
@@ -4630,7 +4768,8 @@
         "page_count": 1,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-111-166.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "D"
     },
     {
       "lecture_id": "MS-132",
@@ -4660,7 +4799,8 @@
         "page_count": 1,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-111-166.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "D"
     },
     {
       "lecture_id": "MS-133",
@@ -4695,7 +4835,8 @@
       },
       "script_fulltext_retrieved": true,
       "evidence_sha256": "a0050d72d9379f447a307fd6f169ae1ecba4a425c5b5f75b17c0860936c4f279",
-      "coverage_review_ref": "military-service-act/production-evidence/exam80-generation-2/MS-133/001-a0050d72d9379f447a307fd6f169ae1ecba4a425c5b5f75b17c0860936c4f279.json"
+      "coverage_review_ref": "military-service-act/production-evidence/exam80-generation-2/MS-133/001-a0050d72d9379f447a307fd6f169ae1ecba4a425c5b5f75b17c0860936c4f279.json",
+      "partition_id": "D"
     },
     {
       "lecture_id": "MS-134",
@@ -4726,7 +4867,8 @@
         "page_count": 2,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-111-166.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "D"
     },
     {
       "lecture_id": "MS-135",
@@ -4758,7 +4900,8 @@
         "page_count": 3,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-111-166.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "D"
     },
     {
       "lecture_id": "MS-136",
@@ -4788,7 +4931,8 @@
         "page_count": 1,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-111-166.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "D"
     },
     {
       "lecture_id": "MS-137",
@@ -4826,7 +4970,8 @@
         "page_count": 1,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-111-166.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "D"
     },
     {
       "lecture_id": "MS-138",
@@ -4858,7 +5003,8 @@
         "page_count": 3,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-111-166.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "D"
     },
     {
       "lecture_id": "MS-139",
@@ -4888,7 +5034,8 @@
         "page_count": 1,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-111-166.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "D"
     },
     {
       "lecture_id": "MS-140",
@@ -4918,7 +5065,8 @@
         "page_count": 1,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-111-166.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "D"
     },
     {
       "lecture_id": "MS-141",
@@ -4951,7 +5099,8 @@
         "page_count": 4,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-111-166.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "D"
     },
     {
       "lecture_id": "MS-142",
@@ -4982,7 +5131,8 @@
         "page_count": 2,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-111-166.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "D"
     },
     {
       "lecture_id": "MS-143",
@@ -5020,7 +5170,8 @@
         "page_count": 1,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-111-166.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "D"
     },
     {
       "lecture_id": "MS-144",
@@ -5050,7 +5201,8 @@
         "page_count": 1,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-111-166.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "D"
     },
     {
       "lecture_id": "MS-145",
@@ -5091,7 +5243,8 @@
         "page_count": 1,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-111-166.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "D"
     },
     {
       "lecture_id": "MS-146",
@@ -5125,7 +5278,8 @@
         "full_script_coverage_completed_by_this_review": false
       },
       "script_fulltext_retrieved": true,
-      "coverage_review_ref": "military-service-act/production-evidence/exam80-generation-2/MS-146/001-coverage-review-20261129.json"
+      "coverage_review_ref": "military-service-act/production-evidence/exam80-generation-2/MS-146/001-coverage-review-20261129.json",
+      "partition_id": "D"
     },
     {
       "lecture_id": "MS-147",
@@ -5161,7 +5315,8 @@
         "full_script_coverage_completed_by_this_review": false
       },
       "script_fulltext_retrieved": true,
-      "coverage_review_ref": "military-service-act/production-evidence/exam80-generation-2/MS-147/001-coverage-review-20261129.json"
+      "coverage_review_ref": "military-service-act/production-evidence/exam80-generation-2/MS-147/001-coverage-review-20261129.json",
+      "partition_id": "D"
     },
     {
       "lecture_id": "MS-148",
@@ -5197,7 +5352,8 @@
       "script_fulltext_retrieved": true,
       "evidence_sha256": "bbbd1da53540017879f59f4b75985487865bb2c04d5dae86ec9171a195d625f5",
       "coverage_review_ref": "military-service-act/production-evidence/exam80-generation-2/MS-148/001-bbbd1da53540017879f59f4b75985487865bb2c04d5dae86ec9171a195d625f5.json",
-      "blocked_reason": "원고 내 두 번째 벌칙 문장의 조문 귀속 불명확. 추정하지 않음."
+      "blocked_reason": "원고 내 두 번째 벌칙 문장의 조문 귀속 불명확. 추정하지 않음.",
+      "partition_id": "D"
     },
     {
       "lecture_id": "MS-149",
@@ -5229,7 +5385,8 @@
         "page_count": 3,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-111-166.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "D"
     },
     {
       "lecture_id": "MS-150",
@@ -5267,7 +5424,8 @@
         "page_count": 1,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-111-166.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "D"
     },
     {
       "lecture_id": "MS-151",
@@ -5302,7 +5460,8 @@
       },
       "script_fulltext_retrieved": true,
       "evidence_sha256": "01e14884eae10b11aabec5c2622175dc92aaf8437d12396248129d5b911173c2",
-      "coverage_review_ref": "military-service-act/production-evidence/exam80-generation-2/MS-151/001-01e14884eae10b11aabec5c2622175dc92aaf8437d12396248129d5b911173c2.json"
+      "coverage_review_ref": "military-service-act/production-evidence/exam80-generation-2/MS-151/001-01e14884eae10b11aabec5c2622175dc92aaf8437d12396248129d5b911173c2.json",
+      "partition_id": "D"
     },
     {
       "lecture_id": "MS-152",
@@ -5333,7 +5492,8 @@
         "page_count": 2,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-111-166.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "D"
     },
     {
       "lecture_id": "MS-153",
@@ -5363,7 +5523,8 @@
         "page_count": 1,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-111-166.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "D"
     },
     {
       "lecture_id": "MS-154",
@@ -5401,7 +5562,8 @@
         "page_count": 1,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-111-166.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "D"
     },
     {
       "lecture_id": "MS-155",
@@ -5431,7 +5593,8 @@
         "page_count": 1,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-111-166.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "D"
     },
     {
       "lecture_id": "MS-156",
@@ -5467,7 +5630,8 @@
         "page_count": 1,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-111-166.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "D"
     },
     {
       "lecture_id": "MS-157",
@@ -5513,7 +5677,8 @@
         "page_count": 2,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-111-166.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "D"
     },
     {
       "lecture_id": "MS-158",
@@ -5549,7 +5714,8 @@
         "page_count": 1,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-111-166.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "D"
     },
     {
       "lecture_id": "MS-159",
@@ -5580,7 +5746,8 @@
         "page_count": 2,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-111-166.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "D"
     },
     {
       "lecture_id": "MS-160",
@@ -5620,7 +5787,8 @@
         "page_count": 1,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-111-166.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "D"
     },
     {
       "lecture_id": "MS-161",
@@ -5650,7 +5818,8 @@
         "page_count": 1,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-111-166.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "D"
     },
     {
       "lecture_id": "MS-162",
@@ -5685,7 +5854,8 @@
       },
       "script_fulltext_retrieved": true,
       "evidence_sha256": "453e5b667a58ef4e8a197065dc2de05ea8bccab9508d7052b9d500f5a5813e68",
-      "coverage_review_ref": "military-service-act/production-evidence/exam80-generation-2/MS-162/001-453e5b667a58ef4e8a197065dc2de05ea8bccab9508d7052b9d500f5a5813e68.json"
+      "coverage_review_ref": "military-service-act/production-evidence/exam80-generation-2/MS-162/001-453e5b667a58ef4e8a197065dc2de05ea8bccab9508d7052b9d500f5a5813e68.json",
+      "partition_id": "D"
     },
     {
       "lecture_id": "MS-163",
@@ -5715,7 +5885,8 @@
         "page_count": 1,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-111-166.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "D"
     },
     {
       "lecture_id": "MS-164",
@@ -5747,7 +5918,8 @@
         "page_count": 3,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-111-166.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "D"
     },
     {
       "lecture_id": "MS-165",
@@ -5777,7 +5949,8 @@
         "page_count": 1,
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-111-166.json",
         "full_script_coverage_completed_by_this_review": false
-      }
+      },
+      "partition_id": "D"
     },
     {
       "lecture_id": "MS-166",
@@ -5812,7 +5985,8 @@
       },
       "script_fulltext_retrieved": true,
       "evidence_sha256": "d48aa2484dcbc8a865aaa440552082dcd5463144f262835f746c8b88220438aa",
-      "coverage_review_ref": "military-service-act/production-evidence/exam80-generation-2/MS-166/001-d48aa2484dcbc8a865aaa440552082dcd5463144f262835f746c8b88220438aa.json"
+      "coverage_review_ref": "military-service-act/production-evidence/exam80-generation-2/MS-166/001-d48aa2484dcbc8a865aaa440552082dcd5463144f262835f746c8b88220438aa.json",
+      "partition_id": "D"
     }
   ],
   "existing_diagram_support_review": {

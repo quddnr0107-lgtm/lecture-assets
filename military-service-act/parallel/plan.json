@@ -1,0 +1,187 @@
+{
+  "schema_version": 1,
+  "status": "active",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "subject": "military-service-act",
+  "content_generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "source_index": "military-service-act/script-sources-exam80.json",
+  "queue": "military-service-act/production-queue.json",
+  "authorized_instruction": "2026-11-29 병역법 예약작업을 더 늘려 동시에 진행하되 겹치지 않게 분리한다.",
+  "schedule": {
+    "timezone": "Asia/Seoul",
+    "frequency": "hourly",
+    "minute": 45,
+    "second": 38,
+    "first_parallel_run": "2026-11-29T18:45:38+09:00",
+    "execution_claim": "예약 시각이며 실제 실행 시작·완료 또는 배속을 보증하지 않는다."
+  },
+  "transition": {
+    "previous_run_status": "completed",
+    "previous_run_completed_at": "2026-11-29T09:00:55.528001Z",
+    "observed_main_commit": "77d2395d6b6a50a9162e5801162cd7c78065195f",
+    "active_job_leases_at_cutover": 0,
+    "preserve_content_generation": true,
+    "preserve_all_existing_completed_and_blocked_jobs": true,
+    "preserve_prior_drafts_and_evidence": true,
+    "legacy_results": "기존 근거와 초안은 입력으로 보존한다. 새 작업은 현재 소유권·epoch·원고/파일 대조와 새 검수 증거를 갖춘 bundle로 제출한다."
+  },
+  "coordinator": "A",
+  "workers": [
+    {
+      "id": "A",
+      "lecture_number_start": 1,
+      "lecture_number_end": 42,
+      "lecture_id_start": "MS-001",
+      "lecture_id_end": "MS-042",
+      "branch": "work/ms-exam80-a-20261129",
+      "control_path": "military-service-act/parallel/workers/A/control.json",
+      "result_root": "military-service-act/parallel/results/A",
+      "main_writer": true,
+      "production_outside_own_range": false,
+      "title": "병역법 A 1~42강·통합"
+    },
+    {
+      "id": "B",
+      "lecture_number_start": 43,
+      "lecture_number_end": 84,
+      "lecture_id_start": "MS-043",
+      "lecture_id_end": "MS-084",
+      "branch": "work/ms-exam80-b-20261129",
+      "control_path": "military-service-act/parallel/workers/B/control.json",
+      "result_root": "military-service-act/parallel/results/B",
+      "main_writer": false,
+      "production_outside_own_range": false,
+      "title": "병역법 B 43~84강"
+    },
+    {
+      "id": "C",
+      "lecture_number_start": 85,
+      "lecture_number_end": 125,
+      "lecture_id_start": "MS-085",
+      "lecture_id_end": "MS-125",
+      "branch": "work/ms-exam80-c-20261129",
+      "control_path": "military-service-act/parallel/workers/C/control.json",
+      "result_root": "military-service-act/parallel/results/C",
+      "main_writer": false,
+      "production_outside_own_range": false,
+      "title": "병역법 C 85~125강"
+    },
+    {
+      "id": "D",
+      "lecture_number_start": 126,
+      "lecture_number_end": 166,
+      "lecture_id_start": "MS-126",
+      "lecture_id_end": "MS-166",
+      "branch": "work/ms-exam80-d-20261129",
+      "control_path": "military-service-act/parallel/workers/D/control.json",
+      "result_root": "military-service-act/parallel/results/D",
+      "main_writer": false,
+      "production_outside_own_range": false,
+      "title": "병역법 D 126~166강"
+    }
+  ],
+  "ownership": {
+    "strategy": "fixed_disjoint_ranges",
+    "coverage_count": 166,
+    "reassignment": "임의 작업 가져오기 금지. 다른 구간 재배정은 기존 실행 종료와 새 orchestration_epoch·예약·계획의 일관된 갱신이 필요하다.",
+    "subagents": "담당 구간의 서로 다른 강의 ID만 실제 가용 슬롯에 배정한다. claimed_lecture_ids에는 실제 작업 중인 강의만 쓴다."
+  },
+  "leases": {
+    "scope": "one_remote_lease_per_worker_branch",
+    "ttl_minutes": 45,
+    "heartbeat_max_minutes": 15,
+    "fields": [
+      "owner_run_id",
+      "orchestration_epoch",
+      "lease_token",
+      "claimed_at",
+      "heartbeat_at",
+      "expires_at",
+      "claimed_lecture_ids"
+    ],
+    "atomic_method": "read latest branch HEAD; commit control mutation; update_ref with expected_sha and force=false; re-read token before proceeding",
+    "initialization": "control.json이 없으면 동일한 expected_sha 조건의 원자 commit으로 최초 점유를 생성한다. 이미 다른 유효 임대가 생겼으면 처리하지 않는다.",
+    "occupied": "다른 실행의 유효 임대가 있으면 해당 예약 실행은 중복 제작 없이 종료한다.",
+    "expired": "새 토큰을 발급하고 HEAD 비교로 재점유한다. 이전 owner가 뒤늦게 결과를 쓰지 못하도록 모든 저장 전 토큰·만료·epoch를 확인한다.",
+    "lost": "점유를 잃으면 저장·main 통합을 중단하고 다음 실행의 점유를 변경하지 않는다."
+  },
+  "bundles": {
+    "path": "<result_root>/MS-NNN/<run_id>/bundle.json",
+    "immutable": true,
+    "states": [
+      "in_progress",
+      "ready_to_integrate",
+      "integrated_in_main",
+      "blocked"
+    ],
+    "required_fields": [
+      "schema_version",
+      "worker_id",
+      "orchestration_epoch",
+      "generation",
+      "source_basis_sha256",
+      "lecture_id",
+      "source_commit",
+      "script_path",
+      "script_git_blob_sha",
+      "base_main_commit",
+      "lease_token",
+      "lease_claimed_at",
+      "lease_expires_at_at_seal",
+      "sealed_at",
+      "full_script_read",
+      "coverage_evidence",
+      "outcome",
+      "file_changes",
+      "editorial_fragment",
+      "visual_qa",
+      "ready_to_integrate"
+    ],
+    "file_change_fields": [
+      "staging_path",
+      "target_path",
+      "before_git_blob_sha",
+      "after_sha256",
+      "bytes"
+    ],
+    "new_file_before_blob": null,
+    "qa": "SVG와 실제 무손실 WebP, 크기·해시·문구·줄바꿈·잘림·가독성 검수를 기록한다. 재사용만인 결과는 원고 전문 대응과 추가가 불필요한 근거를 담는다.",
+    "sealing": "유효 임대 안에서 생성·검수한 파일과 bundle을 commit하고 commit SHA를 기록한다. 봉인 뒤 같은 bundle 경로를 덮어쓰지 않는다. 교정은 새 run/revision 경로에 이전 bundle 참조와 함께 추가한다.",
+    "privacy": "비공개 원고 전문·계정정보·인증정보를 저장하지 않는다."
+  },
+  "publication": {
+    "writer": "A",
+    "priority": "ready_to_integrate 통합을 A 신규 제작보다 먼저 처리하고 작업 중·종료 전에도 준비된 bundle을 확인한다.",
+    "method": "최신 main에서 강의별 파일·편집 fragment와 증거만 통합한다. 작업 브랜치 전체 merge 금지. 공용 목록·갤러리·큐는 현재 main에서 재계산한다.",
+    "guards": [
+      "current plan epoch and ownership",
+      "content generation and source_basis",
+      "pinned script path and Git blob",
+      "sealed bundle commit and output hashes",
+      "valid worker lease at seal",
+      "valid current A lease while integrating",
+      "before target Git blobs still match, or reviewed minimal reconciliation",
+      "expected main HEAD and force=false",
+      "real source and visual QA evidence"
+    ],
+    "expired_worker_lease": "생성 당시 유효 임대로 봉인된 결과는 해당 worker lease 종료 후에도 검증하여 통합할 수 있다. 현재 통합자 A 임대는 유효해야 한다.",
+    "conflict": "main이 바뀌거나 before blob이 다르면 최신 변경을 읽고 다시 대조한다. 새 변경을 덮어쓰거나 force push하지 않는다.",
+    "idempotency": "완료·소비된 bundle commit/해시와 lecture ID/source hash를 대조하여 재반영하지 않는다.",
+    "completion": "실제 공개 파일·해시·manifest·원고근거를 재확인한 후에만 큐 completed. staging/검토완료는 정식 완료가 아니다.",
+    "record_fields": [
+      "worker_id",
+      "orchestration_epoch",
+      "bundle_commit",
+      "bundle_path",
+      "bundle_sha256",
+      "publication_commit"
+    ]
+  },
+  "stops": {
+    "worker_B_C_D": "자기 구간이 모두 main completed인 것을 확인한 뒤 자기 예약만 비활성화. 통합대기·보류가 남으면 완료로 중지하지 않는다.",
+    "coordinator_A": "자기 구간 완료 후에도 통합 유지. 전체166강 검수·main 반영 완료를 확인한 후 자기 예약만 비활성화.",
+    "external": "다른 과목·303강 영상 제작·23시 영상 배포 예약은 변경하지 않는다."
+  }
+}

@@ -134,3 +134,11 @@
 - 100·116·146강: 원고 전문 대조와 보완 후보 기록. [MS-100](production-evidence/exam80-generation-2/MS-100/001-coverage-review-20261129.json) · [MS-116](production-evidence/exam80-generation-2/MS-116/001-coverage-review-20261129.json) · [MS-146](production-evidence/exam80-generation-2/MS-146/001-coverage-review-20261129.json)
 - 94강 D10·D14·D17: [교정 명세](production-evidence/exam80-generation-2/MS-094/019-correction-text-spec.json) 기록. 109강 D09 적용범위 불명확으로 보류 유지.
 - 공개 316장, 전체 22강 완료·144강 미완료. 재사용 3장, 교정·신규 정식 0장.
+
+## 2026-11-29 병렬 예약 구간 분리
+
+기존 병역법 예약 1개에 제작 예약 3개를 추가하여 총 4개 구간으로 나눴습니다. A 1~42강(전체 결과 통합 겸임), B 43~84강, C 85~125강, D 126~166강입니다. 각 예약은 매시간 45분 38초(한국시간)에 예약됩니다.
+
+[실행 계약](parallel/README.md) · [구간·임대·통합 계획](parallel/plan.json)
+
+각 제작자는 자기 브랜치와 고정 강의 범위만 쓰고 원격 임대·epoch·expected HEAD를 확인합니다. 공용 큐·manifest·갤러리·main 반영은 A만 맡습니다. 이미 완료된 22강과 초안·보류 근거, 내용 generation2·기존 원고 기준은 유지합니다. 이 설정 자체는 강의 완료 수를 늘리지 않습니다.
