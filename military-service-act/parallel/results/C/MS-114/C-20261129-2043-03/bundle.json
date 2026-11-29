@@ -1,0 +1,131 @@
+{
+  "schema_version": 1,
+  "worker_id": "C",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "lecture_id": "MS-114",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_74의2.txt",
+  "script_git_blob_sha": "529730a8934031994b89d980a727bcb11f97c574",
+  "script_sha256": "dc380e034bd8bae0897dace405fd15c075a7d88acadbbcb312bef2e29552c8f2",
+  "base_main_commit": "38d8a53a8ce3505a35b6e09195c84aec0f8eab1b",
+  "lease_token": "C-20261129-2043-03-258aa1d06396",
+  "lease_claimed_at": "2026-11-29T11:43:59.960Z",
+  "lease_expires_at_at_seal": "2026-11-29T12:33:34.255Z",
+  "sealed_at": "2026-11-29T11:50:36.285Z",
+  "full_script_read": true,
+  "full_lecture_complete": false,
+  "ready_to_integrate": false,
+  "outcome": "svg_checkpoint_webp_pending",
+  "file_changes": [
+    {
+      "staging_path": "military-service-act/parallel/results/C/MS-114/C-20261129-2043-03/MS-114-D01-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-114/diagrams/MS-114-D01-editorial-v1.svg",
+      "before_git_blob_sha": "f46e1d59697f888a2b66dc0bc3f697fd927ff8ac",
+      "after_sha256": "662fbcfc07c04966fc4e926d426a076bf8544b2ae35934ddcd76316e314974d9",
+      "bytes": 5317,
+      "source_line_spans": [
+        [
+          19,
+          83
+        ],
+        [
+          85,
+          120
+        ]
+      ],
+      "stage": "svg_written_webp_pending"
+    }
+  ],
+  "editorial_fragment": [
+    {
+      "id": "MS-114-D01-editorial-v1",
+      "lecture_id": "MS-114",
+      "title": "채용시험 응시상한연령 연장",
+      "subtitle": "취업지원 실시기관의 장이 응시상한연령을 연장하여야 한다.",
+      "layout": "compare",
+      "source_keys": [
+        "병역법|본법|74의2",
+        "병역법|시행령|151의2"
+      ],
+      "sections": [
+        {
+          "heading": "복무기간별 연장",
+          "items": [
+            {
+              "label": "2년 이상",
+              "text": "3세 연장",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "1년 이상 2년 미만",
+              "text": "2세 연장",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "1년 미만",
+              "text": "1세 연장",
+              "ref": "제80회 강의 원고"
+            }
+          ]
+        },
+        {
+          "heading": "대상과 시점",
+          "items": [
+            {
+              "label": "대상",
+              "text": "승선근무예비역·보충역·\n대체복무요원 복무 완료자\n(사회복무요원 제외)",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "복무 중 응시",
+              "text": "복무 만료 예정일 전 6개월 이내\n응시하면 복무를 마친 사람으로 봄",
+              "ref": "제80회 강의 원고"
+            }
+          ]
+        }
+      ],
+      "takeaway": "대통령령으로 정하는 바에 따라 3세의 범위에서 연장한다.",
+      "content_authority": "existing_exam80_lecture_script",
+      "script_line_spans": [
+        [
+          19,
+          83
+        ],
+        [
+          85,
+          120
+        ]
+      ]
+    }
+  ],
+  "coverage_evidence": {
+    "line_count": 125,
+    "existing_diagrams": [
+      {
+        "id": "MS-114-D01-editorial-v1",
+        "sha": "f46e1d59697f888a2b66dc0bc3f697fd927ff8ac"
+      }
+    ],
+    "notes": "원고 전문과 기존 D01 내용을 대조한 뒤 누락 핵심만 추가 또는 교정했다. 새 SVG는 로컬 WebP 및 실제 시각 검수와 원격 저장 전까지 통합 금지.",
+    "covered_spans": [
+      [
+        19,
+        83
+      ],
+      [
+        85,
+        120
+      ]
+    ]
+  },
+  "visual_qa": {
+    "status": "pending_render",
+    "canvas": [
+      1600,
+      1120
+    ],
+    "note": "SVG 텍스트 길이와 세로 위치의 정적 검사만 수행. 실제 무손실 WebP 검수 및 원격 전송 필요."
+  }
+}

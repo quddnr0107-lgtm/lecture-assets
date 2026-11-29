@@ -1,0 +1,133 @@
+{
+  "schema_version": 1,
+  "worker_id": "C",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "lecture_id": "MS-115",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_74의3.txt",
+  "script_git_blob_sha": "c05dcd4fd6d942f69fff08677ce93aef0722b15c",
+  "script_sha256": "1efefe6d8ee23c5944a1396ff0ecb109076a7cedbdb0909211263ecf1b78b537",
+  "base_main_commit": "38d8a53a8ce3505a35b6e09195c84aec0f8eab1b",
+  "lease_token": "C-20261129-2043-03-258aa1d06396",
+  "lease_claimed_at": "2026-11-29T11:43:59.960Z",
+  "lease_expires_at_at_seal": "2026-11-29T12:33:34.255Z",
+  "sealed_at": "2026-11-29T11:50:36.285Z",
+  "full_script_read": true,
+  "full_lecture_complete": false,
+  "ready_to_integrate": false,
+  "outcome": "svg_checkpoint_webp_pending",
+  "file_changes": [
+    {
+      "staging_path": "military-service-act/parallel/results/C/MS-115/C-20261129-2043-03/MS-115-D02-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-115/diagrams/MS-115-D02-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "e47326195ac99842650fac1b162fe8c514dc3dfee0246c22c9e6045b557d2b31",
+      "bytes": 6133,
+      "source_line_spans": [
+        [
+          99,
+          119
+        ],
+        [
+          125,
+          130
+        ]
+      ],
+      "stage": "svg_written_webp_pending"
+    }
+  ],
+  "editorial_fragment": [
+    {
+      "id": "MS-115-D02-editorial-v1",
+      "lecture_id": "MS-115",
+      "title": "학업 보장과 불이익처우의 시정",
+      "subtitle": "병력동원소집등에 응한 의무이행자의 권익보호",
+      "layout": "compare",
+      "source_keys": [],
+      "sections": [
+        {
+          "heading": "학교와 직장",
+          "items": [
+            {
+              "label": "학교: 제74조의3",
+              "text": "고등학교 이상의 학교의 장\n소집 기간·검사일 결석 처리 금지",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "직장: 제74조의4",
+              "text": "학교의 결석과 구분하여\n직장의 휴무로 기억",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "공통",
+              "text": "의무이행을 이유로\n불리하게 처우하지 못함",
+              "ref": "제80회 강의 원고"
+            }
+          ]
+        },
+        {
+          "heading": "불리한 처우를 당하면",
+          "items": [
+            {
+              "label": "준용 관계",
+              "text": "병역법 제74조의6 전단\n→ 예비군법 제10조의4",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "신고와 처리",
+              "text": "예비군권익보장센터가 수행",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "근거",
+              "text": "병역법 시행령 제151조의3\n예비군법 시행령 제26조의2",
+              "ref": "제80회 강의 원고"
+            }
+          ]
+        }
+      ],
+      "takeaway": "병력동원소집등에 응하여 의무를 이행하는 사람의 권익보호",
+      "content_authority": "existing_exam80_lecture_script",
+      "script_line_spans": [
+        [
+          99,
+          119
+        ],
+        [
+          125,
+          130
+        ]
+      ]
+    }
+  ],
+  "coverage_evidence": {
+    "line_count": 135,
+    "existing_diagrams": [
+      {
+        "id": "MS-115-D01-editorial-v1",
+        "sha": "b73a2dfeda0f99f1c5724061c9ff3325c17c1599"
+      }
+    ],
+    "notes": "원고 전문과 기존 D01 내용을 대조한 뒤 누락 핵심만 추가 또는 교정했다. 새 SVG는 로컬 WebP 및 실제 시각 검수와 원격 저장 전까지 통합 금지.",
+    "covered_spans": [
+      [
+        99,
+        119
+      ],
+      [
+        125,
+        130
+      ]
+    ]
+  },
+  "visual_qa": {
+    "status": "pending_render",
+    "canvas": [
+      1600,
+      1120
+    ],
+    "note": "SVG 텍스트 길이와 세로 위치의 정적 검사만 수행. 실제 무손실 WebP 검수 및 원격 전송 필요."
+  }
+}
