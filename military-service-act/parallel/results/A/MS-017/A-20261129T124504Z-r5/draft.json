@@ -1,0 +1,156 @@
+{
+  "schema_version": 1,
+  "worker_id": "A",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "lecture_id": "MS-017",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_13.txt",
+  "script_git_blob_sha": "322b958e86a3aaf24376ec0053f03adccc06350e",
+  "script_sha256": "b5a761f432d21f93c1d6ee55c3a83c85526a18b90744f3f9841791c7561f5682",
+  "base_main_commit": "f18173ed7128d1e518aff94b0ad6c67eac8e2d02",
+  "lease_token": "A-20261129T124504Z-r5-lease-91b2",
+  "lease_claimed_at": "2026-11-29T12:45:04.000Z",
+  "lease_expires_at_at_checkpoint": "2026-11-29T13:34:55Z",
+  "checkpoint_at": "2026-11-29T12:51:35Z",
+  "full_script_read": true,
+  "coverage_evidence": {
+    "existing_diagrams": [
+      "MS-017-D01-editorial-v1",
+      "MS-017-D02-editorial-v1"
+    ],
+    "missing_important_topics": [
+      {
+        "id": "MS-017-D03-editorial-v1",
+        "source_line_spans": [
+          [
+            39,
+            47
+          ],
+          [
+            61,
+            75
+          ]
+        ],
+        "topic": "법13조와14조 고려 요소, 법12조와13조 위임규정 비교"
+      },
+      {
+        "id": "MS-017-D04-editorial-v1",
+        "source_line_spans": [
+          [
+            77,
+            97
+          ]
+        ],
+        "topic": "군인사법5조 구분, 특별 요청, 부여기준 협의·고려요소"
+      }
+    ]
+  },
+  "outcome": "added_missing_draft",
+  "file_changes": [
+    {
+      "lecture_id": "MS-017",
+      "id": "MS-017-D03-editorial-v1",
+      "title": "적성 분류와 병역처분의 기준",
+      "source_line_spans": [
+        [
+          39,
+          47
+        ],
+        [
+          61,
+          75
+        ]
+      ],
+      "topic": "법13조와14조 고려 요소, 법12조와13조 위임규정 비교",
+      "svg": {
+        "staging_path": "military-service-act/parallel/results/A/MS-017/A-20261129T124504Z-r5/MS-017-D03-editorial-v1.svg",
+        "target_path": "military-service-act/lesson-017/diagrams/MS-017-D03-editorial-v1.svg",
+        "before_git_blob_sha": null,
+        "after_git_blob_sha": "d8d910928ea847e16e6ca0778d9dc73020a90745",
+        "after_sha256": "204ca3a1f7f72f845174ecb3b4b635f823ee9121fe371468627a05b20214a799",
+        "bytes": 3592
+      },
+      "webp": {
+        "target_path": "military-service-act/lesson-017/diagrams/MS-017-D03-editorial-v1.webp",
+        "before_git_blob_sha": null,
+        "after_sha256": "06c8c7bcc743c3f415f16f7e7afde54cc3c7aaeabd321edd38e64818b1168da5",
+        "bytes": 35576,
+        "remote_present": false
+      }
+    },
+    {
+      "lecture_id": "MS-017",
+      "id": "MS-017-D04-editorial-v1",
+      "title": "병과와 군사특기 부여기준",
+      "source_line_spans": [
+        [
+          77,
+          97
+        ]
+      ],
+      "topic": "군인사법5조 구분, 특별 요청, 부여기준 협의·고려요소",
+      "svg": {
+        "staging_path": "military-service-act/parallel/results/A/MS-017/A-20261129T124504Z-r5/MS-017-D04-editorial-v1.svg",
+        "target_path": "military-service-act/lesson-017/diagrams/MS-017-D04-editorial-v1.svg",
+        "before_git_blob_sha": null,
+        "after_git_blob_sha": "393f64efb7c7cbed87b04c466718f77e5ecec9f3",
+        "after_sha256": "342de18ced1c635d1bdadff7672daa1764acd3d49fca0b5e5fd104a7084156e4",
+        "bytes": 3430
+      },
+      "webp": {
+        "target_path": "military-service-act/lesson-017/diagrams/MS-017-D04-editorial-v1.webp",
+        "before_git_blob_sha": null,
+        "after_sha256": "e0139369e746cc73e0f56d2604cf062e029475e470b203a6eac4ee2482d2bcb7",
+        "bytes": 42386,
+        "remote_present": false
+      }
+    }
+  ],
+  "editorial_fragment": [
+    {
+      "id": "MS-017-D03-editorial-v1",
+      "title": "적성 분류와 병역처분의 기준",
+      "source_line_spans": [
+        [
+          39,
+          47
+        ],
+        [
+          61,
+          75
+        ]
+      ],
+      "topic": "법13조와14조 고려 요소, 법12조와13조 위임규정 비교"
+    },
+    {
+      "id": "MS-017-D04-editorial-v1",
+      "title": "병과와 군사특기 부여기준",
+      "source_line_spans": [
+        [
+          77,
+          97
+        ]
+      ],
+      "topic": "군인사법5조 구분, 특별 요청, 부여기준 협의·고려요소"
+    }
+  ],
+  "visual_qa": {
+    "canvas": [
+      1600,
+      1120
+    ],
+    "actual_local_webp": true,
+    "lossless": true,
+    "decoded_pixels_equal_render": true,
+    "reviewed_contact_sheet": true,
+    "checks": [
+      "한글 글자 잘림 및 겹침 없음",
+      "제목·본문 줄바꿈 확인",
+      "기존 원고 주체·조건·기준 비교 검토"
+    ],
+    "remote_webp_pending": true
+  },
+  "ready_to_integrate": false
+}
