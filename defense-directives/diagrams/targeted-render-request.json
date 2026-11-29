@@ -1,72 +1,72 @@
 {
   "schema_version": 2,
   "exam": 80,
-  "run_id": "dr-20261129-102208-next",
+  "run_id": "dr-20261129-112743-next",
   "groups": [
     {
       "lesson_id": "DR-057",
       "expected_source_blob": "ffc96c8e4216b282083166576b224cc1e7e1a741",
       "expected_script_sha256": "1f0481d9cee437ba98d3d72508f5d33a7206185a6cea9cc82b2a6c1c7808f81c",
-      "existing_max": 10,
+      "existing_max": 13,
       "items": [
         {
-          "id": "DR-057-D11",
-          "job_id": "DR-057-D11-script-102208-precision",
-          "mode": "new",
+          "id": "DR-057-D04",
+          "job_id": "DR-057-D04-script-112743-precision",
+          "mode": "revision",
           "slide": {
             "lessonId": "DR-057",
             "articleKey": "2-13",
-            "title": "Ⅰ형 미참가자와 국직부대",
-            "subtitle": "추가훈련 원칙과 국직부대의 책임을 구분한다.",
+            "title": "Ⅱ형의 신분별 훈련방법",
+            "subtitle": "숙영 원칙과 학급 편성·병과훈련 방법을 구분한다.",
             "layout": "equal",
             "left": {
-              "title": "미참가자",
-              "subtitle": "제2항제8호",
+              "title": "간부·공군 병",
+              "subtitle": "제4항제1호",
               "items": [
                 {
-                  "label": "원칙",
-                  "text": "입영훈련 대상자는 최대한 Ⅰ형 재부과",
-                  "bold": true
-                },
-                {
-                  "label": "예외",
-                  "text": "훈련장 사용 여부 고려, 추가훈련 없을 때 각 군 지침",
+                  "label": "기간",
+                  "text": "2박 3일 숙영 원칙",
                   "bold": false
                 },
                 {
-                  "label": "협조",
-                  "text": "각 군 계획 수립·병무청 협조, 병무청 지원대책",
+                  "label": "입·퇴소",
+                  "text": "Ⅰ형 입퇴소·지연도착 통제 적용",
+                  "bold": false
+                },
+                {
+                  "label": "선택제도",
+                  "text": "자율선택·전국단위·휴일훈련 대상 제외",
                   "bold": false
                 }
               ]
             },
             "right": {
-              "title": "국직부대",
-              "subtitle": "제2항제9호",
+              "title": "육·해군 병",
+              "subtitle": "해병대 병 포함",
               "items": [
                 {
-                  "label": "훈련 책임",
-                  "text": "국직부대장",
+                  "label": "기간",
+                  "text": "4일 훈련",
+                  "bold": false
+                },
+                {
+                  "label": "학급 편성",
+                  "text": "수용능력·교관·조교·통제능력 고려, 소수 병과는 보병 통합 가능",
+                  "bold": false
+                },
+                {
+                  "label": "병과 훈련",
+                  "text": "병과부대 입소 원칙, 여건 불가 시 자원관리부대에서 실시",
                   "bold": true
-                },
-                {
-                  "label": "훈련지원 책임",
-                  "text": "훈련장을 지원하는 군",
-                  "bold": false
-                },
-                {
-                  "label": "시범식 교육",
-                  "text": "매년 지정부대 실시, 계획·결과 국방부 보고",
-                  "bold": false
                 }
               ]
             },
             "sourceArticle": "교육훈련 훈령 제13조",
             "sourceClauses": [
-              "제2항제8호",
-              "제2항제9호"
+              "제4항제1호",
+              "제4항제2호"
             ],
-            "note": "국직부대장은 훈련장 관리부대의 운영계획서 작성 전에 일정을 협조한다.",
+            "note": "여건 불가 시 병과부대가 교관조를 파견한다. 간부·공군 병 세부사항은 각 군 지침.",
             "evidence": [],
             "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000286712#J13-0:0",
             "sourceVersion": "국방부훈령 제3216호",
@@ -76,16 +76,18 @@
               "source_git_blob": "ffc96c8e4216b282083166576b224cc1e7e1a741",
               "source_sha256": "1f0481d9cee437ba98d3d72508f5d33a7206185a6cea9cc82b2a6c1c7808f81c",
               "lines": [
-                99,
-                101
+                173,
+                175,
+                177,
+                193
               ]
             }
           }
         },
         {
           "id": "DR-057-D12",
-          "job_id": "DR-057-D12-script-102208-precision",
-          "mode": "new",
+          "job_id": "DR-057-D12-script-112743-precision",
+          "mode": "revision",
           "slide": {
             "lessonId": "DR-057",
             "articleKey": "2-13",
@@ -98,7 +100,7 @@
               "items": [
                 {
                   "label": "구분",
-                  "text": "계획훈련과 불시훈련",
+                  "text": "계획: 전시 소집절차와 동일 / 불시: 장성급 이상 지휘관 판단",
                   "bold": false
                 },
                 {
@@ -155,135 +157,68 @@
                 69,
                 71,
                 115,
-                121
+                188
               ]
             }
           }
         },
         {
-          "id": "DR-057-D13",
-          "job_id": "DR-057-D13-script-102208-precision",
+          "id": "DR-057-D14",
+          "job_id": "DR-057-D14-script-112743-precision",
           "mode": "new",
           "slide": {
             "lessonId": "DR-057",
             "articleKey": "2-13",
-            "title": "Ⅱ형의 세부 대상과 예외",
-            "subtitle": "제3항제1호의 대상 및 사회복무 전환자 예외.",
+            "title": "Ⅱ형 간부·공군 병의 실시와 행정",
+            "subtitle": "훈련 실시 주체와 행정처리·일정조정 적용 조문을 연결한다.",
             "layout": "equal",
             "left": {
-              "title": "대상",
-              "subtitle": "병력동원소집 미대상",
-              "items": [
-                {
-                  "label": "병",
-                  "text": "1~4년차, 전시근로소집 지정자 포함",
-                  "bold": false
-                },
-                {
-                  "label": "간부",
-                  "text": "1~6년차 하사 이상",
-                  "bold": false
-                }
-              ]
-            },
-            "right": {
-              "title": "그 밖의 대상",
-              "subtitle": "제3항제1호",
-              "items": [
-                {
-                  "label": "Ⅰ형 미이수",
-                  "text": "소집되지 않았거나 불참·연기한 병력동원소집 대상자",
-                  "bold": false
-                },
-                {
-                  "label": "예외",
-                  "text": "공군 현역병 복무부적합 → 사회복무요원 전환자",
-                  "bold": true
-                },
-                {
-                  "label": "적용",
-                  "text": "일반 사회복무요원 소집해제자와 동일 훈련 부과",
-                  "bold": false
-                }
-              ]
-            },
-            "sourceArticle": "교육훈련 훈령 제13조",
-            "sourceClauses": [
-              "제3항제1호"
-            ],
-            "note": "",
-            "evidence": [],
-            "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000286712#J13-0:0",
-            "sourceVersion": "국방부훈령 제3216호",
-            "effectiveDate": "2026-10-14",
-            "scriptRef": "DR-057",
-            "scriptEvidence": {
-              "source_git_blob": "ffc96c8e4216b282083166576b224cc1e7e1a741",
-              "source_sha256": "1f0481d9cee437ba98d3d72508f5d33a7206185a6cea9cc82b2a6c1c7808f81c",
-              "lines": [
-                163
-              ]
-            }
-          }
-        },
-        {
-          "id": "DR-057-D04",
-          "job_id": "DR-057-D04-script-102208-precision",
-          "mode": "revision",
-          "slide": {
-            "lessonId": "DR-057",
-            "articleKey": "2-13",
-            "title": "Ⅱ형의 신분별 훈련방법",
-            "subtitle": "숙영 원칙과 학급 편성·병과훈련 방법을 구분한다.",
-            "layout": "equal",
-            "left": {
-              "title": "간부·공군 병",
+              "title": "훈련 실시",
               "subtitle": "제4항제1호",
               "items": [
                 {
-                  "label": "기간",
-                  "text": "2박 3일 숙영 원칙",
+                  "label": "계획·실시",
+                  "text": "수임군부대장: 부대 임무·여건 고려, 실습 위주",
+                  "bold": true
+                },
+                {
+                  "label": "훈련 단위",
+                  "text": "수임군부대 단위 통합훈련 또는 지정부대",
                   "bold": false
                 },
                 {
-                  "label": "입·퇴소",
-                  "text": "Ⅰ형 입퇴소·지연도착 통제 적용",
-                  "bold": false
-                },
-                {
-                  "label": "선택제도",
-                  "text": "자율선택·전국단위·휴일훈련 대상 제외",
+                  "label": "세부사항",
+                  "text": "각 군 지침",
                   "bold": false
                 }
               ]
             },
             "right": {
-              "title": "육·해군 병",
-              "subtitle": "해병대 병 포함",
+              "title": "행정 적용",
+              "subtitle": "제4항제1호",
               "items": [
                 {
-                  "label": "기간",
-                  "text": "4일 훈련",
-                  "bold": false
+                  "label": "행정처리",
+                  "text": "제18조",
+                  "bold": true
                 },
                 {
-                  "label": "학급 편성",
-                  "text": "수용능력·교관·조교·통제능력 고려, 소수 병과는 보병 통합 가능",
-                  "bold": false
+                  "label": "일정 조정",
+                  "text": "제22조",
+                  "bold": true
                 },
                 {
-                  "label": "병과 훈련",
-                  "text": "병과부대 입소 원칙, 여건 불가 시 자원관리부대·병과부대 교관조 파견",
+                  "label": "제22조제1항제2호",
+                  "text": "동원훈련Ⅰ형 절차 적용",
                   "bold": true
                 }
               ]
             },
             "sourceArticle": "교육훈련 훈령 제13조",
             "sourceClauses": [
-              "제4항제1호",
-              "제4항제2호"
+              "제4항제1호"
             ],
-            "note": "장교·부사관·공군 병의 훈련은 수임군부대장 계획·실시, 세부사항 각 군 지침.",
+            "note": "",
             "evidence": [],
             "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000286712#J13-0:0",
             "sourceVersion": "국방부훈령 제3216호",
@@ -294,335 +229,7 @@
               "source_sha256": "1f0481d9cee437ba98d3d72508f5d33a7206185a6cea9cc82b2a6c1c7808f81c",
               "lines": [
                 173,
-                175,
-                177,
-                193
-              ]
-            }
-          }
-        }
-      ]
-    },
-    {
-      "lesson_id": "DR-019",
-      "expected_source_blob": "869f06a2c12804edccd9e7d040d3be5cb4d3273e",
-      "expected_script_sha256": "2e4e1a2954909f14b34528887b7978d291991ce184e551bd371a97ef64e6608b",
-      "existing_max": 3,
-      "items": [
-        {
-          "id": "DR-019-D01",
-          "job_id": "DR-019-D01-script-102208-precision",
-          "mode": "revision",
-          "slide": {
-            "lessonId": "DR-019",
-            "articleKey": "1-19",
-            "title": "특전예비군 편성 단위와 대상",
-            "subtitle": "광역 지역대와 기초 중대, 지원 선발 요건을 구분한다.",
-            "layout": "equal",
-            "left": {
-              "title": "부대 편성",
-              "subtitle": "제1항제1호",
-              "items": [
-                {
-                  "label": "특전예비군중대",
-                  "text": "특별자치시·시(구가 없는 시)·군·자치구",
-                  "bold": false
-                },
-                {
-                  "label": "특전예비군지역대",
-                  "text": "광역시·특별자치시·도·특별자치도",
-                  "bold": false
-                },
-                {
-                  "label": "수임군부대 2개 이상",
-                  "text": "광역시·도 내 부대별 지역대 편성 가능",
-                  "bold": false
-                }
-              ]
-            },
-            "right": {
-              "title": "편성 대상",
-              "subtitle": "특전사 출신 예비역(병) 중",
-              "items": [
-                {
-                  "label": "①",
-                  "text": "예비군 7년차 이상 희망자",
-                  "bold": true
-                },
-                {
-                  "label": "②",
-                  "text": "예비군편성 제외자",
-                  "bold": false
-                },
-                {
-                  "label": "③",
-                  "text": "군인사법상 계급별 연령정년 초과자",
-                  "bold": false
-                }
-              ]
-            },
-            "sourceArticle": "조직·편성 훈령 제19조",
-            "sourceClauses": [
-              "제1항제1호",
-              "제1항제2호"
-            ],
-            "note": "세 갈래 모두 지원하여 선발된 예비군으로 편성.",
-            "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000268674#J19-0:0",
-            "sourceVersion": "국방부훈령 제3104호",
-            "effectiveDate": "2025-11-14",
-            "evidence": [],
-            "scriptRef": "DR-019",
-            "scriptEvidence": {
-              "source_git_blob": "869f06a2c12804edccd9e7d040d3be5cb4d3273e",
-              "source_sha256": "2e4e1a2954909f14b34528887b7978d291991ce184e551bd371a97ef64e6608b",
-              "lines": [
-                19,
-                33,
-                41,
-                43,
-                61,
-                63,
-                223,
-                224
-              ]
-            }
-          }
-        },
-        {
-          "id": "DR-019-D02",
-          "job_id": "DR-019-D02-script-102208-precision",
-          "mode": "revision",
-          "slide": {
-            "lessonId": "DR-019",
-            "articleKey": "1-19",
-            "title": "특전예비군 지원서와 창설 일정",
-            "subtitle": "지원서 종류·심사기준·보고 기산점을 구분한다.",
-            "layout": "equal",
-            "left": {
-              "title": "관리대대장에게 제출",
-              "subtitle": "제2항제2·3호",
-              "items": [
-                {
-                  "label": "7년차~연령정년 도달",
-                  "text": "편성 지원서(별지 제3호)",
-                  "bold": false
-                },
-                {
-                  "label": "예비군편성 제외자",
-                  "text": "편입·복무연장 지원서(별지 제1호) + 편성 지원서(제3호)",
-                  "bold": false
-                },
-                {
-                  "label": "관할 관리대대장",
-                  "text": "접수·심사·선발, 심사기준 별표 17",
-                  "bold": true
-                }
-              ]
-            },
-            "right": {
-              "title": "계획 보고",
-              "subtitle": "제2항제4·5호",
-              "items": [
-                {
-                  "label": "편성 2개월 전까지",
-                  "text": "관리대대장 → 수임군부대장: 편성계획",
-                  "bold": false
-                },
-                {
-                  "label": "창설 1개월 전",
-                  "text": "수임군부대장 → 각 군 참모총장: 창설계획 보고·승인",
-                  "bold": false
-                }
-              ]
-            },
-            "sourceArticle": "조직·편성 훈령 제19조",
-            "sourceClauses": [
-              "제2항제2호",
-              "제2항제3호",
-              "제2항제4호",
-              "제2항제5호"
-            ],
-            "note": "",
-            "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000268674#J19-0:0",
-            "sourceVersion": "국방부훈령 제3104호",
-            "effectiveDate": "2025-11-14",
-            "evidence": [],
-            "scriptRef": "DR-019",
-            "scriptEvidence": {
-              "source_git_blob": "869f06a2c12804edccd9e7d040d3be5cb4d3273e",
-              "source_sha256": "2e4e1a2954909f14b34528887b7978d291991ce184e551bd371a97ef64e6608b",
-              "lines": [
-                135,
-                137,
-                153,
-                169,
-                181,
-                193
-              ]
-            }
-          }
-        },
-        {
-          "id": "DR-019-D04",
-          "job_id": "DR-019-D04-script-102208-precision",
-          "mode": "new",
-          "slide": {
-            "lessonId": "DR-019",
-            "articleKey": "1-19",
-            "title": "특전예비군 지휘체계와 편성기준",
-            "subtitle": "별표 15와 16, 인원 및 계급 부족 시 예외를 구분한다.",
-            "layout": "equal",
-            "left": {
-              "title": "별표 15·16",
-              "subtitle": "제1항제4·5호",
-              "items": [
-                {
-                  "label": "별표 15",
-                  "text": "특전예비군부대 지휘체계",
-                  "bold": true
-                },
-                {
-                  "label": "별표 16",
-                  "text": "지역대 편성기구도·본부 인원·장비·물자, 중대 인원·장비 기준",
-                  "bold": false
-                },
-                {
-                  "label": "피복",
-                  "text": "육성지원 예산으로 지원 가능",
-                  "bold": false
-                }
-              ]
-            },
-            "right": {
-              "title": "편성 인원",
-              "subtitle": "별표 16",
-              "items": [
-                {
-                  "label": "지역대 본부",
-                  "text": "7명: 지휘부 2·지원반 3·통신반 2",
-                  "bold": false
-                },
-                {
-                  "label": "부족 시",
-                  "text": "지역대 3~7명, 중대 8~12명",
-                  "bold": true
-                },
-                {
-                  "label": "계급 자원 부족",
-                  "text": "2단계 아래 계급까지 편성 가능",
-                  "bold": false
-                }
-              ]
-            },
-            "sourceArticle": "조직·편성 훈령 제19조",
-            "sourceClauses": [
-              "제1항제4호",
-              "제1항제5호",
-              "별표 15",
-              "별표 16"
-            ],
-            "note": "지역대 3명 편성: 지역대장·지원담당관·특전부사관 1명.",
-            "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000268674#J19-0:0",
-            "sourceVersion": "국방부훈령 제3104호",
-            "effectiveDate": "2025-11-14",
-            "evidence": [],
-            "scriptRef": "DR-019",
-            "scriptEvidence": {
-              "source_git_blob": "869f06a2c12804edccd9e7d040d3be5cb4d3273e",
-              "source_sha256": "2e4e1a2954909f14b34528887b7978d291991ce184e551bd371a97ef64e6608b",
-              "lines": [
-                71,
-                73,
-                83,
-                85,
-                87,
-                89,
-                91,
-                225,
-                226
-              ]
-            }
-          }
-        },
-        {
-          "id": "DR-019-D05",
-          "job_id": "DR-019-D05-script-102208-precision",
-          "mode": "new",
-          "slide": {
-            "lessonId": "DR-019",
-            "articleKey": "1-19",
-            "title": "특전예비군 창설의 시작과 마무리",
-            "subtitle": "준비·창설식·해체 승인 주체를 비교한다.",
-            "layout": "equal",
-            "left": {
-              "title": "편성 준비",
-              "subtitle": "제2항제1호",
-              "items": [
-                {
-                  "label": "주체",
-                  "text": "수임군부대장",
-                  "bold": true
-                },
-                {
-                  "label": "협의 상대",
-                  "text": "지방자치단체장·지방병무청장",
-                  "bold": false
-                },
-                {
-                  "label": "창설 승인",
-                  "text": "각 군 참모총장",
-                  "bold": false
-                }
-              ]
-            },
-            "right": {
-              "title": "창설식과 해체",
-              "subtitle": "제2항제6호·제3항",
-              "items": [
-                {
-                  "label": "합동 시행",
-                  "text": "소속 지방자치단체장·수임군부대",
-                  "bold": true
-                },
-                {
-                  "label": "세부절차",
-                  "text": "각 군 참모총장이 정함",
-                  "bold": false
-                },
-                {
-                  "label": "해체",
-                  "text": "여성예비군 해체 절차와 동일, 승인 후 결과 통보",
-                  "bold": false
-                }
-              ]
-            },
-            "sourceArticle": "조직·편성 훈령 제19조",
-            "sourceClauses": [
-              "제2항제1호",
-              "제2항제5호",
-              "제2항제6호",
-              "제3항"
-            ],
-            "note": "해체: 수임군부대장 → 각 군 참모총장 승인 → 지방병무청장·지방자치단체장 통보.",
-            "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000268674#J19-0:0",
-            "sourceVersion": "국방부훈령 제3104호",
-            "effectiveDate": "2025-11-14",
-            "evidence": [],
-            "scriptRef": "DR-019",
-            "scriptEvidence": {
-              "source_git_blob": "869f06a2c12804edccd9e7d040d3be5cb4d3273e",
-              "source_sha256": "2e4e1a2954909f14b34528887b7978d291991ce184e551bd371a97ef64e6608b",
-              "lines": [
-                117,
-                131,
-                181,
-                197,
-                203,
-                205,
-                211,
-                213,
-                214,
-                215
+                175
               ]
             }
           }
@@ -633,12 +240,12 @@
       "lesson_id": "DR-038",
       "expected_source_blob": "3c0f95798a31b6798b31897ec33d259ae553ce50",
       "expected_script_sha256": "ba7e9636f8c7eed1251bac1a8c2cab95dd00d0d662a1de9ac4088a113b602540",
-      "existing_max": 3,
+      "existing_max": 4,
       "items": [
         {
           "id": "DR-038-D04",
-          "job_id": "DR-038-D04-script-102208-precision",
-          "mode": "new",
+          "job_id": "DR-038-D04-script-112743-precision",
+          "mode": "revision",
           "slide": {
             "lessonId": "DR-038",
             "articleKey": "1-49",
@@ -693,7 +300,7 @@
               "제4항",
               "별표 24"
             ],
-            "note": "원고의 별표 설명에 따라 예비군기동대 방탄복 추가 내용도 확인.",
+            "note": "별표 24 비고: 예비군기동대 생존성 향상을 위해 방탄복 추가.",
             "evidence": [],
             "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000268674#J49-0:0",
             "sourceVersion": "국방부훈령 제3104호",
@@ -709,6 +316,189 @@
                 221,
                 225,
                 243
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "lesson_id": "DR-019",
+      "expected_source_blob": "869f06a2c12804edccd9e7d040d3be5cb4d3273e",
+      "expected_script_sha256": "2e4e1a2954909f14b34528887b7978d291991ce184e551bd371a97ef64e6608b",
+      "existing_max": 5,
+      "items": [
+        {
+          "id": "DR-019-D03",
+          "job_id": "DR-019-D03-script-112743-precision",
+          "mode": "revision",
+          "slide": {
+            "lessonId": "DR-019",
+            "articleKey": "1-19",
+            "title": "특전예비군의 관리·임기·해체",
+            "subtitle": "지역대에서 인원·물자를 관리하고 해체는 여성예비군 절차를 따른다.",
+            "layout": "equal",
+            "left": {
+              "title": "인원·장비·물자 관리",
+              "subtitle": "제1항제6호",
+              "items": [
+                {
+                  "label": "원칙",
+                  "text": "특별자치시·시(구가 없는 시)·군·자치구의 예비군지역대",
+                  "bold": false
+                },
+                {
+                  "label": "지역대가 없으면",
+                  "text": "기동대 또는 관리대대장이 지정한 지역예비군중대",
+                  "bold": false
+                }
+              ]
+            },
+            "right": {
+              "title": "지휘관 임기·해체",
+              "subtitle": "제1항제7호·제3항",
+              "items": [
+                {
+                  "label": "지역대장·중대장",
+                  "text": "임기 2년, 연임 가능",
+                  "bold": false
+                },
+                {
+                  "label": "해체 절차",
+                  "text": "여성예비군부대 해체 절차와 동일",
+                  "bold": false
+                }
+              ]
+            },
+            "sourceArticle": "조직·편성 훈령 제19조",
+            "sourceClauses": [
+              "제1항제6호",
+              "제1항제7호",
+              "제3항"
+            ],
+            "note": "부대 명칭: 특전예비군지역대 및 중대.",
+            "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000268674#J19-0:0",
+            "sourceVersion": "국방부훈령 제3104호",
+            "effectiveDate": "2025-11-14",
+            "evidence": [
+              {
+                "claim": "특전예비군의 관리·임기·해체",
+                "quote": "① 특전예비군부대는 다음 각 호와 같이 편성한다.\n1. 특전예비군부대 편성은 특별자치시, 시(구가 없는 시)ㆍ군ㆍ자치구 단위로 특전예비군중대와 광역시ㆍ특별자치시ㆍ도 및 특별자치도 단위 특전예비군지역대를편성한다. 다만, 광역시ㆍ도에 2개 이상의 수임군부대가 있는 경우 부대별로 특전예비군지역대를 편성할 수 있다.\n2. 특전예비군부대는 특전사 출신 예비역(병) 중, ‘예비군 7년차 이상 희망자’와예비군편성 제외자 및「군 인사법」에 의한 계급별 연령정년 초과자 중 지원하여 선발된 예비군을 대상으로 편성한다.\n3. 부대 명칭은 특전예비군지역대(중대)로 한다.\n4. 특전예비군부대 지휘체계는 별표 15와 같다.\n5. 특전예비군지역대 편성기구도, 본부 편성인원, 장비 및 물자 기준, 특전예비군중대 인원 및 장비기준은 별표 16과 같다.\n6. 특전예비군부대에 편성된 인원 및 장비ㆍ물자는 특별자치시, 시(구가 없는 시)ㆍ군ㆍ자치구의 예비군지역대에서 관리하되, 예비군지역대가 없는 경우에는예비군기동대 또는 관리대대장이 지정하는 지역예비군중대에서 관리한다.\n7. 특전예비군 지역대장과 중대장의 임기는 2년이며, 연임할 수 있다.\n\n③ 해체 절차는 여성예비군부대의 해체 절차와 동일하다."
+              }
+            ],
+            "scriptRef": "DR-019",
+            "scriptEvidence": {
+              "source_git_blob": "869f06a2c12804edccd9e7d040d3be5cb4d3273e",
+              "source_sha256": "2e4e1a2954909f14b34528887b7978d291991ce184e551bd371a97ef64e6608b",
+              "lines": [
+                65,
+                97,
+                105,
+                203,
+                227,
+                228
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "lesson_id": "DR-035",
+      "expected_source_blob": "4fbb17daa28256cbe32c65d568ce9171fd0134b7",
+      "expected_script_sha256": "f34aa53a8ce916322a4d0a4c6a8b03f1f69ab6fe537bfc57c560e841de6c4b21",
+      "existing_max": 4,
+      "items": [
+        {
+          "id": "DR-035-D05",
+          "job_id": "DR-035-D05-script-112743-precision",
+          "mode": "new",
+          "slide": {
+            "lessonId": "DR-035",
+            "articleKey": "1-46",
+            "title": "별표 20의 개인과 지휘관 기준",
+            "subtitle": "개인 기준과 지휘관·참모 포함 범위를 구분한다.",
+            "layout": "split",
+            "left": {
+              "title": "개인 기준",
+              "subtitle": "별표 20",
+              "items": [
+                {
+                  "label": "개인화기",
+                  "text": "1인 1정",
+                  "bold": false
+                },
+                {
+                  "label": "기본 휴대량",
+                  "text": "140발",
+                  "bold": true
+                },
+                {
+                  "label": "수류탄",
+                  "text": "개인 1발",
+                  "bold": false
+                }
+              ]
+            },
+            "right": {
+              "title": "지휘관·참모",
+              "subtitle": "별표 20",
+              "items": [
+                {
+                  "label": "지휘관",
+                  "text": "지역대장·예비군중대장(기동대장 포함)·직장예비군 중대장급 이상",
+                  "bold": true
+                },
+                {
+                  "label": "포함",
+                  "text": "대대급 이상 참모",
+                  "bold": true
+                },
+                {
+                  "label": "권총 탄약",
+                  "text": "21발",
+                  "bold": true
+                }
+              ]
+            },
+            "sourceArticle": "조직·편성 훈령 제46조",
+            "sourceClauses": [
+              "제6항",
+              "별표 20"
+            ],
+            "note": "독립직장예비군소대장을 추가하는 규정이 아님.",
+            "evidence": [
+              {
+                "claim": "동원시개인지급",
+                "quote": "1. 지역예비군동원 시 무기 및 탄약은 예비군지휘관에게 일괄 지급 후 예비군대원에대해 개인 지급하는 것을 원칙으로 하고, 필요시 예비군 부지휘관 등 관리대대장이지정한 인원에게 일괄 지급 후 예비군대원에게 개인 지급할 수 있다."
+              },
+              {
+                "claim": "훈련시지급",
+                "quote": "2. 교육훈련 시는 예비군지휘관 또는 교관에게 일괄 지급하며, 필요에 따라예비군지휘관 또는 교관의 입회하에 예비군대원에게 무기를 지급할 수 있다."
+              },
+              {
+                "claim": "분배계획책임",
+                "quote": "1. 무기 및 탄약을 보관하고 있는 관리대대장(수탁 경찰서장) 및 예비군지휘관은무기 및 탄약분배 계획을 작성 유지한다."
+              },
+              {
+                "claim": "분배훈련",
+                "quote": "2. 분배훈련은 감사, 훈련 시 실시할 수 있다."
+              }
+            ],
+            "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000268674#J46-0:0",
+            "sourceVersion": "국방부훈령 제3104호",
+            "effectiveDate": "2025-11-14",
+            "scriptRef": "DR-035",
+            "scriptEvidence": {
+              "source_git_blob": "4fbb17daa28256cbe32c65d568ce9171fd0134b7",
+              "source_sha256": "f34aa53a8ce916322a4d0a4c6a8b03f1f69ab6fe537bfc57c560e841de6c4b21",
+              "lines": [
+                145,
+                149,
+                151,
+                153,
+                157,
+                184
               ]
             }
           }
