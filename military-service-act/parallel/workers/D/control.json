@@ -2,21 +2,13 @@
   "schema_version": 1,
   "worker_id": "D",
   "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
-  "status": "active",
+  "status": "idle",
   "owner_run_id": "D-20261129T1143Z-run03",
   "lease_token": "D-20261129T1143Z-run03-d817f3",
   "claimed_at": "2026-11-29T11:44:06.528Z",
-  "heartbeat_at": "2026-11-29T11:53:23.464Z",
-  "expires_at": "2026-11-29T12:38:23.464Z",
-  "claimed_lecture_ids": [
-    "MS-126",
-    "MS-129",
-    "MS-130",
-    "MS-136",
-    "MS-142",
-    "MS-146",
-    "MS-162"
-  ],
+  "heartbeat_at": "2026-11-29T12:06:51.182Z",
+  "expires_at": "2026-11-29T12:06:51.182Z",
+  "claimed_lecture_ids": [],
   "ready_bundle_refs": [
     {
       "lecture_id": "MS-165",
@@ -105,27 +97,36 @@
       "lecture_id": "MS-136",
       "path": "military-service-act/parallel/results/D/MS-136/D-20261129T1143Z-run03/draft.json",
       "state": "local_render_reviewed_remote_webp_pending"
+    },
+    {
+      "lecture_id": "MS-146",
+      "path": "military-service-act/parallel/results/D/MS-146/D-20261129T1143Z-run03/draft.json",
+      "state": "local_render_reviewed_remote_webp_pending"
+    },
+    {
+      "lecture_id": "MS-162",
+      "path": "military-service-act/parallel/results/D/MS-162/D-20261129T1143Z-run03/draft.json",
+      "state": "local_render_reviewed_remote_webp_pending"
+    },
+    {
+      "lecture_id": "MS-142",
+      "path": "military-service-act/parallel/results/D/MS-142/D-20261129T1143Z-run03/draft.json",
+      "state": "local_render_reviewed_remote_webp_pending"
     }
   ],
-  "last_released_at": "2026-11-29T11:01:38.647Z",
+  "last_released_at": "2026-11-29T12:06:51.182Z",
   "last_run_checkpoint": {
-    "run_id": "D-20261129T1043Z-run02",
+    "run_id": "D-20261129T1143Z-run03",
     "reviewed_lecture_ids": [
-      "MS-127",
-      "MS-132",
-      "MS-144",
-      "MS-151",
-      "MS-152",
-      "MS-153",
-      "MS-161",
-      "MS-163",
-      "MS-166",
-      "MS-155"
+      "MS-136",
+      "MS-142",
+      "MS-146",
+      "MS-162"
     ],
-    "editorial_fragment_count": 23,
-    "local_render_count": 3,
-    "ready_count": 1,
+    "new_svg_count": 12,
+    "local_render_count": 12,
+    "ready_count": 0,
     "remaining_remote_webp": true,
-    "at": "2026-11-29T11:01:38.647Z"
+    "at": "2026-11-29T12:06:51.182Z"
   }
 }
