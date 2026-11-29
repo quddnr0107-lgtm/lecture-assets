@@ -2,12 +2,14 @@
   "schema_version": 1,
   "generation": "dr-exam80-parallel-20261129-v1",
   "worker_key": "C",
-  "state": "idle",
-  "owner_run_id": null,
-  "claimed_at": null,
-  "heartbeat_at": null,
-  "lease_expires_at": null,
-  "current_lesson_ids": [],
+  "state": "running",
+  "owner_run_id": "dr-c-20261129-1828-08",
+  "claimed_at": "2026-11-29T18:28:01+09:00",
+  "heartbeat_at": "2026-11-29T18:28:01+09:00",
+  "lease_expires_at": "2026-11-29T20:28:01+09:00",
+  "current_lesson_ids": [
+    "DR-058"
+  ],
   "pending_batches": [],
-  "last_checkpoint": null
+  "last_checkpoint": "sequential worker-role fallback; source and existing diagrams comparison"
 }
