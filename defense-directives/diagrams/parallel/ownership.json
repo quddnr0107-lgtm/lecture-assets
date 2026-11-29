@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "generation": "dr-exam80-parallel-20261129-v1",
-  "status": "configuring",
+  "status": "active",
   "authorized_user_request": "훈령 예약작업늘려서동시에 하자 겹치지않게",
   "subject": "국방부훈령",
   "exam": "80",
@@ -33,14 +33,18 @@
   },
   "coordinator": {
     "automation_id": "Automation_1be948146128819197ba984041e8a803",
-    "role": "sole canonical writer and final verifier",
+    "role": "sole canonical writer and final verifier; dispatches embedded B/C workers",
     "state_path": "defense-directives/diagrams/parallel/coordinator-state.json",
-    "schedule": "existing hourly :25:55 Asia/Seoul"
+    "schedule": "existing hourly :25:55 Asia/Seoul",
+    "embedded_worker_keys": [
+      "B",
+      "C"
+    ]
   },
   "workers": [
     {
       "key": "A",
-      "automation_id": null,
+      "automation_id": "Automation_1e24b1d8d5708191966dc2164febd20a",
       "branch": "work/exam80-directive-diagrams-a-20261129",
       "owned_lesson_ids": [
         "DR-003",
@@ -81,7 +85,10 @@
       "state_path": "defense-directives/diagrams/parallel/workers/A/state.json",
       "batch_root": "defense-directives/diagrams/parallel/workers/A/batches",
       "allowed_write_prefix": "defense-directives/diagrams/parallel/workers/A/",
-      "canonical_write_allowed": false
+      "canonical_write_allowed": false,
+      "execution_mode": "scheduled",
+      "parent_automation_id": null,
+      "prompt_path": "defense-directives/diagrams/parallel/worker-prompts/A.md"
     },
     {
       "key": "B",
@@ -125,7 +132,10 @@
       "state_path": "defense-directives/diagrams/parallel/workers/B/state.json",
       "batch_root": "defense-directives/diagrams/parallel/workers/B/batches",
       "allowed_write_prefix": "defense-directives/diagrams/parallel/workers/B/",
-      "canonical_write_allowed": false
+      "canonical_write_allowed": false,
+      "execution_mode": "coordinator_subagent",
+      "parent_automation_id": "Automation_1be948146128819197ba984041e8a803",
+      "prompt_path": "defense-directives/diagrams/parallel/worker-prompts/B.md"
     },
     {
       "key": "C",
@@ -169,7 +179,10 @@
       "state_path": "defense-directives/diagrams/parallel/workers/C/state.json",
       "batch_root": "defense-directives/diagrams/parallel/workers/C/batches",
       "allowed_write_prefix": "defense-directives/diagrams/parallel/workers/C/",
-      "canonical_write_allowed": false
+      "canonical_write_allowed": false,
+      "execution_mode": "coordinator_subagent",
+      "parent_automation_id": "Automation_1be948146128819197ba984041e8a803",
+      "prompt_path": "defense-directives/diagrams/parallel/worker-prompts/C.md"
     }
   ],
   "inherited_pending_visual_qa": {
@@ -194,7 +207,8 @@
     "rendering": "Only coordinator emits canonical targeted-render-request.json using existing targeted workflow. Wait for active renderer before next request. Actual image QA required after renderer success.",
     "deduplication": "lesson_id + script_sha256 + source_range + learning_purpose + style_version. Reuse submitted unconsumed batches and verified canonical outputs.",
     "completion": "Only coordinator marks canonical completed after source/content/render/visual QA/hash checks. Candidate submission and scheduled activation are not completion.",
-    "finish": "After all 78 canonical reviews and required production/QA complete, coordinator reports evidence and pauses only these three added worker automations. Existing coordinator continues change-only checks; no unneeded re-rendering."
+    "finish": "After all 78 canonical reviews and required production/QA complete, coordinator reports evidence and pauses only scheduling.additional_worker_automation_ids (A). Existing coordinator remains enabled for change-only checks. B/C are embedded subagents with no separate automations.",
+    "embedded_workers": "Coordinator starts B and C from their persisted prompt_path using actual available parallel slots after claiming coordinator state. Each still CAS-claims its own branch state and writes only its own prefix. Never delegate A or outside IDs. Fall back to sequential B/C only if actual tool capacity is lower; report actual concurrency."
   },
   "required_candidate_fields": [
     "schema_version",
@@ -227,5 +241,19 @@
       "B": 4,
       "C": 4
     }
-  }
+  },
+  "scheduling": {
+    "requested_top_level_roles": 4,
+    "configured_top_level_automations": 2,
+    "observed_active_task_limit": 20,
+    "additional_worker_automation_ids": [
+      "Automation_1e24b1d8d5708191966dc2164febd20a"
+    ],
+    "coordinator_automation_id": "Automation_1be948146128819197ba984041e8a803",
+    "simultaneous_hourly_minute": 25,
+    "simultaneous_hourly_second": 55,
+    "timezone": "Asia/Seoul"
+  },
+  "activated_at_kst": "2026-11-29T18:16:22+09:00",
+  "worker_schedule": "BEGIN:VEVENT\nDTSTART;TZID=Asia/Seoul:20261129T182555\nRRULE:FREQ=HOURLY;INTERVAL=1\nEND:VEVENT"
 }
