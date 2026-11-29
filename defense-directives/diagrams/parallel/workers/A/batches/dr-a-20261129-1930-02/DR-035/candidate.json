@@ -1,0 +1,352 @@
+{
+  "schema_version": 1,
+  "generation": "dr-exam80-parallel-20261129-v1",
+  "worker_key": "A",
+  "batch_id": "dr-a-20261129-1930-02",
+  "lesson_id": "DR-035",
+  "base_main_commit": "6ce4b254dee1c475d5c15e078aa98be61263f3ef",
+  "script_git_blob_sha": "4fbb17daa28256cbe32c65d568ce9171fd0134b7",
+  "script_sha256": "f34aa53a8ce916322a4d0a4c6a8b03f1f69ab6fe537bfc57c560e841de6c4b21",
+  "source_ranges": [
+    [
+      1,
+      189
+    ]
+  ],
+  "learning_purpose": "제46조의 원고 조건과 행정 책임·의무 표현의 정밀화",
+  "style_version": "editorial-v1",
+  "deduplication_key": "DR-035|f34aa53a8ce916322a4d0a4c6a8b03f1f69ab6fe537bfc57c560e841de6c4b21|full|coverage-review|editorial-v1",
+  "existing_diagram_hashes": [
+    {
+      "diagram_id": "DR-035-D01",
+      "svg": "7d1d1b782fad47ba4d4772ac75d858b5ee40c91ca1c5ef687c9e7dd42334f0a9",
+      "png": "9019c6ea24ad9829cb3dcb4f7f6684b108f65fc2e9663805bdb61a8d5863a7c1",
+      "webp": "f8c2c0faca97810608ca2b7a93512a2886b1c3f2365ce3b7b0d3675932835fca"
+    },
+    {
+      "diagram_id": "DR-035-D02",
+      "svg": "7140975499cdfa50d1d43efb9f020e37d2dd93465c80ec59f748d3f7b6188bac",
+      "png": "65d223da8f993a79750f3825f0cc91dc85297999d2f450f339ddd02ac1579e5e",
+      "webp": "dcdda50d35c2185d08240655e68bf1c8babc8ed1c839050f87469a34bb916af7"
+    },
+    {
+      "diagram_id": "DR-035-D03",
+      "svg": "605dd87b0c4566a3c1ef456adbbf2cf9b366c74f78812a49e5f05c7dc08c0bc1",
+      "png": "d0adc37f899d713d2fa0ac3a796ca2737d5c89f5a0a4d1e9717262a2ac3c2a99",
+      "webp": "5fba5aec5fdc9bdab5f17751d5cddd2b7464380f27d8cc659db3a22e3434f328"
+    },
+    {
+      "diagram_id": "DR-035-D04",
+      "svg": "6872daf4efd1f28f4988591ccd8875d79e8a901ec96d0ddb4607b05070ac7867",
+      "png": "03a52c4af1bf2be38fd2f869d2e1aa20eaae2b5b2620c572a2355180fe4fe74b",
+      "webp": "9db659071c6cb4d02419665a47834600e72c1c26f88db6f598d8b3c90f6ac1a3"
+    },
+    {
+      "diagram_id": "DR-035-D05",
+      "svg": "df382e4e5b11a519175ee6ce75f7c7de6851de2dab3b8b3243aa500d8d4d2428",
+      "png": "2ddb148bf31fad50160bd2970ce6aa50d4725ee4015c4165121b72df5e0dd48d",
+      "webp": "a03f32d077cd669da970e7256a16f721bc9d7e944ef1341991d0ce9b933d1ce8"
+    }
+  ],
+  "existing_max": 5,
+  "changes": [
+    {
+      "diagram_id": "DR-035-D01",
+      "operation": "modify",
+      "source_ranges": [
+        [
+          21,
+          35
+        ],
+        [
+          37,
+          49
+        ]
+      ],
+      "learning_purpose": "탄약 보충 조건과 원거리 작전 예비군의 적용 범위 명확화",
+      "deduplication_key": "DR-035|f34aa53a8ce916322a4d0a4c6a8b03f1f69ab6fe537bfc57c560e841de6c4b21|21-35,37-49|탄약 보충 조건과 원거리 작전 예비군의 적용 범위 명확화|editorial-v1",
+      "before": {
+        "title": "탄약 보충과 원거리 통제",
+        "subtitle": "군수참모·작전참모·각 군의 역할과 통제권 위임 범위를 확인한다.",
+        "left": {
+          "title": "탄약 소모보충",
+          "subtitle": "전·평시 작전의 기본휴대량",
+          "items": [
+            {
+              "label": "제1항제1호 · 보급",
+              "text": "수임군부대 군수참모가 작전참모의 협조를 받아 보급한다.",
+              "bold": true
+            },
+            {
+              "label": "제1항제1호 · 재고부족",
+              "text": "재고가 부족하면 각 군에서 조치한다.",
+              "bold": false
+            }
+          ]
+        },
+        "right": {
+          "title": "원거리 작전",
+          "subtitle": "수임군부대에서 멀리 떨어진 경우",
+          "items": [
+            {
+              "label": "제1항제2호 · 통제권",
+              "text": "가장 가까운 여단(연대)급 이상 부대장에게 통제권을 위임할 수 있다.",
+              "bold": true
+            }
+          ]
+        },
+        "note": ""
+      },
+      "source_delta": {
+        "lessonId": "DR-035",
+        "articleKey": "1-46",
+        "title": "탄약 보충과 원거리 통제",
+        "subtitle": "군수참모·작전참모·각 군의 역할과 통제권 위임 범위를 확인한다.",
+        "layout": "split",
+        "left": {
+          "title": "탄약 소모보충",
+          "subtitle": "전·평시 작전으로 인한 기본휴대량 소모",
+          "items": [
+            {
+              "label": "제1항제1호 · 보급",
+              "text": "수임군부대 군수참모가 작전참모의 협조를 받아 보급한다.",
+              "bold": true
+            },
+            {
+              "label": "제1항제1호 · 재고부족",
+              "text": "재고가 부족하면 각 군에서 조치한다.",
+              "bold": false
+            }
+          ]
+        },
+        "right": {
+          "title": "원거리 작전",
+          "subtitle": "수임군부대와 원거리에 위치하여 작전하는 예비군",
+          "items": [
+            {
+              "label": "제1항제2호 · 통제권",
+              "text": "가장 가까운 여단(연대)급 이상 부대장에게 통제권을 위임할 수 있다.",
+              "bold": true
+            }
+          ]
+        },
+        "sourceArticle": "조직·편성 훈령 제46조",
+        "sourceClauses": [
+          "제1항"
+        ],
+        "note": "",
+        "evidence": [
+          {
+            "claim": "탄약 소모보충 주체",
+            "quote": "1. 전ㆍ평시 작전으로 인한 탄약 기본휴대량의 소모보충은 수임군부대의 군수참모가 작전참모의 협조를 받아 보급하고, 재고부족 시는 각 군에서 조치한다."
+          },
+          {
+            "claim": "원거리 통제권 위임 가능",
+            "quote": "2. 수임군부대와 원거리에 위치하여 작전하는 예비군은 가장 가까운 여단(연대)급 이상 부대장에게 통제권을 위임할 수 있다."
+          }
+        ],
+        "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000268674#J46-0:0",
+        "sourceVersion": "국방부훈령 제3104호",
+        "effectiveDate": "2025-11-14",
+        "scriptRef": "DR-035",
+        "scriptEvidence": {
+          "source_git_blob": "4fbb17daa28256cbe32c65d568ce9171fd0134b7",
+          "source_sha256": "f34aa53a8ce916322a4d0a4c6a8b03f1f69ab6fe537bfc57c560e841de6c4b21",
+          "lines": [
+            21,
+            35,
+            37,
+            49
+          ],
+          "ranges": [
+            [
+              21,
+              35
+            ],
+            [
+              37,
+              49
+            ]
+          ]
+        }
+      },
+      "visual_qa": "pending",
+      "local_preview": {
+        "status": "visually_checked_independent_preview",
+        "width": 1600,
+        "height": 1120,
+        "svg_sha256": "84c5eff4299f8957a53bcb42c928c3f8baff4150b0fa9537e067a044563659d1",
+        "png_webp_pixel_equal": true,
+        "canonical_renderer": false,
+        "note": "독립 임시 미리보기의 실제 이미지 확인. 최종 조정자 렌더·QA는 별도 대기."
+      }
+    },
+    {
+      "diagram_id": "DR-035-D03",
+      "operation": "modify",
+      "source_ranges": [
+        [
+          91,
+          107
+        ]
+      ],
+      "learning_purpose": "긴급 예외의 발생 조건 및 회수·입고 의무 표현 명확화",
+      "deduplication_key": "DR-035|f34aa53a8ce916322a4d0a4c6a8b03f1f69ab6fe537bfc57c560e841de6c4b21|91-107|긴급 예외의 발생 조건 및 회수·입고 의무 표현 명확화|editorial-v1",
+      "before": {
+        "title": "무기의 출고와 즉시 회수",
+        "subtitle": "출고 명령권자·긴급 예외·목적 종료 후 점검절차를 비교한다.",
+        "left": {
+          "title": "출고",
+          "subtitle": "무기고 관리책임자가 수행",
+          "items": [
+            {
+              "label": "제3항제1호 · 원칙",
+              "text": "관리대대장, 위탁 시 경찰서장의 명을 받아 출고한다.",
+              "bold": true
+            },
+            {
+              "label": "제3항제1호 · 긴급",
+              "text": "시간적 여유가 없으면 관리책임자가 책임지고 출고 후 대여할 수 있다.",
+              "bold": false
+            },
+            {
+              "label": "제3항제3호 · 일상",
+              "text": "일상경비근무·정기 손질용 무기는 해당 무기고 관리책임자가 출고한다.",
+              "bold": false
+            }
+          ]
+        },
+        "right": {
+          "title": "회수",
+          "subtitle": "목적이 종료되면 즉시",
+          "items": [
+            {
+              "label": "제3항제2호 · 점검",
+              "text": "회수 후 고장·파손·망실품·손질상태를 점검한다.",
+              "bold": false
+            },
+            {
+              "label": "제3항제2호 · 입고",
+              "text": "이상 없음을 확인한 뒤 대장에 기록하고 입고한다.",
+              "bold": true
+            }
+          ]
+        },
+        "note": ""
+      },
+      "source_delta": {
+        "lessonId": "DR-035",
+        "articleKey": "1-46",
+        "title": "무기의 출고와 즉시 회수",
+        "subtitle": "출고 명령권자·긴급 예외·목적 종료 후 점검절차를 비교한다.",
+        "layout": "split",
+        "left": {
+          "title": "출고",
+          "subtitle": "무기고 관리책임자가 수행",
+          "items": [
+            {
+              "label": "제3항제1호 · 원칙",
+              "text": "관리대대장, 위탁 시 경찰서장의 명을 받아 출고한다.",
+              "bold": true
+            },
+            {
+              "label": "제3항제1호 · 긴급",
+              "text": "긴급사태 발생 등으로 시간적 여유가 없으면 관리책임자 책임으로 출고 후 대여 가능",
+              "bold": false
+            },
+            {
+              "label": "제3항제3호 · 일상",
+              "text": "일상경비근무·정기 손질용 무기는 해당 무기고 관리책임자가 출고한다.",
+              "bold": false
+            }
+          ]
+        },
+        "right": {
+          "title": "회수",
+          "subtitle": "목적사항이 종료되었을 때 즉시",
+          "items": [
+            {
+              "label": "제3항제2호 · 점검",
+              "text": "회수 후 고장·파손·망실품·손질상태를 점검한다.",
+              "bold": false
+            },
+            {
+              "label": "제3항제2호 · 입고",
+              "text": "이상 없음을 확인한 후 대장에 기록하고 입고 조치하여야 한다.",
+              "bold": true
+            }
+          ]
+        },
+        "sourceArticle": "조직·편성 훈령 제46조",
+        "sourceClauses": [
+          "제3항"
+        ],
+        "note": "",
+        "evidence": [
+          {
+            "claim": "무기출고 원칙과 긴급 예외",
+            "quote": "1. 무기의 출고는 무기고 관리 책임자가 관리대대장(위탁 시 경찰서장)의 명을받아 출고한다. 다만, 긴급사태 발생 등으로 인하여 시간적 여유가 없을 때에는무기고 관리책임자가 책임을 지고 출고 후 대여할 수 있다."
+          },
+          {
+            "claim": "목적종료 즉시회수",
+            "quote": "2. 무기를 출고한 후 그 목적사항이 종료되었을 때 즉시 회수하여 고장, 파손여부, 망실품의 유무 및 손질상태를 점검하고 이상 없음을 확인한 후 대장에기록하고 입고 조치하여야 한다."
+          },
+          {
+            "claim": "일상출고",
+            "quote": "3. 일상경비근무용 무기와 정기적인 손질을 위한 무기의 출고는 위 조항에 불구하고 해당 무기고 관리책임자가 행한다."
+          }
+        ],
+        "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000268674#J46-0:0",
+        "sourceVersion": "국방부훈령 제3104호",
+        "effectiveDate": "2025-11-14",
+        "scriptRef": "DR-035",
+        "scriptEvidence": {
+          "source_git_blob": "4fbb17daa28256cbe32c65d568ce9171fd0134b7",
+          "source_sha256": "f34aa53a8ce916322a4d0a4c6a8b03f1f69ab6fe537bfc57c560e841de6c4b21",
+          "lines": [
+            91,
+            107
+          ],
+          "ranges": [
+            [
+              91,
+              107
+            ]
+          ]
+        }
+      },
+      "visual_qa": "pending",
+      "local_preview": {
+        "status": "visually_checked_independent_preview",
+        "width": 1600,
+        "height": 1120,
+        "svg_sha256": "0db757f4a03421019abdfb5c4b923116ffc2bb587664fc7c0cad26c9bd1bb3e2",
+        "png_webp_pixel_equal": true,
+        "canonical_renderer": false,
+        "note": "독립 임시 미리보기의 실제 이미지 확인. 최종 조정자 렌더·QA는 별도 대기."
+      }
+    }
+  ],
+  "review_result": {
+    "script_blob_matches": true,
+    "content_review": "full_script_compared",
+    "existing_reuse": [
+      "DR-035-D02",
+      "DR-035-D04",
+      "DR-035-D05"
+    ],
+    "findings": [
+      "D01 원거리 위치에서 실제 작전하는 예비군이라는 적용 범위를 보완한다.",
+      "D02 고유번호·보관·감사와 예산 근거 일치(55~89행).",
+      "D03 긴급사태 등 발생 조건을 명시하고 목적 종료 즉시 및 입고 의무 표현을 보존한다(91~107행).",
+      "D04 동원·훈련 지급 주체, 입회 조건, 계획 작성 유지 및 감사·훈련 시 실시 가능 근거 일치(113~145행).",
+      "D05 개인·지휘관·참모 관련 핵심 기준이 원고 요약과 일치(145~157,184행).",
+      "별표 20의 추가 세부 장비별 수량·대체 규격은 본문 요약과 기존 도식 학습목적에 따라 신규 장표로 확대하지 않았다."
+    ],
+    "render_status": "pending_canonical",
+    "visual_qa": "pending_canonical",
+    "local_preview": "4장 중 해당 2장 독립 미리보기 확인, 1600×1120·PNG/WebP 픽셀 동일",
+    "canonical_completion": false
+  },
+  "status": "candidate_submitted_pending_render"
+}

@@ -1,0 +1,281 @@
+{
+  "schema_version": 1,
+  "generation": "dr-exam80-parallel-20261129-v1",
+  "worker_key": "A",
+  "batch_id": "dr-a-20261129-1930-02",
+  "lesson_id": "DR-019",
+  "base_main_commit": "6ce4b254dee1c475d5c15e078aa98be61263f3ef",
+  "script_git_blob_sha": "869f06a2c12804edccd9e7d040d3be5cb4d3273e",
+  "script_sha256": "2e4e1a2954909f14b34528887b7978d291991ce184e551bd371a97ef64e6608b",
+  "source_ranges": [
+    [
+      1,
+      239
+    ]
+  ],
+  "learning_purpose": "특전예비군 편성·창설·해체 원고 대응 보완",
+  "style_version": "editorial-v1",
+  "deduplication_key": "DR-019|2e4e1a2954909f14b34528887b7978d291991ce184e551bd371a97ef64e6608b|full|coverage-review|editorial-v1",
+  "existing_diagram_hashes": [
+    {
+      "diagram_id": "DR-019-D01",
+      "svg": "022eb8f62b0a50af60a48c5f082e5df7cce883c840f1cac4d05f9cfe7acc6971",
+      "png": "99e36a153caa136ebbe9da2d252116e563db2f3b68f88ae2830f3548b32a835f",
+      "webp": "5b4c640d50dfb2962f6bf99caa06be396ab3f430df6437bafd98a8b3a30112b9"
+    },
+    {
+      "diagram_id": "DR-019-D02",
+      "svg": "b5ad76ea4f2f2323494257aa59e0b7b6f47fe196f9682d375af8c625a3cef39f",
+      "png": "ea9ca923356cb13c6c35d1c93443d0c446484d1c1923245e85d0389a67a6fbd2",
+      "webp": "9ef16e2797f5491d0dca34e7e6329f213c4643b12e9af2b70c0fcffd49bd32f5"
+    },
+    {
+      "diagram_id": "DR-019-D03",
+      "svg": "d9da9911e726b30b129c16f78aeb37c8cd096720602206b193803fa285ae936b",
+      "png": "e55e73f4f1f33342a83744077107b277945fd235c591c4eef86ce0ec8f4d36b9",
+      "webp": "bb0cce4d0221b77f4949bd3b63eacd8f30345c10912f7b08987082256bccfea9"
+    },
+    {
+      "diagram_id": "DR-019-D04",
+      "svg": "c2fa8cbb7bf4bbee79a09a7b2ed169385e5ab75c01b681e8cc5a70367cde5032",
+      "png": "a687df6a3ce12214161de647454c5147a5ccfcc0ded3e8b8b241f68f783bdff8",
+      "webp": "d313db75645601e340648001c4e58cca82f80ae840f9a929a1d2092e90164582"
+    },
+    {
+      "diagram_id": "DR-019-D05",
+      "svg": "d9a3c5fc073851b175609ef28e39a9f21797571ccb25dd76f47b88f2c41f77b0",
+      "png": "85cb2be3d9fe66365aeb2937fbc61912b28e341b6b526353eb9679e19293c1a7",
+      "webp": "93f6659347d22f9e68cc994571b915d730ce27709065ddde8056fb4c1b12f0d3"
+    }
+  ],
+  "existing_max": 5,
+  "changes": [
+    {
+      "diagram_id": "DR-019-D06",
+      "operation": "add",
+      "source_ranges": [
+        [
+          203,
+          207
+        ],
+        [
+          211,
+          215
+        ]
+      ],
+      "learning_purpose": "해체 판단 사유와 1년 기준 및 승인·통보 구분",
+      "deduplication_key": "DR-019|2e4e1a2954909f14b34528887b7978d291991ce184e551bd371a97ef64e6608b|203-207,211-215|해체 판단 사유와 1년 기준 및 승인·통보 구분|editorial-v1",
+      "before": null,
+      "source_delta": {
+        "lessonId": "DR-019",
+        "articleKey": "1-19",
+        "title": "특전예비군 해체 판단 기준",
+        "subtitle": "여성예비군부대의 해체 절차를 동일하게 적용한다.",
+        "layout": "equal",
+        "left": {
+          "title": "해체 판단 사유",
+          "subtitle": "제3항 · 제18조 절차 준용",
+          "items": [
+            {
+              "label": "사회적 물의",
+              "text": "사회적 물의가 있을 때",
+              "bold": false
+            },
+            {
+              "label": "훈련",
+              "text": "군기 저하 또는 참석률 저조",
+              "bold": false
+            },
+            {
+              "label": "편성기준",
+              "text": "부족한 기간이 1년 이상 지속",
+              "bold": true
+            },
+            {
+              "label": "그 밖의 사유",
+              "text": "그 밖에 필요하다고 판단할 때",
+              "bold": false
+            }
+          ]
+        },
+        "right": {
+          "title": "승인과 통보",
+          "subtitle": "수임군부대장의 판단",
+          "items": [
+            {
+              "label": "보고·승인",
+              "text": "수임군부대장 → 각 군 참모총장",
+              "bold": true
+            },
+            {
+              "label": "해체 결과",
+              "text": "승인 후 해체, 지방병무청장·지방자치단체장에게 통보",
+              "bold": false
+            }
+          ]
+        },
+        "sourceArticle": "조직·편성 훈령 제19조",
+        "sourceClauses": [
+          "제3항"
+        ],
+        "note": "창설·해체 승인: 모두 각 군 참모총장.",
+        "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000268674#J19-0:0",
+        "sourceVersion": "국방부훈령 제3104호",
+        "effectiveDate": "2025-11-14",
+        "evidence": [],
+        "scriptRef": "DR-019",
+        "scriptEvidence": {
+          "source_git_blob": "869f06a2c12804edccd9e7d040d3be5cb4d3273e",
+          "source_sha256": "2e4e1a2954909f14b34528887b7978d291991ce184e551bd371a97ef64e6608b",
+          "lines": [
+            203,
+            207,
+            211,
+            215
+          ],
+          "ranges": [
+            [
+              203,
+              207
+            ],
+            [
+              211,
+              215
+            ]
+          ]
+        }
+      },
+      "visual_qa": "pending",
+      "local_preview": {
+        "status": "visually_checked_independent_preview",
+        "width": 1600,
+        "height": 1120,
+        "svg_sha256": "cc606f0badb5fb9a703d9be75e032e6418321b4c8fa292a84b462c34937e371e",
+        "png_webp_pixel_equal": true,
+        "canonical_renderer": false,
+        "note": "독립 임시 미리보기의 실제 이미지 확인. 최종 조정자 렌더·QA는 별도 대기."
+      }
+    },
+    {
+      "diagram_id": "DR-019-D07",
+      "operation": "add",
+      "source_ranges": [
+        [
+          83,
+          93
+        ]
+      ],
+      "learning_purpose": "별표 16 지역대 본부 직책과 중대 인원 부족 시 편성 비교",
+      "deduplication_key": "DR-019|2e4e1a2954909f14b34528887b7978d291991ce184e551bd371a97ef64e6608b|83-93|별표 16 지역대 본부 직책과 중대 인원 부족 시 편성 비교|editorial-v1",
+      "before": null,
+      "source_delta": {
+        "lessonId": "DR-019",
+        "articleKey": "1-19",
+        "title": "지역대 본부와 중대의 인원 편성",
+        "subtitle": "별표 16의 직책별 인원과 인원 부족 시 편성을 비교한다.",
+        "layout": "equal",
+        "left": {
+          "title": "지역대 본부 7명",
+          "subtitle": "지휘부 2 · 지원반 3 · 통신반 2",
+          "items": [
+            {
+              "label": "지휘부",
+              "text": "지역대장: 소령·대위 / 부지역대장: 중위·대위",
+              "bold": false
+            },
+            {
+              "label": "지원반",
+              "text": "지원담당관 1명(원사·상사), 특전부사관 2명(중사·상사)",
+              "bold": false
+            },
+            {
+              "label": "통신반",
+              "text": "특전부사관 2명(중사·상사)",
+              "bold": false
+            }
+          ]
+        },
+        "right": {
+          "title": "중대 8~12명",
+          "subtitle": "인원이 부족한 경우",
+          "items": [
+            {
+              "label": "중대장 계급",
+              "text": "대위·중위 또는 원사·상사",
+              "bold": false
+            },
+            {
+              "label": "팀장·부팀장 외",
+              "text": "6~10명, 지원자 주특기 고려",
+              "bold": true
+            },
+            {
+              "label": "융통성 있는 편성",
+              "text": "특전반 2~6명, 의무반 1~2명, 통신반 1~2명",
+              "bold": false
+            }
+          ]
+        },
+        "sourceArticle": "조직·편성 훈령 제19조",
+        "sourceClauses": [
+          "제1항제5호",
+          "별표 16"
+        ],
+        "note": "계급 자원이 부족하면 지역대·중대 모두 2단계 아래 계급까지 편성 가능.",
+        "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000268674#J19-0:0",
+        "sourceVersion": "국방부훈령 제3104호",
+        "effectiveDate": "2025-11-14",
+        "evidence": [],
+        "scriptRef": "DR-019",
+        "scriptEvidence": {
+          "source_git_blob": "869f06a2c12804edccd9e7d040d3be5cb4d3273e",
+          "source_sha256": "2e4e1a2954909f14b34528887b7978d291991ce184e551bd371a97ef64e6608b",
+          "lines": [
+            83,
+            93
+          ],
+          "ranges": [
+            [
+              83,
+              93
+            ]
+          ]
+        }
+      },
+      "visual_qa": "pending",
+      "local_preview": {
+        "status": "visually_checked_independent_preview",
+        "width": 1600,
+        "height": 1120,
+        "svg_sha256": "6f94daddf9197392a3ab77960af9be3e9e03c160cc0d1a13fd89a26f9ce711c0",
+        "png_webp_pixel_equal": true,
+        "canonical_renderer": false,
+        "note": "독립 임시 미리보기의 실제 이미지 확인. 최종 조정자 렌더·QA는 별도 대기."
+      }
+    }
+  ],
+  "review_result": {
+    "script_blob_matches": true,
+    "content_review": "full_script_compared",
+    "existing_reuse": [
+      "DR-019-D01",
+      "DR-019-D02",
+      "DR-019-D03",
+      "DR-019-D04",
+      "DR-019-D05"
+    ],
+    "findings": [
+      "D01 편성 단위·7년차 이상·편성 제외·연령정년 초과·지원선발 요건 일치(19~63행).",
+      "D02 지원 서식·관리대대장 심사·2개월 전까지와 1개월 전 구분 일치(135~193행).",
+      "D03 관리 주체·지역대가 없는 경우·임기 2년·연임과 해체 준용 일치(97~107,203행).",
+      "D04 별표 15/16·피복 예산·계급 및 인원 부족 예외 유지(71~93행). D07은 직책별 계급과 중대 구성의 추가 비교 목적.",
+      "D05 창설 준비·행사 및 해체 승인·결과 통보 일치(117~215행). D06에 해체 판단 사유 및 편성기준 부족 1년 이상을 보강.",
+      "원고의 장비별 상세 수량은 기존 핵심 편성 도식의 학습 목적을 넘어서는 별표 세부 내역으로 별도 추가 도식화하지 않았다."
+    ],
+    "render_status": "pending_canonical",
+    "visual_qa": "pending_canonical",
+    "local_preview": "4장 중 해당 2장 독립 미리보기 확인, 1600×1120·PNG/WebP 픽셀 동일",
+    "canonical_completion": false
+  },
+  "status": "candidate_submitted_pending_render"
+}
