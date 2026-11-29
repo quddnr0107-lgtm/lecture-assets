@@ -3413,7 +3413,8 @@
         "military-service-act/production-evidence/exam80-generation-2/MS-094/006-publication-review.json",
         "military-service-act/production-evidence/exam80-generation-2/draft-batches/20261128-11/checkpoint-17-MS-094-coverage-drafts.json",
         "military-service-act/production-evidence/exam80-generation-2/MS-094/018-17bd5da595bfe18506623aab1b76c2a2a8e9035930b2442a2bcc26199b9f0654.json",
-        "military-service-act/production-evidence/exam80-generation-2/MS-094/019-correction-text-spec.json"
+        "military-service-act/production-evidence/exam80-generation-2/MS-094/019-correction-text-spec.json",
+        "military-service-act/production-evidence/exam80-generation-2/MS-094/020-parallel-C-partial-publication.json"
       ],
       "outcome": null,
       "changed_diagram_ids": [],
@@ -3422,7 +3423,18 @@
         "MS-094-D04-editorial-v1",
         "MS-094-D05-editorial-v1",
         "MS-094-D06-editorial-v1",
-        "MS-094-D07-editorial-v1"
+        "MS-094-D07-editorial-v1",
+        "MS-094-D08-editorial-v1",
+        "MS-094-D09-editorial-v1",
+        "MS-094-D11-editorial-v1",
+        "MS-094-D12-editorial-v1",
+        "MS-094-D13-editorial-v1",
+        "MS-094-D15-editorial-v1",
+        "MS-094-D16-editorial-v1",
+        "MS-094-D18-editorial-v1",
+        "MS-094-D19-editorial-v1",
+        "MS-094-D20-editorial-v1",
+        "MS-094-D21-editorial-v1"
       ],
       "previously_verified_existing_diagram_ids": [
         "MS-094-D01-editorial-v1",
@@ -3454,32 +3466,46 @@
       ],
       "script_fulltext_retrieved": true,
       "partial_publication": {
-        "published_supplements": 5,
-        "review_ref": "military-service-act/production-evidence/exam80-generation-2/MS-094/006-publication-review.json",
-        "remaining": "전체 원고 핵심 설명 누락 및 기존 도식 대응 최종 대조",
-        "published_asset_source_commit": "dad67d12bd8b421ba54e01dca0b421bbfbe13a16"
+        "published_supplements": 16,
+        "review_ref": "military-service-act/production-evidence/exam80-generation-2/MS-094/020-parallel-C-partial-publication.json",
+        "remaining": [
+          {
+            "id": "MS-094-D10-editorial-v1",
+            "lines": [
+              58,
+              64
+            ],
+            "reason": "전자문서 포함, 자격사항 있는 경우만 증명, 대체 편입 대상 4종 명시"
+          },
+          {
+            "id": "MS-094-D14-editorial-v1",
+            "lines": [
+              168,
+              176
+            ],
+            "reason": "무허가 기관 변경과 기관 퇴직 조건 명확히 분리"
+          },
+          {
+            "id": "MS-094-D17-editorial-v1",
+            "lines": [
+              264,
+              276
+            ],
+            "reason": "대령 이상 현역장교, 4급 이상 공무원 직종 표시"
+          }
+        ],
+        "full_lecture_complete": false
       },
       "pending_draft_targets": [
-        "MS-094-D08-editorial-v1",
-        "MS-094-D09-editorial-v1",
         "MS-094-D10-editorial-v1",
-        "MS-094-D11-editorial-v1",
-        "MS-094-D12-editorial-v1",
-        "MS-094-D13-editorial-v1",
         "MS-094-D14-editorial-v1",
-        "MS-094-D15-editorial-v1",
-        "MS-094-D16-editorial-v1",
-        "MS-094-D17-editorial-v1",
-        "MS-094-D18-editorial-v1",
-        "MS-094-D19-editorial-v1",
-        "MS-094-D20-editorial-v1",
-        "MS-094-D21-editorial-v1"
+        "MS-094-D17-editorial-v1"
       ],
       "published_diagram_claim_review": {
         "status": "verified",
-        "reviewed_date_kst": "2026-11-28",
-        "page_count": 7,
-        "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-056-110.json",
+        "reviewed_date_kst": "2026-11-29",
+        "page_count": 18,
+        "audit": "military-service-act/production-evidence/exam80-generation-2/MS-094/020-parallel-C-partial-publication.json",
         "full_script_coverage_completed_by_this_review": false
       },
       "current_draft_snapshot": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/active-drafts-current.json",
@@ -3516,7 +3542,17 @@
         }
       ],
       "correction_text_spec": "military-service-act/production-evidence/exam80-generation-2/MS-094/019-correction-text-spec.json",
-      "partition_id": "C"
+      "partition_id": "C",
+      "parallel_consumed_bundles": [
+        {
+          "worker_id": "C",
+          "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+          "bundle_commit": "07a766087675c20bd4f6d24513abd7c3a1ed3da0",
+          "bundle_path": "military-service-act/parallel/results/C/MS-094/C-20261129-1841-01/bundle.json",
+          "bundle_sha256": "5988bfabfbef0c3c88a189a057d79b8603e3ff523e9ffab50b72704a97c03c24",
+          "publication_evidence": "military-service-act/production-evidence/exam80-generation-2/MS-094/020-parallel-C-partial-publication.json"
+        }
+      ]
     },
     {
       "lecture_id": "MS-095",
@@ -6060,17 +6096,15 @@
     "current_snapshot": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/active-drafts-current.json"
   },
   "last_publication_checkpoint": {
-    "date_kst": "2026-11-28",
+    "date_kst": "2026-11-29",
     "lecture_ids": [
-      "MS-065",
-      "MS-109"
+      "MS-094"
     ],
-    "published_new": 3,
+    "published_new": 11,
     "published_corrections": 0,
     "completed_lectures": [],
     "evidence_refs": [
-      "military-service-act/production-evidence/exam80-generation-2/MS-065/014-publication-review.json",
-      "military-service-act/production-evidence/exam80-generation-2/MS-109/014-publication-review.json"
+      "military-service-act/production-evidence/exam80-generation-2/MS-094/020-parallel-C-partial-publication.json"
     ]
   },
   "last_coverage_checkpoint": {

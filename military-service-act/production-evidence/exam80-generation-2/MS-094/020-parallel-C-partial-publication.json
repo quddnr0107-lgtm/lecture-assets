@@ -1,0 +1,487 @@
+{
+  "schema_version": 1,
+  "worker_id": "C",
+  "coordinator": "A",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "lecture_id": "MS-094",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_58.txt",
+  "script_git_blob_sha": "a4302771d25f6aeaa0c197145c1748d4360e184e",
+  "script_sha256": "c8035d8561e76b4f7c9f3738367683b749b806f3e997e78292f9d26a830173ea",
+  "bundle_commit": "07a766087675c20bd4f6d24513abd7c3a1ed3da0",
+  "bundle_path": "military-service-act/parallel/results/C/MS-094/C-20261129-1841-01/bundle.json",
+  "bundle_sha256": "5988bfabfbef0c3c88a189a057d79b8603e3ff523e9ffab50b72704a97c03c24",
+  "publication_parent": "169769ed89cc035f2695e364018def0d47b48f25",
+  "lease_at_seal_verified": true,
+  "coordinator_lease_verified": true,
+  "coverage_evidence": {
+    "line_count": 305,
+    "verified_existing_diagram_ids": [
+      "MS-094-D01-editorial-v1",
+      "MS-094-D02-editorial-v1",
+      "MS-094-D03-editorial-v1",
+      "MS-094-D04-editorial-v1",
+      "MS-094-D05-editorial-v1",
+      "MS-094-D06-editorial-v1",
+      "MS-094-D07-editorial-v1"
+    ],
+    "review": "원고 1~305행 전 범위 읽고 공개 7장 및 활성초안 14장 의미 대조. 11장은 실제 WebP 화면 재검수 및 원본 해시 일치. 세 장은 조건·직종 명확화 필요.",
+    "source_ranges": [
+      {
+        "id": "MS-094-D08-editorial-v1",
+        "lines": [
+          [
+            42,
+            54
+          ]
+        ]
+      },
+      {
+        "id": "MS-094-D09-editorial-v1",
+        "lines": [
+          [
+            42,
+            56
+          ]
+        ]
+      },
+      {
+        "id": "MS-094-D11-editorial-v1",
+        "lines": [
+          [
+            68,
+            120
+          ]
+        ]
+      },
+      {
+        "id": "MS-094-D12-editorial-v1",
+        "lines": [
+          [
+            130,
+            132
+          ]
+        ]
+      },
+      {
+        "id": "MS-094-D13-editorial-v1",
+        "lines": [
+          [
+            168,
+            170
+          ]
+        ]
+      },
+      {
+        "id": "MS-094-D15-editorial-v1",
+        "lines": [
+          [
+            240,
+            242
+          ]
+        ]
+      },
+      {
+        "id": "MS-094-D16-editorial-v1",
+        "lines": [
+          [
+            218,
+            238
+          ]
+        ]
+      },
+      {
+        "id": "MS-094-D18-editorial-v1",
+        "lines": [
+          [
+            168,
+            174
+          ],
+          [
+            278,
+            284
+          ]
+        ]
+      },
+      {
+        "id": "MS-094-D19-editorial-v1",
+        "lines": [
+          [
+            174,
+            190
+          ],
+          [
+            238,
+            244
+          ]
+        ]
+      },
+      {
+        "id": "MS-094-D20-editorial-v1",
+        "lines": [
+          [
+            124,
+            132
+          ]
+        ]
+      },
+      {
+        "id": "MS-094-D21-editorial-v1",
+        "lines": [
+          [
+            178,
+            178
+          ]
+        ]
+      }
+    ],
+    "remaining": [
+      {
+        "id": "MS-094-D10-editorial-v1",
+        "lines": [
+          58,
+          64
+        ],
+        "reason": "전자문서 포함, 자격사항 있는 경우만 증명, 대체 편입 대상 4종 명시"
+      },
+      {
+        "id": "MS-094-D14-editorial-v1",
+        "lines": [
+          168,
+          176
+        ],
+        "reason": "무허가 기관 변경과 기관 퇴직 조건 명확히 분리"
+      },
+      {
+        "id": "MS-094-D17-editorial-v1",
+        "lines": [
+          264,
+          276
+        ],
+        "reason": "대령 이상 현역장교, 4급 이상 공무원 직종 표시"
+      }
+    ],
+    "prior_review": "military-service-act/production-evidence/exam80-generation-2/MS-094/018-17bd5da595bfe18506623aab1b76c2a2a8e9035930b2442a2bcc26199b9f0654.json"
+  },
+  "visual_qa": {
+    "status": "pass_for_11_unchanged_assets",
+    "method": "실제 기존 WebP 11개 화면 직접 확인, VP8L header 1600×1120, SVG 및 WebP 각각 원본 SHA-256/byte length 재계산 및 스냅샷 일치. 변경 없는 파일 재렌더 불필요.",
+    "pages": [
+      {
+        "id": "MS-094-D08-editorial-v1",
+        "source_line_spans": [
+          [
+            42,
+            54
+          ]
+        ],
+        "rendered_visual": "pass: current actual WebP inspected; no clipping or overlap, readable Korean",
+        "artifacts": {
+          "svg": {
+            "sha256": "e974178030c5312820265bc1ee10c1ca69e7463d67801796def6e60f1b5ad388",
+            "git_blob_sha": "f4c32fb20f8cee548aff8854ab13e91cd998070b",
+            "bytes": 4579,
+            "source_path": "military-service-act/production-evidence/exam80-generation-2/draft-batches/20261128-11/MS-094/religion-selection-criteria.svg"
+          },
+          "webp": {
+            "sha256": "e47c34780797ec88b7d6611ec841ba5c1fae4d05dc219b0a71a0e7e3675cd167",
+            "git_blob_sha": "c26c890cd06437ad1f89cffa013ddf1b120d9624",
+            "bytes": 35146,
+            "source_path": "military-service-act/production-evidence/exam80-generation-2/draft-batches/20261128-11/MS-094/religion-selection-criteria.webp"
+          }
+        }
+      },
+      {
+        "id": "MS-094-D09-editorial-v1",
+        "source_line_spans": [
+          [
+            42,
+            56
+          ]
+        ],
+        "rendered_visual": "pass: current actual WebP inspected; no clipping or overlap, readable Korean",
+        "artifacts": {
+          "svg": {
+            "sha256": "a6dcb20053d46964831db4e3958ee0987030e5e479a5e468ef5a1e7bee5fc91e",
+            "git_blob_sha": "6322bc822f9f587b06bb170b6017c290c5ba05bd",
+            "bytes": 4882,
+            "source_path": "military-service-act/production-evidence/exam80-generation-2/draft-batches/20261128-11/MS-094/chaplain-selection.svg"
+          },
+          "webp": {
+            "sha256": "62a0938738eb9c2df788e80bac5f7c7fd2c9353f0285c6c00ecd4702d84afd55",
+            "git_blob_sha": "3e15998594d120adf4bfd096c43c57b26123d0c7",
+            "bytes": 37026,
+            "source_path": "military-service-act/production-evidence/exam80-generation-2/draft-batches/20261128-11/MS-094/chaplain-selection.webp"
+          }
+        }
+      },
+      {
+        "id": "MS-094-D11-editorial-v1",
+        "source_line_spans": [
+          [
+            68,
+            120
+          ]
+        ],
+        "rendered_visual": "pass: current actual WebP inspected; no clipping or overlap, readable Korean",
+        "artifacts": {
+          "svg": {
+            "sha256": "99768088fe2729667d01726ba2f6c63423ca74f199c8b07a1b96344d5bce03a9",
+            "git_blob_sha": "70fc2afe13855bd90cc381a702fb477e03293d16",
+            "bytes": 5052,
+            "source_path": "military-service-act/production-evidence/exam80-generation-2/draft-batches/20261128-11/MS-094/candidate-eligibility.svg"
+          },
+          "webp": {
+            "sha256": "5a917395fa474005fda7d94202860e8d47773331ae58b87cded5160fbba57a6e",
+            "git_blob_sha": "78e3ea4548c6ae30cb76805304cf436be9cb3fd8",
+            "bytes": 41780,
+            "source_path": "military-service-act/production-evidence/exam80-generation-2/draft-batches/20261128-11/MS-094/candidate-eligibility.webp"
+          }
+        }
+      },
+      {
+        "id": "MS-094-D12-editorial-v1",
+        "source_line_spans": [
+          [
+            130,
+            132
+          ]
+        ],
+        "rendered_visual": "pass: current actual WebP inspected; no clipping or overlap, readable Korean",
+        "artifacts": {
+          "svg": {
+            "sha256": "c90a0ad91ef9013ff348a9f58118e72dc374a7478a787daaa3fc73d381523cb0",
+            "git_blob_sha": "2f7c2d42c32d36cbe0888cc8ba4e98d6f37f32d4",
+            "bytes": 5408,
+            "source_path": "military-service-act/production-evidence/exam80-generation-2/draft-batches/20261128-11/MS-094/candidate-selection-followup.svg"
+          },
+          "webp": {
+            "sha256": "131f70beb259f47637be81f8081513ef40dfd247a30405b4233f239a860e7593",
+            "git_blob_sha": "4fcfbc50f51d0d461ad7db05fded59539503f5c8",
+            "bytes": 40072,
+            "source_path": "military-service-act/production-evidence/exam80-generation-2/draft-batches/20261128-11/MS-094/candidate-selection-followup.webp"
+          }
+        }
+      },
+      {
+        "id": "MS-094-D13-editorial-v1",
+        "source_line_spans": [
+          [
+            168,
+            170
+          ]
+        ],
+        "rendered_visual": "pass: current actual WebP inspected; no clipping or overlap, readable Korean",
+        "artifacts": {
+          "svg": {
+            "sha256": "0fb2590269f534001628b999b5f8bc08013916e614ad4508ef00b32eac25b432",
+            "git_blob_sha": "a4fbcd111b2f967f8af85cc07b9fde36b5d8d445",
+            "bytes": 5410,
+            "source_path": "military-service-act/production-evidence/exam80-generation-2/draft-batches/20261128-11/MS-094/candidate-change-notification.svg"
+          },
+          "webp": {
+            "sha256": "25416025606f1045a395550b556ddbe36a61a310a711578f8adf9e82b38b1286",
+            "git_blob_sha": "d9f6b98eae3afe713d2d1a8d0abebf653a8c91ea",
+            "bytes": 40820,
+            "source_path": "military-service-act/production-evidence/exam80-generation-2/draft-batches/20261128-11/MS-094/candidate-change-notification.webp"
+          }
+        }
+      },
+      {
+        "id": "MS-094-D15-editorial-v1",
+        "source_line_spans": [
+          [
+            240,
+            242
+          ]
+        ],
+        "rendered_visual": "pass: current actual WebP inspected; no clipping or overlap, readable Korean",
+        "artifacts": {
+          "svg": {
+            "sha256": "497c0649e2e1d51ead478e63621c397413d39cfc05ec05615d1525e6015d5842",
+            "git_blob_sha": "66abcb33259cbcc4d3c41f0dced658bf602285d0",
+            "bytes": 5868,
+            "source_path": "military-service-act/production-evidence/exam80-generation-2/draft-batches/20261128-11/MS-094/officer-entry-timeline.svg"
+          },
+          "webp": {
+            "sha256": "7a71a75f07699700863012544cecdcb9f0b2d396e12974be3fa25268c0210c77",
+            "git_blob_sha": "63e6ecbe809322c58252df01cd596c771e0d6c21",
+            "bytes": 51140,
+            "source_path": "military-service-act/production-evidence/exam80-generation-2/draft-batches/20261128-11/MS-094/officer-entry-timeline.webp"
+          }
+        }
+      },
+      {
+        "id": "MS-094-D16-editorial-v1",
+        "source_line_spans": [
+          [
+            218,
+            238
+          ]
+        ],
+        "rendered_visual": "pass: current actual WebP inspected; no clipping or overlap, readable Korean",
+        "artifacts": {
+          "svg": {
+            "sha256": "5ebafd4bf877944a4a796d9aa6aad218a18335df6823c0efcb33fb2086d9bd11",
+            "git_blob_sha": "a8a4c19beb8a9e382334f032912d563c7336e735",
+            "bytes": 5079,
+            "source_path": "military-service-act/production-evidence/exam80-generation-2/draft-batches/20261128-11/MS-094/returned-candidate-reexamination.svg"
+          },
+          "webp": {
+            "sha256": "d5f6aae305291e59c321163efdf90df38d1e3e3700a1a86627c88d70735a8676",
+            "git_blob_sha": "34e39bec4b325fb8b246f726e887a381a730f152",
+            "bytes": 42580,
+            "source_path": "military-service-act/production-evidence/exam80-generation-2/draft-batches/20261128-11/MS-094/returned-candidate-reexamination.webp"
+          }
+        }
+      },
+      {
+        "id": "MS-094-D18-editorial-v1",
+        "source_line_spans": [
+          [
+            168,
+            174
+          ],
+          [
+            278,
+            284
+          ]
+        ],
+        "rendered_visual": "pass: current actual WebP inspected; no clipping or overlap, readable Korean",
+        "artifacts": {
+          "svg": {
+            "sha256": "c97fabe7c9f51db32d4c669691948b14ccb791aaad378ec6a7593dff192d8205",
+            "git_blob_sha": "e14c2fbc8c9c7cee9716866587d1192e3744cd78",
+            "bytes": 5068,
+            "source_path": "military-service-act/production-evidence/exam80-generation-2/draft-batches/20261128-11/MS-094/candidate-to-officer-selection.svg"
+          },
+          "webp": {
+            "sha256": "995e2e0b56e0618e7cf3fb2610ebb45ac5fa8bf043a911ee86c34b4e981cd94f",
+            "git_blob_sha": "e3bbe1bfcc2df2105f30a7badc8267b8a29c4de7",
+            "bytes": 39356,
+            "source_path": "military-service-act/production-evidence/exam80-generation-2/draft-batches/20261128-11/MS-094/candidate-to-officer-selection.webp"
+          }
+        }
+      },
+      {
+        "id": "MS-094-D19-editorial-v1",
+        "source_line_spans": [
+          [
+            174,
+            190
+          ],
+          [
+            238,
+            244
+          ]
+        ],
+        "rendered_visual": "pass: current actual WebP inspected; no clipping or overlap, readable Korean",
+        "artifacts": {
+          "svg": {
+            "sha256": "3d25a66ac2943802db24e7a594e2aa5321440477814e4535f8540cd8d04fadb5",
+            "git_blob_sha": "3ffa9405cf6bd082379c3ab3c3ceda37c81814f1",
+            "bytes": 4909,
+            "source_path": "military-service-act/production-evidence/exam80-generation-2/draft-batches/20261128-11/MS-094/officer-training-and-records.svg"
+          },
+          "webp": {
+            "sha256": "faf7857cb3c88c73f9c449b31a47fa6d95604952710181c35370788c6b2384c4",
+            "git_blob_sha": "2aaa9dd0ebba690684d135e26b6f499ac379d3e4",
+            "bytes": 45212,
+            "source_path": "military-service-act/production-evidence/exam80-generation-2/draft-batches/20261128-11/MS-094/officer-training-and-records.webp"
+          }
+        }
+      },
+      {
+        "id": "MS-094-D20-editorial-v1",
+        "source_line_spans": [
+          [
+            124,
+            132
+          ]
+        ],
+        "rendered_visual": "pass: current actual WebP inspected; no clipping or overlap, readable Korean",
+        "artifacts": {
+          "svg": {
+            "sha256": "bef427a9c3853dd819c338af5fb1affdff3102571950650d7ceea33b8014dd53",
+            "git_blob_sha": "341336f7ab9a9ba46295d380e4ba034514cd022d",
+            "bytes": 5036,
+            "source_path": "military-service-act/production-evidence/exam80-generation-2/draft-batches/20261128-11/MS-094/candidate-application-documents.svg"
+          },
+          "webp": {
+            "sha256": "6dede35cde3da821931e368d9e421fbc58a66f80c84ed3f6c5a21318e686c10b",
+            "git_blob_sha": "6dfbeed1e56a38fc408da87fbcccbc648211c47b",
+            "bytes": 40292,
+            "source_path": "military-service-act/production-evidence/exam80-generation-2/draft-batches/20261128-11/MS-094/candidate-application-documents.webp"
+          }
+        }
+      },
+      {
+        "id": "MS-094-D21-editorial-v1",
+        "source_line_spans": [
+          [
+            178,
+            178
+          ]
+        ],
+        "rendered_visual": "pass: current actual WebP inspected; no clipping or overlap, readable Korean",
+        "artifacts": {
+          "svg": {
+            "sha256": "bf598bb8a46acfe45f4086977be5af95cdd9ff767f0a7adcfb399bc3f48e1a88",
+            "git_blob_sha": "8e920fa3062a28a4d43f386c3b4e8d0804f2bde2",
+            "bytes": 4229,
+            "source_path": "military-service-act/production-evidence/exam80-generation-2/draft-batches/20261128-11/MS-094/non-illness-discharge.svg"
+          },
+          "webp": {
+            "sha256": "73a00850ab5952a1a1a46fba4450f40db69d1bc38a2abe548beacb5f47c0f326",
+            "git_blob_sha": "818bfca9fd9be0da2683cdc83efdae140f85b6bd",
+            "bytes": 33722,
+            "source_path": "military-service-act/production-evidence/exam80-generation-2/draft-batches/20261128-11/MS-094/non-illness-discharge.webp"
+          }
+        }
+      }
+    ]
+  },
+  "coordinator_verification": "22 staged files independently checked SHA256, byte count, exact Git blob; WebP VP8L 1600×1120; source pinned SHA verified. Worker visual QA retained.",
+  "new_diagram_ids": [
+    "MS-094-D08-editorial-v1",
+    "MS-094-D09-editorial-v1",
+    "MS-094-D11-editorial-v1",
+    "MS-094-D12-editorial-v1",
+    "MS-094-D13-editorial-v1",
+    "MS-094-D15-editorial-v1",
+    "MS-094-D16-editorial-v1",
+    "MS-094-D18-editorial-v1",
+    "MS-094-D19-editorial-v1",
+    "MS-094-D20-editorial-v1",
+    "MS-094-D21-editorial-v1"
+  ],
+  "full_lecture_complete": false,
+  "remaining": [
+    {
+      "id": "MS-094-D10-editorial-v1",
+      "lines": [
+        58,
+        64
+      ],
+      "reason": "전자문서 포함, 자격사항 있는 경우만 증명, 대체 편입 대상 4종 명시"
+    },
+    {
+      "id": "MS-094-D14-editorial-v1",
+      "lines": [
+        168,
+        176
+      ],
+      "reason": "무허가 기관 변경과 기관 퇴직 조건 명확히 분리"
+    },
+    {
+      "id": "MS-094-D17-editorial-v1",
+      "lines": [
+        264,
+        276
+      ],
+      "reason": "대령 이상 현역장교, 4급 이상 공무원 직종 표시"
+    }
+  ]
+}
