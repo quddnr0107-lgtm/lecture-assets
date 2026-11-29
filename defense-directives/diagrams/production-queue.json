@@ -3,7 +3,7 @@
   "subject": "defense-directives",
   "subject_name": "훈령",
   "created_at": "2026-11-27T10:25:00+09:00",
-  "updated_at": "2026-11-29T12:30:53+09:00",
+  "updated_at": "2026-11-29T13:28:19+09:00",
   "purpose": "제80회 기존 강의 스크립트 78편에 도식을 맞추고, 스크립트에 있는 학습 목적 중 필요한 내용만 보강한다.",
   "baseline": {
     "status": "files_completed",
@@ -66,32 +66,59 @@
     ]
   },
   "state": {
-    "active_run": null,
+    "active_run": {
+      "id": "dr-20261129-132819-next",
+      "status": "rendering_requested",
+      "started_at": "2026-11-29T13:28:19+09:00",
+      "lease_expires_at": "2026-11-29T15:28:19+09:00",
+      "lesson_ids": [
+        "DR-044",
+        "DR-055",
+        "DR-066"
+      ],
+      "diagram_ids": [
+        "DR-044-D06",
+        "DR-055-D05",
+        "DR-066-D01",
+        "DR-055-D02"
+      ]
+    },
     "last_successful_run": {
-      "id": "dr-20261129-123053-visual",
+      "id": "dr-20261129-132819-visual",
       "status": "visual_checkpoint_completed",
-      "started_at": "2026-11-29T12:30:53+09:00",
-      "completed_at": "2026-11-29T12:30:53+09:00",
-      "new_diagrams_confirmed": 2,
+      "started_at": "2026-11-29T13:28:19+09:00",
+      "completed_at": "2026-11-29T13:28:19+09:00",
+      "new_diagrams_confirmed": 6,
       "revised_diagrams_confirmed": 4,
-      "final_targeted_passed": 6,
+      "final_targeted_passed": 10,
       "completed_reviews": 0,
       "visual_reviewed": [
-        "DR-057-D04",
-        "DR-057-D12",
-        "DR-057-D14",
-        "DR-038-D04",
-        "DR-019-D03",
-        "DR-035-D05"
+        "DR-044-D03",
+        "DR-044-D04",
+        "DR-044-D05",
+        "DR-044-D06",
+        "DR-044-D07",
+        "DR-055-D01",
+        "DR-055-D03",
+        "DR-055-D04",
+        "DR-055-D05",
+        "DR-055-D06",
+        "DR-066-D01",
+        "DR-066-D03",
+        "DR-066-D04",
+        "DR-044-D01",
+        "DR-044-D02",
+        "DR-055-D02",
+        "DR-066-D02"
       ],
-      "asset_commit": "da7e29b6342b28548c13833d6b6909f60f8cdc7a",
+      "asset_commit": "dea24a45432800f4884517521ba813806ac40334",
       "remaining_reviews": 17,
-      "review_record": "defense-directives/diagrams/reviews/dr-20261129-123053-visual.json"
+      "review_record": "defense-directives/diagrams/reviews/dr-20261129-132819-visual.json"
     },
     "coverage_reviews_total": 78,
     "coverage_reviews_queued": 17,
     "coverage_reviews_completed": 61,
-    "confirmed_production_jobs": 224,
+    "confirmed_production_jobs": 234,
     "diagrams_added_after_baseline": 79,
     "diagrams_revised_after_baseline": 153,
     "script_bindings_verified": 78,
@@ -107,9 +134,9 @@
       "visual_review": "3 rendered PNGs visually checked: no clipping or overlap"
     },
     "production_jobs_queued": 0,
-    "production_jobs_qa": 13,
-    "production_jobs_completed": 224,
-    "production_jobs_running": 13,
+    "production_jobs_qa": 0,
+    "production_jobs_completed": 234,
+    "production_jobs_running": 4,
     "full_audit": {
       "id": "dr-full-audit-20261128",
       "status": "in_progress",
@@ -16513,7 +16540,7 @@
           ]
         }
       ],
-      "status": "qa",
+      "status": "completed",
       "claimed_by": null,
       "claimed_at": null,
       "lease_expires_at": null,
@@ -16536,7 +16563,10 @@
       ],
       "layout_errors": [],
       "png_webp_pixel_equal": true,
-      "visual_review": "pending"
+      "visual_review": "passed_no_clipping_overlap",
+      "content_review": "passed_for_targeted_scope",
+      "review_record": "defense-directives/diagrams/reviews/dr-20261129-132819-visual.json",
+      "completed_at": "2026-11-29T13:28:19+09:00"
     },
     {
       "id": "DR-044-D04-script-123053-precision",
@@ -16565,7 +16595,7 @@
           ]
         }
       ],
-      "status": "qa",
+      "status": "completed",
       "claimed_by": null,
       "claimed_at": null,
       "lease_expires_at": null,
@@ -16588,7 +16618,10 @@
       ],
       "layout_errors": [],
       "png_webp_pixel_equal": true,
-      "visual_review": "pending"
+      "visual_review": "passed_no_clipping_overlap",
+      "content_review": "passed_for_targeted_scope",
+      "review_record": "defense-directives/diagrams/reviews/dr-20261129-132819-visual.json",
+      "completed_at": "2026-11-29T13:28:19+09:00"
     },
     {
       "id": "DR-044-D05-script-123053-precision",
@@ -16618,7 +16651,7 @@
           ]
         }
       ],
-      "status": "qa",
+      "status": "completed",
       "claimed_by": null,
       "claimed_at": null,
       "lease_expires_at": null,
@@ -16641,7 +16674,10 @@
       ],
       "layout_errors": [],
       "png_webp_pixel_equal": true,
-      "visual_review": "pending"
+      "visual_review": "passed_no_clipping_overlap",
+      "content_review": "passed_for_targeted_scope",
+      "review_record": "defense-directives/diagrams/reviews/dr-20261129-132819-visual.json",
+      "completed_at": "2026-11-29T13:28:19+09:00"
     },
     {
       "id": "DR-044-D06-script-123053-precision",
@@ -16669,7 +16705,7 @@
           ]
         }
       ],
-      "status": "qa",
+      "status": "superseded",
       "claimed_by": null,
       "claimed_at": null,
       "lease_expires_at": null,
@@ -16692,7 +16728,11 @@
       ],
       "layout_errors": [],
       "png_webp_pixel_equal": true,
-      "visual_review": "pending"
+      "visual_review": "passed_no_clipping_overlap",
+      "content_review": "revision_required",
+      "review_record": "defense-directives/diagrams/reviews/dr-20261129-132819-visual.json",
+      "completed_at": null,
+      "superseded_reason": "205·211·213행의 소집부대 정의에 시험 핵심 계획명 누락"
     },
     {
       "id": "DR-044-D07-script-123053-precision",
@@ -16719,7 +16759,7 @@
           ]
         }
       ],
-      "status": "qa",
+      "status": "completed",
       "claimed_by": null,
       "claimed_at": null,
       "lease_expires_at": null,
@@ -16742,7 +16782,10 @@
       ],
       "layout_errors": [],
       "png_webp_pixel_equal": true,
-      "visual_review": "pending"
+      "visual_review": "passed_no_clipping_overlap",
+      "content_review": "passed_for_targeted_scope",
+      "review_record": "defense-directives/diagrams/reviews/dr-20261129-132819-visual.json",
+      "completed_at": "2026-11-29T13:28:19+09:00"
     },
     {
       "id": "DR-055-D01-script-123053-precision",
@@ -16768,7 +16811,7 @@
           ]
         }
       ],
-      "status": "qa",
+      "status": "completed",
       "claimed_by": null,
       "claimed_at": null,
       "lease_expires_at": null,
@@ -16791,7 +16834,10 @@
       ],
       "layout_errors": [],
       "png_webp_pixel_equal": true,
-      "visual_review": "pending"
+      "visual_review": "passed_no_clipping_overlap",
+      "content_review": "passed_for_targeted_scope",
+      "review_record": "defense-directives/diagrams/reviews/dr-20261129-132819-visual.json",
+      "completed_at": "2026-11-29T13:28:19+09:00"
     },
     {
       "id": "DR-055-D03-script-123053-precision",
@@ -16819,7 +16865,7 @@
           ]
         }
       ],
-      "status": "qa",
+      "status": "completed",
       "claimed_by": null,
       "claimed_at": null,
       "lease_expires_at": null,
@@ -16842,7 +16888,10 @@
       ],
       "layout_errors": [],
       "png_webp_pixel_equal": true,
-      "visual_review": "pending"
+      "visual_review": "passed_no_clipping_overlap",
+      "content_review": "passed_for_targeted_scope",
+      "review_record": "defense-directives/diagrams/reviews/dr-20261129-132819-visual.json",
+      "completed_at": "2026-11-29T13:28:19+09:00"
     },
     {
       "id": "DR-055-D04-script-123053-precision",
@@ -16868,7 +16917,7 @@
           ]
         }
       ],
-      "status": "qa",
+      "status": "completed",
       "claimed_by": null,
       "claimed_at": null,
       "lease_expires_at": null,
@@ -16891,7 +16940,10 @@
       ],
       "layout_errors": [],
       "png_webp_pixel_equal": true,
-      "visual_review": "pending"
+      "visual_review": "passed_no_clipping_overlap",
+      "content_review": "passed_for_targeted_scope",
+      "review_record": "defense-directives/diagrams/reviews/dr-20261129-132819-visual.json",
+      "completed_at": "2026-11-29T13:28:19+09:00"
     },
     {
       "id": "DR-055-D05-script-123053-precision",
@@ -16917,7 +16969,7 @@
           ]
         }
       ],
-      "status": "qa",
+      "status": "superseded",
       "claimed_by": null,
       "claimed_at": null,
       "lease_expires_at": null,
@@ -16940,7 +16992,11 @@
       ],
       "layout_errors": [],
       "png_webp_pixel_equal": true,
-      "visual_review": "pending"
+      "visual_review": "passed_no_clipping_overlap",
+      "content_review": "revision_required",
+      "review_record": "defense-directives/diagrams/reviews/dr-20261129-132819-visual.json",
+      "completed_at": null,
+      "superseded_reason": "166행의 사격훈련 한정 안전조치·지도 통제 범위 표시 필요"
     },
     {
       "id": "DR-055-D06-script-123053-precision",
@@ -16967,7 +17023,7 @@
           ]
         }
       ],
-      "status": "qa",
+      "status": "completed",
       "claimed_by": null,
       "claimed_at": null,
       "lease_expires_at": null,
@@ -16990,7 +17046,10 @@
       ],
       "layout_errors": [],
       "png_webp_pixel_equal": true,
-      "visual_review": "pending"
+      "visual_review": "passed_no_clipping_overlap",
+      "content_review": "passed_for_targeted_scope",
+      "review_record": "defense-directives/diagrams/reviews/dr-20261129-132819-visual.json",
+      "completed_at": "2026-11-29T13:28:19+09:00"
     },
     {
       "id": "DR-066-D01-script-123053-precision",
@@ -17022,7 +17081,7 @@
           ]
         }
       ],
-      "status": "qa",
+      "status": "superseded",
       "claimed_by": null,
       "claimed_at": null,
       "lease_expires_at": null,
@@ -17045,7 +17104,11 @@
       ],
       "layout_errors": [],
       "png_webp_pixel_equal": true,
-      "visual_review": "pending"
+      "visual_review": "passed_no_clipping_overlap",
+      "content_review": "revision_required",
+      "review_record": "defense-directives/diagrams/reviews/dr-20261129-132819-visual.json",
+      "completed_at": null,
+      "superseded_reason": "97~101행의 제4호 예비시간 사용을 제2호 훈련 지속 불가와 별도 표시 필요"
     },
     {
       "id": "DR-066-D03-script-123053-precision",
@@ -17072,7 +17135,7 @@
           ]
         }
       ],
-      "status": "qa",
+      "status": "completed",
       "claimed_by": null,
       "claimed_at": null,
       "lease_expires_at": null,
@@ -17095,7 +17158,10 @@
       ],
       "layout_errors": [],
       "png_webp_pixel_equal": true,
-      "visual_review": "pending"
+      "visual_review": "passed_no_clipping_overlap",
+      "content_review": "passed_for_targeted_scope",
+      "review_record": "defense-directives/diagrams/reviews/dr-20261129-132819-visual.json",
+      "completed_at": "2026-11-29T13:28:19+09:00"
     },
     {
       "id": "DR-066-D04-script-123053-precision",
@@ -17127,7 +17193,7 @@
           ]
         }
       ],
-      "status": "qa",
+      "status": "completed",
       "claimed_by": null,
       "claimed_at": null,
       "lease_expires_at": null,
@@ -17150,7 +17216,147 @@
       ],
       "layout_errors": [],
       "png_webp_pixel_equal": true,
-      "visual_review": "pending"
+      "visual_review": "passed_no_clipping_overlap",
+      "content_review": "passed_for_targeted_scope",
+      "review_record": "defense-directives/diagrams/reviews/dr-20261129-132819-visual.json",
+      "completed_at": "2026-11-29T13:28:19+09:00"
+    },
+    {
+      "id": "DR-044-D06-script-132819-precision",
+      "lesson_id": "DR-044",
+      "type": "script_alignment_revision",
+      "diagram_id": "DR-044-D06",
+      "learning_objective": "자원관리부대·소집부대·원격교육 — 205·211·213행의 소집부대 정의에 시험 핵심 계획명 누락",
+      "script_ref": "DR-044",
+      "script_section": "191,201,205,209,211,213,217,227",
+      "script_sha256": "0206905eb062e524f80223e7a012eef9608ecf3d66b9d9d97cb9f52582b9a935",
+      "design_version": "editorial-v1",
+      "deduplication_key": "DR-044|0206905eb062e524f80223e7a012eef9608ecf3d66b9d9d97cb9f52582b9a935|191,201,205,209,211,213,217,227|자원관리부대·소집부대·원격교육 — 205·211·213행의 소집부대 정의에 시험 핵심 계획명 누락|editorial-v1",
+      "evidence": [
+        {
+          "source_path": "docs/merged-lectures/훈령/본훈_2-2.txt",
+          "source_git_blob": "2df67c82efdd9706bb32375ef99c6536575348de",
+          "source_sha256": "0206905eb062e524f80223e7a012eef9608ecf3d66b9d9d97cb9f52582b9a935",
+          "line_numbers": [
+            191,
+            201,
+            205,
+            209,
+            211,
+            213,
+            217,
+            227
+          ]
+        }
+      ],
+      "status": "running",
+      "claimed_by": "dr-20261129-132819-next",
+      "claimed_at": "2026-11-29T13:28:19+09:00",
+      "lease_expires_at": "2026-11-29T15:28:19+09:00",
+      "outputs": []
+    },
+    {
+      "id": "DR-055-D05-script-132819-precision",
+      "lesson_id": "DR-055",
+      "type": "script_alignment_revision",
+      "diagram_id": "DR-055-D05",
+      "learning_objective": "직장 위임훈련의 책임과 통합 — 166행의 사격훈련 한정 안전조치·지도 통제 범위 표시 필요",
+      "script_ref": "DR-055",
+      "script_section": "164,166,168,170",
+      "script_sha256": "4003dd22ad3f58e08c5f77da50ab1f13e8c0fc5f9c6ad3e50abe941f2e3a4fa5",
+      "design_version": "editorial-v1",
+      "deduplication_key": "DR-055|4003dd22ad3f58e08c5f77da50ab1f13e8c0fc5f9c6ad3e50abe941f2e3a4fa5|164,166,168,170|직장 위임훈련의 책임과 통합 — 166행의 사격훈련 한정 안전조치·지도 통제 범위 표시 필요|editorial-v1",
+      "evidence": [
+        {
+          "source_path": "docs/merged-lectures/훈령/본훈_2-11.txt",
+          "source_git_blob": "c7dfe75b40d8cda2f6bc6892e22bd692d36fd348",
+          "source_sha256": "4003dd22ad3f58e08c5f77da50ab1f13e8c0fc5f9c6ad3e50abe941f2e3a4fa5",
+          "line_numbers": [
+            164,
+            166,
+            168,
+            170
+          ]
+        }
+      ],
+      "status": "running",
+      "claimed_by": "dr-20261129-132819-next",
+      "claimed_at": "2026-11-29T13:28:19+09:00",
+      "lease_expires_at": "2026-11-29T15:28:19+09:00",
+      "outputs": []
+    },
+    {
+      "id": "DR-066-D01-script-132819-precision",
+      "lesson_id": "DR-066",
+      "type": "script_alignment_revision",
+      "diagram_id": "DR-066-D01",
+      "learning_objective": "훈련 일정조정 승인권한 — 97~101행의 제4호 예비시간 사용을 제2호 훈련 지속 불가와 별도 표시 필요",
+      "script_ref": "DR-066",
+      "script_section": "15,21,25,31,35,97,99,101,105,106,107,108",
+      "script_sha256": "fea4026adfc7f265f5f21826bb81c0c548a563d5d4293731ab4018031e627d7c",
+      "design_version": "editorial-v1",
+      "deduplication_key": "DR-066|fea4026adfc7f265f5f21826bb81c0c548a563d5d4293731ab4018031e627d7c|15,21,25,31,35,97,99,101,105,106,107,108|훈련 일정조정 승인권한 — 97~101행의 제4호 예비시간 사용을 제2호 훈련 지속 불가와 별도 표시 필요|editorial-v1",
+      "evidence": [
+        {
+          "source_path": "docs/merged-lectures/훈령/본훈_2-22.txt",
+          "source_git_blob": "7a6861a2a49919f2d1013dd304962eeaa598cc63",
+          "source_sha256": "fea4026adfc7f265f5f21826bb81c0c548a563d5d4293731ab4018031e627d7c",
+          "line_numbers": [
+            15,
+            21,
+            25,
+            31,
+            35,
+            97,
+            99,
+            101,
+            105,
+            106,
+            107,
+            108
+          ]
+        }
+      ],
+      "status": "running",
+      "claimed_by": "dr-20261129-132819-next",
+      "claimed_at": "2026-11-29T13:28:19+09:00",
+      "lease_expires_at": "2026-11-29T15:28:19+09:00",
+      "outputs": []
+    },
+    {
+      "id": "DR-055-D02-script-132819-precision",
+      "lesson_id": "DR-055",
+      "type": "script_alignment_revision",
+      "diagram_id": "DR-055-D02",
+      "learning_objective": "입·퇴소시간 조정 기준 — 57~73·97~111행 개별/단체 거리 기준, 09시 제한 조건, 등원으로 인한 입소 곤란 및 증명 요건 명시 필요",
+      "script_ref": "DR-055",
+      "script_section": "57,61,63,67,71,73,97,101,111",
+      "script_sha256": "4003dd22ad3f58e08c5f77da50ab1f13e8c0fc5f9c6ad3e50abe941f2e3a4fa5",
+      "design_version": "editorial-v1",
+      "deduplication_key": "DR-055|4003dd22ad3f58e08c5f77da50ab1f13e8c0fc5f9c6ad3e50abe941f2e3a4fa5|57,61,63,67,71,73,97,101,111|입·퇴소시간 조정 기준 — 57~73·97~111행 개별/단체 거리 기준, 09시 제한 조건, 등원으로 인한 입소 곤란 및 증명 요건 명시 필요|editorial-v1",
+      "evidence": [
+        {
+          "source_path": "docs/merged-lectures/훈령/본훈_2-11.txt",
+          "source_git_blob": "c7dfe75b40d8cda2f6bc6892e22bd692d36fd348",
+          "source_sha256": "4003dd22ad3f58e08c5f77da50ab1f13e8c0fc5f9c6ad3e50abe941f2e3a4fa5",
+          "line_numbers": [
+            57,
+            61,
+            63,
+            67,
+            71,
+            73,
+            97,
+            101,
+            111
+          ]
+        }
+      ],
+      "status": "running",
+      "claimed_by": "dr-20261129-132819-next",
+      "claimed_at": "2026-11-29T13:28:19+09:00",
+      "lease_expires_at": "2026-11-29T15:28:19+09:00",
+      "outputs": []
     }
   ],
   "runs": [
@@ -18656,6 +18862,56 @@
         "DR-066-D03",
         "DR-066-D04"
       ]
+    },
+    {
+      "id": "dr-20261129-132819-visual",
+      "status": "visual_checkpoint_completed",
+      "started_at": "2026-11-29T13:28:19+09:00",
+      "completed_at": "2026-11-29T13:28:19+09:00",
+      "new_diagrams_confirmed": 6,
+      "revised_diagrams_confirmed": 4,
+      "final_targeted_passed": 10,
+      "completed_reviews": 0,
+      "visual_reviewed": [
+        "DR-044-D03",
+        "DR-044-D04",
+        "DR-044-D05",
+        "DR-044-D06",
+        "DR-044-D07",
+        "DR-055-D01",
+        "DR-055-D03",
+        "DR-055-D04",
+        "DR-055-D05",
+        "DR-055-D06",
+        "DR-066-D01",
+        "DR-066-D03",
+        "DR-066-D04",
+        "DR-044-D01",
+        "DR-044-D02",
+        "DR-055-D02",
+        "DR-066-D02"
+      ],
+      "asset_commit": "dea24a45432800f4884517521ba813806ac40334",
+      "remaining_reviews": 17,
+      "review_record": "defense-directives/diagrams/reviews/dr-20261129-132819-visual.json"
+    },
+    {
+      "id": "dr-20261129-132819-next",
+      "status": "rendering_requested",
+      "started_at": "2026-11-29T13:28:19+09:00",
+      "lesson_ids": [
+        "DR-044",
+        "DR-055",
+        "DR-066"
+      ],
+      "diagram_ids": [
+        "DR-044-D06",
+        "DR-055-D05",
+        "DR-066-D01",
+        "DR-055-D02"
+      ],
+      "source_blobs_verified": true,
+      "existing_assets_preserved": true
     }
   ],
   "exam": {
