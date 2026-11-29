@@ -1,0 +1,544 @@
+{
+  "run_id": "dr-20261129-092626-visual",
+  "checked_at": "2026-11-29T09:26:26+09:00",
+  "exam": 80,
+  "asset_commit": "c31ec9e80948ce3b7b53c835cfb95f9219feb6b8",
+  "source_basis": "existing_exam80_scripts",
+  "catalog_check": {
+    "current_blob": "9389d38bdcebf3b1f1b36aa14a6ef79565888558",
+    "mapping_blob": "60713fd9daf2462aa9560547192167481233d47d",
+    "exam_blob": "4173a05235b571c36d77e5f7fd88be510bde6943",
+    "note": "DR-035/057/074 제목·조문·timelineVersion 일치"
+  },
+  "visual_reviewed": [
+    "DR-035-D04",
+    "DR-057-D01",
+    "DR-057-D02",
+    "DR-057-D03",
+    "DR-057-D05",
+    "DR-057-D06",
+    "DR-057-D07",
+    "DR-057-D08",
+    "DR-074-D01",
+    "DR-074-D02",
+    "DR-074-D03",
+    "DR-074-D04"
+  ],
+  "records": [
+    {
+      "id": "DR-035-D04",
+      "job_id": "DR-035-D04-script-082446-precision",
+      "mode": "revision",
+      "webp_git_blob": "aea76be2364f451af51393ef79d652934b8d2506",
+      "visual_review": "passed_no_clipping_overlap",
+      "content_review": "passed_for_targeted_scope",
+      "issue": null,
+      "script_evidence": {
+        "source_path": "docs/merged-lectures/훈령/본훈_1-46.txt",
+        "source_git_blob": "4fbb17daa28256cbe32c65d568ce9171fd0134b7",
+        "source_sha256": "f34aa53a8ce916322a4d0a4c6a8b03f1f69ab6fe537bfc57c560e841de6c4b21",
+        "line_numbers": [
+          113,
+          119,
+          129,
+          133,
+          143,
+          145,
+          147
+        ]
+      },
+      "files": [
+        {
+          "path": "defense-directives/lesson-035/diagrams/DR-035-D04-editorial-v1.svg",
+          "bytes": 6844,
+          "sha256": "6872daf4efd1f28f4988591ccd8875d79e8a901ec96d0ddb4607b05070ac7867"
+        },
+        {
+          "path": "defense-directives/lesson-035/diagrams/DR-035-D04-editorial-v1.png",
+          "bytes": 197457,
+          "sha256": "03a52c4af1bf2be38fd2f869d2e1aa20eaae2b5b2620c572a2355180fe4fe74b"
+        },
+        {
+          "path": "defense-directives/lesson-035/diagrams/DR-035-D04-editorial-v1.webp",
+          "bytes": 60996,
+          "sha256": "9db659071c6cb4d02419665a47834600e72c1c26f88db6f598d8b3c90f6ac1a3"
+        }
+      ],
+      "renderer_pixel_equality": true
+    },
+    {
+      "id": "DR-057-D01",
+      "job_id": "DR-057-D01-script-082446-precision",
+      "mode": "revision",
+      "webp_git_blob": "c03199df5141cbab59a28a12758c8627e032d256",
+      "visual_review": "passed_no_clipping_overlap",
+      "content_review": "passed_for_targeted_scope",
+      "issue": null,
+      "script_evidence": {
+        "source_path": "docs/merged-lectures/훈령/본훈_2-13.txt",
+        "source_git_blob": "ffc96c8e4216b282083166576b224cc1e7e1a741",
+        "source_sha256": "1f0481d9cee437ba98d3d72508f5d33a7206185a6cea9cc82b2a6c1c7808f81c",
+        "line_numbers": [
+          15,
+          17,
+          21,
+          23,
+          183,
+          184
+        ]
+      },
+      "files": [
+        {
+          "path": "defense-directives/lesson-057/diagrams/DR-057-D01-editorial-v1.svg",
+          "bytes": 5811,
+          "sha256": "d240bcf026b1f6e00b7d780af762dc49aee2bd729aba4f635ce3d828590a6bf2"
+        },
+        {
+          "path": "defense-directives/lesson-057/diagrams/DR-057-D01-editorial-v1.png",
+          "bytes": 143615,
+          "sha256": "72ed45880a4916518e22f985adfa33128d2f84a301dff9feb951e044cee960b0"
+        },
+        {
+          "path": "defense-directives/lesson-057/diagrams/DR-057-D01-editorial-v1.webp",
+          "bytes": 43406,
+          "sha256": "1043935d161f35ed3fb9f707003f379297940c29e85787e114c2db3247471e3d"
+        }
+      ],
+      "renderer_pixel_equality": true
+    },
+    {
+      "id": "DR-057-D02",
+      "job_id": "DR-057-D02-script-082446-precision",
+      "mode": "revision",
+      "webp_git_blob": "e9dd07fc9d154ee26cfec409c90ee4c5a9d3671d",
+      "visual_review": "passed_no_clipping_overlap",
+      "content_review": "revision_required",
+      "issue": "97행의 도착·준비 주체는 전시전환요원이며 소집부대장이 아님.",
+      "script_evidence": {
+        "source_path": "docs/merged-lectures/훈령/본훈_2-13.txt",
+        "source_git_blob": "ffc96c8e4216b282083166576b224cc1e7e1a741",
+        "source_sha256": "1f0481d9cee437ba98d3d72508f5d33a7206185a6cea9cc82b2a6c1c7808f81c",
+        "line_numbers": [
+          77,
+          83,
+          85,
+          97,
+          188
+        ]
+      },
+      "files": [
+        {
+          "path": "defense-directives/lesson-057/diagrams/DR-057-D02-editorial-v1.svg",
+          "bytes": 5940,
+          "sha256": "7b77dad162af251faea8c9439468c698f26610cabafc2beddc4e2101510d85a2"
+        },
+        {
+          "path": "defense-directives/lesson-057/diagrams/DR-057-D02-editorial-v1.png",
+          "bytes": 158903,
+          "sha256": "182a3ada5e9665ff61e119e214a328cbe0f9f5c46a264ea91778fa642850bd5c"
+        },
+        {
+          "path": "defense-directives/lesson-057/diagrams/DR-057-D02-editorial-v1.webp",
+          "bytes": 48108,
+          "sha256": "85ed1c032a0947b6dbf957eb98daf2fa420fcca04caaaaeb01ee931158030e68"
+        }
+      ],
+      "renderer_pixel_equality": true
+    },
+    {
+      "id": "DR-057-D03",
+      "job_id": "DR-057-D03-script-082446-precision",
+      "mode": "revision",
+      "webp_git_blob": "cb69bc0677678da655af56cc8c84121518ba1f9a",
+      "visual_review": "passed_no_clipping_overlap",
+      "content_review": "passed_for_targeted_scope",
+      "issue": null,
+      "script_evidence": {
+        "source_path": "docs/merged-lectures/훈령/본훈_2-13.txt",
+        "source_git_blob": "ffc96c8e4216b282083166576b224cc1e7e1a741",
+        "source_sha256": "1f0481d9cee437ba98d3d72508f5d33a7206185a6cea9cc82b2a6c1c7808f81c",
+        "line_numbers": [
+          65,
+          67,
+          105,
+          113,
+          187
+        ]
+      },
+      "files": [
+        {
+          "path": "defense-directives/lesson-057/diagrams/DR-057-D03-editorial-v1.svg",
+          "bytes": 5130,
+          "sha256": "e3260e98ec042cafb56b9b0fd46057164c410e2658d6e342dcfdbf453ddddede"
+        },
+        {
+          "path": "defense-directives/lesson-057/diagrams/DR-057-D03-editorial-v1.png",
+          "bytes": 116705,
+          "sha256": "5aa77dc895540bc3a81f2f2e50dd0de6c00b89ae05d9e54a8b8bb4fb68309ca3"
+        },
+        {
+          "path": "defense-directives/lesson-057/diagrams/DR-057-D03-editorial-v1.webp",
+          "bytes": 37396,
+          "sha256": "37ecf0b295588494ff5d76ba8d3ec409ad2dfc74e66e338f2d4d1f3e3a9289cb"
+        }
+      ],
+      "renderer_pixel_equality": true
+    },
+    {
+      "id": "DR-057-D05",
+      "job_id": "DR-057-D05-script-082446-precision",
+      "mode": "new",
+      "webp_git_blob": "e47551854e483dd1e070c77686062a5239cd1d9d",
+      "visual_review": "passed_no_clipping_overlap",
+      "content_review": "passed_for_targeted_scope",
+      "issue": null,
+      "script_evidence": {
+        "source_path": "docs/merged-lectures/훈령/본훈_2-13.txt",
+        "source_git_blob": "ffc96c8e4216b282083166576b224cc1e7e1a741",
+        "source_sha256": "1f0481d9cee437ba98d3d72508f5d33a7206185a6cea9cc82b2a6c1c7808f81c",
+        "line_numbers": [
+          123,
+          129,
+          137,
+          189
+        ]
+      },
+      "files": [
+        {
+          "path": "defense-directives/lesson-057/diagrams/DR-057-D05-editorial-v1.svg",
+          "bytes": 5845,
+          "sha256": "317f9a79b0ff1df0c7c38d46b9b2a7f23718150337dcf7e39753de4517ccbaf0"
+        },
+        {
+          "path": "defense-directives/lesson-057/diagrams/DR-057-D05-editorial-v1.png",
+          "bytes": 145606,
+          "sha256": "7e3a4bfb7360d3f56933d811c89a1c07c3fcfe502900fd4cd71cb3e4ec11fc32"
+        },
+        {
+          "path": "defense-directives/lesson-057/diagrams/DR-057-D05-editorial-v1.webp",
+          "bytes": 44362,
+          "sha256": "7c5cf2812aee55eee8d1e08d0fcaf2e027842e0e235b251cd150d427c664d26a"
+        }
+      ],
+      "renderer_pixel_equality": true
+    },
+    {
+      "id": "DR-057-D06",
+      "job_id": "DR-057-D06-script-082446-precision",
+      "mode": "new",
+      "webp_git_blob": "49d2a82c0b9ae8d5530dd82d2accacfc1ace0298",
+      "visual_review": "passed_no_clipping_overlap",
+      "content_review": "passed_for_targeted_scope",
+      "issue": null,
+      "script_evidence": {
+        "source_path": "docs/merged-lectures/훈령/본훈_2-13.txt",
+        "source_git_blob": "ffc96c8e4216b282083166576b224cc1e7e1a741",
+        "source_sha256": "1f0481d9cee437ba98d3d72508f5d33a7206185a6cea9cc82b2a6c1c7808f81c",
+        "line_numbers": [
+          139,
+          141,
+          149,
+          151,
+          155,
+          190,
+          191
+        ]
+      },
+      "files": [
+        {
+          "path": "defense-directives/lesson-057/diagrams/DR-057-D06-editorial-v1.svg",
+          "bytes": 6447,
+          "sha256": "662a6146c6f68355bdab4f07f216ab8db35673cc50a980ae822e555a137a6204"
+        },
+        {
+          "path": "defense-directives/lesson-057/diagrams/DR-057-D06-editorial-v1.png",
+          "bytes": 154130,
+          "sha256": "8076ff7e9771d97a37d53a7c5c3ac72ee2241226a88850070d119c81590ce681"
+        },
+        {
+          "path": "defense-directives/lesson-057/diagrams/DR-057-D06-editorial-v1.webp",
+          "bytes": 45986,
+          "sha256": "ef545a8fe988b5a51ea315a623046236a432843626dc52d70e4e22369ac62efa"
+        }
+      ],
+      "renderer_pixel_equality": true
+    },
+    {
+      "id": "DR-057-D07",
+      "job_id": "DR-057-D07-script-082446-precision",
+      "mode": "new",
+      "webp_git_blob": "57144c6474d79cdce68752fb5998232ecf9669ea",
+      "visual_review": "passed_no_clipping_overlap",
+      "content_review": "passed_for_targeted_scope",
+      "issue": null,
+      "script_evidence": {
+        "source_path": "docs/merged-lectures/훈령/본훈_2-13.txt",
+        "source_git_blob": "ffc96c8e4216b282083166576b224cc1e7e1a741",
+        "source_sha256": "1f0481d9cee437ba98d3d72508f5d33a7206185a6cea9cc82b2a6c1c7808f81c",
+        "line_numbers": [
+          161,
+          165,
+          167,
+          169,
+          192
+        ]
+      },
+      "files": [
+        {
+          "path": "defense-directives/lesson-057/diagrams/DR-057-D07-editorial-v1.svg",
+          "bytes": 6135,
+          "sha256": "7fd7a0d5999c57e9d3890f297968739279dca3ada1011163f27e738a680db387"
+        },
+        {
+          "path": "defense-directives/lesson-057/diagrams/DR-057-D07-editorial-v1.png",
+          "bytes": 140462,
+          "sha256": "54af86306196491ad115f77cb342b0b0530ae16d524605af7a3786b26214fc0e"
+        },
+        {
+          "path": "defense-directives/lesson-057/diagrams/DR-057-D07-editorial-v1.webp",
+          "bytes": 41850,
+          "sha256": "dffa532138f97523a547a7f67b3efdfe10209ab1727ff6fdbb415bee84c01065"
+        }
+      ],
+      "renderer_pixel_equality": true
+    },
+    {
+      "id": "DR-057-D08",
+      "job_id": "DR-057-D08-script-082446-precision",
+      "mode": "new",
+      "webp_git_blob": "50eca8fddc400278b218d1c7460d728d1b5e8a7b",
+      "visual_review": "passed_no_clipping_overlap",
+      "content_review": "passed_for_targeted_scope",
+      "issue": null,
+      "script_evidence": {
+        "source_path": "docs/merged-lectures/훈령/본훈_2-13.txt",
+        "source_git_blob": "ffc96c8e4216b282083166576b224cc1e7e1a741",
+        "source_sha256": "1f0481d9cee437ba98d3d72508f5d33a7206185a6cea9cc82b2a6c1c7808f81c",
+        "line_numbers": [
+          175
+        ]
+      },
+      "files": [
+        {
+          "path": "defense-directives/lesson-057/diagrams/DR-057-D08-editorial-v1.svg",
+          "bytes": 5344,
+          "sha256": "169eb7688076cf69f00295c3102b741f66a122f053b4e9058c03796e9440a021"
+        },
+        {
+          "path": "defense-directives/lesson-057/diagrams/DR-057-D08-editorial-v1.png",
+          "bytes": 128448,
+          "sha256": "cda798366e1c1167d3141f55ecbd0d3ac8a38f0ffdba70d45af90ea652082a67"
+        },
+        {
+          "path": "defense-directives/lesson-057/diagrams/DR-057-D08-editorial-v1.webp",
+          "bytes": 39712,
+          "sha256": "e0a5f3c7adaa996611da2ac2c8956fbfe7a276682afd34b05eb4eb8d3c94d36a"
+        }
+      ],
+      "renderer_pixel_equality": true
+    },
+    {
+      "id": "DR-074-D01",
+      "job_id": "DR-074-D01-script-082446-precision",
+      "mode": "revision",
+      "webp_git_blob": "1f8a6874988a3b70515eb4650ff846f012c8779a",
+      "visual_review": "passed_no_clipping_overlap",
+      "content_review": "passed_for_targeted_scope",
+      "issue": null,
+      "script_evidence": {
+        "source_path": "docs/merged-lectures/훈령/본훈_2-30.txt",
+        "source_git_blob": "a066730cc048effefb091e76d274734f0dd6f589",
+        "source_sha256": "7ca8a9968b3f023c5458c61820a88347b9b20bb746aec36a9bdfe252028d9e3d",
+        "line_numbers": [
+          19,
+          25,
+          31,
+          39,
+          53,
+          59,
+          164,
+          165,
+          166,
+          167
+        ]
+      },
+      "files": [
+        {
+          "path": "defense-directives/lesson-074/diagrams/DR-074-D01-editorial-v1.svg",
+          "bytes": 6515,
+          "sha256": "cb8775a48cd923c7de36af9c36a5323f017f5a016076598d41e5091be33b315f"
+        },
+        {
+          "path": "defense-directives/lesson-074/diagrams/DR-074-D01-editorial-v1.png",
+          "bytes": 185567,
+          "sha256": "f05eab3791c44a39d23631dd97c4292ca53afbbf8fd5c32c2994d88f130078f8"
+        },
+        {
+          "path": "defense-directives/lesson-074/diagrams/DR-074-D01-editorial-v1.webp",
+          "bytes": 56338,
+          "sha256": "421978032f1c8420c8a0c6566293a0b29ef3fe2a6a3de3d0cac1010666bc5237"
+        }
+      ],
+      "renderer_pixel_equality": true
+    },
+    {
+      "id": "DR-074-D02",
+      "job_id": "DR-074-D02-script-082446-precision",
+      "mode": "revision",
+      "webp_git_blob": "f4efc36e8b6ecba9e2d6ae0334287b4248ef0da7",
+      "visual_review": "passed_no_clipping_overlap",
+      "content_review": "passed_for_targeted_scope",
+      "issue": null,
+      "script_evidence": {
+        "source_path": "docs/merged-lectures/훈령/본훈_2-30.txt",
+        "source_git_blob": "a066730cc048effefb091e76d274734f0dd6f589",
+        "source_sha256": "7ca8a9968b3f023c5458c61820a88347b9b20bb746aec36a9bdfe252028d9e3d",
+        "line_numbers": [
+          63,
+          67,
+          77,
+          83,
+          89,
+          99,
+          168,
+          169
+        ]
+      },
+      "files": [
+        {
+          "path": "defense-directives/lesson-074/diagrams/DR-074-D02-editorial-v1.svg",
+          "bytes": 5754,
+          "sha256": "61c27b4d201d643e027801a55bdafa8185bc0c101053c3306a9b8bfcf41f6421"
+        },
+        {
+          "path": "defense-directives/lesson-074/diagrams/DR-074-D02-editorial-v1.png",
+          "bytes": 146157,
+          "sha256": "5e860494bced6863960cf0d2d13d04de8cf0d5866dc7519f97f95d3905843433"
+        },
+        {
+          "path": "defense-directives/lesson-074/diagrams/DR-074-D02-editorial-v1.webp",
+          "bytes": 44288,
+          "sha256": "64fefb25eb747ce017863947c299cf1a550cab9925581473d2a2374d8991183d"
+        }
+      ],
+      "renderer_pixel_equality": true
+    },
+    {
+      "id": "DR-074-D03",
+      "job_id": "DR-074-D03-script-082446-precision",
+      "mode": "revision",
+      "webp_git_blob": "4aa77f42d6039712ba66d09ec1261bb679254453",
+      "visual_review": "passed_no_clipping_overlap",
+      "content_review": "passed_for_targeted_scope",
+      "issue": null,
+      "script_evidence": {
+        "source_path": "docs/merged-lectures/훈령/본훈_2-30.txt",
+        "source_git_blob": "a066730cc048effefb091e76d274734f0dd6f589",
+        "source_sha256": "7ca8a9968b3f023c5458c61820a88347b9b20bb746aec36a9bdfe252028d9e3d",
+        "line_numbers": [
+          109,
+          113,
+          117,
+          142,
+          146,
+          148,
+          156
+        ]
+      },
+      "files": [
+        {
+          "path": "defense-directives/lesson-074/diagrams/DR-074-D03-editorial-v1.svg",
+          "bytes": 6696,
+          "sha256": "07fb03c460d94f18ba518da4c43b5842afcc076885d19aad0d0aa4f70d295ffe"
+        },
+        {
+          "path": "defense-directives/lesson-074/diagrams/DR-074-D03-editorial-v1.png",
+          "bytes": 180508,
+          "sha256": "4fa8bbbb831a50b1f8d6b58e77d4069d56788b5a2bcc54434363be465fea5156"
+        },
+        {
+          "path": "defense-directives/lesson-074/diagrams/DR-074-D03-editorial-v1.webp",
+          "bytes": 54400,
+          "sha256": "8978f1e33951e5a513eec2302c2770b06019e41d321a30a4973eb96cefe39bf3"
+        }
+      ],
+      "renderer_pixel_equality": true
+    },
+    {
+      "id": "DR-074-D04",
+      "job_id": "DR-074-D04-script-082446-precision",
+      "mode": "revision",
+      "webp_git_blob": "36922a0337499d3ff7c67d61955c767e2dec2835",
+      "visual_review": "passed_no_clipping_overlap",
+      "content_review": "passed_for_targeted_scope",
+      "issue": null,
+      "script_evidence": {
+        "source_path": "docs/merged-lectures/훈령/본훈_2-30.txt",
+        "source_git_blob": "a066730cc048effefb091e76d274734f0dd6f589",
+        "source_sha256": "7ca8a9968b3f023c5458c61820a88347b9b20bb746aec36a9bdfe252028d9e3d",
+        "line_numbers": [
+          121,
+          127,
+          131,
+          132,
+          133,
+          134,
+          138
+        ]
+      },
+      "files": [
+        {
+          "path": "defense-directives/lesson-074/diagrams/DR-074-D04-editorial-v1.svg",
+          "bytes": 6352,
+          "sha256": "37cd3a4ba3ec9350011cd2c6d871b96908783ca1e1e0f84d67bf24c47cf3516b"
+        },
+        {
+          "path": "defense-directives/lesson-074/diagrams/DR-074-D04-editorial-v1.png",
+          "bytes": 178909,
+          "sha256": "80e2343f0e12db0f14dad67f28baf2260c4320839798916afe429b06a0f6b2c8"
+        },
+        {
+          "path": "defense-directives/lesson-074/diagrams/DR-074-D04-editorial-v1.webp",
+          "bytes": 53074,
+          "sha256": "f407757b0a2b5a6a94f05079bd4d248681a99b6b02f35270c63187a967b6b484"
+        }
+      ],
+      "renderer_pixel_equality": true
+    }
+  ],
+  "full_reviews_completed": 1,
+  "lesson_reviews": [
+    {
+      "lesson_id": "DR-074",
+      "full_review_completed": true,
+      "source_git_blob": "a066730cc048effefb091e76d274734f0dd6f589",
+      "source_sha256": "7ca8a9968b3f023c5458c61820a88347b9b20bb746aec36a9bdfe252028d9e3d",
+      "source_line_range": [
+        1,
+        177
+      ],
+      "diagram_ids": [
+        "DR-074-D01",
+        "DR-074-D02",
+        "DR-074-D03",
+        "DR-074-D04"
+      ],
+      "svg_sha256": [
+        "cb8775a48cd923c7de36af9c36a5323f017f5a016076598d41e5091be33b315f",
+        "61c27b4d201d643e027801a55bdafa8185bc0c101053c3306a9b8bfcf41f6421",
+        "07fb03c460d94f18ba518da4c43b5842afcc076885d19aad0d0aa4f70d295ffe",
+        "37cd3a4ba3ec9350011cd2c6d871b96908783ca1e1e0f84d67bf24c47cf3516b"
+      ]
+    },
+    {
+      "lesson_id": "DR-035",
+      "full_review_completed": false,
+      "note": "D04 지정 구간 통과. 별표20 핵심 비교의 커버리지 추가 검토 필요."
+    },
+    {
+      "lesson_id": "DR-057",
+      "full_review_completed": false,
+      "note": "D02 주체 수정 및 41–71행 중점·책임·훈련단위 보강 필요."
+    }
+  ]
+}
