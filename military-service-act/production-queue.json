@@ -5632,8 +5632,8 @@
       "title": "병역법 제90조, 병력동원훈련소집 등의 기피",
       "priority": 2,
       "generation": 2,
-      "status": "pending",
-      "script_alignment_status": "script_alignment_pending",
+      "status": "completed",
+      "script_alignment_status": "script_alignment_verified",
       "source": {
         "path": "docs/merged-lectures/병역법/본법_90.txt",
         "script_git_blob_sha": "8023efa5a982192552491d86972a602088457fbe"
@@ -5641,14 +5641,18 @@
       "existing_diagram_ids": [
         "MS-155-D01-editorial-v1"
       ],
-      "full_script_read": false,
+      "full_script_read": true,
       "lease": null,
       "checkpoint": 0,
-      "evidence_refs": [],
-      "outcome": null,
+      "evidence_refs": [
+        "military-service-act/production-evidence/exam80-generation-2/MS-155/001-parallel-D-coverage.json"
+      ],
+      "outcome": "reuse_existing",
       "changed_diagram_ids": [],
       "new_diagram_ids": [],
-      "previously_verified_existing_diagram_ids": [],
+      "previously_verified_existing_diagram_ids": [
+        "MS-155-D01-editorial-v1"
+      ],
       "published_diagram_claim_review": {
         "status": "verified",
         "reviewed_date_kst": "2026-11-28",
@@ -5656,7 +5660,18 @@
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-111-166.json",
         "full_script_coverage_completed_by_this_review": false
       },
-      "partition_id": "D"
+      "partition_id": "D",
+      "script_fulltext_retrieved": true,
+      "parallel_consumed_bundles": [
+        {
+          "worker_id": "D",
+          "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+          "bundle_commit": "109e7ec73e3e2d5d96c5209d3d58088c019e0d5f",
+          "bundle_path": "military-service-act/parallel/results/D/MS-155/D-20261129T1043Z-run02/bundle.json",
+          "bundle_sha256": "2a596b8dc9047441925fe9c5cc89e2d46542a33cf0d894fa02d4419e59133288",
+          "publication_evidence": "military-service-act/production-evidence/exam80-generation-2/MS-155/001-parallel-D-coverage.json"
+        }
+      ]
     },
     {
       "lecture_id": "MS-156",
@@ -6072,8 +6087,8 @@
     "audit": "military-service-act/script-alignment-audit-exam80.json",
     "verified_existing_pages": 283,
     "pending_existing_pages": 0,
-    "scope": "현재 공개316장의 문구 대조 완료. 강의 원고 전체 범위 검토 완료19강·대기147강.",
-    "published_diagram_claims_verified_pages": 316,
+    "scope": "현재 공개329장의 문구 대조 완료. 강의 원고 전체 범위 검토 완료24강·대기142강.",
+    "published_diagram_claims_verified_pages": 329,
     "latest_full_asset_audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/REPORT.md"
   },
   "last_partial_checkpoint": {
@@ -6158,20 +6173,16 @@
   "last_coverage_checkpoint": {
     "date_kst": "2026-11-29",
     "completed_lectures": [
-      "MS-014",
-      "MS-123",
-      "MS-147"
+      "MS-155"
     ],
     "evidence_refs": [
-      "military-service-act/production-evidence/exam80-generation-2/MS-014/001-coverage-review-20261129.json",
-      "military-service-act/production-evidence/exam80-generation-2/MS-123/001-coverage-review-20261129.json",
-      "military-service-act/production-evidence/exam80-generation-2/MS-147/001-coverage-review-20261129.json"
+      "military-service-act/production-evidence/exam80-generation-2/MS-155/001-parallel-D-coverage.json"
     ],
-    "reviewed_published_pages": 3,
-    "reused_pages": 3,
+    "reviewed_published_pages": 1,
+    "reused_pages": 1,
     "new_images": 0,
     "corrected_images": 0,
-    "publication_parent": "539dc3ec6fbc1281f679ce9982a1be50136ea369"
+    "publication_parent": "f09521856f208ea2c1e7ea65c40c1a311343ae3b"
   },
   "last_full_asset_audit": {
     "date_kst": "2026-11-28",

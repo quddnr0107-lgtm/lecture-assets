@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "worker_id": "D",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "lecture_id": "MS-155",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_90.txt",
+  "script_git_blob_sha": "8023efa5a982192552491d86972a602088457fbe",
+  "script_sha256": "b554812ea93533e7dabd4c0bd278251b39b67f4dbdc426048d1b3988ba5c0986",
+  "base_main_commit": "4741ab6dfab1f732a134cc4cc4b7516f4db63dd9",
+  "lease_token": "D-20261129T1043Z-run02-94de21",
+  "lease_claimed_at": "2026-11-29T10:43:03.312Z",
+  "lease_expires_at_at_seal": "2026-11-29T11:32:31.438Z",
+  "sealed_at": "2026-11-29T10:52:20.999Z",
+  "full_script_read": true,
+  "script_line_count": 107,
+  "coverage_evidence": [
+    {
+      "source_lines": [
+        17,
+        49
+      ],
+      "covered_by": "MS-155-D01-editorial-v1",
+      "topic": "두 소집의 대리 행위, 징역 2년 이하 및 정당한 사유 조건 없음"
+    },
+    {
+      "source_lines": [
+        53,
+        87
+      ],
+      "covered_by": "MS-155-D01-editorial-v1",
+      "topic": "통지 후 정당한 사유 없는 불참, 징역 1년 이하·벌금 1천만원 이하·구류"
+    },
+    {
+      "source_lines": [
+        89,
+        104
+      ],
+      "covered_by": "MS-155-D01-editorial-v1",
+      "topic": "두 소집과 두 행위의 공통 비교"
+    }
+  ],
+  "outcome": "reuse_existing",
+  "reused_diagram_ids": [
+    "MS-155-D01-editorial-v1"
+  ],
+  "reason_no_supplement": "기존 비교로 두 소집, 각 행위·형량과 정당한 사유 조건 구분을 표현함. 반복 비유는 추가하지 않음.",
+  "file_changes": [],
+  "editorial_fragment": [],
+  "existing_assets": [
+    {
+      "id": "MS-155-D01-editorial-v1",
+      "svg": {
+        "path": "military-service-act/lesson-155/diagrams/MS-155-D01-editorial-v1.svg",
+        "bytes": 6445,
+        "sha256": "0ce0fa3a8c4644725c9cc1b1d4382ce8b516dc7b99bc8ab0fe2a940f5f9034a6",
+        "git_blob_sha": "1f9a73aeca1f51f3c874d397a4fa6407dbc12579"
+      },
+      "webp": {
+        "path": "military-service-act/lesson-155/diagrams/MS-155-D01-editorial-v1.webp",
+        "bytes": 42352,
+        "sha256": "505329ef0bcf09eb0967580cce929705dee298ef2b2033c8204175e0dcfcf1c9",
+        "git_blob_sha": "540dcf9f35c65d2887b0e136eb3aa345269f48d9"
+      }
+    }
+  ],
+  "visual_qa": {
+    "status": "unchanged_asset_reuse",
+    "new_render_required": false,
+    "actual_webp_header": "VP8L",
+    "dimensions": [
+      1600,
+      1120
+    ],
+    "hashes_match_manifest": true,
+    "previous_claim_audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-111-166.json",
+    "fresh_visual_inspection": false,
+    "note": "기존 자산 바이트·해시 검증. 신규 화면 검수를 주장하지 않음."
+  },
+  "ready_to_integrate": true,
+  "bundle_commit": "109e7ec73e3e2d5d96c5209d3d58088c019e0d5f",
+  "bundle_path": "military-service-act/parallel/results/D/MS-155/D-20261129T1043Z-run02/bundle.json",
+  "bundle_sha256": "2a596b8dc9047441925fe9c5cc89e2d46542a33cf0d894fa02d4419e59133288",
+  "publication_parent": "f09521856f208ea2c1e7ea65c40c1a311343ae3b",
+  "coordinator_verification": "고정 원고 전문 및 SHA-256·blob, 기존 SVG와 무손실 WebP의 SHA-256·blob·크기·VP8L 1600×1120, 양 manifest 일치 및 원고 핵심 비교를 확인. 이미지 변경 없음.",
+  "full_lecture_complete": true
+}
