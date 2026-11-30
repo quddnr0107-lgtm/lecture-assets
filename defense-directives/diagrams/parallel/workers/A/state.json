@@ -2,14 +2,12 @@
   "schema_version": 1,
   "generation": "dr-exam80-parallel-20261129-v1",
   "worker_key": "A",
-  "state": "claimed",
-  "owner_run_id": "dr-a-20261130-1222-06",
-  "claimed_at": "2026-11-30T03:22:34Z",
+  "state": "idle",
+  "owner_run_id": null,
+  "claimed_at": null,
   "heartbeat_at": "2026-11-30T03:22:34Z",
-  "lease_expires_at": "2026-11-30T05:22:34Z",
-  "current_lesson_ids": [
-    "DR-059"
-  ],
+  "lease_expires_at": null,
+  "current_lesson_ids": [],
   "pending_batches": [
     {
       "batch_id": "dr-a-20261129-1825-01",
@@ -114,23 +112,22 @@
     }
   ],
   "last_checkpoint": {
-    "run_id": "dr-a-20261130-1129-05",
+    "run_id": "dr-a-20261130-1222-06",
     "submitted": [],
     "remaining_review": [],
     "coordinator_qa": [
       "DR-059"
     ],
     "coordinator_acceptance_pending": [],
-    "canonical_completed_since_prior": [
-      "DR-019",
-      "DR-035"
-    ],
+    "canonical_completed_since_prior": [],
     "canonical_completed_count": 25,
     "owned_lesson_count": 26,
     "script_blobs_matched": 26,
-    "completed_review_manifest_fingerprints_matched": 25,
     "queue_blob_sha": "dcc16c6daf78916646839bbd721e35785aab8ab3",
     "manifest_blob_sha": "919dc9425202a78ac631b5fe6f51d9c764144eb5",
-    "note": "Current main receipts confirm DR-019 and DR-035 final QA. DR-059-D02 render workflow 46340806911 succeeded; queue job remains qa, final visual review reserved for coordinator. Current SVG includes both corrected recipient names. All 26 private script blobs match basis; exam metadata and integrated map unchanged; catalog only version/timelineVersion changed. All 25 completed owned review fingerprints match current manifest. No duplicate candidate, no main writes."
+    "receipt_blob_sha": "2c39b8f3e0dcd9b96a5241ccb759abdd085d167b",
+    "private_source_head": "fd3b059d6f55f3e872a8bdcc118d9bc9b664ea95",
+    "note": "Read latest ownership, basis, queue, receipts, manifest and private script directory. All 26 original script blob hashes match; exam/map unchanged. Catalog differences against original basis concern version/timeline and narration metadata, not script mapping. Source delta from prior coordinator commit concerns already submitted DR-059-D02. Workflow 46340806911 succeeded, corrected names present in current SVG. No new candidate, no duplicate production, no canonical writes. Coordinator final QA status follows current receipt and queue.",
+    "coordinator_state": "claimed"
   }
 }
