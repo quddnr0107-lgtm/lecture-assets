@@ -6,8 +6,8 @@
   "owner_run_id": "C-20261130-1248-06",
   "lease_token": "C-20261130-1248-06-8f4c721e",
   "claimed_at": "2026-11-30T03:50:14.765Z",
-  "heartbeat_at": "2026-11-30T03:50:14.765Z",
-  "expires_at": "2026-11-30T04:35:14.765Z",
+  "heartbeat_at": "2026-11-30T03:52:35.128Z",
+  "expires_at": "2026-11-30T04:37:35.128Z",
   "claimed_lecture_ids": [
     "MS-107"
   ],
@@ -139,6 +139,12 @@
       "path": "military-service-act/parallel/results/C/MS-125/C-20261130-1150-05/bundle.json",
       "state": "webp_pending",
       "pages": 2
+    },
+    {
+      "lecture_id": "MS-107",
+      "path": "military-service-act/parallel/results/C/MS-107/C-20261130-1248-06/bundle.json",
+      "state": "webp_pending",
+      "pages": 2
     }
   ],
   "raster_receipt_refs": [
@@ -204,16 +210,14 @@
     }
   ],
   "last_run_summary": {
-    "run_id": "C-20261130-1150-05",
-    "full_script_reviewed": 4,
-    "svg_new": 5,
-    "svg_corrected": 1,
-    "local_rasters": 6,
+    "run_id": "C-20261130-1248-06",
+    "full_script_reviewed": 1,
+    "svg_new": 2,
+    "svg_corrected": 0,
+    "local_rasters": 2,
     "ready_to_integrate_new": 0,
     "main_completed": 3,
-    "notes": "SVG blob SHA matched local; WebP binary transfer pending.",
-    "remote_svg_verified": 6,
-    "remote_webp_verified": 0,
-    "pending_webp_pages": 30
+    "notes": "SVG hash matched local. WebP binary transfer pending.",
+    "pending_webp_pages": 32
   }
 }

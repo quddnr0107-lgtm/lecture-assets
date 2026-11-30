@@ -1,0 +1,174 @@
+{
+  "schema_version": 1,
+  "worker_id": "C",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "lecture_id": "MS-107",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_69.txt",
+  "script_git_blob_sha": "cc576105b8927289e41edfb09cfa53b9bcd4769d",
+  "base_main_commit": "c56daf754c8f6b2f947c5291d4da9306efa4cc5e",
+  "lease_token": "C-20261130-1248-06-8f4c721e",
+  "lease_claimed_at": "2026-11-30T03:50:14.765Z",
+  "lease_expires_at_at_seal": null,
+  "sealed_at": null,
+  "full_script_read": true,
+  "coverage_evidence": {
+    "existing_reviewed": [
+      {
+        "diagram_id": "MS-107-D01-editorial-v1",
+        "git_blob_sha": "70eb6f53f0936a834bac8abc4d8ae5aa03b6d343",
+        "source_line_spans": [
+          [
+            19,
+            53
+          ]
+        ],
+        "action": "reuse",
+        "summary": "신고기한·제외대상·통보주체·위임 근거 일치"
+      }
+    ],
+    "new": [
+      {
+        "diagram_id": "MS-107-D02-editorial-v1",
+        "source_line_spans": [
+          [
+            55,
+            75
+          ]
+        ],
+        "summary": "신상변동 자료는 매주 통보",
+        "action": "add"
+      },
+      {
+        "diagram_id": "MS-107-D03-editorial-v1",
+        "source_line_spans": [
+          [
+            77,
+            109
+          ]
+        ],
+        "summary": "병적 정리와 누락자 발견",
+        "action": "add"
+      }
+    ],
+    "limitations": [
+      "WebP 원격 저장 미완료; 정식 통합 금지"
+    ]
+  },
+  "outcome": "svg_staged_local_webp_remote_pending",
+  "file_changes": [
+    {
+      "staging_path": "military-service-act/parallel/results/C/MS-107/C-20261130-1248-06/MS-107-D02-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-107/diagrams/MS-107-D02-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "caff6bc48be6f0527a97b76736d729381a1f1d00672156ce5b160af24d4f570b",
+      "bytes": 2920,
+      "git_blob_sha": "69870ef93352ff4337e15877ed237aadf0c39b00"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/C/MS-107/C-20261130-1248-06/MS-107-D03-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-107/diagrams/MS-107-D03-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "7201942a88727b2937dd0ea5146167bcd9df0b85b1293a7437ce136cb7e288a8",
+      "bytes": 3114,
+      "git_blob_sha": "f15b03ce2b53bbb44769d8bc6ad095a7832a855f"
+    }
+  ],
+  "pending_raster_changes": [
+    {
+      "diagram_id": "MS-107-D02-editorial-v1",
+      "staging_path": "military-service-act/parallel/results/C/MS-107/C-20261130-1248-06/MS-107-D02-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-107/diagrams/MS-107-D02-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "57a7c25c4227850b89177cf67c456dd426fc841e4326ee6b47724938c3a49627",
+      "bytes": 36126,
+      "expected_git_blob_sha": "de2d826d2081615a631ccfbe32990b1bdf7e8ead",
+      "remote_verified": false
+    },
+    {
+      "diagram_id": "MS-107-D03-editorial-v1",
+      "staging_path": "military-service-act/parallel/results/C/MS-107/C-20261130-1248-06/MS-107-D03-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-107/diagrams/MS-107-D03-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "41a6c1bd27afebdea5cbcd8bde21262e768cc3c920c2db2804e24720282521c5",
+      "bytes": 42822,
+      "expected_git_blob_sha": "fcf660066f2d0d9aa3e420c8ea1f79b305e93e26",
+      "remote_verified": false
+    }
+  ],
+  "editorial_fragment": [
+    {
+      "diagram_id": "MS-107-D02-editorial-v1",
+      "title": "신상변동 자료는 매주 통보",
+      "subtitle": "시행령 제143조제1항 · 신고기한과 통보주기를 구분",
+      "columns": [
+        [
+          "신상변동자 범위",
+          [
+            "전입자 · 말소자 · 재등록자",
+            "재외국민",
+            "국적편입자 · 국적상실자",
+            "사망자 · 실종자"
+          ]
+        ],
+        [
+          "정정 및 신규설정",
+          [
+            "성명 · 주민등록번호 · 계급",
+            "군번 · 성별 정정자",
+            "신규설정자 등"
+          ]
+        ]
+      ],
+      "summary": "행정안전부장관 → 병무청장  |  정보화자료 매주 1회 이상",
+      "svg_path": "military-service-act/lesson-107/diagrams/MS-107-D02-editorial-v1.svg",
+      "webp_path": "military-service-act/lesson-107/diagrams/MS-107-D02-editorial-v1.webp",
+      "local_webp_sha256": "57a7c25c4227850b89177cf67c456dd426fc841e4326ee6b47724938c3a49627",
+      "local_webp_bytes": 36126
+    },
+    {
+      "diagram_id": "MS-107-D03-editorial-v1",
+      "title": "병적 정리와 누락자 발견",
+      "subtitle": "시행령 제143조제2항·제3항 · 병적관리 주체와 절차",
+      "columns": [
+        [
+          "정상 통보 자료",
+          [
+            "병무청장",
+            "↓  통보받은 자료 송부",
+            "병적을 관리하는 지방병무청장",
+            "(병무지청장 포함) → 정리"
+          ]
+        ],
+        [
+          "관할 구역 병역의무자 중 병적 없음",
+          [
+            "지방병무청장 → 지체 없이",
+            "등록기준지나 전 거주지 등에 조회",
+            "① 병적을 정리하여 관리",
+            "② 관리할 지방병무청장에게 통보"
+          ]
+        ]
+      ],
+      "summary": "누락자 발견 시 조회는 지체 없이 · 관리 또는 통보",
+      "svg_path": "military-service-act/lesson-107/diagrams/MS-107-D03-editorial-v1.svg",
+      "webp_path": "military-service-act/lesson-107/diagrams/MS-107-D03-editorial-v1.webp",
+      "local_webp_sha256": "41a6c1bd27afebdea5cbcd8bde21262e768cc3c920c2db2804e24720282521c5",
+      "local_webp_bytes": 42822
+    }
+  ],
+  "visual_qa": {
+    "status": "local_render_reviewed",
+    "size": [
+      1600,
+      1120
+    ],
+    "lossless_pixel_match": true,
+    "renderer": "Inkscape + Pillow",
+    "contact_sheet_review": "800×560 축소 미리보기 2장 글자·겹침·잘림 검토",
+    "remote_webp_verified": false
+  },
+  "ready_to_integrate": false
+}
