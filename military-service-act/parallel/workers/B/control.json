@@ -2,13 +2,18 @@
   "schema_version": 1,
   "worker_id": "B",
   "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
-  "status": "idle",
-  "owner_run_id": "B-20261130T1302-raster-normalize",
-  "lease_token": "B-20261130T1302-raster-normalize-v1",
-  "claimed_at": "2026-11-30T13:01:09.028Z",
-  "heartbeat_at": "2026-11-30T13:04:49.197Z",
-  "expires_at": "2026-11-30T13:04:49.197Z",
-  "claimed_lecture_ids": [],
+  "status": "active",
+  "owner_run_id": "B-20261130T1350Z-raster-dispatch",
+  "lease_token": "B-20261130T1350Z-raster-dispatch-v1",
+  "claimed_at": "2026-11-30T13:50:00Z",
+  "heartbeat_at": "2026-11-30T13:50:00Z",
+  "expires_at": "2026-11-30T14:35:00Z",
+  "claimed_lecture_ids": [
+    "MS-064",
+    "MS-066",
+    "MS-067",
+    "MS-069"
+  ],
   "ready_bundle_refs": [
     {
       "lecture_id": "MS-065",
@@ -396,31 +401,32 @@
   ],
   "last_run_summary": {
     "source_reviewed": [
-      "MS-068",
-      "MS-071",
-      "MS-073",
-      "MS-075"
+      "MS-064",
+      "MS-066",
+      "MS-067",
+      "MS-069"
     ],
-    "new_svg_remote": 12,
+    "new_svg_remote": 0,
     "local_lossless_webp_count": 12,
     "remote_webp_count": 0,
     "new_ready_bundle_count": 0,
     "main_completed_B": 4,
     "main_completed_all": 28,
     "additional_approval_required": false,
-    "coordinator_handoff": "A to coordinate the next B batch: B reacquires fresh lease claiming the batch IDs and supplies exact current B HEAD/token/checkpoints; A sets the shared main request and dispatches the existing approved workflow. Do not use released token. Limit four lectures and twenty pages per request. Verify remote raster bytes and visual review before B seals. No new approval required.",
+    "coordinator_handoff": "Official request registered; A must fill current branch HEAD and dispatch only after shared slot is free. B branch HEAD remains unchanged during dispatch. Remote WebP bytes and QA still required.",
     "verified_staging_commit": "c9b880bc63c4c6ceddaa49094b0d8a2959f1f05d",
-    "remote_svg_rechecked": 12,
+    "remote_svg_rechecked": 4,
     "normalized_lectures": 7,
     "normalized_pages": 15,
     "transport_candidate_lectures": 8,
     "transport_candidate_pages": 16,
-    "pending_webp_pages": 60
+    "pending_webp_pages": 60,
+    "verified_target_paths": 8,
+    "observed_successful_A_run": 46431671514
   },
-  "released_at": "2026-11-30T13:04:49.197Z",
   "raster_recovery_handoff": {
     "request_id": "MS-B-raster-recovery-20261130",
-    "status": "renderer_extended_waiting_coordinator_shared_request",
+    "status": "raster_dispatch_requested_waiting_A",
     "approval_request_id": null,
     "additional_user_approval_required": false,
     "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
@@ -896,5 +902,22 @@
         "715bf32a2eb096505cef9cab55cfcf554e07f905"
       ]
     }
-  ]
+  ],
+  "raster_dispatch_request": {
+    "schema_version": 1,
+    "request_id": "B-20261130T1350Z-raster-dispatch",
+    "worker_id": "B",
+    "branch": "work/ms-exam80-b-20261129",
+    "lease_token": "B-20261130T1350Z-raster-dispatch-v1",
+    "epoch": "exam80-ms-parallel-v1-20261129",
+    "generation": 2,
+    "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+    "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+    "checkpoint_paths": [
+      "military-service-act/parallel/results/B/MS-064/B-20261130T1145-recovery/draft.json",
+      "military-service-act/parallel/results/B/MS-066/B-20261130T1302-raster-normalize/draft.json",
+      "military-service-act/parallel/results/B/MS-067/B-20261130T1302-raster-normalize/draft.json",
+      "military-service-act/parallel/results/B/MS-069/B-20261130T1302-raster-normalize/draft.json"
+    ]
+  }
 }
