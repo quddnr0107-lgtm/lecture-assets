@@ -6,14 +6,9 @@
   "owner_run_id": "D-20261130T1746Z-seal18",
   "lease_token": "D-20261130T1746Z-seal18-lease-6007cf",
   "claimed_at": "2026-11-30T17:46:54.975Z",
-  "heartbeat_at": "2026-11-30T17:46:54.975Z",
-  "expires_at": "2026-11-30T18:31:54.975Z",
-  "claimed_lecture_ids": [
-    "MS-132",
-    "MS-151",
-    "MS-152",
-    "MS-166"
-  ],
+  "heartbeat_at": "2026-11-30T17:53:00.869Z",
+  "expires_at": "2026-11-30T18:38:00.869Z",
+  "claimed_lecture_ids": [],
   "ready_bundle_refs": [
     {
       "lecture_id": "MS-165",
@@ -54,6 +49,30 @@
       "path": "military-service-act/parallel/results/D/MS-163/D-20261130T1548Z-seal16/bundle.json",
       "bundle_commit": "cebc2fd4c470ac7b0278a96aa2dba219d1ccf1ec",
       "bundle_sha256": "7350f3c0a30406317439235a4f459f6e4a611c60e88a0a4c35445a233cc4aff1"
+    },
+    {
+      "lecture_id": "MS-132",
+      "path": "military-service-act/parallel/results/D/MS-132/D-20261130T1746Z-seal18/bundle.json",
+      "bundle_commit": "74b2cbb47d59779e31f0909486590eacf58dd5d0",
+      "bundle_sha256": "b1e6a3f221640f877b4987850c7fd5f8eb40db803e83c29153dae2ccdf1f1be5"
+    },
+    {
+      "lecture_id": "MS-151",
+      "path": "military-service-act/parallel/results/D/MS-151/D-20261130T1746Z-seal18/bundle.json",
+      "bundle_commit": "c63582cc2e786091d52d83d392346dc02d4e5a9a",
+      "bundle_sha256": "d9af51a24b25fed5182537c7459a329c13e1c4bae2ca867033d974af448ce3f9"
+    },
+    {
+      "lecture_id": "MS-166",
+      "path": "military-service-act/parallel/results/D/MS-166/D-20261130T1746Z-seal18/bundle.json",
+      "bundle_commit": "c63582cc2e786091d52d83d392346dc02d4e5a9a",
+      "bundle_sha256": "59bde2ecb8d30994d8b5609848a31b28a34f01360dcac0bf6ae9f15712189fe8"
+    },
+    {
+      "lecture_id": "MS-152",
+      "path": "military-service-act/parallel/results/D/MS-152/D-20261130T1746Z-seal18/bundle.json",
+      "bundle_commit": "61c727f06836dd9b4649d58aec7bd772015cf504",
+      "bundle_sha256": "504933a1dc3f7d01d4e19f9edd6188caa2c602c5f89a78d606118afacc5bfe57"
     }
   ],
   "last_setup_at": "2026-11-29T09:10:05Z",
@@ -91,9 +110,10 @@
     {
       "lecture_id": "MS-132",
       "path": "military-service-act/parallel/results/D/MS-132/D-20261130T1555Z-preflight16/draft.json",
-      "state": "recovery_preflight_verified_pending_remote_webp",
+      "state": "sealed_ready_to_integrate",
       "previous_path": "military-service-act/parallel/results/D/MS-132/D-20261130T0649Z-render07/draft.json",
-      "commit_sha": "9fea443ed91dc2d6640193e39f78609a9f9c9b97"
+      "commit_sha": "9fea443ed91dc2d6640193e39f78609a9f9c9b97",
+      "sealed_bundle_path": "military-service-act/parallel/results/D/MS-132/D-20261130T1746Z-seal18/bundle.json"
     },
     {
       "lecture_id": "MS-144",
@@ -105,23 +125,26 @@
     {
       "lecture_id": "MS-151",
       "path": "military-service-act/parallel/results/D/MS-151/D-20261130T1555Z-preflight16/draft.json",
-      "state": "recovery_preflight_verified_pending_remote_webp",
+      "state": "sealed_ready_to_integrate",
       "previous_path": "military-service-act/parallel/results/D/MS-151/D-20261130T0848Z-render09/draft.json",
-      "commit_sha": "625bd2f496cbd8e12e6ab25e24c91b5eaa2caa8d"
+      "commit_sha": "625bd2f496cbd8e12e6ab25e24c91b5eaa2caa8d",
+      "sealed_bundle_path": "military-service-act/parallel/results/D/MS-151/D-20261130T1746Z-seal18/bundle.json"
     },
     {
       "lecture_id": "MS-152",
       "path": "military-service-act/parallel/results/D/MS-152/D-20261130T1649Z-recovery17/draft.json",
       "previous_path": "military-service-act/parallel/results/D/MS-152/D-20261130T0946Z-render10/draft.json",
-      "state": "recovery_preflight_verified_pending_remote_webp",
-      "commit_sha": "d916ef9ad09807d6a164a7f5e6282c288a34f9d4"
+      "state": "sealed_partial_ready_to_integrate",
+      "commit_sha": "d916ef9ad09807d6a164a7f5e6282c288a34f9d4",
+      "sealed_bundle_path": "military-service-act/parallel/results/D/MS-152/D-20261130T1746Z-seal18/bundle.json"
     },
     {
       "lecture_id": "MS-166",
       "path": "military-service-act/parallel/results/D/MS-166/D-20261130T1649Z-recovery17/draft.json",
-      "state": "recovery_preflight_verified_pending_remote_webp",
+      "state": "sealed_ready_to_integrate",
       "previous_path": "military-service-act/parallel/results/D/MS-166/D-20261130T1049Z-render11/draft.json",
-      "commit_sha": "e5cd5df3a6dffc408dd3ff91a6cb13a0a36e7c12"
+      "commit_sha": "e5cd5df3a6dffc408dd3ff91a6cb13a0a36e7c12",
+      "sealed_bundle_path": "military-service-act/parallel/results/D/MS-166/D-20261130T1746Z-seal18/bundle.json"
     },
     {
       "lecture_id": "MS-136",
@@ -191,23 +214,23 @@
   ],
   "last_released_at": "2026-11-30T11:56:03.988Z",
   "last_run_checkpoint": {
-    "run_id": "D-20261130T1649Z-recovery17",
-    "at": "2026-11-30T16:49:59.732Z",
-    "base_main_commit": "b246b3e3040632a454b345a96f0e1518e3aecbd8",
+    "run_id": "D-20261130T1746Z-seal18",
+    "at": "2026-11-30T17:53:00.869Z",
+    "base_main_commit": "61d49fb361d4b7ef31e40a4101ef2f62d5119678",
     "reviewed_lecture_ids": [
       "MS-132",
       "MS-151",
-      "MS-152",
-      "MS-166"
+      "MS-166",
+      "MS-152"
     ],
     "source_lines_retrieved": 511,
-    "next_images": 10,
-    "main_before_targets_verified": 20,
-    "remote_svg_blobs_verified": 10,
-    "dispatch_state": "waiting_for_A_coordinator_single_slot",
-    "ready_count": 0,
+    "remote_webp_verified": 10,
+    "remote_svg_verified": 10,
+    "ready_count": 4,
+    "full_coverage_ready": 3,
+    "partial_ready": 1,
     "approval_required": false,
-    "handoff": "기존 132·151 요청 만료 및 receipt 404 확인. 152·166까지 기존 검수된 SVG를 정규화하여 4강 10장 단일 요청. A는 최신 HEAD와 유효 임대 확인 후 실행. 원격 렌더 완료 전 D HEAD 변경 금지."
+    "handoff": "132·151·166 전체 정합 봉인, 152 5장 부분 봉인(잔여 명시). 총괄 A의 main 반영 확인 전 완료 처리 금지."
   },
   "raster_transport_handoff": {
     "request_id": "D-20261130T1245Z-raster-pilot13",
