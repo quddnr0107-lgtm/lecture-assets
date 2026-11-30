@@ -2,18 +2,13 @@
   "schema_version": 1,
   "worker_id": "C",
   "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
-  "status": "leased",
-  "owner_run_id": "C-20261130-raster-preflight-14",
-  "lease_token": "C-20261130-raster-preflight-c02a194be3ba",
+  "status": "idle",
+  "owner_run_id": null,
+  "lease_token": null,
   "claimed_at": "2026-11-30T11:48:11.595Z",
-  "heartbeat_at": "2026-11-30T11:48:11.595Z",
-  "expires_at": "2026-11-30T12:33:11.595Z",
-  "claimed_lecture_ids": [
-    "MS-098",
-    "MS-103",
-    "MS-104",
-    "MS-124"
-  ],
+  "heartbeat_at": "2026-11-30T11:53:28.930Z",
+  "expires_at": null,
+  "claimed_lecture_ids": [],
   "ready_bundle_refs": [
     {
       "lecture_id": "MS-094",
@@ -281,22 +276,44 @@
     }
   ],
   "last_run_summary": {
-    "run_id": "C-20261130-1943-13",
-    "full_script_reviewed": 2,
-    "svg_new": 12,
-    "local_rasters": 12,
-    "ready_to_integrate_new": 0,
+    "run_id": "C-20261130-raster-preflight-14",
     "main_completed": 3,
-    "pending_webp_pages": 66,
-    "approval_status": "Existing user approval reused; no service authorization request observed.",
-    "handoff_to": "A",
-    "handoff_reason": "A: common WebP rendering/transfer unresolved; direct git DNS failure reproduced, 12 local WebP lossless pixel matches. New bundle records contain raster expected SHA256 and Git blob hashes; do not treat as sealed. Remaining coverage gaps recorded.",
-    "remote_svg_verified": 12,
+    "overall_main_completed": 28,
+    "preflight_verified_pages": 17,
+    "preflight_lectures": 4,
+    "local_rerender_pixel_matches": 17,
+    "main_target_and_staged_webp_404_confirmed_pages": 5,
     "remote_webp_verified": 0,
-    "new_draft_commit": "70ff82884b33c94f9906a6e0a900a00dc7963d17",
-    "verified_at": "2026-11-30T10:56:18.060Z",
-    "overall_main_completed": 26,
-    "actual_worker_slots": 1,
-    "full_coverage_not_certified": true
-  }
+    "ready_to_integrate_new": 0,
+    "pending_webp_pages": 66,
+    "handoff_to": "A",
+    "handoff_reason": "A-only shared renderer needs C fixed-range and draft schema support. Four guarded inputs recorded; C lease released. Fresh C lease, target guards, and remote visual verification before sealing.",
+    "approval_status": "Existing approval reused; no additional service authorization observed."
+  },
+  "raster_recovery_request_refs": [
+    {
+      "lecture_id": "MS-098",
+      "path": "military-service-act/parallel/results/C/MS-098/C-20261130-raster-preflight-14/raster-recovery-request.json",
+      "pages": 7,
+      "state": "verified_input_waiting_for_coordinator_transport"
+    },
+    {
+      "lecture_id": "MS-103",
+      "path": "military-service-act/parallel/results/C/MS-103/C-20261130-raster-preflight-14/raster-recovery-request.json",
+      "pages": 5,
+      "state": "verified_input_waiting_for_coordinator_transport"
+    },
+    {
+      "lecture_id": "MS-104",
+      "path": "military-service-act/parallel/results/C/MS-104/C-20261130-raster-preflight-14/raster-recovery-request.json",
+      "pages": 2,
+      "state": "verified_input_waiting_for_coordinator_transport"
+    },
+    {
+      "lecture_id": "MS-124",
+      "path": "military-service-act/parallel/results/C/MS-124/C-20261130-raster-preflight-14/raster-recovery-request.json",
+      "pages": 3,
+      "state": "verified_input_waiting_for_coordinator_transport"
+    }
+  ]
 }

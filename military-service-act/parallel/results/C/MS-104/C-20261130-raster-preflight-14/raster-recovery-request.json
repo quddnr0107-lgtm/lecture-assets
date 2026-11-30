@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "worker_id": "C",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "lecture_id": "MS-104",
+  "script_path": "docs/merged-lectures/병역법/본법_66.txt",
+  "script_git_blob_sha": "d1b2b75bfa5fd8dcf0c91cf3d601748bc28bdd00",
+  "pinned_source_fulltext_retrieved": true,
+  "pinned_source_line_count": 205,
+  "base_main_commit": "27d8b860ae7a793c9a1aa704b72cc743cddeedcc",
+  "preflight_branch_head": "9e93ebccfa1755664d8572c4fcfb55d14e715b84",
+  "preflight_lease_token": "C-20261130-raster-preflight-c02a194be3ba",
+  "preflight_at": "2026-11-30T11:53:28.930Z",
+  "checkpoint_path": "military-service-act/parallel/results/C/MS-104/C-20261130-1848-12/bundle.json",
+  "checkpoint_commit": "edeeb7436367d3565164ee1d4a5f954c4d9a0873",
+  "checkpoint_git_blob_sha": "79712c297c1f3e4ded4af73b4e03bc2eb59a5250",
+  "status": "verified_input_waiting_for_coordinator_transport",
+  "ready_to_integrate": false,
+  "full_lecture_complete": false,
+  "coverage_limitations": [
+    "원격 WebP 미저장. 봉인 금지."
+  ],
+  "visual_qa": {
+    "local_rerender_pixel_match": true,
+    "dimensions": [
+      1600,
+      1120
+    ],
+    "lossless_webp": true,
+    "remote_render_visual_qa_required": true
+  },
+  "files": [
+    {
+      "diagram_id": "MS-104-D03-editorial-v1",
+      "svg_staging_path": "military-service-act/parallel/results/C/MS-104/C-20261130-1848-12/MS-104-D03-editorial-v1.svg",
+      "svg_git_blob_sha": "594f8996cc2a23dbd4c7eb13fdd7974e552d9ca9",
+      "svg_sha256": "3830f0ea580ef270c2595c4f37882bc58f89e952ec94821e973e59f183f19b24",
+      "svg_bytes": 3692,
+      "svg_target_path": "military-service-act/lesson-104/diagrams/MS-104-D03-editorial-v1.svg",
+      "webp_target_path": "military-service-act/lesson-104/diagrams/MS-104-D03-editorial-v1.webp",
+      "target_before_git_blob_sha": null,
+      "previous_local_webp_git_blob_sha": "a60e6d4ac5f75267fce801b5db91e110f713c09d",
+      "previous_local_webp_sha256": "2568e0ebca8cf17384667431f8f70cd5bbcf44d03f2ad27e6c19c38c1fd1a0c9",
+      "previous_local_webp_bytes": 56092,
+      "local_rerender_pixel_match": true,
+      "remote_svg_git_blob_verified": true,
+      "main_target_preflight": "both_404_at_40387334426a965e3197e79528336b3a3eae46be; recheck before dispatch",
+      "remote_webp_preflight": "404_at_pinned_worker_head"
+    },
+    {
+      "diagram_id": "MS-104-D04-editorial-v1",
+      "svg_staging_path": "military-service-act/parallel/results/C/MS-104/C-20261130-1848-12/MS-104-D04-editorial-v1.svg",
+      "svg_git_blob_sha": "012490ebdba7c9e46c500ce9c6283fa32738c6d3",
+      "svg_sha256": "8b4c08e8576a4aa32e5e09601a26913155ca120ba7cc00a51e37bd222e71932d",
+      "svg_bytes": 3828,
+      "svg_target_path": "military-service-act/lesson-104/diagrams/MS-104-D04-editorial-v1.svg",
+      "webp_target_path": "military-service-act/lesson-104/diagrams/MS-104-D04-editorial-v1.webp",
+      "target_before_git_blob_sha": null,
+      "previous_local_webp_git_blob_sha": "58975eac1c71309d840f4c32bf3fa4c2a3f573f6",
+      "previous_local_webp_sha256": "d6b1defbb814463e1352d7ba3c3e5fcdd6a37a7982b7fb0b44ca81c2163ed7a8",
+      "previous_local_webp_bytes": 59934,
+      "local_rerender_pixel_match": true,
+      "remote_svg_git_blob_verified": true,
+      "main_target_preflight": "both_404_at_40387334426a965e3197e79528336b3a3eae46be; recheck before dispatch",
+      "remote_webp_preflight": "404_at_pinned_worker_head"
+    }
+  ],
+  "coordinator_handoff": {
+    "target": "A",
+    "user_approval_required": false,
+    "reference_successful_run": "https://github.com/quddnr0107-lgtm/lecture-assets/actions/runs/46404530937",
+    "blocking_shared_code": "military-service-act/tools/parallel_raster_transport.py",
+    "blocking_reason": "Existing transport guard explicitly A-only, accepts draft.json with combined file_changes; C inputs use bundle.json with pending_raster_changes. C is prohibited from changing main/shared workflow.",
+    "execution_contract": "A adapts shared transport for fixed C branch/range 85–125, checks fresh C lease/token and branch expected HEAD, C source/checkpoint hashes, target before blobs; writes only fresh immutable C revision under result root. Re-render existing SVG, record actual WebP SHA256 and lossless pixel equality, then C verifies remote visual QA and seals only under live lease. Do not overwrite earlier bundle or publish main. Reacquire C lease before dispatch."
+  }
+}
