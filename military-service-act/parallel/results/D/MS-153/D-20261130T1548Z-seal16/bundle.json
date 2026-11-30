@@ -1,0 +1,164 @@
+{
+  "schema_version": 1,
+  "worker_id": "D",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "lecture_id": "MS-153",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_89의3.txt",
+  "script_git_blob_sha": "355e32173269b62f3a246c44a66b2c3bacceecc9",
+  "script_sha256": "08dea23f72cb2f7c77f55bb0f3f5fe321c8001a12b474db21f7975f433e02d6f",
+  "base_main_commit": "8f47b960c86e97c6f3ba6c4bc4e497197501bdbe",
+  "lease_token": "D-20261130T1548Z-seal16-f29a71",
+  "lease_claimed_at": "2026-11-30T15:48:19.654Z",
+  "lease_expires_at_at_seal": "2026-11-30T16:33:19.654Z",
+  "sealed_at": "2026-11-30T15:51:54.859Z",
+  "full_script_read": true,
+  "script_line_count": 157,
+  "coverage_evidence": [
+    {
+      "source_lines": [
+        [
+          21,
+          47
+        ],
+        [
+          77,
+          95
+        ],
+        [
+          97,
+          119
+        ],
+        [
+          133,
+          152
+        ]
+      ],
+      "topic": "세 복무유형·경고처분 횟수와 4회/3회 특례",
+      "proposed_diagram_id": "MS-153-D02-editorial-v1"
+    },
+    {
+      "source_lines": [
+        [
+          51,
+          75
+        ],
+        [
+          97,
+          131
+        ]
+      ],
+      "topic": "D01 기존 2회·4회·3회·8회·1회 기준 보존",
+      "diagram_id": "MS-153-D01-editorial-v1"
+    }
+  ],
+  "outcome": "added_missing",
+  "reused_diagram_ids": [
+    "MS-153-D01-editorial-v1"
+  ],
+  "new_diagram_ids": [
+    "MS-153-D02-editorial-v1"
+  ],
+  "changed_diagram_ids": [],
+  "file_changes": [
+    {
+      "staging_path": "military-service-act/parallel/results/D/MS-153/D-20261130T1548Z-seal16/MS-153-D02-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-153/diagrams/MS-153-D02-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "673a9ba8f6124b1cc37c0e75f8e03a447dffabbe7bf221752aa7cb9e85983b68",
+      "after_git_blob_sha": "8aea4b6dcc96aa2c88fa5bc4f9121832601544e3",
+      "bytes": 2654,
+      "diagram_id": "MS-153-D02-editorial-v1"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/D/MS-153/D-20261130T1548Z-seal16/MS-153-D02-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-153/diagrams/MS-153-D02-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "130d16479eb0e15f216cbfeaa6ca9c6e44191acaf60b9eded0420c56ab8702d9",
+      "after_git_blob_sha": "d743eacd8dbcc7370f737c08d6e9fa3d4b6aa99c",
+      "bytes": 54318,
+      "diagram_id": "MS-153-D02-editorial-v1"
+    }
+  ],
+  "editorial_fragment": [
+    {
+      "lecture_id": "MS-153",
+      "diagram_id": "MS-153-D02-editorial-v1",
+      "title": "경고처분 횟수와 대상 복무유형",
+      "subtitle": "경고 누적과 3회 특례",
+      "layout": "compare",
+      "source_keys": [
+        "병역법|본법|89의3"
+      ],
+      "sections": [
+        {
+          "heading": "처벌 대상과 단위",
+          "items": [
+            {
+              "label": "대상 3종",
+              "text": "사회복무요원·예술·체육요원·대체복무요원 (현역병 제외)",
+              "ref": "법 제89조의3"
+            },
+            {
+              "label": "경고처분을 합산",
+              "text": "지각 10번, 경고 7회라면 제3호의 8회 기준 미충족",
+              "ref": "원고 정리"
+            }
+          ]
+        },
+        {
+          "heading": "4회와 3회 특례",
+          "items": [
+            {
+              "label": "기본 · 통틀어 4회 이상",
+              "text": "정치운동·가혹행위·복무 관련 영리·허가 없는 겸직 등 제2호에 해당하는 사유",
+              "ref": "법 제89조의3 제2호"
+            },
+            {
+              "label": "예외 · 3회",
+              "text": "제33조제2항제3호의2 포함: 사회서비스 이용자에 대한 폭력·가혹행위 사유",
+              "ref": "법 제89조의3 제2호 단서"
+            }
+          ]
+        }
+      ],
+      "script_line_spans": [
+        [
+          21,
+          47
+        ],
+        [
+          77,
+          95
+        ],
+        [
+          97,
+          119
+        ],
+        [
+          133,
+          152
+        ]
+      ],
+      "footer": "공통 형량: 1년 이하 징역 (벌금형 없음)"
+    }
+  ],
+  "visual_qa": {
+    "status": "pass",
+    "dimensions": [
+      1600,
+      1120
+    ],
+    "webp_lossless": true,
+    "webp_pixel_equal": true,
+    "remote_file_hashes_verified": true,
+    "fresh_visual_inspection": true,
+    "inspection": "원격 WebP 실제 이미지 육안 검토 통과. SHA-256, VP8L 헤더, 크기, 이전 검수 WebP 바이트 일치 및 main before blob 독립 대조 완료. 기존 D01 공개 SVG 원고 대응 재확인."
+  },
+  "previous_draft": "military-service-act/parallel/results/D/MS-153/D-20261130T1245Z-preflight13/draft.json",
+  "raster_receipt_path": "military-service-act/parallel/results/D/MS-153/D-20261130T144527Z-transport15/raster-receipt.json",
+  "raster_receipt_commit": "47f963fb592766522d386f5b2d154ae388e4baab",
+  "ready_to_integrate": true
+}
