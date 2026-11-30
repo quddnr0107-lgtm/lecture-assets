@@ -2,11 +2,11 @@
   "schema_version": 1,
   "generation": "dr-exam80-parallel-20261129-v1",
   "worker_key": "C",
-  "state": "claimed",
-  "owner_run_id": "dr-c-20261130-1541-12",
+  "state": "idle",
+  "owner_run_id": null,
   "claimed_at": "2026-11-30T06:42:02.440Z",
-  "heartbeat_at": "2026-11-30T06:42:02.440Z",
-  "lease_expires_at": "2026-11-30T08:42:02.440Z",
+  "heartbeat_at": "2026-11-30T06:43:10.305Z",
+  "lease_expires_at": null,
   "current_lesson_ids": [],
   "pending_batches": [
     {
@@ -53,8 +53,18 @@
       "candidate_git_blob": "dc0cb0eb5fb9536e515c435d0d9f3ea2d3d1def2",
       "status": "submitted_render_pending",
       "followup_of": "dr-c-20261130-1424-10"
+    },
+    {
+      "batch_id": "dr-c-20261130-1541-12",
+      "lesson_ids": [
+        "DR-038"
+      ],
+      "commit": "b575da30db2a1da09fc56181d3aa51eae9bbeba9",
+      "path": "defense-directives/diagrams/parallel/workers/C/batches/dr-c-20261130-1541-12/DR-038/candidate.json",
+      "candidate_git_blob": "3ee6a27ebef55649b65e4032d32198fd351300e4",
+      "status": "submitted_render_pending"
     }
   ],
-  "last_checkpoint": "dr-c-20261130-1529-11: D05 revision and D07 addition submitted, preview/final QA pending",
-  "current_lesson_id": "DR-038"
+  "last_checkpoint": "dr-c-20261130-1541-12: DR-038 D04 submitted; visual pending",
+  "current_lesson_id": null
 }
