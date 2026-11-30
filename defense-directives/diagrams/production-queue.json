@@ -66,22 +66,7 @@
     ]
   },
   "state": {
-    "active_run": {
-      "id": "dr-20261130-1121-coordinator-next",
-      "status": "rendering_requested",
-      "started_at": "2026-11-30T11:21:15+09:00",
-      "lease_expires_at": "2026-11-30T13:21:15+09:00",
-      "lesson_ids": [
-        "DR-059"
-      ],
-      "diagram_ids": [
-        "DR-059-D02"
-      ],
-      "worker_batches": [
-        "A/dr-a-20261129-2126-03"
-      ],
-      "held": []
-    },
+    "active_run": null,
     "last_successful_run": {
       "id": "dr-20261130-1121-coordinator",
       "status": "visual_checkpoint_completed",
@@ -119,7 +104,7 @@
       "visual_review": "3 rendered PNGs visually checked: no clipping or overlap"
     },
     "production_jobs_queued": 0,
-    "production_jobs_qa": 1,
+    "production_jobs_qa": 2,
     "production_jobs_completed": 266,
     "production_jobs_running": 1,
     "full_audit": {
@@ -19655,15 +19640,33 @@
           ]
         }
       ],
-      "status": "running",
-      "claimed_by": "dr-20261130-1121-coordinator-next",
-      "claimed_at": "2026-11-30T11:21:15+09:00",
-      "lease_expires_at": "2026-11-30T13:21:15+09:00",
-      "outputs": [],
+      "status": "qa",
+      "claimed_by": null,
+      "claimed_at": null,
+      "lease_expires_at": null,
+      "outputs": [
+        {
+          "path": "defense-directives/lesson-059/diagrams/DR-059-D02-editorial-v1.svg",
+          "bytes": 4988,
+          "sha256": "2d144e77db9ed014d8b14059c7c6e31561a32a713cfe94545ea588fe28d6d18b"
+        },
+        {
+          "path": "defense-directives/lesson-059/diagrams/DR-059-D02-editorial-v1.png",
+          "bytes": 115241,
+          "sha256": "544c6026940a8f814231afd8c82f267d655a7e6ed99ad8378acf85dcd7d53eff"
+        },
+        {
+          "path": "defense-directives/lesson-059/diagrams/DR-059-D02-editorial-v1.webp",
+          "bytes": 34928,
+          "sha256": "7fcf7ad95e7a6e42f47f0090785ecc99045351ff8fcce2dc3042df18a3b52f93"
+        }
+      ],
       "candidate_commit": "1c21cdeb8f4812027f6566ba3d447e49d00e7ab4",
       "candidate_batch": "dr-a-20261129-2126-03",
       "worker_key": "A",
-      "visual_review": "pending"
+      "visual_review": "pending",
+      "layout_errors": [],
+      "png_webp_pixel_equal": true
     }
   ],
   "runs": [
@@ -21593,6 +21596,16 @@
         "A/dr-a-20261129-2126-03"
       ],
       "held": []
+    },
+    {
+      "id": "dr-20261130-1121-coordinator-next",
+      "status": "rendered_pending_visual_qa",
+      "new_diagrams": 0,
+      "revised_diagrams": 1,
+      "completed_reviews": 0,
+      "diagram_ids": [
+        "DR-059-D02"
+      ]
     }
   ],
   "exam": {
