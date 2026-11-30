@@ -3,7 +3,7 @@
   "subject": "defense-directives",
   "subject_name": "훈령",
   "created_at": "2026-11-27T10:25:00+09:00",
-  "updated_at": "2026-11-30T07:24:27.533Z",
+  "updated_at": "2026-11-30T07:27:40.996Z",
   "purpose": "제80회 기존 강의 스크립트 78편에 도식을 맞추고, 스크립트에 있는 학습 목적 중 필요한 내용만 보강한다.",
   "baseline": {
     "status": "files_completed",
@@ -66,7 +66,29 @@
     ]
   },
   "state": {
-    "active_run": null,
+    "active_run": {
+      "id": "dr-20261130-1621-b-render",
+      "status": "running",
+      "claimed_at": "2026-11-30T07:27:40.996Z",
+      "lease_expires_at": "2026-11-30T09:27:40.996Z",
+      "worker_slots_used": 0,
+      "role_execution_max_concurrency": 1,
+      "lesson_ids": [
+        "DR-028",
+        "DR-057"
+      ],
+      "production_job_ids": [
+        "DR-028-D03-parallel-1621-b",
+        "DR-028-D04-parallel-1621-b",
+        "DR-028-D05-parallel-1621-b",
+        "DR-057-D01-parallel-1621-b",
+        "DR-057-D03-parallel-1621-b",
+        "DR-057-D06-parallel-1621-b",
+        "DR-057-D09-parallel-1621-b",
+        "DR-057-D14-parallel-1621-b",
+        "DR-057-D15-parallel-1621-b"
+      ]
+    },
     "last_successful_run": {
       "id": "dr-20261130-1621-coordinator",
       "status": "visual_checkpoint_completed",
@@ -104,7 +126,7 @@
     "production_jobs_queued": 0,
     "production_jobs_qa": 0,
     "production_jobs_completed": 278,
-    "production_jobs_running": 0,
+    "production_jobs_running": 9,
     "full_audit": {
       "id": "dr-full-audit-20261128",
       "status": "in_progress",
@@ -20475,6 +20497,295 @@
       "content_review": "passed_for_targeted_scope",
       "webp_git_blob": "0621f130698e521cb3293a38aff97773f08a8c41",
       "review_record": "defense-directives/diagrams/reviews/dr-20261130-1621-c-finalqa.json"
+    },
+    {
+      "id": "DR-028-D03-parallel-1621-b",
+      "lesson_id": "DR-028",
+      "type": "script_coverage_gap",
+      "diagram_id": "DR-028-D03",
+      "learning_objective": "개인과 지휘관의 별표20 핵심 휴대기준",
+      "script_ref": "DR-028",
+      "script_section": "95,101,105,115,117,129,154,155",
+      "script_sha256": "1a3fc59c0807d0d07988096cf31960ea4080d226ce663915d077540bf17da301",
+      "design_version": "editorial-v1",
+      "deduplication_key": "DR-028|1a3fc59c0807d0d07988096cf31960ea4080d226ce663915d077540bf17da301|95,101,105,115,117,129,154,155|개인과 지휘관의 별표20 핵심 휴대기준|editorial-v1",
+      "evidence": [
+        {
+          "source_path": "docs/merged-lectures/훈령/본훈_1-28.txt",
+          "source_git_blob": "9d401f5a3525ab7f6f25f3b4b81e805760b7461a",
+          "source_sha256": "1a3fc59c0807d0d07988096cf31960ea4080d226ce663915d077540bf17da301",
+          "line_numbers": [
+            95,
+            101,
+            105,
+            115,
+            117,
+            129,
+            154,
+            155
+          ]
+        }
+      ],
+      "status": "running",
+      "claimed_by": "dr-20261130-1621-b-render",
+      "claimed_at": "2026-11-30T07:27:40.996Z",
+      "lease_expires_at": "2026-11-30T09:27:40.996Z",
+      "outputs": []
+    },
+    {
+      "id": "DR-028-D04-parallel-1621-b",
+      "lesson_id": "DR-028",
+      "type": "script_coverage_gap",
+      "diagram_id": "DR-028-D04",
+      "learning_objective": "공용화기 별표 기준 및 부족 시 대체",
+      "script_ref": "DR-028",
+      "script_section": "61,95,101,103,117,131,156",
+      "script_sha256": "1a3fc59c0807d0d07988096cf31960ea4080d226ce663915d077540bf17da301",
+      "design_version": "editorial-v1",
+      "deduplication_key": "DR-028|1a3fc59c0807d0d07988096cf31960ea4080d226ce663915d077540bf17da301|61,95,101,103,117,131,156|공용화기 별표 기준 및 부족 시 대체|editorial-v1",
+      "evidence": [
+        {
+          "source_path": "docs/merged-lectures/훈령/본훈_1-28.txt",
+          "source_git_blob": "9d401f5a3525ab7f6f25f3b4b81e805760b7461a",
+          "source_sha256": "1a3fc59c0807d0d07988096cf31960ea4080d226ce663915d077540bf17da301",
+          "line_numbers": [
+            61,
+            95,
+            101,
+            103,
+            117,
+            131,
+            156
+          ]
+        }
+      ],
+      "status": "running",
+      "claimed_by": "dr-20261130-1621-b-render",
+      "claimed_at": "2026-11-30T07:27:40.996Z",
+      "lease_expires_at": "2026-11-30T09:27:40.996Z",
+      "outputs": []
+    },
+    {
+      "id": "DR-028-D05-parallel-1621-b",
+      "lesson_id": "DR-028",
+      "type": "script_coverage_gap",
+      "diagram_id": "DR-028-D05",
+      "learning_objective": "별표20 조준경 보유기준의 대상별 차이",
+      "script_ref": "DR-028",
+      "script_section": "79,93,95,133,143,157",
+      "script_sha256": "1a3fc59c0807d0d07988096cf31960ea4080d226ce663915d077540bf17da301",
+      "design_version": "editorial-v1",
+      "deduplication_key": "DR-028|1a3fc59c0807d0d07988096cf31960ea4080d226ce663915d077540bf17da301|79,93,95,133,143,157|별표20 조준경 보유기준의 대상별 차이|editorial-v1",
+      "evidence": [
+        {
+          "source_path": "docs/merged-lectures/훈령/본훈_1-28.txt",
+          "source_git_blob": "9d401f5a3525ab7f6f25f3b4b81e805760b7461a",
+          "source_sha256": "1a3fc59c0807d0d07988096cf31960ea4080d226ce663915d077540bf17da301",
+          "line_numbers": [
+            79,
+            93,
+            95,
+            133,
+            143,
+            157
+          ]
+        }
+      ],
+      "status": "running",
+      "claimed_by": "dr-20261130-1621-b-render",
+      "claimed_at": "2026-11-30T07:27:40.996Z",
+      "lease_expires_at": "2026-11-30T09:27:40.996Z",
+      "outputs": []
+    },
+    {
+      "id": "DR-057-D01-parallel-1621-b",
+      "lesson_id": "DR-057",
+      "type": "script_alignment_revision",
+      "diagram_id": "DR-057-D01",
+      "learning_objective": "Ⅰ·Ⅱ형 공통 연차와 기간·장소 구분",
+      "script_ref": "DR-057",
+      "script_section": "15,17,21,37,173,183",
+      "script_sha256": "1f0481d9cee437ba98d3d72508f5d33a7206185a6cea9cc82b2a6c1c7808f81c",
+      "design_version": "editorial-v1",
+      "deduplication_key": "DR-057|1f0481d9cee437ba98d3d72508f5d33a7206185a6cea9cc82b2a6c1c7808f81c|15,17,21,37,173,183|Ⅰ·Ⅱ형 공통 연차와 기간·장소 구분|editorial-v1",
+      "evidence": [
+        {
+          "source_path": "docs/merged-lectures/훈령/본훈_2-13.txt",
+          "source_git_blob": "ffc96c8e4216b282083166576b224cc1e7e1a741",
+          "source_sha256": "1f0481d9cee437ba98d3d72508f5d33a7206185a6cea9cc82b2a6c1c7808f81c",
+          "line_numbers": [
+            15,
+            17,
+            21,
+            37,
+            173,
+            183
+          ]
+        }
+      ],
+      "status": "running",
+      "claimed_by": "dr-20261130-1621-b-render",
+      "claimed_at": "2026-11-30T07:27:40.996Z",
+      "lease_expires_at": "2026-11-30T09:27:40.996Z",
+      "outputs": []
+    },
+    {
+      "id": "DR-057-D03-parallel-1621-b",
+      "lesson_id": "DR-057",
+      "type": "script_alignment_revision",
+      "diagram_id": "DR-057-D03",
+      "learning_objective": "불시훈련 재량·통제 조건 명확화",
+      "script_ref": "DR-057",
+      "script_section": "65,67,105,113,187",
+      "script_sha256": "1f0481d9cee437ba98d3d72508f5d33a7206185a6cea9cc82b2a6c1c7808f81c",
+      "design_version": "editorial-v1",
+      "deduplication_key": "DR-057|1f0481d9cee437ba98d3d72508f5d33a7206185a6cea9cc82b2a6c1c7808f81c|65,67,105,113,187|불시훈련 재량·통제 조건 명확화|editorial-v1",
+      "evidence": [
+        {
+          "source_path": "docs/merged-lectures/훈령/본훈_2-13.txt",
+          "source_git_blob": "ffc96c8e4216b282083166576b224cc1e7e1a741",
+          "source_sha256": "1f0481d9cee437ba98d3d72508f5d33a7206185a6cea9cc82b2a6c1c7808f81c",
+          "line_numbers": [
+            65,
+            67,
+            105,
+            113,
+            187
+          ]
+        }
+      ],
+      "status": "running",
+      "claimed_by": "dr-20261130-1621-b-render",
+      "claimed_at": "2026-11-30T07:27:40.996Z",
+      "lease_expires_at": "2026-11-30T09:27:40.996Z",
+      "outputs": []
+    },
+    {
+      "id": "DR-057-D06-parallel-1621-b",
+      "lesson_id": "DR-057",
+      "type": "script_alignment_revision",
+      "diagram_id": "DR-057-D06",
+      "learning_objective": "학생 수송·지원과 급식 조건",
+      "script_ref": "DR-057",
+      "script_section": "139,141,149,151,155,190,191",
+      "script_sha256": "1f0481d9cee437ba98d3d72508f5d33a7206185a6cea9cc82b2a6c1c7808f81c",
+      "design_version": "editorial-v1",
+      "deduplication_key": "DR-057|1f0481d9cee437ba98d3d72508f5d33a7206185a6cea9cc82b2a6c1c7808f81c|139,141,149,151,155,190,191|학생 수송·지원과 급식 조건|editorial-v1",
+      "evidence": [
+        {
+          "source_path": "docs/merged-lectures/훈령/본훈_2-13.txt",
+          "source_git_blob": "ffc96c8e4216b282083166576b224cc1e7e1a741",
+          "source_sha256": "1f0481d9cee437ba98d3d72508f5d33a7206185a6cea9cc82b2a6c1c7808f81c",
+          "line_numbers": [
+            139,
+            141,
+            149,
+            151,
+            155,
+            190,
+            191
+          ]
+        }
+      ],
+      "status": "running",
+      "claimed_by": "dr-20261130-1621-b-render",
+      "claimed_at": "2026-11-30T07:27:40.996Z",
+      "lease_expires_at": "2026-11-30T09:27:40.996Z",
+      "outputs": []
+    },
+    {
+      "id": "DR-057-D09-parallel-1621-b",
+      "lesson_id": "DR-057",
+      "type": "script_alignment_revision",
+      "diagram_id": "DR-057-D09",
+      "learning_objective": "Ⅰ형 대상 단계와 책임·예외 명시",
+      "script_ref": "DR-057",
+      "script_section": "41,43,45,53,55,57,61,185,186",
+      "script_sha256": "1f0481d9cee437ba98d3d72508f5d33a7206185a6cea9cc82b2a6c1c7808f81c",
+      "design_version": "editorial-v1",
+      "deduplication_key": "DR-057|1f0481d9cee437ba98d3d72508f5d33a7206185a6cea9cc82b2a6c1c7808f81c|41,43,45,53,55,57,61,185,186|Ⅰ형 대상 단계와 책임·예외 명시|editorial-v1",
+      "evidence": [
+        {
+          "source_path": "docs/merged-lectures/훈령/본훈_2-13.txt",
+          "source_git_blob": "ffc96c8e4216b282083166576b224cc1e7e1a741",
+          "source_sha256": "1f0481d9cee437ba98d3d72508f5d33a7206185a6cea9cc82b2a6c1c7808f81c",
+          "line_numbers": [
+            41,
+            43,
+            45,
+            53,
+            55,
+            57,
+            61,
+            185,
+            186
+          ]
+        }
+      ],
+      "status": "running",
+      "claimed_by": "dr-20261130-1621-b-render",
+      "claimed_at": "2026-11-30T07:27:40.996Z",
+      "lease_expires_at": "2026-11-30T09:27:40.996Z",
+      "outputs": []
+    },
+    {
+      "id": "DR-057-D14-parallel-1621-b",
+      "lesson_id": "DR-057",
+      "type": "script_alignment_revision",
+      "diagram_id": "DR-057-D14",
+      "learning_objective": "Ⅱ형 간부·공군 병의 참석 조건과 실시·행정",
+      "script_ref": "DR-057",
+      "script_section": "173,175",
+      "script_sha256": "1f0481d9cee437ba98d3d72508f5d33a7206185a6cea9cc82b2a6c1c7808f81c",
+      "design_version": "editorial-v1",
+      "deduplication_key": "DR-057|1f0481d9cee437ba98d3d72508f5d33a7206185a6cea9cc82b2a6c1c7808f81c|173,175|Ⅱ형 간부·공군 병의 참석 조건과 실시·행정|editorial-v1",
+      "evidence": [
+        {
+          "source_path": "docs/merged-lectures/훈령/본훈_2-13.txt",
+          "source_git_blob": "ffc96c8e4216b282083166576b224cc1e7e1a741",
+          "source_sha256": "1f0481d9cee437ba98d3d72508f5d33a7206185a6cea9cc82b2a6c1c7808f81c",
+          "line_numbers": [
+            173,
+            175
+          ]
+        }
+      ],
+      "status": "running",
+      "claimed_by": "dr-20261130-1621-b-render",
+      "claimed_at": "2026-11-30T07:27:40.996Z",
+      "lease_expires_at": "2026-11-30T09:27:40.996Z",
+      "outputs": []
+    },
+    {
+      "id": "DR-057-D15-parallel-1621-b",
+      "lesson_id": "DR-057",
+      "type": "script_coverage_gap",
+      "diagram_id": "DR-057-D15",
+      "learning_objective": "불시 동원훈련Ⅰ형 통제훈련 적용 범위",
+      "script_ref": "DR-057",
+      "script_section": "65,105,107,113,187",
+      "script_sha256": "1f0481d9cee437ba98d3d72508f5d33a7206185a6cea9cc82b2a6c1c7808f81c",
+      "design_version": "editorial-v1",
+      "deduplication_key": "DR-057|1f0481d9cee437ba98d3d72508f5d33a7206185a6cea9cc82b2a6c1c7808f81c|65,105,107,113,187|불시 동원훈련Ⅰ형 통제훈련 적용 범위|editorial-v1",
+      "evidence": [
+        {
+          "source_path": "docs/merged-lectures/훈령/본훈_2-13.txt",
+          "source_git_blob": "ffc96c8e4216b282083166576b224cc1e7e1a741",
+          "source_sha256": "1f0481d9cee437ba98d3d72508f5d33a7206185a6cea9cc82b2a6c1c7808f81c",
+          "line_numbers": [
+            65,
+            105,
+            107,
+            113,
+            187
+          ]
+        }
+      ],
+      "status": "running",
+      "claimed_by": "dr-20261130-1621-b-render",
+      "claimed_at": "2026-11-30T07:27:40.996Z",
+      "lease_expires_at": "2026-11-30T09:27:40.996Z",
+      "outputs": []
     }
   ],
   "runs": [
