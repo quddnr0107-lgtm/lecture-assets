@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "generation": "dr-exam80-parallel-20261129-v1",
+  "worker_key": "C",
+  "batch_id": "dr-c-20261130-1529-11",
+  "status": "accepted_render_pending",
+  "run_id": "dr-20261130-1529-bc-render",
+  "updated_at": "2026-11-30T15:29:00+09:00",
+  "lessons": [
+    {
+      "lesson_id": "DR-058",
+      "candidate_commit": "9300df0d7f5cd5598dda34c11def4b9c5a7f85a7",
+      "candidate_blob": "dc0cb0eb5fb9536e515c435d0d9f3ea2d3d1def2",
+      "accepted": [
+        {
+          "id": "DR-058-D05",
+          "mode": "revision",
+          "job_id": "DR-058-D05-parallel-1529-c",
+          "final_qa": "pending",
+          "preview_qa": "pending"
+        },
+        {
+          "id": "DR-058-D07",
+          "mode": "new",
+          "job_id": "DR-058-D07-parallel-1529-c",
+          "final_qa": "pending",
+          "preview_qa": "pending"
+        }
+      ],
+      "held": [],
+      "final_qa": "pending",
+      "note": "Latest main manifest and private original Git blob matched; two requested followups accepted for targeted rendering only."
+    }
+  ]
+}

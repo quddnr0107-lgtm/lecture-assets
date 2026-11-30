@@ -3,7 +3,7 @@
   "subject": "defense-directives",
   "subject_name": "훈령",
   "created_at": "2026-11-27T10:25:00+09:00",
-  "updated_at": "2026-11-30T14:43:00+09:00",
+  "updated_at": "2026-11-30T15:29:00+09:00",
   "purpose": "제80회 기존 강의 스크립트 78편에 도식을 맞추고, 스크립트에 있는 학습 목적 중 필요한 내용만 보강한다.",
   "baseline": {
     "status": "files_completed",
@@ -66,7 +66,20 @@
     ]
   },
   "state": {
-    "active_run": null,
+    "active_run": {
+      "id": "dr-20261130-1529-bc-render",
+      "status": "running",
+      "started_at": "2026-11-30T15:29:00+09:00",
+      "lease_expires_at": "2026-11-30T17:29:00+09:00",
+      "lesson_ids": [
+        "DR-058"
+      ],
+      "diagram_ids": [
+        "DR-058-D05",
+        "DR-058-D07"
+      ],
+      "worker_slots_used": 0
+    },
     "last_successful_run": {
       "id": "dr-20261130-1424-bc-finalqa",
       "status": "visual_checkpoint_completed_with_followup",
@@ -108,7 +121,7 @@
     "production_jobs_queued": 0,
     "production_jobs_qa": 1,
     "production_jobs_completed": 271,
-    "production_jobs_running": 0,
+    "production_jobs_running": 2,
     "full_audit": {
       "id": "dr-full-audit-20261128",
       "status": "in_progress",
@@ -2768,7 +2781,9 @@
           "DR-058-D06"
         ],
         "pending_production_job_ids": [
-          "DR-058-D05-parallel-1424-c"
+          "DR-058-D05-parallel-1424-c",
+          "DR-058-D05-parallel-1529-c",
+          "DR-058-D07-parallel-1529-c"
         ],
         "held_candidates": [
           {
@@ -2792,8 +2807,8 @@
         "script_sha256": "182a21b7ac545d1ae91da0c880653391950036b8677ec8d6793278a7bf6a21c9",
         "full_review_complete": false,
         "review_record": "defense-directives/diagrams/reviews/dr-20261130-1424-bc-finalqa.json",
-        "followup_candidate_commit": "41b8eb81745566632978aa2c08c3c0f6820704f4",
-        "followup_candidate_batch": "dr-c-20261130-1424-10",
+        "followup_candidate_commit": "9300df0d7f5cd5598dda34c11def4b9c5a7f85a7",
+        "followup_candidate_batch": "dr-c-20261130-1529-11",
         "full_review_completed": false,
         "additional_diagrams_required": true,
         "uncovered_required_learning_objectives": [
@@ -20034,6 +20049,67 @@
       "webp_git_blob": "7bc54b1936a9cf984f3c424f5073a4ef7e0f5bfb",
       "independent_sha256_recomputed": true,
       "completed_at": "2026-11-30T14:43:00+09:00"
+    },
+    {
+      "id": "DR-058-D05-parallel-1529-c",
+      "lesson_id": "DR-058",
+      "type": "script_alignment_revision",
+      "diagram_id": "DR-058-D05",
+      "learning_objective": "불시훈련 실시 재량과 소집 방법 구분",
+      "script_ref": "DR-058",
+      "script_section": "155,159,161,165,167,169,171,185",
+      "script_sha256": "182a21b7ac545d1ae91da0c880653391950036b8677ec8d6793278a7bf6a21c9",
+      "design_version": "editorial-v1",
+      "deduplication_key": "DR-058|182a21b7ac545d1ae91da0c880653391950036b8677ec8d6793278a7bf6a21c9|155,159,161,165,167,169,171,185|불시훈련 실시 재량과 소집 방법 구분|editorial-v1",
+      "evidence": [
+        {
+          "source_path": "docs/merged-lectures/훈령/본훈_2-14.txt",
+          "source_git_blob": "ed736f79b3265ee998f543622d310d467876b545",
+          "source_sha256": "182a21b7ac545d1ae91da0c880653391950036b8677ec8d6793278a7bf6a21c9",
+          "line_numbers": [
+            155,
+            159,
+            161,
+            165,
+            167,
+            169,
+            171,
+            185
+          ]
+        }
+      ],
+      "status": "running",
+      "claimed_by": "dr-20261130-1529-bc-render",
+      "claimed_at": "2026-11-30T15:29:00+09:00",
+      "lease_expires_at": "2026-11-30T17:29:00+09:00"
+    },
+    {
+      "id": "DR-058-D07-parallel-1529-c",
+      "lesson_id": "DR-058",
+      "type": "script_coverage_gap",
+      "diagram_id": "DR-058-D07",
+      "learning_objective": "통제훈련의 목적·시기·참가·기초·방법",
+      "script_ref": "DR-058",
+      "script_section": "91,93,95",
+      "script_sha256": "182a21b7ac545d1ae91da0c880653391950036b8677ec8d6793278a7bf6a21c9",
+      "design_version": "editorial-v1",
+      "deduplication_key": "DR-058|182a21b7ac545d1ae91da0c880653391950036b8677ec8d6793278a7bf6a21c9|91,93,95|통제훈련의 목적·시기·참가·기초·방법|editorial-v1",
+      "evidence": [
+        {
+          "source_path": "docs/merged-lectures/훈령/본훈_2-14.txt",
+          "source_git_blob": "ed736f79b3265ee998f543622d310d467876b545",
+          "source_sha256": "182a21b7ac545d1ae91da0c880653391950036b8677ec8d6793278a7bf6a21c9",
+          "line_numbers": [
+            91,
+            93,
+            95
+          ]
+        }
+      ],
+      "status": "running",
+      "claimed_by": "dr-20261130-1529-bc-render",
+      "claimed_at": "2026-11-30T15:29:00+09:00",
+      "lease_expires_at": "2026-11-30T17:29:00+09:00"
     }
   ],
   "runs": [
