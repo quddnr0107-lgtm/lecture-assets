@@ -6,11 +6,10 @@
   "owner_run_id": "D-20261130T2250Z-seal23",
   "lease_token": "D-20261130T2250Z-seal23-lease-a9c709524c4b",
   "claimed_at": "2026-11-30T22:51:01.323Z",
-  "heartbeat_at": "2026-11-30T22:51:01.323Z",
-  "expires_at": "2026-11-30T23:36:01.323Z",
+  "heartbeat_at": "2026-11-30T22:56:28.015Z",
+  "expires_at": "2026-11-30T23:41:28.015Z",
   "claimed_lecture_ids": [
     "MS-138",
-    "MS-140",
     "MS-141",
     "MS-164"
   ],
@@ -144,6 +143,12 @@
       "path": "military-service-act/parallel/results/D/MS-134/D-20261130T2045Z-seal21/bundle.json",
       "bundle_commit": "198a017ff51d2036117ce0b1373b2d7fad29b2a6",
       "bundle_sha256": "d7b7ba507d0c80e8d39b09df4de8a094f3a34a484ea0a6fe128f1b78572ae668"
+    },
+    {
+      "lecture_id": "MS-140",
+      "path": "military-service-act/parallel/results/D/MS-140/D-20261130T2250Z-seal23/bundle.json",
+      "bundle_commit": "7593f147772d4c79ef8ca4d44e1585a5ea240ae2",
+      "bundle_sha256": "3ce010e0e4961a70d0453afd49ff90d05d588905dd56a53f0a0d787f12784f20"
     }
   ],
   "last_setup_at": "2026-11-29T09:10:05Z",
@@ -151,8 +156,10 @@
     {
       "lecture_id": "MS-140",
       "path": "military-service-act/parallel/results/D/MS-140/D-20261130T2045Z-next21/draft.json",
-      "state": "verified_input_waiting_for_coordinator_transport",
-      "previous_path": "military-service-act/parallel/results/D/MS-140/D-20261129T094228Z/revision-02/draft.json"
+      "state": "sealed_ready_to_integrate",
+      "previous_path": "military-service-act/parallel/results/D/MS-140/D-20261129T094228Z/revision-02/draft.json",
+      "sealed_bundle_path": "military-service-act/parallel/results/D/MS-140/D-20261130T2250Z-seal23/bundle.json",
+      "commit_sha": "7593f147772d4c79ef8ca4d44e1585a5ea240ae2"
     },
     {
       "lecture_id": "MS-127",
@@ -315,23 +322,11 @@
   ],
   "last_released_at": "2026-11-30T11:56:03.988Z",
   "last_run_checkpoint": {
-    "run_id": "D-20261130T2045Z-seal21",
-    "at": "2026-11-30T20:53:17.509Z",
-    "base_main_commit": "9f4ef201bf4c645b225704a1510e195d2a36ecfd",
-    "reviewed_lecture_ids": [
-      "MS-129",
-      "MS-130",
-      "MS-134"
-    ],
-    "source_lines_retrieved": 438,
-    "remote_webp_visual_reviewed": 12,
-    "remote_webp_verified": 9,
-    "remote_svg_verified": 9,
-    "ready_count": 3,
-    "full_coverage_ready": 2,
-    "partial_ready": 1,
-    "approval_required": false,
-    "handoff": "129·130 전체 봉인, 134 부분 봉인(D04·06·07 교정 필요). 9장 A 통합 대기. 138·140·141·164 기존 초안 후속 검증."
+    "run_id": "D-20261130T2250Z-seal23",
+    "status": "in_progress",
+    "verified_bundle": "7593f147772d4c79ef8ca4d44e1585a5ea240ae2",
+    "lecture_id": "MS-140",
+    "timestamp": "2026-11-30T22:56:28.015Z"
   },
   "raster_transport_handoff": {
     "request_id": "D-20261130T1245Z-raster-pilot13",
