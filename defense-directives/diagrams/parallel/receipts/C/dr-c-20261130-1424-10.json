@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "generation": "dr-exam80-parallel-20261129-v1",
+  "worker_key": "C",
+  "batch_id": "dr-c-20261130-1424-10",
+  "status": "accepted_render_pending",
+  "run_id": "dr-20261130-1424-bc-render",
+  "updated_at": "2026-11-30T14:24:16+09:00",
+  "lessons": [
+    {
+      "lesson_id": "DR-058",
+      "candidate_commit": "41b8eb81745566632978aa2c08c3c0f6820704f4",
+      "candidate_blob": "71c831d4a33efa59650e682aec689664cef84e4d",
+      "accepted": [
+        {
+          "id": "DR-058-D02",
+          "mode": "revision",
+          "job_id": "DR-058-D02-parallel-1424-c",
+          "final_qa": "pending",
+          "preview_qa": "passed_local_preflight"
+        },
+        {
+          "id": "DR-058-D05",
+          "mode": "new",
+          "job_id": "DR-058-D05-parallel-1424-c",
+          "final_qa": "pending",
+          "preview_qa": "passed_local_preflight"
+        },
+        {
+          "id": "DR-058-D06",
+          "mode": "new",
+          "job_id": "DR-058-D06-parallel-1424-c",
+          "final_qa": "pending",
+          "preview_qa": "passed_local_preflight"
+        }
+      ],
+      "held": [],
+      "final_qa": "pending",
+      "note": "local previews passed; final canonical asset and full lesson QA pending"
+    }
+  ]
+}

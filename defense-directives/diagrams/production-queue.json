@@ -3,7 +3,7 @@
   "subject": "defense-directives",
   "subject_name": "훈령",
   "created_at": "2026-11-27T10:25:00+09:00",
-  "updated_at": "2026-11-30T12:21:14+09:00",
+  "updated_at": "2026-11-30T14:24:16+09:00",
   "purpose": "제80회 기존 강의 스크립트 78편에 도식을 맞추고, 스크립트에 있는 학습 목적 중 필요한 내용만 보강한다.",
   "baseline": {
     "status": "files_completed",
@@ -66,7 +66,28 @@
     ]
   },
   "state": {
-    "active_run": null,
+    "active_run": {
+      "id": "dr-20261130-1424-bc-render",
+      "status": "rendering_requested",
+      "started_at": "2026-11-30T14:24:16+09:00",
+      "lease_expires_at": "2026-11-30T16:24:16+09:00",
+      "lesson_ids": [
+        "DR-052",
+        "DR-058"
+      ],
+      "diagram_ids": [
+        "DR-052-D04",
+        "DR-052-D05",
+        "DR-058-D02",
+        "DR-058-D05",
+        "DR-058-D06"
+      ],
+      "worker_batches": [
+        "B/dr-b-20261130-1424-09",
+        "C/dr-c-20261130-1424-10"
+      ],
+      "held": []
+    },
     "last_successful_run": {
       "id": "dr-20261130-1221-coordinator",
       "status": "visual_checkpoint_completed",
@@ -102,9 +123,9 @@
       "visual_review": "3 rendered PNGs visually checked: no clipping or overlap"
     },
     "production_jobs_queued": 0,
-    "production_jobs_qa": 1,
+    "production_jobs_qa": 0,
     "production_jobs_completed": 267,
-    "production_jobs_running": 0,
+    "production_jobs_running": 5,
     "full_audit": {
       "id": "dr-full-audit-20261128",
       "status": "in_progress",
@@ -2682,7 +2703,7 @@
       "lease_expires_at": null,
       "completed_at": null,
       "result": {
-        "scope": "targeted_visual_qa_checked",
+        "scope": "precision_followup_accepted_render_pending",
         "candidate_commit": "b064596b865303869bcdf0ad86fa9a82ddcb7c5e",
         "candidate_batch": "dr-b-20261129-1828-08",
         "worker_key": "B",
@@ -2691,7 +2712,8 @@
           "DR-052-D04"
         ],
         "pending_production_job_ids": [
-          "DR-052-D04-parallel-1828-b"
+          "DR-052-D04-parallel-1424-b",
+          "DR-052-D05-parallel-1424-b"
         ],
         "held_candidates": [
           {
@@ -2705,7 +2727,9 @@
         ],
         "script_sha256": "09fa7f04a92f047298b141b2659a4bf4ebfb5260a8e6f9fffcb3606ec610763e",
         "full_review_complete": false,
-        "review_record": "defense-directives/diagrams/reviews/dr-20261129-2030-coordinator-visual.json"
+        "review_record": "defense-directives/diagrams/reviews/dr-20261129-2030-coordinator-visual.json",
+        "followup_candidate_commit": "69d27d471c9b2c0192041c9a96e91208e5968809",
+        "followup_candidate_batch": "dr-b-20261130-1424-09"
       },
       "script_ref": "DR-052",
       "script_sha256": "09fa7f04a92f047298b141b2659a4bf4ebfb5260a8e6f9fffcb3606ec610763e",
@@ -2740,7 +2764,7 @@
       "lease_expires_at": null,
       "completed_at": null,
       "result": {
-        "scope": "targeted_visual_qa_checked",
+        "scope": "precision_followup_accepted_render_pending",
         "candidate_commit": "27bfeb3b2ee0d7756546d134d01a732a25e9c790",
         "candidate_batch": "dr-c-20261129-1828-08",
         "worker_key": "C",
@@ -2749,7 +2773,11 @@
           "DR-058-D03",
           "DR-058-D04"
         ],
-        "pending_production_job_ids": [],
+        "pending_production_job_ids": [
+          "DR-058-D02-parallel-1424-c",
+          "DR-058-D05-parallel-1424-c",
+          "DR-058-D06-parallel-1424-c"
+        ],
         "held_candidates": [
           {
             "id": "DR-058-D02",
@@ -2762,7 +2790,9 @@
         ],
         "script_sha256": "182a21b7ac545d1ae91da0c880653391950036b8677ec8d6793278a7bf6a21c9",
         "full_review_complete": false,
-        "review_record": "defense-directives/diagrams/reviews/dr-20261129-2030-coordinator-visual.json"
+        "review_record": "defense-directives/diagrams/reviews/dr-20261129-2030-coordinator-visual.json",
+        "followup_candidate_commit": "41b8eb81745566632978aa2c08c3c0f6820704f4",
+        "followup_candidate_batch": "dr-c-20261130-1424-10"
       },
       "script_ref": "DR-058",
       "script_sha256": "182a21b7ac545d1ae91da0c880653391950036b8677ec8d6793278a7bf6a21c9",
@@ -19160,7 +19190,7 @@
           ]
         }
       ],
-      "status": "qa",
+      "status": "superseded",
       "claimed_by": null,
       "claimed_at": null,
       "lease_expires_at": null,
@@ -19191,7 +19221,9 @@
       "verified_asset_commit": "e8941acb6499e0312bea4ec0f7c2809221c1bbb1",
       "webp_git_blob": "ece38ad878062281d92a3630cba610a591c178bf",
       "content_review": "precision_followup_required",
-      "precision_followup": "수치는 일치하나 ‘Ⅰ형 대상 / Ⅱ형 미대상’은 병력동원소집 미대상과 Ⅱ형 훈련 미대상을 혼동시킬 수 있음. 원고 61·69행의 병력동원소집 대상/미대상 주체 명시 필요"
+      "precision_followup": "수치는 일치하나 ‘Ⅰ형 대상 / Ⅱ형 미대상’은 병력동원소집 미대상과 Ⅱ형 훈련 미대상을 혼동시킬 수 있음. 원고 61·69행의 병력동원소집 대상/미대상 주체 명시 필요",
+      "superseded_by": "DR-052-D04-parallel-1424-b",
+      "superseded_reason": "held precision follow-up accepted; final QA pending"
     },
     {
       "id": "DR-058-D01-parallel-1828-c",
@@ -19670,6 +19702,193 @@
       "webp_git_blob": "97f9e3fec9793f926c1598c6725d1e4b2edf0a7f",
       "completed_at": "2026-11-30T12:21:14+09:00",
       "independent_sha256_recomputed": true
+    },
+    {
+      "id": "DR-052-D04-parallel-1424-b",
+      "lesson_id": "DR-052",
+      "type": "script_precision_correction",
+      "diagram_id": "DR-052-D04",
+      "learning_objective": "연차·신분별 훈련 구분",
+      "script_ref": "DR-052",
+      "script_section": "47,57,59,61,69,81,145,147,148,149",
+      "script_sha256": "09fa7f04a92f047298b141b2659a4bf4ebfb5260a8e6f9fffcb3606ec610763e",
+      "design_version": "editorial-v1",
+      "deduplication_key": "DR-052|09fa7f04a92f047298b141b2659a4bf4ebfb5260a8e6f9fffcb3606ec610763e|47,57,59,61,69,81,145,147,148,149|연차·신분별 훈련 구분|editorial-v1",
+      "evidence": [
+        {
+          "source_git_blob": "59dae998b4bb42f2b72e76a1b1c9a5da317a691b",
+          "source_sha256": "09fa7f04a92f047298b141b2659a4bf4ebfb5260a8e6f9fffcb3606ec610763e",
+          "line_numbers": [
+            47,
+            57,
+            59,
+            61,
+            69,
+            81,
+            145,
+            147,
+            148,
+            149
+          ]
+        }
+      ],
+      "status": "running",
+      "claimed_by": "dr-20261130-1424-bc-render",
+      "claimed_at": "2026-11-30T14:24:16+09:00",
+      "lease_expires_at": "2026-11-30T16:24:16+09:00",
+      "outputs": [],
+      "candidate_commit": "69d27d471c9b2c0192041c9a96e91208e5968809",
+      "candidate_batch": "dr-b-20261130-1424-09",
+      "worker_key": "B",
+      "visual_review": "pending"
+    },
+    {
+      "id": "DR-052-D05-parallel-1424-b",
+      "lesson_id": "DR-052",
+      "type": "script_coverage_gap",
+      "diagram_id": "DR-052-D05",
+      "learning_objective": "Ⅰ형 미참석자의 재부과",
+      "script_ref": "DR-052",
+      "script_section": "53,85,87,89,91,150",
+      "script_sha256": "09fa7f04a92f047298b141b2659a4bf4ebfb5260a8e6f9fffcb3606ec610763e",
+      "design_version": "editorial-v1",
+      "deduplication_key": "DR-052|09fa7f04a92f047298b141b2659a4bf4ebfb5260a8e6f9fffcb3606ec610763e|53,85,87,89,91,150|Ⅰ형 미참석자의 재부과|editorial-v1",
+      "evidence": [
+        {
+          "source_git_blob": "59dae998b4bb42f2b72e76a1b1c9a5da317a691b",
+          "source_sha256": "09fa7f04a92f047298b141b2659a4bf4ebfb5260a8e6f9fffcb3606ec610763e",
+          "line_numbers": [
+            53,
+            85,
+            87,
+            89,
+            91,
+            150
+          ]
+        }
+      ],
+      "status": "running",
+      "claimed_by": "dr-20261130-1424-bc-render",
+      "claimed_at": "2026-11-30T14:24:16+09:00",
+      "lease_expires_at": "2026-11-30T16:24:16+09:00",
+      "outputs": [],
+      "candidate_commit": "69d27d471c9b2c0192041c9a96e91208e5968809",
+      "candidate_batch": "dr-b-20261130-1424-09",
+      "worker_key": "B",
+      "visual_review": "pending"
+    },
+    {
+      "id": "DR-058-D02-parallel-1424-c",
+      "lesson_id": "DR-058",
+      "type": "script_precision_correction",
+      "diagram_id": "DR-058-D02",
+      "learning_objective": "작계훈련의 장소와 운영",
+      "script_ref": "DR-058",
+      "script_section": "57,91,93,95,99,103,109,113,115,141,145,151",
+      "script_sha256": "182a21b7ac545d1ae91da0c880653391950036b8677ec8d6793278a7bf6a21c9",
+      "design_version": "editorial-v1",
+      "deduplication_key": "DR-058|182a21b7ac545d1ae91da0c880653391950036b8677ec8d6793278a7bf6a21c9|57,91,93,95,99,103,109,113,115,141,145,151|작계훈련의 장소와 운영|editorial-v1",
+      "evidence": [
+        {
+          "source_git_blob": "ed736f79b3265ee998f543622d310d467876b545",
+          "source_sha256": "182a21b7ac545d1ae91da0c880653391950036b8677ec8d6793278a7bf6a21c9",
+          "line_numbers": [
+            57,
+            91,
+            93,
+            95,
+            99,
+            103,
+            109,
+            113,
+            115,
+            141,
+            145,
+            151
+          ]
+        }
+      ],
+      "status": "running",
+      "claimed_by": "dr-20261130-1424-bc-render",
+      "claimed_at": "2026-11-30T14:24:16+09:00",
+      "lease_expires_at": "2026-11-30T16:24:16+09:00",
+      "outputs": [],
+      "candidate_commit": "41b8eb81745566632978aa2c08c3c0f6820704f4",
+      "candidate_batch": "dr-c-20261130-1424-10",
+      "worker_key": "C",
+      "visual_review": "pending"
+    },
+    {
+      "id": "DR-058-D05-parallel-1424-c",
+      "lesson_id": "DR-058",
+      "type": "script_coverage_gap",
+      "diagram_id": "DR-058-D05",
+      "learning_objective": "지역예비군훈련의 책임·판단",
+      "script_ref": "DR-058",
+      "script_section": "155,159,161,165,167,169,171,185",
+      "script_sha256": "182a21b7ac545d1ae91da0c880653391950036b8677ec8d6793278a7bf6a21c9",
+      "design_version": "editorial-v1",
+      "deduplication_key": "DR-058|182a21b7ac545d1ae91da0c880653391950036b8677ec8d6793278a7bf6a21c9|155,159,161,165,167,169,171,185|지역예비군훈련의 책임·판단|editorial-v1",
+      "evidence": [
+        {
+          "source_git_blob": "ed736f79b3265ee998f543622d310d467876b545",
+          "source_sha256": "182a21b7ac545d1ae91da0c880653391950036b8677ec8d6793278a7bf6a21c9",
+          "line_numbers": [
+            155,
+            159,
+            161,
+            165,
+            167,
+            169,
+            171,
+            185
+          ]
+        }
+      ],
+      "status": "running",
+      "claimed_by": "dr-20261130-1424-bc-render",
+      "claimed_at": "2026-11-30T14:24:16+09:00",
+      "lease_expires_at": "2026-11-30T16:24:16+09:00",
+      "outputs": [],
+      "candidate_commit": "41b8eb81745566632978aa2c08c3c0f6820704f4",
+      "candidate_batch": "dr-c-20261130-1424-10",
+      "worker_key": "C",
+      "visual_review": "pending"
+    },
+    {
+      "id": "DR-058-D06-parallel-1424-c",
+      "lesson_id": "DR-058",
+      "type": "script_coverage_gap",
+      "diagram_id": "DR-058-D06",
+      "learning_objective": "작계훈련 대체 조건과 감시정찰반",
+      "script_ref": "DR-058",
+      "script_section": "173,175,179,181,186,187",
+      "script_sha256": "182a21b7ac545d1ae91da0c880653391950036b8677ec8d6793278a7bf6a21c9",
+      "design_version": "editorial-v1",
+      "deduplication_key": "DR-058|182a21b7ac545d1ae91da0c880653391950036b8677ec8d6793278a7bf6a21c9|173,175,179,181,186,187|작계훈련 대체 조건과 감시정찰반|editorial-v1",
+      "evidence": [
+        {
+          "source_git_blob": "ed736f79b3265ee998f543622d310d467876b545",
+          "source_sha256": "182a21b7ac545d1ae91da0c880653391950036b8677ec8d6793278a7bf6a21c9",
+          "line_numbers": [
+            173,
+            175,
+            179,
+            181,
+            186,
+            187
+          ]
+        }
+      ],
+      "status": "running",
+      "claimed_by": "dr-20261130-1424-bc-render",
+      "claimed_at": "2026-11-30T14:24:16+09:00",
+      "lease_expires_at": "2026-11-30T16:24:16+09:00",
+      "outputs": [],
+      "candidate_commit": "41b8eb81745566632978aa2c08c3c0f6820704f4",
+      "candidate_batch": "dr-c-20261130-1424-10",
+      "worker_key": "C",
+      "visual_review": "pending"
     }
   ],
   "runs": [
