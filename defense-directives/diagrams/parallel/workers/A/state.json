@@ -146,5 +146,32 @@
     "private_source_head": "0b6be6069d14a91668af597b9e5739768d907c93",
     "note": "All three receipts match exact submitted commits/blobs and final QA. Prior 26 verified private script blobs retained by comparison of previous source head to current main; no script or mapping changes. Manifest unchanged. No candidate generated, no canonical writes, A complete; coordinator retains scheduling authority.",
     "coordinator_state": "idle"
+  },
+  "last_change_check": {
+    "checked_at": "2026-11-30T12:28:33Z",
+    "private_source_head": "8091d4cd4a6571e5f6815c13e4d9748da534746d",
+    "queue_blob_sha": "70fc051a0e1fecc5694b35ad058251888dc96fc2",
+    "script_basis_blob_sha": "7f46af3f737cec761b7d59c186bfb2fdaf1ad03e",
+    "owned_lesson_count": 26,
+    "canonical_completed_count": 26,
+    "private_script_blobs_matched": 26,
+    "manifest_svg_fingerprints_matched": 95,
+    "receipts_matched": 3,
+    "source_catalog_blob": "9389d38bdcebf3b1f1b36aa14a6ef79565888558",
+    "catalog_baseline_blob": "3c6d7aea9de0fdb1ea709f2ab20728d7a88a9866",
+    "catalog_changed_fields": [
+      "version",
+      "timelineVersion"
+    ],
+    "catalog_timeline_version_preserved": 26,
+    "catalog_order_unchanged": true,
+    "source_mapping_unchanged": true,
+    "exam_metadata_unchanged": true,
+    "new_candidates": 0,
+    "remaining_owned": [],
+    "canonical_remaining_outside_ownership": [
+      "DR-057"
+    ],
+    "note": "Read-only change check: all owned scripts and queue/manifest fingerprints match, catalog changes limited to playback version metadata; no source delta, no new claim. Existing canonical completion and pause authority remain with coordinator."
   }
 }
