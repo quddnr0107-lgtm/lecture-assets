@@ -1,0 +1,315 @@
+{
+  "schema_version": 1,
+  "worker_id": "B",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "lecture_id": "MS-068",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_35.txt",
+  "script_git_blob_sha": "a0be802c814c6351d8aa089a403da9e3b06342a6",
+  "base_main_commit": "a66321333ec18c84bb71f9fc733254335fcbc555",
+  "lease_token": "B-20261130T174238Z-seal-review-v1",
+  "lease_claimed_at": "2026-11-30T17:42:38.000Z",
+  "lease_expires_at_at_seal": "2026-11-30T18:27:38.000Z",
+  "sealed_at": "2026-11-30T17:49:00Z",
+  "full_script_read": true,
+  "coverage_evidence": {
+    "existing_diagram_ids": [
+      "MS-068-D01-editorial-v1"
+    ],
+    "supplements": [
+      {
+        "diagram_id": "MS-068-D02-editorial-v1",
+        "title": "신상변동 사유와 처분",
+        "source_line_spans": [
+          [
+            39,
+            93
+          ]
+        ]
+      },
+      {
+        "diagram_id": "MS-068-D03-editorial-v1",
+        "title": "편입취소 후 남은 복무",
+        "source_line_spans": [
+          [
+            119,
+            163
+          ]
+        ]
+      }
+    ],
+    "remaining_review": "직무교육명령 법명 및 형사절차의 세부 조건·통지 서식 보완 필요",
+    "script_line_count": 194,
+    "full_lecture_complete": false
+  },
+  "outcome": "added_missing",
+  "file_changes": [
+    {
+      "staging_path": "military-service-act/parallel/results/B/MS-068/B-20261130T174238Z-seal-review/MS-068-D02-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-068/diagrams/MS-068-D02-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "7f12f4e84a25509f0acce344605ac27ae794e7ffb1b095607a41081bd833594d",
+      "bytes": 3053,
+      "git_blob_sha": "d288d3d990a56470371c375c26ffab37ab17c7c6"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/B/MS-068/B-20261130T174238Z-seal-review/MS-068-D02-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-068/diagrams/MS-068-D02-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "1d79cb1d7deb3efaf6196a6be70d0201308f212c1f7d2b5a2062004bd3f77df0",
+      "bytes": 47078,
+      "git_blob_sha": "68663eaf6585139bb59c01e43aa5c506ed59ad32"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/B/MS-068/B-20261130T174238Z-seal-review/MS-068-D03-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-068/diagrams/MS-068-D03-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "253298bd856a584213135decff5318284ccaf176ebfae020395eb9362f607283",
+      "bytes": 3133,
+      "git_blob_sha": "0b402200ec272777ddd082b176054f1aff1e5784"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/B/MS-068/B-20261130T174238Z-seal-review/MS-068-D03-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-068/diagrams/MS-068-D03-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "f6eb7787d021dad7bdcb14333576f0411efff1a7020884da719d11a60ebf7d26",
+      "bytes": 48548,
+      "git_blob_sha": "d825dd7cab4be508bd09388c28b6d3eb4105dbc0"
+    }
+  ],
+  "editorial_fragment": [
+    {
+      "diagram_id": "MS-068-D02-editorial-v1",
+      "operation": "insert",
+      "content": {
+        "lecture_id": "MS-068",
+        "title": "신상변동 사유와 처분",
+        "subtitle": "법 제35조 제1항·제2항",
+        "layout": "compare",
+        "sections": [
+          {
+            "heading": "편입 취소: 1·2·3·6호",
+            "items": [
+              {
+                "label": "",
+                "text": "면허 취소 또는 정지",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "",
+                "text": "직무교육명령 불응",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "",
+                "text": "정당한 사유 없이 통틀어 8일 이상",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "",
+                "text": "근무지역 이탈 또는 미복무",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "",
+                "text": "국가공무원법 제33조 해당",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "",
+                "text": "동법 제2·5호는 제69조제1호 단서 한정",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "",
+                "text": "제34조의3 해당 시에도 취소",
+                "ref": "제80회 강의 원고"
+              }
+            ]
+          },
+          {
+            "heading": "연장: 제4호",
+            "items": [
+              {
+                "label": "",
+                "text": "정당한 사유 없이 통틀어",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "",
+                "text": "7일 이내 이탈 또는 미복무",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "",
+                "text": "해당 일수의 5배 연장",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "",
+                "text": "처분 주체: 병무청장",
+                "ref": "제80회 강의 원고"
+              }
+            ]
+          }
+        ],
+        "takeaway": "",
+        "source_keys": [],
+        "content_authority": "existing_exam80_lecture_script",
+        "script_line_spans": [
+          [
+            39,
+            93
+          ]
+        ]
+      }
+    },
+    {
+      "diagram_id": "MS-068-D03-editorial-v1",
+      "operation": "insert",
+      "content": {
+        "lecture_id": "MS-068",
+        "title": "편입취소 후 남은 복무",
+        "subtitle": "법 제35조 제3항 · 시행령 제70조의2",
+        "layout": "compare",
+        "sections": [
+          {
+            "heading": "신분 복귀와 복무",
+            "items": [
+              {
+                "label": "",
+                "text": "편입 전 신분으로 복귀",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "",
+                "text": "대통령령 기준으로 잔여기간 계산",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "",
+                "text": "현역병 입영 또는 사회복무 소집",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "",
+                "text": "현역병 대상 잔여 6개월 미만",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "",
+                "text": "사회복무요원으로 소집 가능",
+                "ref": "제80회 강의 원고"
+              }
+            ]
+          },
+          {
+            "heading": "고발과 복무 중단",
+            "items": [
+              {
+                "label": "",
+                "text": "제89조의2 해당자 고발 시 중단",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "",
+                "text": "취소 시 병무청장 → 지방병무청장",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "",
+                "text": "형사절차 종료 후 잔여 복무",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "",
+                "text": "혐의 없음 등 불송치·불기소",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "",
+                "text": "또는 무죄: 중단기간 복무 인정",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "",
+                "text": "잔여기간 소수점 이하 제외",
+                "ref": "제80회 강의 원고"
+              }
+            ]
+          }
+        ],
+        "takeaway": "",
+        "source_keys": [],
+        "content_authority": "existing_exam80_lecture_script",
+        "script_line_spans": [
+          [
+            119,
+            163
+          ]
+        ]
+      }
+    }
+  ],
+  "visual_qa": [
+    {
+      "diagram_id": "MS-068-D02-editorial-v1",
+      "visual_review": "pass",
+      "actual_webp_displayed_in_current_run": true,
+      "dimensions": [
+        1600,
+        1120
+      ],
+      "lossless": true,
+      "decoded_pixel_match": true,
+      "text_clipping": false,
+      "overlap": false,
+      "korean_word_split": false,
+      "remote_webp_sha256": "1d79cb1d7deb3efaf6196a6be70d0201308f212c1f7d2b5a2062004bd3f77df0",
+      "source_line_spans": [
+        [
+          39,
+          93
+        ]
+      ],
+      "notes": "원격 WebP 실제 표시 및 잘림·겹침·한글 줄바꿈 검수. SVG와 WebP의 원격 바이트 SHA-256·Git blob·파일크기 재계산 대조 일치. 부분 보완."
+    },
+    {
+      "diagram_id": "MS-068-D03-editorial-v1",
+      "visual_review": "pass",
+      "actual_webp_displayed_in_current_run": true,
+      "dimensions": [
+        1600,
+        1120
+      ],
+      "lossless": true,
+      "decoded_pixel_match": true,
+      "text_clipping": false,
+      "overlap": false,
+      "korean_word_split": false,
+      "remote_webp_sha256": "f6eb7787d021dad7bdcb14333576f0411efff1a7020884da719d11a60ebf7d26",
+      "source_line_spans": [
+        [
+          119,
+          163
+        ]
+      ],
+      "notes": "원격 WebP 실제 표시 및 잘림·겹침·한글 줄바꿈 검수. SVG와 WebP의 원격 바이트 SHA-256·Git blob·파일크기 재계산 대조 일치. 부분 보완."
+    }
+  ],
+  "raster_receipt": {
+    "path": "military-service-act/parallel/results/B/MS-068/B-20261130T164236Z-recovery-raster-batch2/raster-receipt.json",
+    "git_blob_sha": "8ca16707ba1a35f7413d7bd6b09e5132a5f0eef3",
+    "commit": "8e7dd1e73bb6c110ff98c0a80dd856c56d594fa9",
+    "workflow_run_id": 46466653533
+  },
+  "prior_checkpoint": {
+    "path": "military-service-act/parallel/results/B/MS-068/B-20261130T1302-raster-normalize/draft.json",
+    "git_blob_sha": "effc7fee08a1ce802bc371371bfa32bff34d9404"
+  },
+  "status": "ready_to_integrate",
+  "ready_to_integrate": true,
+  "full_lecture_complete": false
+}
