@@ -2,18 +2,13 @@
   "schema_version": 1,
   "worker_id": "B",
   "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
-  "status": "active",
+  "status": "idle",
   "owner_run_id": "B-20261130T174238Z-seal-review",
   "lease_token": "B-20261130T174238Z-seal-review-v1",
   "claimed_at": "2026-11-30T17:42:38.000Z",
-  "heartbeat_at": "2026-11-30T17:42:38.000Z",
-  "expires_at": "2026-11-30T18:27:38.000Z",
-  "claimed_lecture_ids": [
-    "MS-068",
-    "MS-071",
-    "MS-073",
-    "MS-075"
-  ],
+  "heartbeat_at": "2026-11-30T17:53:20Z",
+  "expires_at": "2026-11-30T17:53:20Z",
+  "claimed_lecture_ids": [],
   "ready_bundle_refs": [
     {
       "lecture_id": "MS-065",
@@ -48,6 +43,34 @@
       "bundle_sha256": "a30283df0690c9bee49d86e2d95c1ed2e378869a6f9edb38e04ca6ae5a9c3920",
       "full_lecture_complete": true,
       "bundle_commit": "da9979e7d9fc1b910df78a9124feba8b6895a52d"
+    },
+    {
+      "lecture_id": "MS-068",
+      "path": "military-service-act/parallel/results/B/MS-068/B-20261130T174238Z-seal-review/bundle.json",
+      "bundle_sha256": "db81fb67bb36d394f257c580eb5c97aea5aa03c8ad7fd51a73a18990a66d4157",
+      "full_lecture_complete": false,
+      "bundle_commit": "333fc0242fc5072a4253f973ad9c471712c03dd6"
+    },
+    {
+      "lecture_id": "MS-071",
+      "path": "military-service-act/parallel/results/B/MS-071/B-20261130T174238Z-seal-review/bundle.json",
+      "bundle_sha256": "85164dd8a15a4d91a58701edbd26a42230de29e5ab54dbda8db183b47676d277",
+      "full_lecture_complete": false,
+      "bundle_commit": "246e2f6207e0b65c5b43f52d497e7e5147f31006"
+    },
+    {
+      "lecture_id": "MS-073",
+      "path": "military-service-act/parallel/results/B/MS-073/B-20261130T174238Z-seal-review/bundle.json",
+      "bundle_sha256": "96f6a65569d6097cbdd80c2db6cb9f76ae9cb808291a598cc8f9d42b31d447e2",
+      "full_lecture_complete": false,
+      "bundle_commit": "5f70387e13a34c5b5d6e4bc0a8af850ec3e94f78"
+    },
+    {
+      "lecture_id": "MS-075",
+      "path": "military-service-act/parallel/results/B/MS-075/B-20261130T174238Z-seal-review/bundle.json",
+      "bundle_sha256": "178d7eb09980ac258452ac87210a5718ef5270a9b3c6e6141c9678191aee244a",
+      "full_lecture_complete": false,
+      "bundle_commit": "3b8798009863bf48a5e0cc59adb0f940d52fe9a6"
     }
   ],
   "last_setup_at": "2026-11-29T09:10:05Z",
@@ -448,21 +471,23 @@
       "MS-075"
     ],
     "source_lines": 859,
-    "remote_svg_git_blobs_verified": 12,
-    "target_paths_checked": 24,
-    "target_conflicts": 0,
-    "remote_webp_sample_missing": true,
-    "new_ready_bundle_count": 0,
+    "remote_webp_visual_reviewed": 12,
+    "remote_svg_webp_sha256_recomputed_and_verified": 20,
+    "new_ready_partial_bundles": 4,
+    "sealed_page_count": 10,
+    "held_diagram_ids": [
+      "MS-071-D04-editorial-v1",
+      "MS-075-D03-editorial-v1"
+    ],
     "main_completed_B": 8,
-    "main_completed_all": 34,
+    "main_completed_all": 35,
     "additional_approval_required": false,
-    "coordinator_handoff": "Batch 2 prior lease expired without dispatch; sample WebP path and blob returned 404. Reuse validated 12 SVGs. A must dispatch fresh request while B lease valid, then B checks actual raster receipt and remaining coverage; do not modify B HEAD during renderer execution.",
-    "observed_main": "84e4ea49b0b1371b3732617979f44f7b52d2816b",
-    "observed_previous_head": "52ee3aaab1bd00a3947d304af37acbddda45eea6"
+    "observed_main": "e7a9485238314f47e775a7dfb1213d7b2c717620",
+    "coordinator_handoff": "A: integrate only the 10 verified pages in the four partial bundles after current before-blob guard; none is a complete lecture. Do not reraster the recovered 12 pages. Held two pages require corrected wording. Next remaining draft candidates MS-043/044/045/046 require fresh preflight, then fresh B lease and A request; no active renderer request asserted."
   },
   "raster_recovery_handoff": {
     "request_id": "MS-B-raster-recovery-20261130",
-    "status": "second_batch_fresh_lease_waiting_A",
+    "status": "second_batch_partial_sealed_requires_A",
     "approval_request_id": null,
     "additional_user_approval_required": false,
     "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
@@ -474,7 +499,7 @@
     "observed_A_pilot_commit": "481f454fd84a0e73ebca1b221dd1d1eefdf14109",
     "observed_A_pilot_run": 46404530937,
     "reason": "Fixed-owner raster transport is now available for A/B/C/D. B staging inputs for eight lectures were normalized and verified. Current main request is shared and reserved for A; B cannot modify main or dispatch via its available connector.",
-    "required_coordinator_change": "Previous B request expired without any B dispatch. New active B lease and current branch HEAD must be used for the existing four-page first batch. The shared slot was last observed idle. Do not reuse expired request. MS-080 added to later recovery queue.",
+    "required_coordinator_change": "A: integrate only the 10 verified pages in the four partial bundles after current before-blob guard; none is a complete lecture. Do not reraster the recovered 12 pages. Held two pages require corrected wording. Next remaining draft candidates MS-043/044/045/046 require fresh preflight, then fresh B lease and A request; no active renderer request asserted.",
     "first_batch": [
       {
         "lecture_id": "MS-064",
@@ -773,7 +798,7 @@
     ],
     "ready_transport_batches": [
       {
-        "state": "candidate_waiting_fresh_lease_and_A_request",
+        "state": "completed_main",
         "lecture_count": 4,
         "page_count": 4,
         "checkpoints": [
@@ -808,7 +833,7 @@
         ]
       },
       {
-        "state": "candidate_waiting_fresh_lease_and_A_request",
+        "state": "raster_recovered_partial_sealed",
         "lecture_count": 4,
         "page_count": 12,
         "checkpoints": [
@@ -880,7 +905,39 @@
       "conflicts": 0,
       "observed_missing_webp_sample": "MS-068-D02-editorial-v1",
       "verified_at": "2026-11-30T16:42:36Z"
-    }
+    },
+    "second_batch_sealed_refs": [
+      {
+        "lecture_id": "MS-068",
+        "path": "military-service-act/parallel/results/B/MS-068/B-20261130T174238Z-seal-review/bundle.json",
+        "bundle_sha256": "db81fb67bb36d394f257c580eb5c97aea5aa03c8ad7fd51a73a18990a66d4157",
+        "full_lecture_complete": false,
+        "bundle_commit": "333fc0242fc5072a4253f973ad9c471712c03dd6"
+      },
+      {
+        "lecture_id": "MS-071",
+        "path": "military-service-act/parallel/results/B/MS-071/B-20261130T174238Z-seal-review/bundle.json",
+        "bundle_sha256": "85164dd8a15a4d91a58701edbd26a42230de29e5ab54dbda8db183b47676d277",
+        "full_lecture_complete": false,
+        "bundle_commit": "246e2f6207e0b65c5b43f52d497e7e5147f31006"
+      },
+      {
+        "lecture_id": "MS-073",
+        "path": "military-service-act/parallel/results/B/MS-073/B-20261130T174238Z-seal-review/bundle.json",
+        "bundle_sha256": "96f6a65569d6097cbdd80c2db6cb9f76ae9cb808291a598cc8f9d42b31d447e2",
+        "full_lecture_complete": false,
+        "bundle_commit": "5f70387e13a34c5b5d6e4bc0a8af850ec3e94f78"
+      },
+      {
+        "lecture_id": "MS-075",
+        "path": "military-service-act/parallel/results/B/MS-075/B-20261130T174238Z-seal-review/bundle.json",
+        "bundle_sha256": "178d7eb09980ac258452ac87210a5718ef5270a9b3c6e6141c9678191aee244a",
+        "full_lecture_complete": false,
+        "bundle_commit": "3b8798009863bf48a5e0cc59adb0f940d52fe9a6"
+      }
+    ],
+    "second_batch_recovered_pages": 12,
+    "second_batch_held_pages": 2
   },
   "normalized_raster_refs": [
     {
@@ -1000,5 +1057,6 @@
       "military-service-act/parallel/results/B/MS-073/B-20261130T1302-raster-normalize/draft.json",
       "military-service-act/parallel/results/B/MS-075/B-20261130T1302-raster-normalize/draft.json"
     ]
-  }
+  },
+  "released_at": "2026-11-30T17:53:20Z"
 }
