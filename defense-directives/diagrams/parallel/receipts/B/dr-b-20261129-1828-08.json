@@ -3,9 +3,9 @@
   "generation": "dr-exam80-parallel-20261129-v1",
   "worker_key": "B",
   "batch_id": "dr-b-20261129-1828-08",
-  "status": "targeted_qa_checked_followups_pending",
+  "status": "completed_with_followup",
   "run_id": "dr-20261129-1828-parallel-integrated",
-  "updated_at": "2026-11-29T20:30:02+09:00",
+  "updated_at": "2026-11-30T14:43:00+09:00",
   "lessons": [
     {
       "lesson_id": "DR-052",
@@ -37,8 +37,23 @@
           "reason": "수치는 일치하나 ‘Ⅰ형 대상 / Ⅱ형 미대상’은 병력동원소집 미대상과 Ⅱ형 훈련 미대상을 혼동시킬 수 있음. 원고 61·69행의 병력동원소집 대상/미대상 주체 명시 필요"
         }
       ],
-      "final_qa": "targeted_checked_followup_required"
+      "final_qa": "targeted_checked_followup_required",
+      "followup_resolution": {
+        "resolved": [
+          {
+            "id": "DR-052-D05",
+            "reason": "원고 89·91행 재부과 적용 부대의 구체적 범위 누락: 보완 필요"
+          },
+          {
+            "id": "DR-052-D04",
+            "reason": "수치는 일치하나 ‘Ⅰ형 대상 / Ⅱ형 미대상’은 병력동원소집 미대상과 Ⅱ형 훈련 미대상을 혼동시킬 수 있음. 원고 61·69행의 병력동원소집 대상/미대상 주체 명시 필요"
+          }
+        ],
+        "remaining": []
+      }
     }
   ],
-  "review_record": "defense-directives/diagrams/reviews/dr-20261129-2030-coordinator-visual.json"
+  "review_record": "defense-directives/diagrams/reviews/dr-20261129-2030-coordinator-visual.json",
+  "followup_receipt": "defense-directives/diagrams/parallel/receipts/B/dr-b-20261130-1424-09.json",
+  "followup_review_record": "defense-directives/diagrams/reviews/dr-20261130-1424-bc-finalqa.json"
 }

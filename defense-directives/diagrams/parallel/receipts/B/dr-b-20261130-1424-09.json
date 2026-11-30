@@ -3,9 +3,9 @@
   "generation": "dr-exam80-parallel-20261129-v1",
   "worker_key": "B",
   "batch_id": "dr-b-20261130-1424-09",
-  "status": "accepted_render_pending",
+  "status": "completed",
   "run_id": "dr-20261130-1424-bc-render",
-  "updated_at": "2026-11-30T14:24:16+09:00",
+  "updated_at": "2026-11-30T14:43:00+09:00",
   "lessons": [
     {
       "lesson_id": "DR-052",
@@ -16,20 +16,25 @@
           "id": "DR-052-D04",
           "mode": "revision",
           "job_id": "DR-052-D04-parallel-1424-b",
-          "final_qa": "pending",
-          "preview_qa": "passed_local_preflight"
+          "final_qa": "passed_for_targeted_scope",
+          "preview_qa": "passed_local_preflight",
+          "visual_qa": "passed_no_clipping_overlap",
+          "webp_git_blob": "ee044926e1bf1f3a89b2b8f7e524a0b431a87feb"
         },
         {
           "id": "DR-052-D05",
           "mode": "new",
           "job_id": "DR-052-D05-parallel-1424-b",
-          "final_qa": "pending",
-          "preview_qa": "passed_local_preflight"
+          "final_qa": "passed_for_targeted_scope",
+          "preview_qa": "passed_local_preflight",
+          "visual_qa": "passed_no_clipping_overlap",
+          "webp_git_blob": "2e7bb6ff49437ecf2bbafe12d84531f272cf7a74"
         }
       ],
       "held": [],
-      "final_qa": "pending",
-      "note": "local previews passed; final canonical asset and full lesson QA pending"
+      "final_qa": "completed",
+      "note": "Full lesson coverage and canonical visual QA complete."
     }
-  ]
+  ],
+  "review_record": "defense-directives/diagrams/reviews/dr-20261130-1424-bc-finalqa.json"
 }

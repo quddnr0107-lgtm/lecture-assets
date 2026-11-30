@@ -3,9 +3,9 @@
   "generation": "dr-exam80-parallel-20261129-v1",
   "worker_key": "C",
   "batch_id": "dr-c-20261130-1424-10",
-  "status": "accepted_render_pending",
+  "status": "targeted_qa_checked_followups_pending",
   "run_id": "dr-20261130-1424-bc-render",
-  "updated_at": "2026-11-30T14:24:16+09:00",
+  "updated_at": "2026-11-30T14:43:00+09:00",
   "lessons": [
     {
       "lesson_id": "DR-058",
@@ -16,27 +16,52 @@
           "id": "DR-058-D02",
           "mode": "revision",
           "job_id": "DR-058-D02-parallel-1424-c",
-          "final_qa": "pending",
-          "preview_qa": "passed_local_preflight"
+          "final_qa": "passed_for_targeted_scope",
+          "preview_qa": "passed_local_preflight",
+          "visual_qa": "passed_no_clipping_overlap",
+          "webp_git_blob": "d851bcb459bdbd99c16f6e0efdaa548e2f50090d"
         },
         {
           "id": "DR-058-D05",
           "mode": "new",
           "job_id": "DR-058-D05-parallel-1424-c",
-          "final_qa": "pending",
-          "preview_qa": "passed_local_preflight"
+          "final_qa": "precision_followup_required",
+          "preview_qa": "passed_local_preflight",
+          "visual_qa": "passed_no_clipping_overlap",
+          "webp_git_blob": "1edc84044b2ac388f0aecff2f4708bc7b6a5eacc"
         },
         {
           "id": "DR-058-D06",
           "mode": "new",
           "job_id": "DR-058-D06-parallel-1424-c",
-          "final_qa": "pending",
-          "preview_qa": "passed_local_preflight"
+          "final_qa": "passed_for_targeted_scope",
+          "preview_qa": "passed_local_preflight",
+          "visual_qa": "passed_no_clipping_overlap",
+          "webp_git_blob": "7bc54b1936a9cf984f3c424f5073a4ef7e0f5bfb"
         }
       ],
-      "held": [],
-      "final_qa": "pending",
-      "note": "local previews passed; final canonical asset and full lesson QA pending"
+      "held": [
+        {
+          "id": "DR-058-D05",
+          "reason": "원고 169행 불시훈련 실시 재량 표현 ‘가능’ 명시 필요",
+          "source_lines": [
+            169,
+            171
+          ]
+        },
+        {
+          "id": "DR-058-D07",
+          "reason": "원고 91·93행 작전통제부대장 통제훈련의 목적·주요 부대훈련 시기·참가 요소·작전계획 기초·실전적 방법이 현 D02의 장소·협조 비교에 포함되지 않아 별도 보완 필요",
+          "source_lines": [
+            91,
+            93,
+            95
+          ]
+        }
+      ],
+      "final_qa": "targeted_checked_followup_required",
+      "note": "Five prior/current target conditions addressed; additional D05 precision and D07 coverage remain."
     }
-  ]
+  ],
+  "review_record": "defense-directives/diagrams/reviews/dr-20261130-1424-bc-finalqa.json"
 }
