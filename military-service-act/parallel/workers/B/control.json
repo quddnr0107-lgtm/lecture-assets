@@ -2,16 +2,13 @@
   "schema_version": 1,
   "worker_id": "B",
   "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
-  "status": "active",
+  "status": "idle",
   "owner_run_id": "B-20261130T0645-recovery-review",
   "lease_token": "B-20261130T0645-recovery-review-mx2wnfyv",
   "claimed_at": "2026-11-30T06:46:41.047Z",
-  "heartbeat_at": "2026-11-30T06:55:02.220Z",
-  "expires_at": "2026-11-30T07:40:02.220Z",
-  "claimed_lecture_ids": [
-    "MS-074",
-    "MS-076"
-  ],
+  "heartbeat_at": "2026-11-30T06:56:11.101Z",
+  "expires_at": "2026-11-30T06:56:11.101Z",
+  "claimed_lecture_ids": [],
   "ready_bundle_refs": [
     {
       "lecture_id": "MS-065",
@@ -201,17 +198,21 @@
       ]
     }
   ],
-  "released_at": "2026-11-30T05:57:07.490Z",
+  "released_at": "2026-11-30T06:56:11.101Z",
   "last_run_summary": {
     "source_reviewed": [
-      "MS-081",
-      "MS-082",
-      "MS-083"
+      "MS-074",
+      "MS-076"
     ],
-    "staged_svg_count": 4,
+    "staged_svg_count": 7,
+    "verified_remote_svg_count": 7,
+    "local_lossless_webp_count": 7,
     "remote_webp_count": 0,
     "new_ready_bundle_count": 0,
     "main_completed_B": 4,
-    "blocker": "14 prior WebP blobs returned 404; 4 new local WebP verified, binary transfer unavailable (container DNS failure; image file read did not expose original bytes)."
+    "main_completed_all": 26,
+    "prior_local_webp_recovered_and_hash_matched": 10,
+    "prior_remote_webp_rechecked_404": 10,
+    "blocker": "Container git DNS lookup failed; archive connector does not return original binary bytes. Seven new local lossless WebP files and ten older recovered originals remain pending transfer. Both new lecture drafts require remaining coverage review."
   }
 }
