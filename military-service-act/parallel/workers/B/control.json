@@ -3,11 +3,11 @@
   "worker_id": "B",
   "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
   "status": "active",
-  "owner_run_id": "B-20261130T1544Z-seal-review",
-  "lease_token": "B-20261130T1544Z-seal-review-v1",
-  "claimed_at": "2026-11-30T15:44:59.077Z",
-  "heartbeat_at": "2026-11-30T15:50:40.996Z",
-  "expires_at": "2026-11-30T16:35:40.996Z",
+  "owner_run_id": "B-20261130T164236Z-recovery",
+  "lease_token": "B-20261130T164236Z-recovery-v1",
+  "claimed_at": "2026-11-30T16:42:36Z",
+  "heartbeat_at": "2026-11-30T16:42:36Z",
+  "expires_at": "2026-11-30T17:27:36Z",
   "claimed_lecture_ids": [
     "MS-068",
     "MS-071",
@@ -442,22 +442,27 @@
   ],
   "last_run_summary": {
     "source_reviewed": [
-      "MS-064",
-      "MS-066",
-      "MS-067",
-      "MS-069"
+      "MS-068",
+      "MS-071",
+      "MS-073",
+      "MS-075"
     ],
-    "remote_webp_verified": 4,
-    "remote_sha256_verified": 8,
-    "new_ready_bundle_count": 4,
-    "main_completed_B": 4,
-    "main_completed_all": 30,
+    "source_lines": 859,
+    "remote_svg_git_blobs_verified": 12,
+    "target_paths_checked": 24,
+    "target_conflicts": 0,
+    "remote_webp_sample_missing": true,
+    "new_ready_bundle_count": 0,
+    "main_completed_B": 8,
+    "main_completed_all": 34,
     "additional_approval_required": false,
-    "coordinator_handoff": "Four new full-lecture bundles sealed and remotely verified in da9979e7d9fc1b910df78a9124feba8b6895a52d. Priority integrate 64/66/67/69. Next raster request for 68/71/73/75 (12 pages) registered, awaiting A dispatch; do not modify worker branch while rendering."
+    "coordinator_handoff": "Batch 2 prior lease expired without dispatch; sample WebP path and blob returned 404. Reuse validated 12 SVGs. A must dispatch fresh request while B lease valid, then B checks actual raster receipt and remaining coverage; do not modify B HEAD during renderer execution.",
+    "observed_main": "84e4ea49b0b1371b3732617979f44f7b52d2816b",
+    "observed_previous_head": "52ee3aaab1bd00a3947d304af37acbddda45eea6"
   },
   "raster_recovery_handoff": {
     "request_id": "MS-B-raster-recovery-20261130",
-    "status": "second_batch_dispatch_requested_waiting_A",
+    "status": "second_batch_fresh_lease_waiting_A",
     "approval_request_id": null,
     "additional_user_approval_required": false,
     "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
@@ -838,7 +843,7 @@
         ]
       }
     ],
-    "previous_expired_request": "B-20261130T1350Z-raster-dispatch",
+    "previous_expired_request": "B-20261130T1544Z-raster-batch2",
     "first_batch_sealed_refs": [
       {
         "lecture_id": "MS-064",
@@ -866,13 +871,15 @@
       }
     ],
     "second_batch_verified": {
-      "main": "8f47b960c86e97c6f3ba6c4bc4e497197501bdbe",
-      "branch": "da9979e7d9fc1b910df78a9124feba8b6895a52d",
+      "main": "84e4ea49b0b1371b3732617979f44f7b52d2816b",
+      "branch": "52ee3aaab1bd00a3947d304af37acbddda45eea6",
       "source_files": 4,
       "source_lines": 859,
       "svg_git_blobs": 12,
       "target_paths_checked": 24,
-      "conflicts": 0
+      "conflicts": 0,
+      "observed_missing_webp_sample": "MS-068-D02-editorial-v1",
+      "verified_at": "2026-11-30T16:42:36Z"
     }
   },
   "normalized_raster_refs": [
@@ -979,27 +986,27 @@
   ],
   "previous_raster_dispatch_request": {
     "schema_version": 1,
-    "request_id": "B-20261130T1451Z-raster-retry",
+    "request_id": "B-20261130T1544Z-raster-batch2",
     "worker_id": "B",
     "branch": "work/ms-exam80-b-20261129",
-    "lease_token": "B-20261130T1451Z-recovery-review-v1",
+    "lease_token": "B-20261130T1544Z-seal-review-v1",
     "epoch": "exam80-ms-parallel-v1-20261129",
     "generation": 2,
     "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
     "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
     "checkpoint_paths": [
-      "military-service-act/parallel/results/B/MS-064/B-20261130T1145-recovery/draft.json",
-      "military-service-act/parallel/results/B/MS-066/B-20261130T1302-raster-normalize/draft.json",
-      "military-service-act/parallel/results/B/MS-067/B-20261130T1302-raster-normalize/draft.json",
-      "military-service-act/parallel/results/B/MS-069/B-20261130T1302-raster-normalize/draft.json"
+      "military-service-act/parallel/results/B/MS-068/B-20261130T1302-raster-normalize/draft.json",
+      "military-service-act/parallel/results/B/MS-071/B-20261130T1302-raster-normalize/draft.json",
+      "military-service-act/parallel/results/B/MS-073/B-20261130T1302-raster-normalize/draft.json",
+      "military-service-act/parallel/results/B/MS-075/B-20261130T1302-raster-normalize/draft.json"
     ]
   },
   "raster_dispatch_request": {
     "schema_version": 1,
-    "request_id": "B-20261130T1544Z-raster-batch2",
+    "request_id": "B-20261130T164236Z-recovery-raster-batch2",
     "worker_id": "B",
     "branch": "work/ms-exam80-b-20261129",
-    "lease_token": "B-20261130T1544Z-seal-review-v1",
+    "lease_token": "B-20261130T164236Z-recovery-v1",
     "epoch": "exam80-ms-parallel-v1-20261129",
     "generation": 2,
     "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
