@@ -3,11 +3,11 @@
   "worker_id": "B",
   "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
   "status": "active",
-  "owner_run_id": "B-20261130T1842Z-preflight",
-  "lease_token": "B-20261130T1842Z-preflight-v1",
-  "claimed_at": "2026-11-30T18:42:24.900Z",
-  "heartbeat_at": "2026-11-30T18:44:23.514Z",
-  "expires_at": "2026-11-30T19:29:23.514Z",
+  "owner_run_id": "B-20261130T195009Z-qa-repair",
+  "lease_token": "B-20261130T195009Z-qa-repair-v1",
+  "claimed_at": "2026-11-30T19:50:09Z",
+  "heartbeat_at": "2026-11-30T19:50:09Z",
+  "expires_at": "2026-11-30T20:35:09Z",
   "claimed_lecture_ids": [
     "MS-043",
     "MS-044",
@@ -1092,23 +1092,6 @@
   ],
   "previous_raster_dispatch_request": {
     "schema_version": 1,
-    "request_id": "B-20261130T164236Z-recovery-raster-batch2",
-    "worker_id": "B",
-    "branch": "work/ms-exam80-b-20261129",
-    "lease_token": "B-20261130T164236Z-recovery-v1",
-    "epoch": "exam80-ms-parallel-v1-20261129",
-    "generation": 2,
-    "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
-    "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
-    "checkpoint_paths": [
-      "military-service-act/parallel/results/B/MS-068/B-20261130T1302-raster-normalize/draft.json",
-      "military-service-act/parallel/results/B/MS-071/B-20261130T1302-raster-normalize/draft.json",
-      "military-service-act/parallel/results/B/MS-073/B-20261130T1302-raster-normalize/draft.json",
-      "military-service-act/parallel/results/B/MS-075/B-20261130T1302-raster-normalize/draft.json"
-    ]
-  },
-  "raster_dispatch_request": {
-    "schema_version": 1,
     "request_id": "B-20261130T1842Z-raster-batch3",
     "worker_id": "B",
     "branch": "work/ms-exam80-b-20261129",
@@ -1124,6 +1107,7 @@
       "military-service-act/parallel/results/B/MS-046/B-20261130T1842Z-raster-normalize/draft.json"
     ]
   },
+  "raster_dispatch_request": null,
   "latest_preflight": {
     "at": "2026-11-30T18:44:23.514Z",
     "main": "59b994049aaee189875ca389a5514db4d328c0b1",
