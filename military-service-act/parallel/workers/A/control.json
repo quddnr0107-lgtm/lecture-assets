@@ -2,17 +2,35 @@
   "schema_version": 1,
   "worker_id": "A",
   "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
-  "status": "active",
-  "owner_run_id": "A-20261130T1048Z-integrator",
-  "lease_token": "A-20261130T1048Z-integrator-v1",
-  "claimed_at": "2026-11-30T10:49:17.184Z",
-  "heartbeat_at": "2026-11-30T11:03:46.634Z",
-  "expires_at": "2026-11-30T11:48:46.634Z",
-  "claimed_lecture_ids": [
-    "MS-002",
-    "MS-036"
+  "status": "idle",
+  "owner_run_id": null,
+  "lease_token": null,
+  "claimed_at": null,
+  "heartbeat_at": null,
+  "expires_at": null,
+  "claimed_lecture_ids": [],
+  "ready_bundle_refs": [
+    {
+      "lecture_id": "MS-002",
+      "path": "military-service-act/parallel/results/A/MS-002/A-20261130T1048Z-integrator-raster/bundle.json",
+      "bundle_path": "military-service-act/parallel/results/A/MS-002/A-20261130T1048Z-integrator-raster/bundle.json",
+      "bundle_commit": "ff0c5558ad0201db76ffc534327db44024f6cbc4",
+      "bundle_sha256": "9eaf8f6d3f698d6c8fbe0710e619ef342c29c32f6b38bbcd4dd35c891f41e891",
+      "bundle_git_blob_sha": "7ad58eb86a6eb8bbfca95363fc585be139d467a2",
+      "status": "ready_to_integrate",
+      "candidate_count": 7
+    },
+    {
+      "lecture_id": "MS-036",
+      "path": "military-service-act/parallel/results/A/MS-036/A-20261130T1048Z-integrator-raster/bundle.json",
+      "bundle_path": "military-service-act/parallel/results/A/MS-036/A-20261130T1048Z-integrator-raster/bundle.json",
+      "bundle_commit": "ff0c5558ad0201db76ffc534327db44024f6cbc4",
+      "bundle_sha256": "db73503e827e2de37a64481f7e65b5876296d2366d48160fa3218e9f8e904e49",
+      "bundle_git_blob_sha": "831538142011bf02eb30c85d908fb9e80edb60ce",
+      "status": "ready_to_integrate",
+      "candidate_count": 3
+    }
   ],
-  "ready_bundle_refs": [],
   "last_setup_at": "2026-11-29T09:10:05Z",
   "coverage_checkpoint_refs": [
     {
@@ -106,42 +124,29 @@
       "path": "military-service-act/parallel/results/A/MS-012/A-20261130T074143500Z-integrator/draft.json",
       "status": "local_render_reviewed_remote_webp_pending",
       "candidate_count": 1
-    },
-    {
-      "lecture_id": "MS-036",
-      "path": "military-service-act/parallel/results/A/MS-036/A-20261130T0851-integrator/draft.json",
-      "status": "local_render_reviewed_remote_webp_pending",
-      "candidate_count": 3
-    },
-    {
-      "lecture_id": "MS-002",
-      "path": "military-service-act/parallel/results/A/MS-002/A-20261130T0945-integration/draft.json",
-      "status": "local_render_reviewed_remote_webp_pending",
-      "candidate_count": 7
     }
   ],
-  "last_released_at": "2026-11-30T09:53:07.321Z",
+  "last_released_at": "2026-11-30T11:05:41.999Z",
   "last_run_checkpoint": {
-    "run_id": "A-20261130T0945-integration",
+    "run_id": "A-20261130T1048Z-integrator",
     "reviewed_lecture_ids": [
-      "MS-002"
+      "MS-002",
+      "MS-036"
     ],
     "integrated_lectures": [],
-    "existing_reuse_candidates": 3,
-    "new_svg_count": 7,
-    "local_render_count": 7,
-    "verified_remote_svg_count": 7,
-    "remote_webp_pending": 7,
-    "ready_count": 0,
+    "verified_remote_svg_count": 10,
+    "verified_remote_webp_count": 10,
+    "ready_count": 2,
     "consumed_bundle_refs_rechecked": 6,
     "completed_main_count": 26,
-    "verified_checkpoint_commit": "a4d8ae681d2a9b522fc528156ee6aaf51a838537",
-    "at": "2026-11-30T09:53:07.321Z",
-    "blocker": "Direct Git DNS failure; WebP remote paths absent; no new sealed bundles. Retain draft without completion. No workflow or main changes.",
+    "verified_checkpoint_commit": "ff0c5558ad0201db76ffc534327db44024f6cbc4",
+    "renderer_run_id": 46404530937,
+    "at": "2026-11-30T11:05:41.999Z",
+    "blocker": "A-only pilot succeeded; B/C/D require ownership-safe render request extension. Main integration pending consistent public manifest and editorial-content reconciliation.",
     "approval_review": {
       "request_id": null,
       "required": false,
-      "reason": "No separate authorization challenge; binary transport unavailable."
+      "reason": "Existing authorized GitHub Actions renderer reused without new permission."
     }
   }
 }
