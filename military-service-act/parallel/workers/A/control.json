@@ -2,15 +2,13 @@
   "schema_version": 1,
   "worker_id": "A",
   "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
-  "status": "active",
+  "status": "idle",
   "owner_run_id": "A-20261130T034608460Z-integration",
   "lease_token": "A-20261130T034608460Z-integration-lease",
   "claimed_at": "2026-11-30T03:46:08.460Z",
-  "heartbeat_at": "2026-11-30T03:53:40.757Z",
-  "expires_at": "2026-11-30T04:38:40.757Z",
-  "claimed_lecture_ids": [
-    "MS-003"
-  ],
+  "heartbeat_at": "2026-11-30T03:54:06.773Z",
+  "expires_at": "2026-11-30T03:54:06.773Z",
+  "claimed_lecture_ids": [],
   "ready_bundle_refs": [],
   "last_setup_at": "2026-11-29T09:10:05Z",
   "coverage_checkpoint_refs": [
@@ -83,24 +81,25 @@
       "candidate_count": 1
     }
   ],
-  "last_released_at": "2026-11-30T02:50:30Z",
+  "last_released_at": "2026-11-30T03:54:06.773Z",
   "last_run_checkpoint": {
-    "run_id": "A-20261130T024355Z-r3",
+    "run_id": "A-20261130T034608460Z-integration",
     "reviewed_lecture_ids": [
-      "MS-006",
-      "MS-041"
+      "MS-003"
     ],
-    "new_svg_count": 4,
-    "local_render_count": 4,
+    "integrated_lectures": [
+      "MS-149"
+    ],
+    "reused_published_pages": 3,
+    "corrected_svg_count": 1,
+    "local_render_count": 1,
+    "verified_remote_svg_count": 1,
+    "remote_webp_pending": 1,
     "ready_count": 0,
-    "remaining_remote_webp": true,
-    "at": "2026-11-30T02:50:30Z",
-    "verified_remote_svg_count": 4,
-    "verified_checkpoint_commit": "cf58f1fae84ae410b9c46795cba5d26c259c95a3",
-    "integrated_lectures": [],
-    "completed_main_count": 25,
     "unconsumed_ready_count": 0,
-    "checked_consumed_count": 5,
-    "remote_webp_pending": 4
+    "completed_main_count": 26,
+    "verified_checkpoint_commit": "165921e7458c7deafb69fcf84e43b78d58d51831",
+    "publication_commit": "61d2cea8f5cc0f1ccf5a4612a34f255f947c38ab",
+    "at": "2026-11-30T03:54:06.773Z"
   }
 }
