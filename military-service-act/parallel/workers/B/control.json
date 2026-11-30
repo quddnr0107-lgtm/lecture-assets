@@ -2,17 +2,13 @@
   "schema_version": 1,
   "worker_id": "B",
   "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
-  "status": "active",
+  "status": "idle",
   "owner_run_id": "B-20261130T0548-coverage",
   "lease_token": "B-20261130T0548-coverage-b89e746d",
   "claimed_at": "2026-11-30T05:49:56.419Z",
-  "heartbeat_at": "2026-11-30T05:56:44.549Z",
-  "expires_at": "2026-11-30T06:41:44.549Z",
-  "claimed_lecture_ids": [
-    "MS-081",
-    "MS-082",
-    "MS-083"
-  ],
+  "heartbeat_at": "2026-11-30T05:57:07.490Z",
+  "expires_at": "2026-11-30T05:57:07.490Z",
+  "claimed_lecture_ids": [],
   "ready_bundle_refs": [
     {
       "lecture_id": "MS-065",
@@ -170,17 +166,17 @@
       ]
     }
   ],
-  "released_at": "2026-11-30T04:58:54.812Z",
+  "released_at": "2026-11-30T05:57:07.490Z",
   "last_run_summary": {
     "source_reviewed": [
-      "MS-060",
-      "MS-062",
-      "MS-065"
+      "MS-081",
+      "MS-082",
+      "MS-083"
     ],
-    "staged_svg_count": 6,
+    "staged_svg_count": 4,
     "remote_webp_count": 0,
     "new_ready_bundle_count": 0,
     "main_completed_B": 4,
-    "blocker": "Eight previous WebP blobs returned 404. Direct DNS connection unavailable. New local WebP files not transferred."
+    "blocker": "14 prior WebP blobs returned 404; 4 new local WebP verified, binary transfer unavailable (container DNS failure; image file read did not expose original bytes)."
   }
 }
