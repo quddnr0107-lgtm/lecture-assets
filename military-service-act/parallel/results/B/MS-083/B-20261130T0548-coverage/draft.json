@@ -1,0 +1,156 @@
+{
+  "schema_version": 1,
+  "worker_id": "B",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "lecture_id": "MS-083",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_47.txt",
+  "script_git_blob_sha": "8d39129fc554b3a68222ab0167ad898517fd420f",
+  "base_main_commit": "455d80c88295baf67a8d6d704173d6f6aa22c5c0",
+  "lease_token": "B-20261130T0548-coverage-b89e746d",
+  "lease_claimed_at": "2026-11-30T05:49:56.419Z",
+  "checkpoint_at": "2026-11-30T05:56:44.549Z",
+  "full_script_read": true,
+  "coverage_evidence": {
+    "script_line_count": 148,
+    "existing_assets_reused": [
+      "MS-083-D01-editorial-v1"
+    ],
+    "existing_svg_git_blob_sha": "5d4a7092acb8d3a78d586e86aded790e96245bf8",
+    "existing_webp_git_blob_sha": "3d10837671de7d2472135d8a25f6465dbdc5108b",
+    "existing_source_line_spans": [
+      [
+        27,
+        81
+      ],
+      [
+        93,
+        115
+      ]
+    ],
+    "new_source_line_spans": [
+      [
+        17,
+        25
+      ],
+      [
+        83,
+        89
+      ],
+      [
+        117,
+        131
+      ]
+    ],
+    "remaining": "준용 항 범위의 정확한 조문 번호와 귀가 즉시성 추가 검토",
+    "full_lecture_complete": false
+  },
+  "outcome": "in_progress",
+  "ready_to_integrate": false,
+  "full_lecture_complete": false,
+  "file_changes": [
+    {
+      "staging_path": "military-service-act/parallel/results/B/MS-083/B-20261130T0548-coverage/MS-083-D02-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-083/diagrams/MS-083-D02-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "0a5dc1f7abbe1443dc1e8c33bd5b2ab534c4203806c8eb2b8512e9faf3eb8177",
+      "bytes": 3604,
+      "git_blob_sha": "dbac7dbc8e6f00b1562131ff338b71104268be15"
+    }
+  ],
+  "pending_binaries": [
+    {
+      "target_path": "military-service-act/lesson-083/diagrams/MS-083-D02-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "expected_sha256": "91d3efcdda789d60ead8e70b7cb62fabac805e3b40bbaa2005411f432279c529",
+      "expected_git_blob_sha": "444fb194c4b6afdb782cd6e34d0b21a74315a8ae",
+      "bytes": 58688,
+      "local_render_exists": true,
+      "remote_uploaded": false
+    }
+  ],
+  "editorial_fragment": [
+    {
+      "diagram_id": "MS-083-D02-editorial-v1",
+      "operation": "insert",
+      "content": {
+        "lecture_id": "MS-083",
+        "title": "입영·귀가 절차와 보고 기한",
+        "subtitle": "시행령 제98조 · 시행규칙 제71조",
+        "layout": "compare",
+        "sections": [
+          {
+            "heading": "입영과 귀가",
+            "items": [
+              {
+                "label": "입영 시 | 인도관에게 제시",
+                "text": "전역증·주민등록증 / 병력동원소집 통지서",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "귀가 | 영 제18조의8 일부 준용",
+                "text": "군병원 정밀신체검사 후 판정 / 병역증 회수·귀가증 교부 / 귀가일부터 2일 이내 서류 송부",
+                "ref": "제80회 강의 원고"
+              }
+            ]
+          },
+          {
+            "heading": "후속 처리와 보고",
+            "items": [
+              {
+                "label": "후속처리 | 지방병무청장",
+                "text": "신체등급에 따른 병역처분 / 치유기간 명시자는 병무청장 기준에 / 따라 소집 또는 재검사 가능",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "보고 | 제83호서식",
+                "text": "인도·인접 완료 후 지체 없이 보고 / 입영일부터 3일 이내 현황서 제출 / 지방병무청장 → 병무청장",
+                "ref": "제80회 강의 원고"
+              }
+            ]
+          }
+        ],
+        "takeaway": "준용 시 현역 편입자 명부는 병력동원소집자 명부로 본다. / 병적기록표·판정서·병역증·귀가자 명부 → 지방병무청장.",
+        "source_keys": [],
+        "content_authority": "existing_exam80_lecture_script",
+        "script_line_spans": [
+          [
+            17,
+            25
+          ],
+          [
+            83,
+            89
+          ],
+          [
+            117,
+            131
+          ]
+        ]
+      }
+    }
+  ],
+  "visual_qa": [
+    {
+      "diagram_id": "MS-083-D02-editorial-v1",
+      "visual_review": "pass_local",
+      "dimensions": [
+        1600,
+        1120
+      ],
+      "lossless": true,
+      "pixel_match_svg_raster": true,
+      "text_clipping": false,
+      "overlap": false,
+      "korean_word_split": false,
+      "review_preview_size": [
+        800,
+        560
+      ],
+      "remote_webp_verified": false
+    }
+  ],
+  "notes": "SVG 원격 blob 확인 및 로컬 해시 대조, 무손실 WebP 로컬 렌더 검수. 원격 전송 미완료; 미봉인."
+}
