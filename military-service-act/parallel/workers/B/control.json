@@ -2,22 +2,13 @@
   "schema_version": 1,
   "worker_id": "B",
   "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
-  "status": "active",
+  "status": "idle",
   "owner_run_id": "B-20261130T1302-raster-normalize",
   "lease_token": "B-20261130T1302-raster-normalize-v1",
   "claimed_at": "2026-11-30T13:01:09.028Z",
-  "heartbeat_at": "2026-11-30T13:02:26.354Z",
-  "expires_at": "2026-11-30T13:47:26.354Z",
-  "claimed_lecture_ids": [
-    "MS-064",
-    "MS-066",
-    "MS-067",
-    "MS-069",
-    "MS-068",
-    "MS-071",
-    "MS-073",
-    "MS-075"
-  ],
+  "heartbeat_at": "2026-11-30T13:04:49.197Z",
+  "expires_at": "2026-11-30T13:04:49.197Z",
+  "claimed_lecture_ids": [],
   "ready_bundle_refs": [
     {
       "lecture_id": "MS-065",
@@ -417,14 +408,19 @@
     "main_completed_B": 4,
     "main_completed_all": 28,
     "additional_approval_required": false,
-    "coordinator_handoff": "Renderer changed; review new renderer before requesting recovery.",
+    "coordinator_handoff": "A to coordinate the next B batch: B reacquires fresh lease claiming the batch IDs and supplies exact current B HEAD/token/checkpoints; A sets the shared main request and dispatches the existing approved workflow. Do not use released token. Limit four lectures and twenty pages per request. Verify remote raster bytes and visual review before B seals. No new approval required.",
     "verified_staging_commit": "c9b880bc63c4c6ceddaa49094b0d8a2959f1f05d",
-    "remote_svg_rechecked": 12
+    "remote_svg_rechecked": 12,
+    "normalized_lectures": 7,
+    "normalized_pages": 15,
+    "transport_candidate_lectures": 8,
+    "transport_candidate_pages": 16,
+    "pending_webp_pages": 60
   },
-  "released_at": "2026-11-30T13:00:04.439Z",
+  "released_at": "2026-11-30T13:04:49.197Z",
   "raster_recovery_handoff": {
     "request_id": "MS-B-raster-recovery-20261130",
-    "status": "waiting_coordinator_renderer_extension",
+    "status": "renderer_extended_waiting_coordinator_shared_request",
     "approval_request_id": null,
     "additional_user_approval_required": false,
     "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
@@ -435,36 +431,36 @@
     "observed_renderer_blob": "b78e5631c68dbdadbacbe606ec12cc0e7e83d90f",
     "observed_A_pilot_commit": "481f454fd84a0e73ebca1b221dd1d1eefdf14109",
     "observed_A_pilot_run": 46404530937,
-    "reason": "Main renderer is explicitly A-only and reads a shared main request. B cannot edit either. B drafts also use after_git_blob_sha instead of git_blob_sha, and visual_qa may be an object or per-page array; do not assume A draft schema.",
-    "required_coordinator_change": "Extend existing approved renderer to derive worker branch/control/result_root/range from current plan, read B request via B control, validate B token and expected B HEAD, allow only B staging outputs, preserve existing guard checks, immutable output paths and non-force push. Normalize B draft fields with explicit validations; re-rendered bytes may differ and require pixel+visual review before B seals. Do not use released token; B must acquire fresh lease and supply current claimed IDs/checkpoints/head. A alone updates shared renderer; B alone seals B bundles.",
+    "reason": "Fixed-owner raster transport is now available for A/B/C/D. B staging inputs for eight lectures were normalized and verified. Current main request is shared and reserved for A; B cannot modify main or dispatch via its available connector.",
+    "required_coordinator_change": "A to coordinate the next B batch: B reacquires fresh lease claiming the batch IDs and supplies exact current B HEAD/token/checkpoints; A sets the shared main request and dispatches the existing approved workflow. Do not use released token. Limit four lectures and twenty pages per request. Verify remote raster bytes and visual review before B seals. No new approval required.",
     "first_batch": [
-      {
-        "lecture_id": "MS-069",
-        "checkpoint_path": "military-service-act/parallel/results/B/MS-069/B-20261130T0244-recovery/draft.json",
-        "recorded_svg_count": 1,
-        "recorded_webp_count": 1,
-        "script_git_blob_sha": "88c087d883835050bd1c96d123dd70f5fe72331c"
-      },
-      {
-        "lecture_id": "MS-066",
-        "checkpoint_path": "military-service-act/parallel/results/B/MS-066/B-20261130T0850-coverage/draft.json",
-        "recorded_svg_count": 1,
-        "recorded_webp_count": 1,
-        "script_git_blob_sha": "20c2878425ec7aa0fe718b5b717384d6e954b463"
-      },
-      {
-        "lecture_id": "MS-067",
-        "checkpoint_path": "military-service-act/parallel/results/B/MS-067/B-20261130T0850-coverage/draft.json",
-        "recorded_svg_count": 1,
-        "recorded_webp_count": 1,
-        "script_git_blob_sha": "3120ab96a2711aff69c7b23097bf864f3052e677"
-      },
       {
         "lecture_id": "MS-064",
         "checkpoint_path": "military-service-act/parallel/results/B/MS-064/B-20261130T1145-recovery/draft.json",
         "recorded_svg_count": 1,
         "recorded_webp_count": 1,
         "script_git_blob_sha": "ff87307c2e70789b0bc6e02752a491f9e5db7b92"
+      },
+      {
+        "lecture_id": "MS-066",
+        "checkpoint_path": "military-service-act/parallel/results/B/MS-066/B-20261130T1302-raster-normalize/draft.json",
+        "recorded_svg_count": 1,
+        "recorded_webp_count": 1,
+        "script_git_blob_sha": "20c2878425ec7aa0fe718b5b717384d6e954b463"
+      },
+      {
+        "lecture_id": "MS-067",
+        "checkpoint_path": "military-service-act/parallel/results/B/MS-067/B-20261130T1302-raster-normalize/draft.json",
+        "recorded_svg_count": 1,
+        "recorded_webp_count": 1,
+        "script_git_blob_sha": "3120ab96a2711aff69c7b23097bf864f3052e677"
+      },
+      {
+        "lecture_id": "MS-069",
+        "checkpoint_path": "military-service-act/parallel/results/B/MS-069/B-20261130T1302-raster-normalize/draft.json",
+        "recorded_svg_count": 1,
+        "recorded_webp_count": 1,
+        "script_git_blob_sha": "88c087d883835050bd1c96d123dd70f5fe72331c"
       }
     ],
     "queue": [
@@ -491,7 +487,7 @@
       },
       {
         "lecture_id": "MS-069",
-        "checkpoint_path": "military-service-act/parallel/results/B/MS-069/B-20261130T0244-recovery/draft.json",
+        "checkpoint_path": "military-service-act/parallel/results/B/MS-069/B-20261130T1302-raster-normalize/draft.json",
         "recorded_svg_count": 1,
         "recorded_webp_count": 1,
         "script_git_blob_sha": "88c087d883835050bd1c96d123dd70f5fe72331c"
@@ -596,14 +592,14 @@
       },
       {
         "lecture_id": "MS-066",
-        "checkpoint_path": "military-service-act/parallel/results/B/MS-066/B-20261130T0850-coverage/draft.json",
+        "checkpoint_path": "military-service-act/parallel/results/B/MS-066/B-20261130T1302-raster-normalize/draft.json",
         "recorded_svg_count": 1,
         "recorded_webp_count": 1,
         "script_git_blob_sha": "20c2878425ec7aa0fe718b5b717384d6e954b463"
       },
       {
         "lecture_id": "MS-067",
-        "checkpoint_path": "military-service-act/parallel/results/B/MS-067/B-20261130T0850-coverage/draft.json",
+        "checkpoint_path": "military-service-act/parallel/results/B/MS-067/B-20261130T1302-raster-normalize/draft.json",
         "recorded_svg_count": 1,
         "recorded_webp_count": 1,
         "script_git_blob_sha": "3120ab96a2711aff69c7b23097bf864f3052e677"
@@ -645,28 +641,28 @@
       },
       {
         "lecture_id": "MS-068",
-        "checkpoint_path": "military-service-act/parallel/results/B/MS-068/B-20261130T1248-review/draft.json",
+        "checkpoint_path": "military-service-act/parallel/results/B/MS-068/B-20261130T1302-raster-normalize/draft.json",
         "recorded_svg_count": 2,
         "recorded_webp_count": 2,
         "script_git_blob_sha": "a0be802c814c6351d8aa089a403da9e3b06342a6"
       },
       {
         "lecture_id": "MS-071",
-        "checkpoint_path": "military-service-act/parallel/results/B/MS-071/B-20261130T1248-review/draft.json",
+        "checkpoint_path": "military-service-act/parallel/results/B/MS-071/B-20261130T1302-raster-normalize/draft.json",
         "recorded_svg_count": 3,
         "recorded_webp_count": 3,
         "script_git_blob_sha": "a2d98068e1933085cd0316e021ac6050fc259a23"
       },
       {
         "lecture_id": "MS-073",
-        "checkpoint_path": "military-service-act/parallel/results/B/MS-073/B-20261130T1248-review/draft.json",
+        "checkpoint_path": "military-service-act/parallel/results/B/MS-073/B-20261130T1302-raster-normalize/draft.json",
         "recorded_svg_count": 3,
         "recorded_webp_count": 3,
         "script_git_blob_sha": "33bdc46af797aaba83a92880c5860ba3db440134"
       },
       {
         "lecture_id": "MS-075",
-        "checkpoint_path": "military-service-act/parallel/results/B/MS-075/B-20261130T1248-review/draft.json",
+        "checkpoint_path": "military-service-act/parallel/results/B/MS-075/B-20261130T1302-raster-normalize/draft.json",
         "recorded_svg_count": 4,
         "recorded_webp_count": 4,
         "script_git_blob_sha": "6aba620782a87a7ae65b4f1b7e54cc899faeb1f4"
@@ -686,9 +682,118 @@
         "MS-066",
         "MS-067"
       ],
-      "MS069": "draft has SVG-only file_changes; normalize paired WebP metadata from draft and control before recovery; not counted as remote verified"
+      "MS069": "draft has SVG-only file_changes; normalize paired WebP metadata from draft and control before recovery; not counted as remote verified",
+      "normalized_drafts_rechecked": 7,
+      "all_candidate_drafts_rechecked": 8,
+      "remote_svg_hash_matches": 16,
+      "main_target_collisions": 0,
+      "remote_webp_verified_count": 0,
+      "preflight_main": "a30bacf1333fb9f9225d4b49f70d58b601ce78d1",
+      "preflight_branch": "b9be65a805e7652e2e208f6cd17e5f39c51ac118"
     },
-    "at": "2026-11-30T13:00:04.439Z"
+    "at": "2026-11-30T13:04:49.197Z",
+    "second_batch": [
+      {
+        "lecture_id": "MS-068",
+        "checkpoint_path": "military-service-act/parallel/results/B/MS-068/B-20261130T1302-raster-normalize/draft.json",
+        "recorded_svg_count": 2,
+        "recorded_webp_count": 2,
+        "script_git_blob_sha": "a0be802c814c6351d8aa089a403da9e3b06342a6"
+      },
+      {
+        "lecture_id": "MS-071",
+        "checkpoint_path": "military-service-act/parallel/results/B/MS-071/B-20261130T1302-raster-normalize/draft.json",
+        "recorded_svg_count": 3,
+        "recorded_webp_count": 3,
+        "script_git_blob_sha": "a2d98068e1933085cd0316e021ac6050fc259a23"
+      },
+      {
+        "lecture_id": "MS-073",
+        "checkpoint_path": "military-service-act/parallel/results/B/MS-073/B-20261130T1302-raster-normalize/draft.json",
+        "recorded_svg_count": 3,
+        "recorded_webp_count": 3,
+        "script_git_blob_sha": "33bdc46af797aaba83a92880c5860ba3db440134"
+      },
+      {
+        "lecture_id": "MS-075",
+        "checkpoint_path": "military-service-act/parallel/results/B/MS-075/B-20261130T1302-raster-normalize/draft.json",
+        "recorded_svg_count": 4,
+        "recorded_webp_count": 4,
+        "script_git_blob_sha": "6aba620782a87a7ae65b4f1b7e54cc899faeb1f4"
+      }
+    ],
+    "ready_transport_batches": [
+      {
+        "state": "candidate_waiting_fresh_lease_and_A_request",
+        "lecture_count": 4,
+        "page_count": 4,
+        "checkpoints": [
+          {
+            "lecture_id": "MS-064",
+            "checkpoint_path": "military-service-act/parallel/results/B/MS-064/B-20261130T1145-recovery/draft.json",
+            "recorded_svg_count": 1,
+            "recorded_webp_count": 1,
+            "script_git_blob_sha": "ff87307c2e70789b0bc6e02752a491f9e5db7b92"
+          },
+          {
+            "lecture_id": "MS-066",
+            "checkpoint_path": "military-service-act/parallel/results/B/MS-066/B-20261130T1302-raster-normalize/draft.json",
+            "recorded_svg_count": 1,
+            "recorded_webp_count": 1,
+            "script_git_blob_sha": "20c2878425ec7aa0fe718b5b717384d6e954b463"
+          },
+          {
+            "lecture_id": "MS-067",
+            "checkpoint_path": "military-service-act/parallel/results/B/MS-067/B-20261130T1302-raster-normalize/draft.json",
+            "recorded_svg_count": 1,
+            "recorded_webp_count": 1,
+            "script_git_blob_sha": "3120ab96a2711aff69c7b23097bf864f3052e677"
+          },
+          {
+            "lecture_id": "MS-069",
+            "checkpoint_path": "military-service-act/parallel/results/B/MS-069/B-20261130T1302-raster-normalize/draft.json",
+            "recorded_svg_count": 1,
+            "recorded_webp_count": 1,
+            "script_git_blob_sha": "88c087d883835050bd1c96d123dd70f5fe72331c"
+          }
+        ]
+      },
+      {
+        "state": "candidate_waiting_fresh_lease_and_A_request",
+        "lecture_count": 4,
+        "page_count": 12,
+        "checkpoints": [
+          {
+            "lecture_id": "MS-068",
+            "checkpoint_path": "military-service-act/parallel/results/B/MS-068/B-20261130T1302-raster-normalize/draft.json",
+            "recorded_svg_count": 2,
+            "recorded_webp_count": 2,
+            "script_git_blob_sha": "a0be802c814c6351d8aa089a403da9e3b06342a6"
+          },
+          {
+            "lecture_id": "MS-071",
+            "checkpoint_path": "military-service-act/parallel/results/B/MS-071/B-20261130T1302-raster-normalize/draft.json",
+            "recorded_svg_count": 3,
+            "recorded_webp_count": 3,
+            "script_git_blob_sha": "a2d98068e1933085cd0316e021ac6050fc259a23"
+          },
+          {
+            "lecture_id": "MS-073",
+            "checkpoint_path": "military-service-act/parallel/results/B/MS-073/B-20261130T1302-raster-normalize/draft.json",
+            "recorded_svg_count": 3,
+            "recorded_webp_count": 3,
+            "script_git_blob_sha": "33bdc46af797aaba83a92880c5860ba3db440134"
+          },
+          {
+            "lecture_id": "MS-075",
+            "checkpoint_path": "military-service-act/parallel/results/B/MS-075/B-20261130T1302-raster-normalize/draft.json",
+            "recorded_svg_count": 4,
+            "recorded_webp_count": 4,
+            "script_git_blob_sha": "6aba620782a87a7ae65b4f1b7e54cc899faeb1f4"
+          }
+        ]
+      }
+    ]
   },
   "normalized_raster_refs": [
     {
