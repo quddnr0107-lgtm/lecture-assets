@@ -3,11 +3,11 @@
   "worker_id": "A",
   "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
   "status": "active",
-  "owner_run_id": "A-20261130T1245Z-owner-transport",
-  "lease_token": "A-20261130T1245Z-owner-transport-v1",
-  "claimed_at": "2026-11-30T12:46:01.464Z",
-  "heartbeat_at": "2026-11-30T12:46:01.464Z",
-  "expires_at": "2026-11-30T13:31:01.464Z",
+  "owner_run_id": "A-20261130T1344Z-raster-retry",
+  "lease_token": "A-20261130T1344Z-raster-retry-v1",
+  "claimed_at": "2026-11-30T13:44:24.619Z",
+  "heartbeat_at": "2026-11-30T13:44:24.619Z",
+  "expires_at": "2026-11-30T14:29:24.619Z",
   "claimed_lecture_ids": [
     "MS-003",
     "MS-025",
@@ -245,5 +245,33 @@
       "required": false,
       "reason": "Existing authorized GitHub Actions renderer reused without new permission."
     }
+  },
+  "raster_dispatch_request": {
+    "schema_version": 1,
+    "request_id": "A-20261130T1344Z-raster-retry",
+    "worker_id": "A",
+    "branch": "work/ms-exam80-a-20261129",
+    "lease_token": "A-20261130T1344Z-raster-retry-v1",
+    "epoch": "exam80-ms-parallel-v1-20261129",
+    "generation": 2,
+    "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+    "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+    "checkpoint_paths": [
+      "military-service-act/parallel/results/A/MS-003/A-20261130T034608460Z-integration/draft.json",
+      "military-service-act/parallel/results/A/MS-025/A-20261130T054214424Z-recovery/draft.json",
+      "military-service-act/parallel/results/A/MS-037/A-20261130T044537430Z-integrator/draft.json",
+      "military-service-act/parallel/results/A/MS-012/A-20261130T074143500Z-integrator/draft.json"
+    ]
+  },
+  "transport_retry_evidence": {
+    "previous_run": 46422140247,
+    "previous_result": "cancelled during apt install; 503 / connection failures",
+    "checked_at": "2026-11-30T13:44:24.619Z",
+    "source_blob_verified_ids": [
+      "MS-003",
+      "MS-025",
+      "MS-037",
+      "MS-012"
+    ]
   }
 }
