@@ -3,7 +3,7 @@
   "subject": "military-service-act",
   "lecture_id": "MS-053",
   "lecture_title": "병역법 제32조의3, 사회복무요원의 정치 운동 금지",
-  "diagram_count": 2,
+  "diagram_count": 3,
   "canvas": [
     1600,
     1120
@@ -195,6 +195,119 @@
         "reviewed_date_kst": "2026-11-28",
         "full_script_coverage_certified_by_this_claim_review": false
       }
+    },
+    {
+      "id": "MS-053-D03-editorial-v1",
+      "lecture_id": "MS-053",
+      "lesson_number": 53,
+      "diagram_number": 3,
+      "title": "정치적 행위의 금지 한계",
+      "layout": "compare",
+      "source_keys": [],
+      "part": 1,
+      "parts": 1,
+      "content_index": 362,
+      "files": {
+        "svg": {
+          "path": "military-service-act/lesson-053/diagrams/MS-053-D03-editorial-v1.svg",
+          "bytes": 4517,
+          "sha256": "850481dee5746bacf765c640493d96bb2fed3eff79285079e26e00736710f7d2"
+        },
+        "webp": {
+          "path": "military-service-act/lesson-053/diagrams/MS-053-D03-editorial-v1.webp",
+          "bytes": 58980,
+          "sha256": "9b6da37af9cc5c9a7bc9a34f152c013a55ecfd12dfaddeb58167d464a132eb14"
+        }
+      },
+      "content": {
+        "lecture_id": "MS-053",
+        "title": "정치적 행위의 금지 한계",
+        "subtitle": "시행령 제65조의5 · 목적과 행위를 함께 판단",
+        "layout": "compare",
+        "sections": [
+          {
+            "heading": "정치적 목적 3가지",
+            "items": [
+              {
+                "label": "정당 조직",
+                "text": "정당의 조직·확장 및 목적 달성",
+                "ref": "영 제65조의5"
+              },
+              {
+                "label": "특정 정당",
+                "text": "지지 또는 반대",
+                "ref": "영 제65조의5"
+              },
+              {
+                "label": "공직선거 후보자",
+                "text": "당선 또는 낙선 목적",
+                "ref": "영 제65조의5"
+              }
+            ]
+          },
+          {
+            "heading": "금지 행위 5가지",
+            "items": [
+              {
+                "label": "시위운동",
+                "text": "기획·조직·지휘·참가·원조",
+                "ref": "영 제65조의5"
+              },
+              {
+                "label": "정당 기관지",
+                "text": "발행·편집·배부·원조·방해",
+                "ref": "영 제65조의5"
+              },
+              {
+                "label": "정당·후보 지지·반대 의견",
+                "text": "집회 등 발표·간행물 수록·정보통신망 게시",
+                "ref": "영 제65조의5"
+              },
+              {
+                "label": "정당 표지(기·완장·복식 등)",
+                "text": "제작·배부·착용 / 착용 권유·방해",
+                "ref": "영 제65조의5"
+              },
+              {
+                "label": "금전·물질",
+                "text": "어떤 명목이든 특정 정당 지지·반대",
+                "ref": "영 제65조의5"
+              }
+            ]
+          }
+        ],
+        "takeaway": "정치적 목적과 행위를 함께 판단. 법 제32조의3④는 대통령령으로 위임. 본인 투표 가능.",
+        "source_keys": [],
+        "content_authority": "existing_exam80_lecture_script",
+        "script_line_spans": [
+          [
+            91,
+            165
+          ],
+          [
+            169,
+            178
+          ]
+        ],
+        "diagram_id": "MS-053-D03-editorial-v1"
+      },
+      "lecture_title": "병역법 제32조의3, 사회복무요원의 정치 운동 금지",
+      "main_article": "병역법 제32조의3",
+      "source_articles": [],
+      "script_source": {
+        "index": "military-service-act/script-sources-exam80.json",
+        "lecture_id": "MS-053",
+        "path": "docs/merged-lectures/병역법/본법_32의3.txt",
+        "git_blob_sha": "4c116f81a25dabb5812e22f57ab81311252337f8",
+        "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f"
+      },
+      "script_alignment": {
+        "status": "verified",
+        "scope": "published_diagram_claims",
+        "audit": "military-service-act/production-evidence/exam80-generation-2/MS-053/001-parallel-B-publication-20261201.json",
+        "reviewed_date_kst": "2026-12-01",
+        "full_script_coverage_certified_by_this_claim_review": false
+      }
     }
   ],
   "content_authority": "existing_exam80_lecture_script",
@@ -205,10 +318,10 @@
   "script_alignment": {
     "verified_existing_pages": 2,
     "pending_existing_pages": 0,
-    "complete_script_coverage": "pending",
+    "complete_script_coverage": "pending_publication_readback",
     "published_diagram_claims_verified_pages": 2,
-    "published_supplement_pages": 0,
+    "published_supplement_pages": 1,
     "full_lecture_complete": false,
-    "latest_claim_review": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-001-055.json"
+    "latest_claim_review": "military-service-act/production-evidence/exam80-generation-2/MS-053/001-parallel-B-publication-20261201.json"
   }
 }
