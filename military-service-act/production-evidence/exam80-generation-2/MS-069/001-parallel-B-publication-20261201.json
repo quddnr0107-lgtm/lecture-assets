@@ -1,0 +1,116 @@
+{
+  "schema_version": 1,
+  "worker_id": "B",
+  "bundle_commit": "da9979e7d9fc1b910df78a9124feba8b6895a52d",
+  "bundle_path": "military-service-act/parallel/results/B/MS-069/B-20261130T1544Z-seal-review/bundle.json",
+  "bundle_sha256": "a30283df0690c9bee49d86e2d95c1ed2e378869a6f9edb38e04ca6ae5a9c3920",
+  "lecture_id": "MS-069",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_35의2.txt",
+  "script_git_blob_sha": "88c087d883835050bd1c96d123dd70f5fe72331c",
+  "full_script_read": true,
+  "coverage_evidence": {
+    "script_line_count": 123,
+    "existing_assets_reused": [
+      "MS-069-D01-editorial-v1"
+    ],
+    "existing_svg_git_blob_sha": "db0ec87460d2b04f814b4edf93b6ade69b9a0299",
+    "existing_webp_git_blob_sha": "d1493eff201d184cfcf8159fbdf72fb58a18b974",
+    "existing_source_line_spans": [
+      [
+        19,
+        38
+      ],
+      [
+        42,
+        62
+      ],
+      [
+        68,
+        104
+      ]
+    ],
+    "new_source_line_spans": [
+      [
+        37,
+        62
+      ],
+      [
+        68,
+        104
+      ]
+    ],
+    "review": "기존 D01의 14일 통보·취소/5배 연장·종전신분 복귀 보존. 8일 경계와 신분 박탈·상실 조건, 5일 예시, 결격사유 법조문 및 대통령령 기준 보완.",
+    "full_lecture_complete": true,
+    "remaining_review": "No outstanding substantive source coverage issues after current full-script and existing/new diagram review.",
+    "current_review": "D01: 법무부장관 14일·병무청장 처리·제1~3·5호 및 제4호·종전 신분과 현역/사회복무, D02: 7/8일 누계·신분 박탈/상실 조건·5일→25일·결격사유와 대통령령. 원고 3개 항의 법정 조건 및 수치 충족.",
+    "retained_asset_git_blobs": [
+      {
+        "path": "military-service-act/lesson-069/diagrams/MS-069-D01-editorial-v1.svg",
+        "git_blob_sha": "db0ec87460d2b04f814b4edf93b6ade69b9a0299"
+      },
+      {
+        "path": "military-service-act/lesson-069/diagrams/MS-069-D01-editorial-v1.webp",
+        "git_blob_sha": "d1493eff201d184cfcf8159fbdf72fb58a18b974"
+      }
+    ]
+  },
+  "visual_qa": [
+    {
+      "diagram_id": "MS-069-D02-editorial-v1",
+      "visual_review": "pass",
+      "actual_webp_displayed_in_current_run": true,
+      "dimensions": [
+        1600,
+        1120
+      ],
+      "lossless": true,
+      "decoded_pixel_match": true,
+      "text_clipping": false,
+      "overlap": false,
+      "korean_word_split": false,
+      "review_preview_size": [
+        1462,
+        1024
+      ],
+      "remote_webp_sha256": "1dd5a12e30adaf40095a1e1841d81385b052d6d059652c71f685c23a96533ab5",
+      "source_line_spans": [
+        [
+          37,
+          62
+        ],
+        [
+          68,
+          104
+        ]
+      ],
+      "notes": "실제 원격 WebP 화면 재검수. 기존 도식도 실제 원격 이미지와 원고 대조. 원격 파일 SHA-256 재계산 일치."
+    }
+  ],
+  "file_changes": [
+    {
+      "staging_path": "military-service-act/parallel/results/B/MS-069/B-20261130T1544Z-seal-review/MS-069-D02-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-069/diagrams/MS-069-D02-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "3426660663b7a679ca39790c39f4b273c8d94f1eb06a61faf14f2692de3a7688",
+      "bytes": 3234,
+      "git_blob_sha": "25dcfbc740c6263307b20fa61f34a4cf25d8835e"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/B/MS-069/B-20261130T1544Z-seal-review/MS-069-D02-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-069/diagrams/MS-069-D02-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "1dd5a12e30adaf40095a1e1841d81385b052d6d059652c71f685c23a96533ab5",
+      "bytes": 52356,
+      "git_blob_sha": "7a55eff7abd68b15ee7fa3ac9733bce5a1a09f05"
+    }
+  ],
+  "outcome": "added_missing",
+  "state": "published_readback_pending",
+  "base_main_commit": "b33a344e66eb7cbbef90dae951e640a30a001846",
+  "integrator_verified_source_lines": 123,
+  "integrator_verified_artifact_sha256": true
+}

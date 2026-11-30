@@ -1,0 +1,126 @@
+{
+  "schema_version": 1,
+  "worker_id": "B",
+  "bundle_commit": "da9979e7d9fc1b910df78a9124feba8b6895a52d",
+  "bundle_path": "military-service-act/parallel/results/B/MS-066/B-20261130T1544Z-seal-review/bundle.json",
+  "bundle_sha256": "d5cb94668c67dc8956c4abd92eafee058e8658f9fecd8b223e1f4718bd74591f",
+  "lecture_id": "MS-066",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_34의6.txt",
+  "script_git_blob_sha": "20c2878425ec7aa0fe718b5b717384d6e954b463",
+  "full_script_read": true,
+  "coverage_evidence": {
+    "existing_diagram_ids": [
+      "MS-066-D01-editorial-v1"
+    ],
+    "retained": [
+      "MS-066-D01-editorial-v1"
+    ],
+    "existing_support": [
+      {
+        "id": "MS-066-D01-editorial-v1",
+        "spans": [
+          [
+            19,
+            29
+          ],
+          [
+            33,
+            69
+          ],
+          [
+            75,
+            105
+          ]
+        ]
+      }
+    ],
+    "supplements": [
+      {
+        "diagram_id": "MS-066-D02-editorial-v1",
+        "source_line_spans": [
+          [
+            19,
+            69
+          ],
+          [
+            93,
+            113
+          ]
+        ]
+      }
+    ],
+    "remaining_review": "No outstanding substantive source coverage issues after current full-script and existing/new diagram review.",
+    "script_line_count": 141,
+    "full_lecture_complete": true,
+    "current_review": "D01: 공통 변호사 자격·희망·보충역 전환·3년·사회복무 완료·불산입, D02: 3개 대상과 제58조 각 항 제2호·제55조 60일·전문연구요원 비교·대통령령. 원고 시험 함정 대응.",
+    "retained_asset_git_blobs": [
+      {
+        "path": "military-service-act/lesson-066/diagrams/MS-066-D01-editorial-v1.svg",
+        "git_blob_sha": "519512dfbf91137c7ea9289cb767bafcfcb512df"
+      },
+      {
+        "path": "military-service-act/lesson-066/diagrams/MS-066-D01-editorial-v1.webp",
+        "git_blob_sha": "76234bdb20099265346546dd96ef9fcc161e1520"
+      }
+    ]
+  },
+  "visual_qa": [
+    {
+      "diagram_id": "MS-066-D02-editorial-v1",
+      "visual_review": "pass",
+      "actual_webp_displayed_in_current_run": true,
+      "dimensions": [
+        1600,
+        1120
+      ],
+      "lossless": true,
+      "decoded_pixel_match": true,
+      "text_clipping": false,
+      "overlap": false,
+      "korean_word_split": false,
+      "review_preview_size": [
+        1462,
+        1024
+      ],
+      "remote_webp_sha256": "216d8728ef480ed0d63b48fb83b1572a4233db20a01e7ad39f685f30d52bf9da",
+      "source_line_spans": [
+        [
+          19,
+          69
+        ],
+        [
+          93,
+          113
+        ]
+      ],
+      "notes": "실제 원격 WebP 화면 재검수. 기존 도식도 실제 원격 이미지와 원고 대조. 원격 파일 SHA-256 재계산 일치."
+    }
+  ],
+  "file_changes": [
+    {
+      "staging_path": "military-service-act/parallel/results/B/MS-066/B-20261130T1544Z-seal-review/MS-066-D02-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-066/diagrams/MS-066-D02-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "b7910c5771619ec13e21a7b341d6a141929108892223847aaefa67051c9ca64a",
+      "bytes": 4194,
+      "git_blob_sha": "ff68ea1226372d1a0475b49f193495ede7fa9d25"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/B/MS-066/B-20261130T1544Z-seal-review/MS-066-D02-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-066/diagrams/MS-066-D02-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "216d8728ef480ed0d63b48fb83b1572a4233db20a01e7ad39f685f30d52bf9da",
+      "bytes": 63260,
+      "git_blob_sha": "1fb3c28f1d478c44a6a569047a4433764b7dfd88"
+    }
+  ],
+  "outcome": "added_missing",
+  "state": "published_readback_pending",
+  "base_main_commit": "b33a344e66eb7cbbef90dae951e640a30a001846",
+  "integrator_verified_source_lines": 141,
+  "integrator_verified_artifact_sha256": true
+}

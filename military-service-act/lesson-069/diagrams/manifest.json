@@ -3,7 +3,7 @@
   "subject": "military-service-act",
   "lecture_id": "MS-069",
   "lecture_title": "병역법 제35조의2, 공익법무관의 신상변동 통보 및 처리",
-  "diagram_count": 1,
+  "diagram_count": 2,
   "canvas": [
     1600,
     1120
@@ -100,6 +100,98 @@
         "reviewed_date_kst": "2026-11-28",
         "full_script_coverage_certified_by_this_claim_review": false
       }
+    },
+    {
+      "id": "MS-069-D02-editorial-v1",
+      "lecture_id": "MS-069",
+      "lesson_number": 69,
+      "diagram_number": 2,
+      "title": "7일과 8일, 처분의 경계",
+      "layout": "compare",
+      "source_keys": [],
+      "part": 1,
+      "parts": 1,
+      "content_index": 319,
+      "files": {
+        "svg": {
+          "path": "military-service-act/lesson-069/diagrams/MS-069-D02-editorial-v1.svg",
+          "bytes": 3234,
+          "sha256": "3426660663b7a679ca39790c39f4b273c8d94f1eb06a61faf14f2692de3a7688"
+        },
+        "webp": {
+          "path": "military-service-act/lesson-069/diagrams/MS-069-D02-editorial-v1.webp",
+          "bytes": 52356,
+          "sha256": "1dd5a12e30adaf40095a1e1841d81385b052d6d059652c71f685c23a96533ab5"
+        }
+      },
+      "content": {
+        "lecture_id": "MS-069",
+        "title": "7일과 8일, 처분의 경계",
+        "subtitle": "법 제35조의2 제1~3항 · 통틀어 계산",
+        "layout": "compare",
+        "sections": [
+          {
+            "heading": "7일 이내",
+            "items": [
+              {
+                "label": "조건",
+                "text": "정당한 사유 없는 직장 이탈 또는 해당 업무 미복무",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "처리",
+                "text": "제1항 제4호: 병무청장, 해당 일수의 5배 연장. 예: 5일 → 25일",
+                "ref": "제80회 강의 원고"
+              }
+            ]
+          },
+          {
+            "heading": "8일 이상",
+            "items": [
+              {
+                "label": "조건",
+                "text": "정당한 사유 없는 직장 이탈 또는 해당 업무 미복무 등의 사유로 신분을 박탈당하거나 상실한 경우",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "처리",
+                "text": "제1항 제3호: 편입취소. 종전 신분으로 복귀해 남은 기간 복무",
+                "ref": "제80회 강의 원고"
+              }
+            ]
+          }
+        ],
+        "takeaway": "통보는 법무부장관 → 병무청장, 14일 이내 / 취소 후 남은 기간 기준은 대통령령 / 그 밖의 취소: 제1·2·5호, 제5호는 국가공무원법 제33조 각 호 해당",
+        "source_keys": [],
+        "content_authority": "existing_exam80_lecture_script",
+        "script_line_spans": [
+          [
+            37,
+            62
+          ],
+          [
+            68,
+            104
+          ]
+        ]
+      },
+      "lecture_title": "병역법 제35조의2, 공익법무관의 신상변동 통보 및 처리",
+      "main_article": "병역법 제35조의2",
+      "source_articles": [],
+      "script_source": {
+        "index": "military-service-act/script-sources-exam80.json",
+        "lecture_id": "MS-069",
+        "path": "docs/merged-lectures/병역법/본법_35의2.txt",
+        "git_blob_sha": "88c087d883835050bd1c96d123dd70f5fe72331c",
+        "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f"
+      },
+      "script_alignment": {
+        "status": "verified",
+        "scope": "published_diagram_claims",
+        "audit": "military-service-act/production-evidence/exam80-generation-2/MS-069/001-parallel-B-publication-20261201.json",
+        "reviewed_date_kst": "2026-12-01",
+        "full_script_coverage_certified_by_this_claim_review": false
+      }
     }
   ],
   "content_authority": "existing_exam80_lecture_script",
@@ -111,9 +203,10 @@
     "verified_existing_pages": 1,
     "pending_existing_pages": 0,
     "complete_script_coverage": "pending",
-    "published_diagram_claims_verified_pages": 1,
-    "published_supplement_pages": 0,
+    "published_diagram_claims_verified_pages": 2,
+    "published_supplement_pages": 1,
     "full_lecture_complete": false,
-    "latest_claim_review": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-056-110.json"
+    "latest_claim_review": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-056-110.json",
+    "latest_parallel_evidence": "military-service-act/production-evidence/exam80-generation-2/MS-069/001-parallel-B-publication-20261201.json"
   }
 }
