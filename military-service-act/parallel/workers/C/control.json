@@ -2,16 +2,13 @@
   "schema_version": 1,
   "worker_id": "C",
   "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
-  "status": "active",
-  "owner_run_id": "C-20261130-1848-12",
-  "lease_token": "C-20261130-1848-12-e3b749d8-0f2c-4d36-91bc",
+  "status": "idle",
+  "owner_run_id": null,
+  "lease_token": null,
   "claimed_at": "2026-11-30T09:48:50.200Z",
-  "heartbeat_at": "2026-11-30T09:57:54.232Z",
-  "expires_at": "2026-11-30T10:42:54.232Z",
-  "claimed_lecture_ids": [
-    "MS-104",
-    "MS-124"
-  ],
+  "heartbeat_at": "2026-11-30T09:58:19.100Z",
+  "expires_at": null,
+  "claimed_lecture_ids": [],
   "ready_bundle_refs": [
     {
       "lecture_id": "MS-094",
@@ -187,13 +184,17 @@
       "lecture_id": "MS-104",
       "path": "military-service-act/parallel/results/C/MS-104/C-20261130-1848-12/bundle.json",
       "state": "webp_pending",
-      "pages": 2
+      "pages": 2,
+      "bundle_commit": "edeeb7436367d3565164ee1d4a5f954c4d9a0873",
+      "bundle_git_blob_sha": "79712c297c1f3e4ded4af73b4e03bc2eb59a5250"
     },
     {
       "lecture_id": "MS-124",
       "path": "military-service-act/parallel/results/C/MS-124/C-20261130-1848-12/bundle.json",
       "state": "webp_pending",
-      "pages": 3
+      "pages": 3,
+      "bundle_commit": "edeeb7436367d3565164ee1d4a5f954c4d9a0873",
+      "bundle_git_blob_sha": "a75a87547fa3f241fa6ea7609ddcba68d18a74a3"
     }
   ],
   "raster_receipt_refs": [
@@ -270,7 +271,8 @@
     "approval_status": "Previously authorized; no new approval requested.",
     "handoff_to": "A",
     "handoff_reason": "Direct DNS resolution still unavailable. A owns shared remote rendering workflow. Do not seal until remote WebP hash and QA verified.",
-    "remote_svg_verified": 0,
-    "remote_webp_verified": 0
+    "remote_svg_verified": 5,
+    "remote_webp_verified": 0,
+    "new_draft_commit": "edeeb7436367d3565164ee1d4a5f954c4d9a0873"
   }
 }
