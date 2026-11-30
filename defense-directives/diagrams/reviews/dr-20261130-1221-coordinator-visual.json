@@ -1,0 +1,89 @@
+{
+  "run_id": "dr-20261130-1221-coordinator",
+  "exam": 80,
+  "checked_at": "2026-11-30T12:21:14+09:00",
+  "source_basis": "existing_exam80_scripts",
+  "asset_snapshot": "1ebd2a7e10db840ed7394dc10abdf8d4ccb85f98",
+  "workflow_run": 46340806911,
+  "workflow_conclusion": "success",
+  "records": [
+    {
+      "id": "DR-059-D02",
+      "lesson_id": "DR-059",
+      "job_id": "DR-059-D02-parallel-1121-a",
+      "mode": "revision",
+      "visual_review": "passed_no_clipping_overlap",
+      "content_review": "passed_for_targeted_scope",
+      "script_evidence": [
+        {
+          "source_git_blob": "2c8e8e9e2688b980ded7df4f24b6e4ac21edb8b8",
+          "source_sha256": "c9cb3dcfabb360af5861983aeccbd4bb7a611f23babc26a52daec2c07e3d90a9",
+          "ranges": [
+            [
+              69,
+              85
+            ],
+            [
+              114,
+              114
+            ],
+            [
+              129,
+              130
+            ]
+          ]
+        }
+      ],
+      "files": [
+        {
+          "path": "defense-directives/lesson-059/diagrams/DR-059-D02-editorial-v1.svg",
+          "bytes": 4988,
+          "sha256": "2d144e77db9ed014d8b14059c7c6e31561a32a713cfe94545ea588fe28d6d18b",
+          "git_blob": "0773b1e2f6c1e246bf3263c7df0a2ff162397875"
+        },
+        {
+          "path": "defense-directives/lesson-059/diagrams/DR-059-D02-editorial-v1.png",
+          "bytes": 115241,
+          "sha256": "544c6026940a8f814231afd8c82f267d655a7e6ed99ad8378acf85dcd7d53eff",
+          "git_blob": "9516300dd55afd37ba2f592cbc770e818cbe1030"
+        },
+        {
+          "path": "defense-directives/lesson-059/diagrams/DR-059-D02-editorial-v1.webp",
+          "bytes": 34928,
+          "sha256": "7fcf7ad95e7a6e42f47f0090785ecc99045351ff8fcce2dc3042df18a3b52f93",
+          "git_blob": "97f9e3fec9793f926c1598c6725d1e4b2edf0a7f"
+        }
+      ],
+      "independent_sha256_recomputed": true,
+      "renderer_pixel_equality": true,
+      "independent_pixel_equality_recomputed": false,
+      "details": "Both exact recipient labels, appointment/promotion and 4-year cycle are visible and match source; no clipping or overlap."
+    }
+  ],
+  "completed_lessons": [
+    "DR-059"
+  ],
+  "prior_unchanged_visual_records": [
+    "DR-059-D01",
+    "DR-059-D03",
+    "DR-059-D04"
+  ],
+  "inherited_qa_manifest_hashes_match": [
+    "DR-068-D07",
+    "DR-029-D02",
+    "DR-031-D01",
+    "DR-031-D02",
+    "DR-031-D03"
+  ],
+  "remaining_lessons": [
+    "DR-057",
+    "DR-038",
+    "DR-028",
+    "DR-052",
+    "DR-058",
+    "DR-061"
+  ],
+  "worker_slots_used": 0,
+  "worker_blocker": "B/C independent subagent invocation is unavailable; no substitution per ownership contract.",
+  "duplicate_render_count": 0
+}

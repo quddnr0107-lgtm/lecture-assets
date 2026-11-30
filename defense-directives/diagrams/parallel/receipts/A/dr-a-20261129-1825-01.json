@@ -3,9 +3,9 @@
   "generation": "dr-exam80-parallel-20261129-v1",
   "worker_key": "A",
   "batch_id": "dr-a-20261129-1825-01",
-  "status": "targeted_qa_checked_followups_pending",
+  "status": "completed",
   "run_id": "dr-20261129-1828-parallel-integrated",
-  "updated_at": "2026-11-29T20:30:02+09:00",
+  "updated_at": "2026-11-30T12:21:14+09:00",
   "lessons": [
     {
       "lesson_id": "DR-059",
@@ -34,21 +34,10 @@
           "visual_qa": "passed_no_clipping_overlap"
         }
       ],
-      "held": [
-        {
-          "id": "DR-059-D02",
-          "reason": "기존 재사용 도식의 보수교육 대상 명칭 ‘군무원’, ‘직장 지휘관’은 원고 73·79·81·83행의 ‘예비전력관리 군무원’, ‘직장예비군지휘관’보다 넓게 읽힘. 정확한 명칭으로 보완 필요.",
-          "webp_git_blob": "3560881089b14b98dcf7350e437bddb06d337c5b",
-          "visual_review": "passed_no_clipping_overlap",
-          "source_lines": [
-            73,
-            79,
-            81,
-            83
-          ]
-        }
-      ],
-      "final_qa": "targeted_checked_followup_required"
+      "held": [],
+      "final_qa": "completed",
+      "followup_batch": "dr-a-20261129-2126-03",
+      "followup_review_record": "defense-directives/diagrams/reviews/dr-20261130-1221-coordinator-visual.json"
     },
     {
       "lesson_id": "DR-073",
@@ -95,5 +84,6 @@
       "final_qa": "completed"
     }
   ],
-  "review_record": "defense-directives/diagrams/reviews/dr-20261129-2030-coordinator-visual.json"
+  "review_record": "defense-directives/diagrams/reviews/dr-20261129-2030-coordinator-visual.json",
+  "followup_review_record": "defense-directives/diagrams/reviews/dr-20261130-1221-coordinator-visual.json"
 }

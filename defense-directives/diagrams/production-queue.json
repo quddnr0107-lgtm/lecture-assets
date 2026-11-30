@@ -3,7 +3,7 @@
   "subject": "defense-directives",
   "subject_name": "훈령",
   "created_at": "2026-11-27T10:25:00+09:00",
-  "updated_at": "2026-11-30T11:21:15+09:00",
+  "updated_at": "2026-11-30T12:21:14+09:00",
   "purpose": "제80회 기존 강의 스크립트 78편에 도식을 맞추고, 스크립트에 있는 학습 목적 중 필요한 내용만 보강한다.",
   "baseline": {
     "status": "files_completed",
@@ -68,27 +68,25 @@
   "state": {
     "active_run": null,
     "last_successful_run": {
-      "id": "dr-20261130-1121-coordinator",
+      "id": "dr-20261130-1221-coordinator",
       "status": "visual_checkpoint_completed",
-      "started_at": "2026-11-30T11:21:15+09:00",
-      "completed_at": "2026-11-30T11:21:15+09:00",
-      "new_diagrams_confirmed": 2,
-      "revised_diagrams_confirmed": 2,
-      "completed_reviews": 2,
+      "started_at": "2026-11-30T12:21:14+09:00",
+      "completed_at": "2026-11-30T12:21:14+09:00",
+      "new_diagrams_confirmed": 0,
+      "revised_diagrams_confirmed": 1,
+      "completed_reviews": 1,
       "visual_reviewed": [
-        "DR-019-D06",
-        "DR-019-D07",
-        "DR-035-D01",
-        "DR-035-D03"
+        "DR-059-D02"
       ],
-      "asset_commit": "9134833c68e24337c2659331a44cf71b021fb653",
-      "remaining_reviews": 7,
-      "review_record": "defense-directives/diagrams/reviews/dr-20261130-1121-coordinator-visual.json"
+      "asset_commit": "1ebd2a7e10db840ed7394dc10abdf8d4ccb85f98",
+      "remaining_reviews": 6,
+      "review_record": "defense-directives/diagrams/reviews/dr-20261130-1221-coordinator-visual.json",
+      "worker_slots_used": 0
     },
     "coverage_reviews_total": 78,
-    "coverage_reviews_queued": 7,
-    "coverage_reviews_completed": 71,
-    "confirmed_production_jobs": 266,
+    "coverage_reviews_queued": 6,
+    "coverage_reviews_completed": 72,
+    "confirmed_production_jobs": 267,
     "diagrams_added_after_baseline": 97,
     "diagrams_revised_after_baseline": 163,
     "script_bindings_verified": 78,
@@ -104,9 +102,9 @@
       "visual_review": "3 rendered PNGs visually checked: no clipping or overlap"
     },
     "production_jobs_queued": 0,
-    "production_jobs_qa": 2,
-    "production_jobs_completed": 266,
-    "production_jobs_running": 1,
+    "production_jobs_qa": 1,
+    "production_jobs_completed": 267,
+    "production_jobs_running": 0,
     "full_audit": {
       "id": "dr-full-audit-20261128",
       "status": "in_progress",
@@ -2780,7 +2778,7 @@
       "lesson_id": "DR-059",
       "title": "예비군 교육훈련 훈령 제15조, 간부교육",
       "priority": 49,
-      "status": "queued",
+      "status": "completed",
       "existing_diagram_count": 4,
       "existing_diagram_ids": [
         "DR-059-D01",
@@ -2795,50 +2793,49 @@
         "국방부훈령 제3216호"
       ],
       "output_directory": "defense-directives/lesson-059/diagrams/",
-      "input_fingerprint": null,
+      "input_fingerprint": {
+        "script_sha256": "c9cb3dcfabb360af5861983aeccbd4bb7a611f23babc26a52daec2c07e3d90a9",
+        "existing_svg_sha256": [
+          "0c09a4b0803bfbb692c8164d2bf0ccc11e397116c33e572e020e9a7e9453305a",
+          "2d144e77db9ed014d8b14059c7c6e31561a32a713cfe94545ea588fe28d6d18b",
+          "5c9d8f3595ccdb16c2b43c018319781cf7a1e6bd108612b2380d8c578850b323",
+          "c5f0d931067fbca56550c95cfffeef9fb3409ccc3002f6be96e2b9fb327f62b9"
+        ],
+        "design_version": "editorial-v1"
+      },
       "claimed_by": null,
       "claimed_at": null,
       "lease_expires_at": null,
-      "completed_at": null,
+      "completed_at": "2026-11-30T12:21:14+09:00",
       "result": {
-        "scope": "precision_followup_accepted_render_pending",
+        "scope": "full script comparison and targeted followup final visual QA; previously accepted D01/D03/D04 unchanged",
         "candidate_commit": "752f6933359ac7045e86d2dcaf71c8b543690a7f",
         "candidate_batch": "dr-a-20261129-1825-01",
         "worker_key": "A",
         "accepted_diagram_ids": [
           "DR-059-D01",
+          "DR-059-D02",
           "DR-059-D03",
           "DR-059-D04"
         ],
-        "pending_production_job_ids": [
-          "DR-059-D02-parallel-1121-a"
-        ],
-        "held_candidates": [
-          {
-            "id": "DR-059-D02",
-            "reason": "기존 재사용 도식의 보수교육 대상 명칭 ‘군무원’, ‘직장 지휘관’은 원고 73·79·81·83행의 ‘예비전력관리 군무원’, ‘직장예비군지휘관’보다 넓게 읽힘. 정확한 명칭으로 보완 필요.",
-            "webp_git_blob": "3560881089b14b98dcf7350e437bddb06d337c5b",
-            "visual_review": "passed_no_clipping_overlap",
-            "source_lines": [
-              73,
-              79,
-              81,
-              83
-            ]
-          }
-        ],
+        "pending_production_job_ids": [],
+        "held_candidates": [],
         "script_sha256": "c9cb3dcfabb360af5861983aeccbd4bb7a611f23babc26a52daec2c07e3d90a9",
-        "full_review_complete": false,
-        "review_record": "defense-directives/diagrams/reviews/dr-20261129-2030-coordinator-visual.json",
+        "full_review_complete": true,
+        "review_record": "defense-directives/diagrams/reviews/dr-20261130-1221-coordinator-visual.json",
         "followup_candidate_commit": "1c21cdeb8f4812027f6566ba3d447e49d00e7ab4",
-        "followup_candidate_batch": "dr-a-20261129-2126-03"
+        "followup_candidate_batch": "dr-a-20261129-2126-03",
+        "full_review_completed": true,
+        "additional_diagrams_required": false,
+        "uncovered_required_learning_objectives": []
       },
       "script_ref": "DR-059",
       "script_sha256": "c9cb3dcfabb360af5861983aeccbd4bb7a611f23babc26a52daec2c07e3d90a9",
       "confirmed_production_job_ids": [
         "DR-059-D01-parallel-1828-a",
         "DR-059-D03-parallel-1828-a",
-        "DR-059-D04-parallel-1828-a"
+        "DR-059-D04-parallel-1828-a",
+        "DR-059-D02-parallel-1121-a"
       ]
     },
     {
@@ -19640,7 +19637,7 @@
           ]
         }
       ],
-      "status": "qa",
+      "status": "completed",
       "claimed_by": null,
       "claimed_at": null,
       "lease_expires_at": null,
@@ -19664,9 +19661,15 @@
       "candidate_commit": "1c21cdeb8f4812027f6566ba3d447e49d00e7ab4",
       "candidate_batch": "dr-a-20261129-2126-03",
       "worker_key": "A",
-      "visual_review": "pending",
+      "visual_review": "passed_no_clipping_overlap",
       "layout_errors": [],
-      "png_webp_pixel_equal": true
+      "png_webp_pixel_equal": true,
+      "content_review": "passed_for_targeted_scope",
+      "review_record": "defense-directives/diagrams/reviews/dr-20261130-1221-coordinator-visual.json",
+      "verified_asset_commit": "1ebd2a7e10db840ed7394dc10abdf8d4ccb85f98",
+      "webp_git_blob": "97f9e3fec9793f926c1598c6725d1e4b2edf0a7f",
+      "completed_at": "2026-11-30T12:21:14+09:00",
+      "independent_sha256_recomputed": true
     }
   ],
   "runs": [
@@ -21606,6 +21609,22 @@
       "diagram_ids": [
         "DR-059-D02"
       ]
+    },
+    {
+      "id": "dr-20261130-1221-coordinator",
+      "status": "visual_checkpoint_completed",
+      "started_at": "2026-11-30T12:21:14+09:00",
+      "completed_at": "2026-11-30T12:21:14+09:00",
+      "new_diagrams_confirmed": 0,
+      "revised_diagrams_confirmed": 1,
+      "completed_reviews": 1,
+      "visual_reviewed": [
+        "DR-059-D02"
+      ],
+      "asset_commit": "1ebd2a7e10db840ed7394dc10abdf8d4ccb85f98",
+      "remaining_reviews": 6,
+      "review_record": "defense-directives/diagrams/reviews/dr-20261130-1221-coordinator-visual.json",
+      "worker_slots_used": 0
     }
   ],
   "exam": {
