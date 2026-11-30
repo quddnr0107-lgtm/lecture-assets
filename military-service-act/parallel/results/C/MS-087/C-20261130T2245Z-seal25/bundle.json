@@ -1,0 +1,154 @@
+{
+  "schema_version": 1,
+  "worker_id": "C",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "lecture_id": "MS-087",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_51.txt",
+  "script_git_blob_sha": "78489bf8e22f92a7457160061f9f47ca660f733b",
+  "script_sha256": "3959a15f64b01adddde35ebbdd49e31b99fead8fa282318736a447dae6f9f8b4",
+  "base_main_commit": "1d6387dc844049b30866f2df6b0c395d24795dd0",
+  "lease_token": "C-20261130T2245Z-seal25-lease-f489aa45e0b3",
+  "lease_claimed_at": "2026-11-30T22:45:59.728Z",
+  "lease_expires_at_at_seal": "2026-11-30T23:30:59.728Z",
+  "sealed_at": "2026-11-30T22:50:38.983Z",
+  "full_script_read": true,
+  "full_lecture_complete": false,
+  "coverage_evidence": {
+    "existing_diagrams": [
+      {
+        "id": "MS-087-D01-editorial-v1",
+        "svg_git_blob_sha": "3b3e767180ce60badf0b4447ad6e3220580600ff",
+        "webp_git_blob_sha": "de2a16400f691e24ce04fac649a4e13662574f5b"
+      }
+    ],
+    "source_line_count": 126,
+    "mapping": [
+      {
+        "source_line_spans": [
+          [
+            55,
+            107
+          ]
+        ],
+        "covered": "D02: 재소집·면제 및 입영신체검사 절차 준용"
+      }
+    ],
+    "remaining_review": "실제 동원과 훈련 귀가 조건·병역처분 차이(47,105–107행) 보완 필요.",
+    "previous_draft_path": "military-service-act/parallel/results/C/MS-087/C-20261130T2050Z-preflight23/draft.json",
+    "previous_draft_git_blob_sha": "e4e65587b0cdff1b9447c431709220aa588725b2",
+    "remote_raster_receipt": "military-service-act/parallel/results/C/MS-087/C-20261130T2149Z-recover24-raster/raster-receipt.json",
+    "remote_raster_receipt_git_blob_sha": "0680e6cbd3bb6adfab8e1611df075aeb69361dfc",
+    "remote_raster_commit": "f489aa45e0b32c4c5c86c28f8cdcb802c5616613",
+    "before_blob_verification": "current main directory and existing SVG matched; selected target before blobs matched"
+  },
+  "outcome": "partial_publication_ready_recovered_rasters",
+  "file_changes": [
+    {
+      "staging_path": "military-service-act/parallel/results/C/MS-087/C-20261130T2245Z-seal25/MS-087-D02-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-087/diagrams/MS-087-D02-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "9867dcd228dbf0fe7ad3dfc7b2642d612cbbc5602e92b09ad7813d030c7ee7cf",
+      "bytes": 4720,
+      "git_blob_sha": "6b10a92b7d82de0f8eaaa8ed1d70362d7c57603d"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/C/MS-087/C-20261130T2245Z-seal25/MS-087-D02-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-087/diagrams/MS-087-D02-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "3de1c00e342bad1b0e61544bda66a1ac6c499172c1f471987cbd53a6b009cd4d",
+      "bytes": 44780,
+      "git_blob_sha": "1617282aa9eac72111d6b5790e26f51b1c01ebb4"
+    }
+  ],
+  "editorial_fragment": [
+    {
+      "id": "MS-087-D02-editorial-v1",
+      "lecture_id": "MS-087",
+      "title": "귀가 후 재소집과 준용",
+      "subtitle": "법 제51조 제3항 · 시행령 제103조",
+      "layout": "compare",
+      "source_keys": [
+        "병역법|본법|51"
+      ],
+      "sections": [
+        {
+          "heading": "재소집 또는 면제",
+          "items": [
+            {
+              "label": "결정 주체",
+              "text": "지방병무청장",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "재소집 시점",
+              "text": "해당 입영부대의 다음 입영일시",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "면제 범위",
+              "text": "그 해의 훈련소집\n제49조의 해당 연도·다음 연도와 구분",
+              "ref": "제80회 강의 원고"
+            }
+          ]
+        },
+        {
+          "heading": "입영신체검사 절차",
+          "items": [
+            {
+              "label": "준용 조항",
+              "text": "시행령 제18조의8 제2항 후단 및 제3항부터 제5항까지",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "명부 명칭 변경",
+              "text": "현역 편입자 명부 → 병력동원훈련소집자 명부",
+              "ref": "제80회 강의 원고"
+            }
+          ]
+        }
+      ],
+      "takeaway": "검사·귀가는 입영부대의 장, 재소집·면제는 지방병무청장.",
+      "script_line_spans": [
+        [
+          55,
+          107
+        ]
+      ],
+      "content_authority": "existing_exam80_lecture_script"
+    }
+  ],
+  "visual_qa": {
+    "status": "pass",
+    "method": "Actual returned WebP and existing WebP individually viewed; independent SHA-256, byte lengths, VP8L dimensions verified for returned pair; receipt decoded pixel match confirmed.",
+    "pages": [
+      {
+        "id": "MS-087-D02-editorial-v1",
+        "artifacts": {
+          "svg": {
+            "sha256": "9867dcd228dbf0fe7ad3dfc7b2642d612cbbc5602e92b09ad7813d030c7ee7cf",
+            "git_blob_sha": "6b10a92b7d82de0f8eaaa8ed1d70362d7c57603d",
+            "bytes": 4720,
+            "source_path": "military-service-act/parallel/results/C/MS-087/C-20261130T2149Z-recover24-raster/MS-087-D02-editorial-v1.svg"
+          },
+          "webp": {
+            "sha256": "3de1c00e342bad1b0e61544bda66a1ac6c499172c1f471987cbd53a6b009cd4d",
+            "git_blob_sha": "1617282aa9eac72111d6b5790e26f51b1c01ebb4",
+            "bytes": 44780,
+            "source_path": "military-service-act/parallel/results/C/MS-087/C-20261130T2149Z-recover24-raster/MS-087-D02-editorial-v1.webp"
+          }
+        },
+        "source_line_spans": [
+          [
+            55,
+            107
+          ]
+        ],
+        "rendered_visual": "pass: no clipping, overlap or broken Korean; readable layout"
+      }
+    ]
+  },
+  "ready_to_integrate": true
+}
