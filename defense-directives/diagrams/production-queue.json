@@ -3,7 +3,7 @@
   "subject": "defense-directives",
   "subject_name": "훈령",
   "created_at": "2026-11-27T10:25:00+09:00",
-  "updated_at": "2026-11-30T06:36:00.297Z",
+  "updated_at": "2026-11-30T06:39:52.318Z",
   "purpose": "제80회 기존 강의 스크립트 78편에 도식을 맞추고, 스크립트에 있는 학습 목적 중 필요한 내용만 보강한다.",
   "baseline": {
     "status": "files_completed",
@@ -68,28 +68,30 @@
   "state": {
     "active_run": null,
     "last_successful_run": {
-      "id": "dr-20261130-1534-c-finalqa",
+      "id": "dr-20261130-1539-b-finalqa",
       "status": "visual_checkpoint_completed",
-      "completed_at": "2026-11-30T06:36:00.297Z",
-      "new_diagrams_confirmed": 1,
-      "revised_diagrams_confirmed": 1,
+      "completed_at": "2026-11-30T06:39:52.318Z",
+      "new_diagrams_confirmed": 2,
+      "revised_diagrams_confirmed": 2,
       "completed_reviews": 1,
       "visual_reviewed": [
-        "DR-058-D05",
-        "DR-058-D07"
+        "DR-061-D01",
+        "DR-061-D02",
+        "DR-061-D03",
+        "DR-061-D04"
       ],
-      "asset_commit": "7c16d6b19363f45029927de38b5180a18dbccb9d",
-      "remaining_reviews": 4,
-      "review_record": "defense-directives/diagrams/reviews/dr-20261130-1534-c-finalqa.json",
+      "asset_commit": "f8cf29672be81ada4bbcf806725fbc6d5d1a5c36",
+      "remaining_reviews": 3,
+      "review_record": "defense-directives/diagrams/reviews/dr-20261130-1539-b-finalqa.json",
       "worker_slots_used": 0,
       "role_execution_max_concurrency": 1
     },
     "coverage_reviews_total": 78,
-    "coverage_reviews_queued": 4,
-    "coverage_reviews_completed": 74,
-    "confirmed_production_jobs": 273,
+    "coverage_reviews_queued": 3,
+    "coverage_reviews_completed": 75,
+    "confirmed_production_jobs": 277,
     "diagrams_added_after_baseline": 103,
-    "diagrams_revised_after_baseline": 164,
+    "diagrams_revised_after_baseline": 166,
     "script_bindings_verified": 78,
     "last_correction": {
       "updated_at": "2026-11-27T11:59:19+09:00",
@@ -103,9 +105,9 @@
       "visual_review": "3 rendered PNGs visually checked: no clipping or overlap"
     },
     "production_jobs_queued": 0,
-    "production_jobs_qa": 4,
-    "production_jobs_completed": 273,
-    "production_jobs_running": 4,
+    "production_jobs_qa": 0,
+    "production_jobs_completed": 277,
+    "production_jobs_running": 0,
     "full_audit": {
       "id": "dr-full-audit-20261128",
       "status": "in_progress",
@@ -2875,7 +2877,7 @@
       "lesson_id": "DR-061",
       "title": "예비군 교육훈련 훈령 제17조, 훈련관리",
       "priority": 50,
-      "status": "queued",
+      "status": "completed",
       "existing_diagram_count": 4,
       "existing_diagram_ids": [
         "DR-061-D01",
@@ -2890,14 +2892,49 @@
         "국방부훈령 제3216호"
       ],
       "output_directory": "defense-directives/lesson-061/diagrams/",
-      "input_fingerprint": null,
+      "input_fingerprint": {
+        "script_sha256": "b9f11187f63ebc620de1b7db05a6d27f0029825a24039b5ed5c79f0e4ab0705b",
+        "existing_svg_sha256": [
+          "dfe3f2a3116fba0ca87ef976de38ab47d4d81df762909fbb21a2dee000a1d76d",
+          "4ab5ca263f5d9ce78d5ec71784b18ee81567171831ae98b3e15757f7dde7fa41",
+          "e0858903edbd28afa706ea87db902f35bbba72b5f47299a0aea1a8c4cda416b1",
+          "bc210f427b05ba2870c584d72e8eb47630ae7a94ac28190928d2f91fd5704769"
+        ],
+        "design_version": "editorial-v1"
+      },
       "claimed_by": null,
       "claimed_at": null,
       "lease_expires_at": null,
-      "completed_at": null,
-      "result": null,
+      "completed_at": "2026-11-30T06:39:52.318Z",
+      "result": {
+        "scope": "원고 1~145행 전문 및 기존 도식 대조, 네 장의 실제 이미지 최종검수",
+        "coverage": "제1~5항의 관리 절차·주체·기한·근거 법령·준비·훈련 실시·평가",
+        "candidate_commit": "7d92c71ea6bd9a9816d68a770d191e2aa47bd80d",
+        "candidate_batch": "dr-b-20261130-1529-10",
+        "worker_key": "B",
+        "accepted_diagram_ids": [
+          "DR-061-D01",
+          "DR-061-D02",
+          "DR-061-D03",
+          "DR-061-D04"
+        ],
+        "pending_production_job_ids": [],
+        "held_candidates": [],
+        "full_review_complete": true,
+        "full_review_completed": true,
+        "additional_diagrams_required": false,
+        "uncovered_required_learning_objectives": [],
+        "review_record": "defense-directives/diagrams/reviews/dr-20261130-1539-b-finalqa.json",
+        "visual_qa": "all four WebPs directly viewed; twelve file hashes recomputed"
+      },
       "script_ref": "DR-061",
-      "script_sha256": "b9f11187f63ebc620de1b7db05a6d27f0029825a24039b5ed5c79f0e4ab0705b"
+      "script_sha256": "b9f11187f63ebc620de1b7db05a6d27f0029825a24039b5ed5c79f0e4ab0705b",
+      "confirmed_production_job_ids": [
+        "DR-061-D01-parallel-1534-b",
+        "DR-061-D02-parallel-1534-b",
+        "DR-061-D03-parallel-1534-b",
+        "DR-061-D04-parallel-1534-b"
+      ]
     },
     {
       "id": "DR-064-coverage-review-v1",
@@ -20157,7 +20194,7 @@
           ]
         }
       ],
-      "status": "qa",
+      "status": "completed",
       "claimed_by": null,
       "claimed_at": null,
       "lease_expires_at": null,
@@ -20180,7 +20217,12 @@
       ],
       "layout_errors": [],
       "png_webp_pixel_equal": true,
-      "visual_review": "pending"
+      "visual_review": "passed_no_clipping_overlap",
+      "completed_at": "2026-11-30T06:39:52.318Z",
+      "content_review": "passed_for_targeted_scope",
+      "webp_git_blob": "2c6d095841ac5e4df11f0c3b506b221bdc27bb13",
+      "render_commit": "f8cf29672be81ada4bbcf806725fbc6d5d1a5c36",
+      "review_record": "defense-directives/diagrams/reviews/dr-20261130-1539-b-finalqa.json"
     },
     {
       "id": "DR-061-D02-parallel-1534-b",
@@ -20215,7 +20257,7 @@
           ]
         }
       ],
-      "status": "qa",
+      "status": "completed",
       "claimed_by": null,
       "claimed_at": null,
       "lease_expires_at": null,
@@ -20238,7 +20280,12 @@
       ],
       "layout_errors": [],
       "png_webp_pixel_equal": true,
-      "visual_review": "pending"
+      "visual_review": "passed_no_clipping_overlap",
+      "completed_at": "2026-11-30T06:39:52.318Z",
+      "content_review": "passed_for_targeted_scope",
+      "webp_git_blob": "883b3b3f1570b1bc4097db74c4bcffb18c272757",
+      "render_commit": "f8cf29672be81ada4bbcf806725fbc6d5d1a5c36",
+      "review_record": "defense-directives/diagrams/reviews/dr-20261130-1539-b-finalqa.json"
     },
     {
       "id": "DR-061-D03-parallel-1534-b",
@@ -20268,7 +20315,7 @@
           ]
         }
       ],
-      "status": "qa",
+      "status": "completed",
       "claimed_by": null,
       "claimed_at": null,
       "lease_expires_at": null,
@@ -20291,7 +20338,12 @@
       ],
       "layout_errors": [],
       "png_webp_pixel_equal": true,
-      "visual_review": "pending"
+      "visual_review": "passed_no_clipping_overlap",
+      "completed_at": "2026-11-30T06:39:52.318Z",
+      "content_review": "passed_for_targeted_scope",
+      "webp_git_blob": "74b176fbead5ead91c22339a6ab3653ec15de83a",
+      "render_commit": "f8cf29672be81ada4bbcf806725fbc6d5d1a5c36",
+      "review_record": "defense-directives/diagrams/reviews/dr-20261130-1539-b-finalqa.json"
     },
     {
       "id": "DR-061-D04-parallel-1534-b",
@@ -20321,7 +20373,7 @@
           ]
         }
       ],
-      "status": "qa",
+      "status": "completed",
       "claimed_by": null,
       "claimed_at": null,
       "lease_expires_at": null,
@@ -20344,7 +20396,12 @@
       ],
       "layout_errors": [],
       "png_webp_pixel_equal": true,
-      "visual_review": "pending"
+      "visual_review": "passed_no_clipping_overlap",
+      "completed_at": "2026-11-30T06:39:52.318Z",
+      "content_review": "passed_for_targeted_scope",
+      "webp_git_blob": "550395c11a012ba515598e9f32100d1ace5fb136",
+      "render_commit": "f8cf29672be81ada4bbcf806725fbc6d5d1a5c36",
+      "review_record": "defense-directives/diagrams/reviews/dr-20261130-1539-b-finalqa.json"
     }
   ],
   "runs": [
@@ -22375,6 +22432,25 @@
         "DR-061-D03",
         "DR-061-D04"
       ]
+    },
+    {
+      "id": "dr-20261130-1539-b-finalqa",
+      "status": "visual_checkpoint_completed",
+      "completed_at": "2026-11-30T06:39:52.318Z",
+      "new_diagrams_confirmed": 2,
+      "revised_diagrams_confirmed": 2,
+      "completed_reviews": 1,
+      "visual_reviewed": [
+        "DR-061-D01",
+        "DR-061-D02",
+        "DR-061-D03",
+        "DR-061-D04"
+      ],
+      "asset_commit": "f8cf29672be81ada4bbcf806725fbc6d5d1a5c36",
+      "remaining_reviews": 3,
+      "review_record": "defense-directives/diagrams/reviews/dr-20261130-1539-b-finalqa.json",
+      "worker_slots_used": 0,
+      "role_execution_max_concurrency": 1
     }
   ],
   "exam": {
