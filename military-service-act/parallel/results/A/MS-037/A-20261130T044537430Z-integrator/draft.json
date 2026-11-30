@@ -1,0 +1,298 @@
+{
+  "schema_version": 1,
+  "worker_id": "A",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "lecture_id": "MS-037",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_23의5.txt",
+  "script_git_blob_sha": "44c4958df2006503855d30849a4f12b9bbb27f3a",
+  "script_line_count": 165,
+  "base_main_commit": "729313f2576f8c6e0e31b0a1fe124a5179f4c9b5",
+  "lease_token": "A-20261130T044537430Z-integrator-lease",
+  "lease_claimed_at": "2026-11-30T04:45:37.430Z",
+  "checkpoint_at": "2026-11-30T04:48:35.663Z",
+  "full_script_read": true,
+  "coverage_evidence": [
+    {
+      "source_lines": [
+        17,
+        53
+      ],
+      "diagram": "MS-037-D01-editorial-v1",
+      "result": "기존 도식 주요 주체·연 1회 이상·통신망 예외·업체 이동 및 배정 제한 근거 확인. 재사용 후보."
+    },
+    {
+      "source_lines": [
+        23,
+        32
+      ],
+      "diagram": "MS-037-D02-editorial-v1",
+      "result": "운영계획 세부 및 추진실적 활용 보완"
+    },
+    {
+      "source_lines": [
+        65,
+        75
+      ],
+      "diagram": "MS-037-D03-editorial-v1",
+      "result": "인권침해 직접·타기관 확인 경로 구별"
+    },
+    {
+      "source_lines": [
+        111,
+        136
+      ],
+      "diagram": "MS-037-D04-editorial-v1",
+      "result": "조사범위 5종 및 정기·수시 조사"
+    },
+    {
+      "source_lines": [
+        138,
+        146
+      ],
+      "diagram": "MS-037-D05-editorial-v1",
+      "result": "적극 협조·보고·평가 및 병무청장 결정사항"
+    }
+  ],
+  "outcome": "added_missing",
+  "file_changes": [
+    {
+      "staging_path": "military-service-act/parallel/results/A/MS-037/A-20261130T044537430Z-integrator/MS-037-D02-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-037/diagrams/MS-037-D02-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "ec1ed21bef10b5ecf235a8acaf7aef283f73af1c0cf463bd47ebee6801c21362",
+      "after_git_blob_sha": "a04f2eb4cfde3342f3e714657c23dd881ba5629b",
+      "bytes": 2545,
+      "remote_saved": true
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/A/MS-037/A-20261130T044537430Z-integrator/MS-037-D02-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-037/diagrams/MS-037-D02-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "5d69b52bad0f640b2f2cf675a66d31dbb8f4164910627e0066df3d825cf095d8",
+      "after_git_blob_sha": "f26ec758c5bc3e4d1d6867d7f99206621b37aa8b",
+      "bytes": 38872,
+      "remote_saved": false
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/A/MS-037/A-20261130T044537430Z-integrator/MS-037-D03-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-037/diagrams/MS-037-D03-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "439d4437a1e216b5c11d5b175b37e6d54359cb3848dfcaa372755a54b65f732e",
+      "after_git_blob_sha": "9cc40a5ff49cb3485a2bdf6d49b7e5a8aa664969",
+      "bytes": 2799,
+      "remote_saved": true
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/A/MS-037/A-20261130T044537430Z-integrator/MS-037-D03-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-037/diagrams/MS-037-D03-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "3451e9e56776cab5bb2ffb4c1180df45bc2f9d6c0240f2b85dbf04c1f4decff7",
+      "after_git_blob_sha": "eb921cf718f49e9c553ffa53a5e722eac10fca54",
+      "bytes": 45058,
+      "remote_saved": false
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/A/MS-037/A-20261130T044537430Z-integrator/MS-037-D04-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-037/diagrams/MS-037-D04-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "0aaf3b383ab57a716188c11651166e77d6d893e3b554eddf3010235f2b782ee7",
+      "after_git_blob_sha": "abbff5837d723d8db371d24b005e5c1e707bb6c6",
+      "bytes": 2673,
+      "remote_saved": true
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/A/MS-037/A-20261130T044537430Z-integrator/MS-037-D04-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-037/diagrams/MS-037-D04-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "3a2fd2a59380d97a99a4629a3955c6e3b3a405575fd1fae6bb7767b5dea0515c",
+      "after_git_blob_sha": "3e325bd121f3cb3f25a4c253cc4f18758b515b3b",
+      "bytes": 37256,
+      "remote_saved": false
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/A/MS-037/A-20261130T044537430Z-integrator/MS-037-D05-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-037/diagrams/MS-037-D05-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "1e9d898abf4a90a2f023c49c79dbd2f99b1223e87ab37508946c28faa061db71",
+      "after_git_blob_sha": "386bac0bc104b616caec78a5dce8514d11de1103",
+      "bytes": 2684,
+      "remote_saved": true
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/A/MS-037/A-20261130T044537430Z-integrator/MS-037-D05-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-037/diagrams/MS-037-D05-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "760209558e8c6ab2d2f327024ba8d3ec7cc0e2767a4d7065dccfc797792e6587",
+      "after_git_blob_sha": "acc5bb76a8758860dfb1fa3a2700ef8954a808ff",
+      "bytes": 42330,
+      "remote_saved": false
+    }
+  ],
+  "editorial_fragment": [
+    {
+      "id": "MS-037-D02-editorial-v1",
+      "content": {
+        "lecture_id": "MS-037",
+        "title": "운영계획과 추진실적",
+        "subtitle": "해양수산부장관 · 매년 계획 수립 및 시행",
+        "layout": "compare",
+        "source_keys": [
+          "병역법|본법|23의5",
+          "병역법|시행령|40의9",
+          "병역법|시행규칙|34의7"
+        ],
+        "sections": [
+          {
+            "heading": "계획에 담을 3가지",
+            "items": [
+              {
+                "label": "",
+                "text": "필요인원 산정 기준\n영 제40조의2제1항에 따른 기준\n승선근무예비역의 복무지침\n그 밖의 체계적 운영에 필요한 사항",
+                "ref": "영 제40조의9 제1·2항"
+              }
+            ]
+          },
+          {
+            "heading": "추진실적의 활용",
+            "items": [
+              {
+                "label": "",
+                "text": "해양수산부장관\n운영계획 추진실적 평가 가능\n평가 결과를 병무청장에게 통보하는\n필요인원에 반영할 수 있음",
+                "ref": "영 제40조의9 제1·2항"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "MS-037-D03-editorial-v1",
+      "content": {
+        "lecture_id": "MS-037",
+        "title": "인권침해 인정의 두 경로",
+        "subtitle": "다른 업체로 이동하기 위한 확인 기준",
+        "layout": "compare",
+        "source_keys": [
+          "병역법|본법|23의5",
+          "병역법|시행령|40의9",
+          "병역법|시행규칙|34의7"
+        ],
+        "sections": [
+          {
+            "heading": "직접 조사",
+            "items": [
+              {
+                "label": "",
+                "text": "관할 지방병무청장의 실태조사\n업체의 장·선박소유자·선원 포함\n근로기준법·선원법·성폭력처벌법\n위반에 따른 인권침해 확인\n또는 이에 준하는 침해 인정",
+                "ref": "영 제40조의9 제4항"
+              }
+            ]
+          },
+          {
+            "heading": "다른 기관 확인 + 인정",
+            "items": [
+              {
+                "label": "",
+                "text": "해양항만관청·선원근로감독관·\n선원노동위원회: 근로기준법·선원법\n해양경찰청 등 수사기관: 성폭력처벌법\n위반 확인 + 관할 지방병무청장이\n해당 예비역의 인권침해 인정",
+                "ref": "영 제40조의9 제4항"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "MS-037-D04-editorial-v1",
+      "content": {
+        "lecture_id": "MS-037",
+        "title": "실태조사 범위와 종류",
+        "subtitle": "조사 범위 5가지 · 정기조사와 수시조사",
+        "layout": "compare",
+        "source_keys": [
+          "병역법|본법|23의5",
+          "병역법|시행령|40의9",
+          "병역법|시행규칙|34의7"
+        ],
+        "sections": [
+          {
+            "heading": "조사 범위",
+            "items": [
+              {
+                "label": "",
+                "text": "① 선박 보유·관리 상태\n② 승선근무예비역 자원관리 상태\n③ 신상변동 통보 이행 상태\n④ 복무 관련 관계 서류 비치 상태\n⑤ 인권침해 발생 여부 등",
+                "ref": "영 제40조의9 제3·5항"
+              }
+            ]
+          },
+          {
+            "heading": "조사 종류",
+            "items": [
+              {
+                "label": "",
+                "text": "정기조사\n1년마다 정기적으로 실시\n수시조사\n관할 지방병무청장이 필요하다고\n인정하는 경우 실시",
+                "ref": "영 제40조의9 제3·5항"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "MS-037-D05-editorial-v1",
+      "content": {
+        "lecture_id": "MS-037",
+        "title": "조사 이후 보고와 평가",
+        "subtitle": "조사·평가·기준 설정 주체 구분",
+        "layout": "compare",
+        "source_keys": [
+          "병역법|본법|23의5",
+          "병역법|시행령|40의9",
+          "병역법|시행규칙|34의7"
+        ],
+        "sections": [
+          {
+            "heading": "업체와 관할 지방병무청장",
+            "items": [
+              {
+                "label": "",
+                "text": "업체의 장: 조사에 적극 협조\n관할 지방병무청장: 조사 결과를\n병무청장에게 보고해야 함\n조사 결과에 따라 업체 복무관리\n실태 등을 평가할 수 있음",
+                "ref": "영 제40조의9 제6~9항 · 규칙 제34조의7"
+              }
+            ]
+          },
+          {
+            "heading": "병무청장",
+            "items": [
+              {
+                "label": "",
+                "text": "업체 평가 방법과 기준 설정\n우수 업체 우대 등 평가결과 활용\n조사 내용·시기·보고사항 및\n기타 실태조사에 필요한 사항 결정",
+                "ref": "영 제40조의9 제6~9항 · 규칙 제34조의7"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "visual_qa": {
+    "actual_local_webp_contact_review": true,
+    "dimensions": [
+      1600,
+      1120
+    ],
+    "lossless": true,
+    "exact_pixel_match_to_inkscape_render": true,
+    "checks": [
+      "연 1회·정기/수시 구분",
+      "한글 잘림·겹침 없음",
+      "가로 화면 대비와 여백 확인"
+    ],
+    "existing_webp_reverification_pending": true
+  },
+  "status": "local_render_reviewed_remote_webp_pending",
+  "ready_to_integrate": false,
+  "reason": "원격 WebP 전송 미완료; 기존 D01 WebP 재검증과 final manifest 대조 후 별도 봉인 필요"
+}
