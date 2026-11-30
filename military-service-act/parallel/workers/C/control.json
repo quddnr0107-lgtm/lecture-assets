@@ -2,18 +2,13 @@
   "schema_version": 1,
   "worker_id": "C",
   "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
-  "status": "active",
+  "status": "idle",
   "owner_run_id": "C-20261130T1945Z-seal22",
   "lease_token": "C-20261130T1945Z-seal22-lease-v1",
   "claimed_at": "2026-11-30T19:45:17.000Z",
-  "heartbeat_at": "2026-11-30T19:45:17.000Z",
-  "expires_at": "2026-11-30T20:30:17.000Z",
-  "claimed_lecture_ids": [
-    "MS-085",
-    "MS-089",
-    "MS-095",
-    "MS-100"
-  ],
+  "heartbeat_at": "2026-11-30T19:49:45.000Z",
+  "expires_at": "2026-11-30T19:49:45.000Z",
+  "claimed_lecture_ids": [],
   "ready_bundle_refs": [
     {
       "lecture_id": "MS-094",
@@ -86,6 +81,24 @@
       "pages": 3,
       "bundle_commit": "2006ff0093f652978573b5c15a6d63a6faaec961",
       "bundle_git_blob_sha": "a33191f7a990af3ef38390db3b4a1f4aa56d9804"
+    },
+    {
+      "lecture_id": "MS-085",
+      "path": "military-service-act/parallel/results/C/MS-085/C-20261130T1945Z-seal22/bundle.json",
+      "state": "ready_to_integrate",
+      "full_lecture_complete": false,
+      "pages": 3,
+      "bundle_commit": "451d80f1e2f7679ceb2dbc91b1be869a804b18ab",
+      "bundle_git_blob_sha": "4f153b6148c7c1ead4e9cbe457ca7420331d470a"
+    },
+    {
+      "lecture_id": "MS-089",
+      "path": "military-service-act/parallel/results/C/MS-089/C-20261130T1945Z-seal22/bundle.json",
+      "state": "ready_to_integrate",
+      "full_lecture_complete": false,
+      "pages": 2,
+      "bundle_commit": "b65c2e28802517a458ba9916531c91ddac26ade5",
+      "bundle_git_blob_sha": "5972af25434f22d06a95175ee2335b4d1161479c"
     }
   ],
   "last_setup_at": "2026-11-29T09:10:05Z",
@@ -104,14 +117,16 @@
     {
       "lecture_id": "MS-085",
       "path": "military-service-act/parallel/results/C/MS-085/C-20261129-1948-02/bundle.json",
-      "state": "webp_pending",
-      "pages": 3
+      "state": "superseded_by_sealed_partial",
+      "pages": 3,
+      "sealed_bundle": "military-service-act/parallel/results/C/MS-085/C-20261130T1945Z-seal22/bundle.json"
     },
     {
       "lecture_id": "MS-089",
       "path": "military-service-act/parallel/results/C/MS-089/C-20261129-1948-02/bundle.json",
-      "state": "webp_pending",
-      "pages": 2
+      "state": "superseded_by_sealed_partial",
+      "pages": 2,
+      "sealed_bundle": "military-service-act/parallel/results/C/MS-089/C-20261130T1945Z-seal22/bundle.json"
     },
     {
       "lecture_id": "MS-095",
@@ -359,23 +374,32 @@
     }
   ],
   "last_run_summary": {
-    "run_id": "C-20261130T1850Z-preflight21",
+    "run_id": "C-20261130T1945Z-seal22",
     "main_completed": 3,
-    "overall_main_completed": 37,
+    "overall_main_completed": 39,
     "source_fulltext_retrieved_lines": 571,
-    "local_lossless_pages_reviewed": 7,
-    "corrected_pages": 5,
-    "reused_pages": 2,
+    "remote_rendered_pages_reviewed": 7,
+    "verified_and_sealed_pages": 5,
     "held_pages": [
+      {
+        "id": "MS-095-D05-editorial-v1",
+        "reason": "원고 131행의 '복무기간이 6개월로 단축'을 그대로 구분하고 복귀/전환 대상 소제목을 명확히 할 필요."
+      },
+      {
+        "id": "MS-100-D02-editorial-v1",
+        "reason": "원고 51·69·71행의 재량 '단축할 수 있다'와 기속 '해제한다'의 대비가 도식에서 약화되어 단축 가능을 명시해야 함."
+      }
+    ],
+    "additional_prior_held_pages": [
       "MS-095-D02",
       "MS-095-D03",
       "MS-095-D04"
     ],
     "handoff_to": "A",
-    "handoff_reason": "4강 7장 원격 렌더 요청; 실제 원격 WebP 검증 전 봉인 금지. 기존 봉인 유지. 095 D02–D04 별도 수정 필요.",
+    "handoff_reason": "85·89강 5장 부분 봉인 완료. 95·100강 교정 후 별도 요청. 기존 봉인 보존.",
     "approval_status": "existing approval reused",
-    "verified_main": "22ea37c6c59067f02a4fbfab4a5195e16a854742",
-    "verified_at": "2026-11-30T18:57:54.381Z"
+    "verified_main": "a0b23f9a45dd134e1ace0a51fd66041f94aab202",
+    "verified_at": "2026-11-30T19:49:45.000Z"
   },
   "raster_recovery_request_refs": [
     {
@@ -442,25 +466,27 @@
       "lecture_id": "MS-085",
       "path": "military-service-act/parallel/results/C/MS-085/C-20261130T1850Z-preflight21/draft.json",
       "pages": 3,
-      "state": "dispatch_input_ready",
+      "state": "sealed_partial",
       "draft_git_blob_sha": "0b7370cfc4262bb78cf32e06b898ec5902dfc9da",
       "draft_commit": "f62cd992c5e400675a21093430a5ea9ac0fe73bc",
-      "remote_svg_verified": true
+      "remote_svg_verified": true,
+      "sealed_bundle": "military-service-act/parallel/results/C/MS-085/C-20261130T1945Z-seal22/bundle.json"
     },
     {
       "lecture_id": "MS-089",
       "path": "military-service-act/parallel/results/C/MS-089/C-20261130T1850Z-preflight21/draft.json",
       "pages": 2,
-      "state": "dispatch_input_ready",
+      "state": "sealed_partial",
       "draft_git_blob_sha": "1700e38c123033db1e2bf71532d140c2409c65ed",
       "draft_commit": "f62cd992c5e400675a21093430a5ea9ac0fe73bc",
-      "remote_svg_verified": true
+      "remote_svg_verified": true,
+      "sealed_bundle": "military-service-act/parallel/results/C/MS-089/C-20261130T1945Z-seal22/bundle.json"
     },
     {
       "lecture_id": "MS-095",
       "path": "military-service-act/parallel/results/C/MS-095/C-20261130T1850Z-preflight21/draft.json",
       "pages": 1,
-      "state": "dispatch_input_ready",
+      "state": "returned_raster_content_correction_required",
       "draft_git_blob_sha": "1c990bf55215b7f673da3d1b55833b469674d911",
       "draft_commit": "f62cd992c5e400675a21093430a5ea9ac0fe73bc",
       "remote_svg_verified": true
@@ -469,14 +495,14 @@
       "lecture_id": "MS-100",
       "path": "military-service-act/parallel/results/C/MS-100/C-20261130T1850Z-preflight21/draft.json",
       "pages": 1,
-      "state": "dispatch_input_ready",
+      "state": "returned_raster_content_correction_required",
       "draft_git_blob_sha": "e6547bdc137d72795d932b2ea792e2b813e89545",
       "draft_commit": "f62cd992c5e400675a21093430a5ea9ac0fe73bc",
       "remote_svg_verified": true
     }
   ],
   "transport_dispatch_queue": {
-    "status": "raster_returned_pending_final_verification",
+    "status": "returned_7_pages_reviewed_5_sealed_2_held",
     "request_limit": {
       "lectures": 4,
       "pages": 20
@@ -519,5 +545,6 @@
       "military-service-act/parallel/results/C/MS-095/C-20261130T1850Z-preflight21/draft.json",
       "military-service-act/parallel/results/C/MS-100/C-20261130T1850Z-preflight21/draft.json"
     ]
-  }
+  },
+  "released_at": "2026-11-30T19:49:45.000Z"
 }
