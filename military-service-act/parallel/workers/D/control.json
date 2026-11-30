@@ -2,15 +2,13 @@
   "schema_version": 1,
   "worker_id": "D",
   "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
-  "status": "leased",
+  "status": "idle",
   "owner_run_id": "D-20261130T0649Z-render07",
   "lease_token": "D-20261130T0649Z-render07-8e42",
   "claimed_at": "2026-11-30T06:49:20.471Z",
-  "heartbeat_at": "2026-11-30T06:51:49.907Z",
-  "expires_at": "2026-11-30T07:36:49.907Z",
-  "claimed_lecture_ids": [
-    "MS-132"
-  ],
+  "heartbeat_at": "2026-11-30T06:52:19.948Z",
+  "expires_at": "2026-11-30T06:52:19.948Z",
+  "claimed_lecture_ids": [],
   "ready_bundle_refs": [
     {
       "lecture_id": "MS-165",
@@ -65,7 +63,8 @@
       "lecture_id": "MS-132",
       "path": "military-service-act/parallel/results/D/MS-132/D-20261130T0649Z-render07/draft.json",
       "state": "local_render_reviewed_remote_webp_pending",
-      "previous_path": "military-service-act/parallel/results/D/MS-132/D-20261129T1043Z-run02/draft.json"
+      "previous_path": "military-service-act/parallel/results/D/MS-132/D-20261129T1043Z-run02/draft.json",
+      "commit_sha": "9fea443ed91dc2d6640193e39f78609a9f9c9b97"
     },
     {
       "lecture_id": "MS-144",
@@ -174,19 +173,18 @@
       "commit_sha": "ac0ce7f4fef7232c51d1537aa74533046d3e185c"
     }
   ],
-  "last_released_at": "2026-11-30T05:55:09.934Z",
+  "last_released_at": "2026-11-30T06:52:19.948Z",
   "last_run_checkpoint": {
-    "run_id": "D-20261130T0548Z-run06",
+    "run_id": "D-20261130T0649Z-render07",
     "reviewed_lecture_ids": [
-      "MS-141"
+      "MS-132"
     ],
-    "new_svg_count": 7,
-    "local_render_count": 7,
-    "remote_webp_pending": 7,
+    "rendered_existing_draft_pages": 3,
+    "verified_remote_svg_count": 3,
+    "remote_webp_pending": 3,
     "ready_count": 0,
-    "verified_remote_svg_count": 7,
-    "checkpoint_commit": "ac0ce7f4fef7232c51d1537aa74533046d3e185c",
-    "at": "2026-11-30T05:55:09.934Z",
-    "remote_webp_blocker": "Container cannot resolve github.com; native image file reader returned no pixels; exact WebP bytes not transferred. Not sealed."
+    "checkpoint_commit": "9fea443ed91dc2d6640193e39f78609a9f9c9b97",
+    "at": "2026-11-30T06:52:19.948Z",
+    "remote_webp_blocker": "api.github.com DNS resolution failed in container; files image reader returned no readable content; no verified remote WebP. Not sealed."
   }
 }
