@@ -6,8 +6,8 @@
   "owner_run_id": "D-20261130T2045Z-seal21",
   "lease_token": "D-20261130T2045Z-seal21-lease-ee463cdf81f7",
   "claimed_at": "2026-11-30T20:45:44.924Z",
-  "heartbeat_at": "2026-11-30T20:55:51.424Z",
-  "expires_at": "2026-11-30T21:40:51.424Z",
+  "heartbeat_at": "2026-11-30T20:56:36.264Z",
+  "expires_at": "2026-11-30T21:41:36.264Z",
   "claimed_lecture_ids": [
     "MS-138",
     "MS-140",
@@ -150,8 +150,9 @@
   "draft_refs": [
     {
       "lecture_id": "MS-140",
-      "path": "military-service-act/parallel/results/D/MS-140/D-20261129T094228Z/revision-02/draft.json",
-      "state": "local_render_reviewed_remote_webp_pending"
+      "path": "military-service-act/parallel/results/D/MS-140/D-20261130T2045Z-next21/draft.json",
+      "state": "verified_input_waiting_for_coordinator_transport",
+      "previous_path": "military-service-act/parallel/results/D/MS-140/D-20261129T094228Z/revision-02/draft.json"
     },
     {
       "lecture_id": "MS-127",
@@ -391,20 +392,44 @@
     ]
   },
   "latest_preflight": {
-    "checked_at": "2026-11-30T19:55:57.791Z",
+    "checked_at": "2026-11-30T20:56:36.264Z",
     "lecture_ids": [
-      "MS-129",
-      "MS-130",
-      "MS-134"
+      "MS-138",
+      "MS-140",
+      "MS-141",
+      "MS-164"
     ],
     "images": 12,
-    "source_lines": 438,
     "status": "waiting_for_A_coordinator_single_slot",
     "deferred": [
       {
-        "lecture_id": "MS-136",
-        "reason": "Legacy visual QA has no explicit pixel equality evidence; obtain or rerender before dispatch."
+        "lecture_id": "MS-136/MS-142/MS-146/MS-162",
+        "reason": "Legacy evidence lacks explicit decoded-pixel equality; fresh rerender/review needed."
+      },
+      {
+        "lecture_id": "MS-134",
+        "reason": "D04/D06/D07 semantic correction required; sealed partial must not be duplicated."
       }
     ]
+  },
+  "raster_dispatch_request": {
+    "schema_version": 1,
+    "request_id": "D-20261130T2045Z-next21-transport",
+    "worker_id": "D",
+    "branch": "work/ms-exam80-d-20261129",
+    "lease_token": "D-20261130T2045Z-seal21-lease-ee463cdf81f7",
+    "epoch": "exam80-ms-parallel-v1-20261129",
+    "generation": 2,
+    "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+    "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+    "checkpoint_paths": [
+      "military-service-act/parallel/results/D/MS-138/D-20261130T2045Z-next21/draft.json",
+      "military-service-act/parallel/results/D/MS-140/D-20261130T2045Z-next21/draft.json",
+      "military-service-act/parallel/results/D/MS-141/D-20261130T2045Z-next21/draft.json",
+      "military-service-act/parallel/results/D/MS-164/D-20261130T2045Z-next21/draft.json"
+    ],
+    "status": "waiting_for_coordinator",
+    "requested_at": "2026-11-30T20:56:36.264Z",
+    "approval_required": false
   }
 }
