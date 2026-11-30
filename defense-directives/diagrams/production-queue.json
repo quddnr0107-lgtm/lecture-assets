@@ -3,7 +3,7 @@
   "subject": "defense-directives",
   "subject_name": "훈령",
   "created_at": "2026-11-27T10:25:00+09:00",
-  "updated_at": "2026-11-30T06:39:52.318Z",
+  "updated_at": "2026-11-30T06:43:56.019Z",
   "purpose": "제80회 기존 강의 스크립트 78편에 도식을 맞추고, 스크립트에 있는 학습 목적 중 필요한 내용만 보강한다.",
   "baseline": {
     "status": "files_completed",
@@ -66,7 +66,19 @@
     ]
   },
   "state": {
-    "active_run": null,
+    "active_run": {
+      "id": "dr-20261130-1544-c-render",
+      "status": "running",
+      "started_at": "2026-11-30T06:43:56.019Z",
+      "lease_expires_at": "2026-11-30T17:29:00+09:00",
+      "lesson_ids": [
+        "DR-038"
+      ],
+      "diagram_ids": [
+        "DR-038-D04"
+      ],
+      "worker_slots_used": 0
+    },
     "last_successful_run": {
       "id": "dr-20261130-1539-b-finalqa",
       "status": "visual_checkpoint_completed",
@@ -107,7 +119,7 @@
     "production_jobs_queued": 0,
     "production_jobs_qa": 0,
     "production_jobs_completed": 277,
-    "production_jobs_running": 0,
+    "production_jobs_running": 1,
     "full_audit": {
       "id": "dr-full-audit-20261128",
       "status": "in_progress",
@@ -20402,6 +20414,37 @@
       "webp_git_blob": "550395c11a012ba515598e9f32100d1ace5fb136",
       "render_commit": "f8cf29672be81ada4bbcf806725fbc6d5d1a5c36",
       "review_record": "defense-directives/diagrams/reviews/dr-20261130-1539-b-finalqa.json"
+    },
+    {
+      "id": "DR-038-D04-parallel-1544-c",
+      "lesson_id": "DR-038",
+      "type": "script_alignment_revision",
+      "diagram_id": "DR-038-D04",
+      "learning_objective": "별표24 개인지참품목의 구체적 범위와 완전군장·보유기준 구분",
+      "script_ref": "DR-038",
+      "script_section": "61,213,219,221,225,243",
+      "script_sha256": "ba7e9636f8c7eed1251bac1a8c2cab95dd00d0d662a1de9ac4088a113b602540",
+      "design_version": "editorial-v1",
+      "deduplication_key": "DR-038|ba7e9636f8c7eed1251bac1a8c2cab95dd00d0d662a1de9ac4088a113b602540|61,213,219,221,225,243|별표24 개인지참품목의 구체적 범위와 완전군장·보유기준 구분|editorial-v1",
+      "evidence": [
+        {
+          "source_path": "docs/merged-lectures/훈령/본훈_1-49.txt",
+          "source_git_blob": "3c0f95798a31b6798b31897ec33d259ae553ce50",
+          "source_sha256": "ba7e9636f8c7eed1251bac1a8c2cab95dd00d0d662a1de9ac4088a113b602540",
+          "line_numbers": [
+            61,
+            213,
+            219,
+            221,
+            225,
+            243
+          ]
+        }
+      ],
+      "status": "running",
+      "claimed_by": "dr-20261130-1544-c-render",
+      "claimed_at": "2026-11-30T06:43:56.019Z",
+      "lease_expires_at": "2026-11-30T17:29:00+09:00"
     }
   ],
   "runs": [
