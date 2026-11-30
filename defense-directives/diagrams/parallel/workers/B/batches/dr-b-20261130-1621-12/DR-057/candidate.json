@@ -1,0 +1,717 @@
+{
+  "schema_version": 1,
+  "generation": "dr-exam80-parallel-20261129-v1",
+  "worker_key": "B",
+  "batch_id": "dr-b-20261130-1621-12",
+  "lesson_id": "DR-057",
+  "base_main_commit": "7e8bb497c46d292f494086b46f6f1aa5ce9985a4",
+  "script_git_blob_sha": "ffc96c8e4216b282083166576b224cc1e7e1a741",
+  "script_sha256": "1f0481d9cee437ba98d3d72508f5d33a7206185a6cea9cc82b2a6c1c7808f81c",
+  "source_ranges": [
+    [
+      15,
+      17,
+      21,
+      37,
+      173,
+      183
+    ],
+    [
+      65,
+      67,
+      105,
+      113,
+      187
+    ],
+    [
+      139,
+      141,
+      149,
+      151,
+      155,
+      190,
+      191
+    ],
+    [
+      41,
+      43,
+      45,
+      53,
+      55,
+      57,
+      61,
+      185,
+      186
+    ],
+    [
+      173,
+      175
+    ],
+    [
+      65,
+      105,
+      107,
+      113,
+      187
+    ]
+  ],
+  "learning_purpose": [
+    "Ⅰ·Ⅱ형 공통 연차와 기간·장소 구분",
+    "불시훈련 재량·통제 조건 명확화",
+    "학생 수송·지원과 급식 조건",
+    "Ⅰ형 대상 단계와 책임·예외 명시",
+    "Ⅱ형 간부·공군 병의 참석 조건과 실시·행정",
+    "불시 동원훈련Ⅰ형 통제훈련 적용 범위"
+  ],
+  "style_version": "editorial-v1",
+  "deduplication_key": [
+    "DR-057|1f0481d9cee437ba98d3d72508f5d33a7206185a6cea9cc82b2a6c1c7808f81c|15,17,21,37,173,183|Ⅰ·Ⅱ형 공통 연차와 기간·장소 구분|editorial-v1",
+    "DR-057|1f0481d9cee437ba98d3d72508f5d33a7206185a6cea9cc82b2a6c1c7808f81c|65,67,105,113,187|불시훈련 재량·통제 조건 명확화|editorial-v1",
+    "DR-057|1f0481d9cee437ba98d3d72508f5d33a7206185a6cea9cc82b2a6c1c7808f81c|139,141,149,151,155,190,191|학생 수송·지원과 급식 조건|editorial-v1",
+    "DR-057|1f0481d9cee437ba98d3d72508f5d33a7206185a6cea9cc82b2a6c1c7808f81c|41,43,45,53,55,57,61,185,186|Ⅰ형 대상 단계와 책임·예외 명시|editorial-v1",
+    "DR-057|1f0481d9cee437ba98d3d72508f5d33a7206185a6cea9cc82b2a6c1c7808f81c|173,175|Ⅱ형 간부·공군 병의 참석 조건과 실시·행정|editorial-v1",
+    "DR-057|1f0481d9cee437ba98d3d72508f5d33a7206185a6cea9cc82b2a6c1c7808f81c|65,105,107,113,187|불시 동원훈련Ⅰ형 통제훈련 적용 범위|editorial-v1"
+  ],
+  "existing_diagram_hashes": [
+    {
+      "id": "DR-057-D01",
+      "svg_sha256": "2fb51e319aa503a7b9597d9996b85633ed24347e1bf992442cbe0d00477efaa9",
+      "png_sha256": "529db43185f06566b249e73d04f629b34c21e1d1aedcf756b1c3343989d8ce8b",
+      "webp_sha256": "61fbd67e6ffb629cd92d3d0162a8e1a7e2215ce8c0a660954d62a44e47b22293"
+    },
+    {
+      "id": "DR-057-D02",
+      "svg_sha256": "fa8028d7bdc14ecfa3fd61db19d8ed1aa67a6ff094ba6260bb706905d664bf26",
+      "png_sha256": "de1db2f4739502829a5fa20da36d506a3a39288f41561ec93004a60933068ab5",
+      "webp_sha256": "0cd53a6ebcea27f67e9da37875b40db9f83a7c3826f182ebf28eb1e71b0fb14d"
+    },
+    {
+      "id": "DR-057-D03",
+      "svg_sha256": "e3260e98ec042cafb56b9b0fd46057164c410e2658d6e342dcfdbf453ddddede",
+      "png_sha256": "5aa77dc895540bc3a81f2f2e50dd0de6c00b89ae05d9e54a8b8bb4fb68309ca3",
+      "webp_sha256": "37ecf0b295588494ff5d76ba8d3ec409ad2dfc74e66e338f2d4d1f3e3a9289cb"
+    },
+    {
+      "id": "DR-057-D04",
+      "svg_sha256": "b00a52c6708a28de986a5fc6766da8b384250febc4a415b966ed0ef6de7f38b1",
+      "png_sha256": "cff44c1a04fa139aa63db0d67b717cb1b527735a9c9292cfb22ffcccdddb8c3d",
+      "webp_sha256": "7b32bd28a26747f45657460f2413afde9191d0f6ad3005feaa3face25830f10d"
+    },
+    {
+      "id": "DR-057-D05",
+      "svg_sha256": "317f9a79b0ff1df0c7c38d46b9b2a7f23718150337dcf7e39753de4517ccbaf0",
+      "png_sha256": "7e3a4bfb7360d3f56933d811c89a1c07c3fcfe502900fd4cd71cb3e4ec11fc32",
+      "webp_sha256": "7c5cf2812aee55eee8d1e08d0fcaf2e027842e0e235b251cd150d427c664d26a"
+    },
+    {
+      "id": "DR-057-D06",
+      "svg_sha256": "d641f972f5cd6a6b01190d9be6cfb398b6259ed0bfd7b65b0779ed93e31e0738",
+      "png_sha256": "742d29ab78b37680a18d0b8a751adb3efbc88bbd4b3f8750db5c7b97e7ffd874",
+      "webp_sha256": "f6f2e5f8bee233efbca5411a02a7cbd5ca8bec059ff5ada3d47fd264306e8b43"
+    },
+    {
+      "id": "DR-057-D07",
+      "svg_sha256": "7fd7a0d5999c57e9d3890f297968739279dca3ada1011163f27e738a680db387",
+      "png_sha256": "54af86306196491ad115f77cb342b0b0530ae16d524605af7a3786b26214fc0e",
+      "webp_sha256": "dffa532138f97523a547a7f67b3efdfe10209ab1727ff6fdbb415bee84c01065"
+    },
+    {
+      "id": "DR-057-D08",
+      "svg_sha256": "169eb7688076cf69f00295c3102b741f66a122f053b4e9058c03796e9440a021",
+      "png_sha256": "cda798366e1c1167d3141f55ecbd0d3ac8a38f0ffdba70d45af90ea652082a67",
+      "webp_sha256": "e0a5f3c7adaa996611da2ac2c8956fbfe7a276682afd34b05eb4eb8d3c94d36a"
+    },
+    {
+      "id": "DR-057-D09",
+      "svg_sha256": "4a542b780f002c0ea53f8c860687ada94d6591026e046a4ab89d4ce98f016e52",
+      "png_sha256": "575b17ad6741268d6bb3fbad13b7b34ca3e0f77efab68d5770f980d682f39013",
+      "webp_sha256": "3c9f0dcb1c7f80d61de410d5acc0c2daf0786e65ea165bc3f34aad18aa3dbf4b"
+    },
+    {
+      "id": "DR-057-D10",
+      "svg_sha256": "95c18263d9a8f1ccc958d8a2182af1f411accf66db7019cbde47c778c1d41900",
+      "png_sha256": "e3cc557aead3d773b33847aac8149d2f5b8c84b42f2c640dc2357f987d754a3d",
+      "webp_sha256": "aa2361e72a45d739498fc24eab6be964eb3eb6665715ba3c602e0c58f9bfea15"
+    },
+    {
+      "id": "DR-057-D11",
+      "svg_sha256": "e06f07aa63ef701034d1bc8a692f6a831f943222322db498acf7b92cda531ad3",
+      "png_sha256": "26fbfc2ff66c57356f90a3608a32ff145fbf3d5f26b66dcd7ee169bf6dd1917d",
+      "webp_sha256": "bc51824add294938b2e2e091d08be03c4fb84f05673380bf482204447d321d30"
+    },
+    {
+      "id": "DR-057-D12",
+      "svg_sha256": "e2baf3c2db44b355c193383e774ef2c4b5ea11e8c1e0eaefe723dcb2f097928f",
+      "png_sha256": "85ca33e715624e0f63ff2425d8abae251d25eb5c0713f6aa80b90879f7f91396",
+      "webp_sha256": "b5461db0518f318cfc181d8181ea092e8689d5983a891322956af22473953ee8"
+    },
+    {
+      "id": "DR-057-D13",
+      "svg_sha256": "7375c8fb8f2a44decd639776695485227ef51a2dbc1c745486429ba131c8e2c9",
+      "png_sha256": "608f6ae7bb4d5a79b72b9d07b703d6cd9c68642d1d5abfa1b41512282826283d",
+      "webp_sha256": "44dae7b96dc77f960ae6a0dd4c1fd97311034f21750984d3b31e977ff2bfb6d4"
+    },
+    {
+      "id": "DR-057-D14",
+      "svg_sha256": "4cbedcca96ccbe4c44448616ccd038f1b69bfbff1e813916e089c84513d5b1bb",
+      "png_sha256": "d13c8fe3095b434d703a1789be0cf8bd1a36f5bf3493c8821059acc112510db0",
+      "webp_sha256": "16cf606e53c9cda8041b68d82c05818714bcbdf553191a43f63dae83f8ce66e2"
+    }
+  ],
+  "existing_max": 14,
+  "changes": [
+    {
+      "id": "DR-057-D01",
+      "mode": "revision",
+      "slide": {
+        "lessonId": "DR-057",
+        "articleKey": "2-13",
+        "title": "동원예비군훈련 대상과 기간",
+        "subtitle": "간부 1~6년차, 병 1~4년차를 대상으로 실시한다.",
+        "layout": "equal",
+        "left": {
+          "title": "동원훈련Ⅰ형",
+          "subtitle": "제1항제1호",
+          "items": [
+            {
+              "label": "대상",
+              "text": "병력동원소집 대상자",
+              "bold": false
+            },
+            {
+              "label": "장소",
+              "text": "병력동원소집부대 또는 동원훈련장",
+              "bold": false
+            },
+            {
+              "label": "기간",
+              "text": "2박 3일 · 28시간 숙영",
+              "bold": false
+            }
+          ]
+        },
+        "right": {
+          "title": "동원훈련Ⅱ형",
+          "subtitle": "제1항제2호",
+          "items": [
+            {
+              "label": "대상",
+              "text": "병력동원소집 미대상자·Ⅰ형 미이수자",
+              "bold": false
+            },
+            {
+              "label": "장소",
+              "text": "동원훈련장·지역예비군훈련장 등 지정 훈련장",
+              "bold": false
+            },
+            {
+              "label": "기간",
+              "text": "2박 3일 숙영 또는 4일 비숙영",
+              "bold": true
+            }
+          ]
+        },
+        "sourceArticle": "교육훈련 훈령 제13조",
+        "sourceClauses": [
+          "제1항",
+          "제4항"
+        ],
+        "note": "공통 대상: 간부 1~6년차, 병 1~4년차. 간부·공군 병 세부 방법은 제4항 적용.",
+        "evidence": [],
+        "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000286712#J13-0:0",
+        "sourceVersion": "국방부훈령 제3216호",
+        "effectiveDate": "2026-10-14",
+        "scriptRef": "DR-057",
+        "scriptEvidence": {
+          "source_git_blob": "ffc96c8e4216b282083166576b224cc1e7e1a741",
+          "source_sha256": "1f0481d9cee437ba98d3d72508f5d33a7206185a6cea9cc82b2a6c1c7808f81c",
+          "lines": [
+            15,
+            17,
+            21,
+            37,
+            173,
+            183
+          ]
+        }
+      },
+      "learning_purpose": "Ⅰ·Ⅱ형 공통 연차와 기간·장소 구분",
+      "source_ranges": [
+        15,
+        17,
+        21,
+        37,
+        173,
+        183
+      ],
+      "deduplication_key": "DR-057|1f0481d9cee437ba98d3d72508f5d33a7206185a6cea9cc82b2a6c1c7808f81c|15,17,21,37,173,183|Ⅰ·Ⅱ형 공통 연차와 기간·장소 구분|editorial-v1",
+      "before": {
+        "text": "기존 D01 공통 복무연차 누락"
+      },
+      "after": {
+        "text": "Ⅰ·Ⅱ형 공통 연차와 기간·장소 구분"
+      }
+    },
+    {
+      "id": "DR-057-D03",
+      "mode": "revision",
+      "slide": {
+        "lessonId": "DR-057",
+        "articleKey": "2-13",
+        "title": "불시 동원훈련Ⅰ형 소집권자",
+        "subtitle": "훈련단위에 따라 권한자가 달라진다.",
+        "layout": "equal",
+        "left": {
+          "title": "군단·사단 단위",
+          "subtitle": "제2항제10호나목",
+          "items": [
+            {
+              "label": "군단급 이상",
+              "text": "국방부장관",
+              "bold": false
+            },
+            {
+              "label": "사단급",
+              "text": "각 군 참모총장·해병대사령관",
+              "bold": false
+            }
+          ]
+        },
+        "right": {
+          "title": "여단·대대 단위",
+          "subtitle": "제2항제10호나목",
+          "items": [
+            {
+              "label": "여단·연대",
+              "text": "군단장급 지휘관",
+              "bold": false
+            },
+            {
+              "label": "대대급",
+              "text": "사·여단장급 지휘관",
+              "bold": false
+            }
+          ]
+        },
+        "sourceArticle": "교육훈련 훈령 제13조",
+        "sourceClauses": [
+          "제2항제10호나목"
+        ],
+        "note": "상급부대 통제하 실제 상황을 가정하며, 장성급 이상 지휘관 판단에 따라 실시 가능. 정해진 횟수 없음.",
+        "evidence": [
+          {
+            "claim": "훈련단위별 소집권자는",
+            "quote": "나. 훈련단위별 소집권자는 군단급 단위 이상은 국방부 장관, 사단급 단위는 참모총장(해병대의 경우에는 해병대사령관을 말한다.), 여단(연대) 단위는 군단장급 지휘관, 대대급 단위는 사ㆍ여단장급 지휘관이다."
+          }
+        ],
+        "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000286712#J13-0:0",
+        "sourceVersion": "국방부훈령 제3216호",
+        "effectiveDate": "2026-10-14",
+        "scriptRef": "DR-057",
+        "scriptEvidence": {
+          "source_git_blob": "ffc96c8e4216b282083166576b224cc1e7e1a741",
+          "source_sha256": "1f0481d9cee437ba98d3d72508f5d33a7206185a6cea9cc82b2a6c1c7808f81c",
+          "lines": [
+            65,
+            67,
+            105,
+            113,
+            187
+          ]
+        }
+      },
+      "learning_purpose": "불시훈련 재량·통제 조건 명확화",
+      "source_ranges": [
+        65,
+        67,
+        105,
+        113,
+        187
+      ],
+      "deduplication_key": "DR-057|1f0481d9cee437ba98d3d72508f5d33a7206185a6cea9cc82b2a6c1c7808f81c|65,67,105,113,187|불시훈련 재량·통제 조건 명확화|editorial-v1",
+      "before": {
+        "text": "기존 D03은 판단권자만 표시"
+      },
+      "after": {
+        "text": "불시훈련 재량·통제 조건 명확화"
+      }
+    },
+    {
+      "id": "DR-057-D06",
+      "mode": "revision",
+      "slide": {
+        "lessonId": "DR-057",
+        "articleKey": "2-13",
+        "title": "지휘서신과 학생예비군 수송",
+        "subtitle": "발송 전 확인 책임과 수송 원칙",
+        "layout": "equal",
+        "left": {
+          "title": "지휘서신",
+          "subtitle": "제2항제13호",
+          "items": [
+            {
+              "label": "발송자",
+              "text": "소집부대장: 동원예비군·전시근로소집지정자에게 군사우편",
+              "bold": false
+            },
+            {
+              "label": "통신수단",
+              "text": "휴대전화 번호·전자메일 주소가 있는 사람: 문자·전자우편 최대 활용",
+              "bold": false
+            },
+            {
+              "label": "2차 발송",
+              "text": "지방병무청 통보 병력동원훈련 소집자명부 확인",
+              "bold": true
+            }
+          ]
+        },
+        "right": {
+          "title": "학생예비군 수송",
+          "subtitle": "제2항제14호 · 동원보충대대훈련",
+          "items": [
+            {
+              "label": "원칙",
+              "text": "통합수송",
+              "bold": true
+            },
+            {
+              "label": "예외",
+              "text": "개별 입소는 각 군 선정·시행 가능",
+              "bold": false
+            },
+            {
+              "label": "지원",
+              "text": "통합수송 각 군 책임 · 개별 입소 교통비",
+              "bold": false
+            }
+          ]
+        },
+        "sourceArticle": "교육훈련 훈령 제13조",
+        "sourceClauses": [
+          "제2항제13호",
+          "제2항제14호"
+        ],
+        "note": "2차 명부 확인은 Ⅰ형 비대상자 발송 방지. 학생 점심은 부대 여건에 따라 도시락 또는 부대급식.",
+        "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000286712#J13-0:0",
+        "sourceVersion": "국방부훈령 제3216호",
+        "effectiveDate": "2026-10-14",
+        "evidence": [],
+        "scriptRef": "DR-057",
+        "scriptEvidence": {
+          "source_git_blob": "ffc96c8e4216b282083166576b224cc1e7e1a741",
+          "source_sha256": "1f0481d9cee437ba98d3d72508f5d33a7206185a6cea9cc82b2a6c1c7808f81c",
+          "lines": [
+            139,
+            141,
+            149,
+            151,
+            155,
+            190,
+            191
+          ]
+        }
+      },
+      "learning_purpose": "학생 수송·지원과 급식 조건",
+      "source_ranges": [
+        139,
+        141,
+        149,
+        151,
+        155,
+        190,
+        191
+      ],
+      "deduplication_key": "DR-057|1f0481d9cee437ba98d3d72508f5d33a7206185a6cea9cc82b2a6c1c7808f81c|139,141,149,151,155,190,191|학생 수송·지원과 급식 조건|editorial-v1",
+      "before": {
+        "text": "기존 D06 급식 조건 누락"
+      },
+      "after": {
+        "text": "학생 수송·지원과 급식 조건"
+      }
+    },
+    {
+      "id": "DR-057-D09",
+      "mode": "revision",
+      "slide": {
+        "lessonId": "DR-057",
+        "articleKey": "2-13",
+        "title": "Ⅰ형의 책임과 훈련단위",
+        "subtitle": "제2항의 원칙과 예외를 비교한다.",
+        "layout": "equal",
+        "left": {
+          "title": "책임과 대상",
+          "subtitle": "제2항제1호",
+          "items": [
+            {
+              "label": "대상",
+              "text": "긴급단계·지속 4단계 증·창설부대 병력동원소집 대상",
+              "bold": false
+            },
+            {
+              "label": "책임",
+              "text": "소집부대장 책임 · 소속 편제 유지 훈련",
+              "bold": false
+            },
+            {
+              "label": "예외",
+              "text": "해병 6여단·연평부대 부대장 책임 가능; 방침일부보류 직종별 유형·시간 적용",
+              "bold": false
+            }
+          ]
+        },
+        "right": {
+          "title": "훈련단위",
+          "subtitle": "제2항제3호",
+          "items": [
+            {
+              "label": "원칙",
+              "text": "대대~전방군단, 함대사·비행단",
+              "bold": true
+            },
+            {
+              "label": "예외",
+              "text": "기간편성·작전지속지원부대는 통제능력 고려 중대단위 가능",
+              "bold": false
+            },
+            {
+              "label": "세부지침",
+              "text": "각 군에서 정립·시행",
+              "bold": true
+            }
+          ]
+        },
+        "sourceArticle": "교육훈련 훈령 제13조",
+        "sourceClauses": [
+          "제2항제1호",
+          "제2항제3호"
+        ],
+        "note": "해군·공군은 해작사·공작사에서 전비태세검열 또는 이에 준하는 방법으로 통제·평가.",
+        "evidence": [],
+        "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000286712#J13-0:0",
+        "sourceVersion": "국방부훈령 제3216호",
+        "effectiveDate": "2026-10-14",
+        "scriptRef": "DR-057",
+        "scriptEvidence": {
+          "source_git_blob": "ffc96c8e4216b282083166576b224cc1e7e1a741",
+          "source_sha256": "1f0481d9cee437ba98d3d72508f5d33a7206185a6cea9cc82b2a6c1c7808f81c",
+          "lines": [
+            41,
+            43,
+            45,
+            53,
+            55,
+            57,
+            61,
+            185,
+            186
+          ]
+        }
+      },
+      "learning_purpose": "Ⅰ형 대상 단계와 책임·예외 명시",
+      "source_ranges": [
+        41,
+        43,
+        45,
+        53,
+        55,
+        57,
+        61,
+        185,
+        186
+      ],
+      "deduplication_key": "DR-057|1f0481d9cee437ba98d3d72508f5d33a7206185a6cea9cc82b2a6c1c7808f81c|41,43,45,53,55,57,61,185,186|Ⅰ형 대상 단계와 책임·예외 명시|editorial-v1",
+      "before": {
+        "text": "기존 D09 긴급단계·지속4단계 미표시"
+      },
+      "after": {
+        "text": "Ⅰ형 대상 단계와 책임·예외 명시"
+      }
+    },
+    {
+      "id": "DR-057-D14",
+      "mode": "revision",
+      "slide": {
+        "lessonId": "DR-057",
+        "articleKey": "2-13",
+        "title": "Ⅱ형 간부·공군 병의 실시와 행정",
+        "subtitle": "훈련 실시 주체와 행정처리·일정조정 적용 조문을 연결한다.",
+        "layout": "equal",
+        "left": {
+          "title": "훈련 실시",
+          "subtitle": "제4항제1호",
+          "items": [
+            {
+              "label": "대상 원칙",
+              "text": "병력동원소집 대상자는 Ⅰ형 참석; 추가훈련 없으면 Ⅱ형 참석",
+              "bold": false
+            },
+            {
+              "label": "계획·실시",
+              "text": "수임군부대장: 임무·여건 고려 실습 위주",
+              "bold": false
+            },
+            {
+              "label": "훈련 단위",
+              "text": "수임군부대 단위 통합훈련 또는 지정부대; 각 군 지침",
+              "bold": false
+            }
+          ]
+        },
+        "right": {
+          "title": "행정 적용",
+          "subtitle": "제4항제1호",
+          "items": [
+            {
+              "label": "행정처리",
+              "text": "제18조",
+              "bold": true
+            },
+            {
+              "label": "일정 조정",
+              "text": "제22조",
+              "bold": true
+            },
+            {
+              "label": "제22조제1항제2호",
+              "text": "동원훈련Ⅰ형 절차 적용",
+              "bold": true
+            }
+          ]
+        },
+        "sourceArticle": "교육훈련 훈령 제13조",
+        "sourceClauses": [
+          "제4항제1호"
+        ],
+        "note": "",
+        "evidence": [],
+        "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000286712#J13-0:0",
+        "sourceVersion": "국방부훈령 제3216호",
+        "effectiveDate": "2026-10-14",
+        "scriptRef": "DR-057",
+        "scriptEvidence": {
+          "source_git_blob": "ffc96c8e4216b282083166576b224cc1e7e1a741",
+          "source_sha256": "1f0481d9cee437ba98d3d72508f5d33a7206185a6cea9cc82b2a6c1c7808f81c",
+          "lines": [
+            173,
+            175
+          ]
+        }
+      },
+      "learning_purpose": "Ⅱ형 간부·공군 병의 참석 조건과 실시·행정",
+      "source_ranges": [
+        173,
+        175
+      ],
+      "deduplication_key": "DR-057|1f0481d9cee437ba98d3d72508f5d33a7206185a6cea9cc82b2a6c1c7808f81c|173,175|Ⅱ형 간부·공군 병의 참석 조건과 실시·행정|editorial-v1",
+      "before": {
+        "text": "기존 D14에는 Ⅰ형 참석 원칙과 추가훈련 조건 미표시"
+      },
+      "after": {
+        "text": "Ⅱ형 간부·공군 병의 참석 조건과 실시·행정"
+      }
+    },
+    {
+      "id": "DR-057-D15",
+      "mode": "new",
+      "slide": {
+        "lessonId": "DR-057",
+        "articleKey": "2-13",
+        "title": "불시 동원훈련Ⅰ형 적용 범위",
+        "subtitle": "제2항제10호의 통제와 적용 대상",
+        "layout": "equal",
+        "left": {
+          "title": "실시 조건",
+          "subtitle": "가목·제4호",
+          "items": [
+            {
+              "label": "통제",
+              "text": "상급부대 통제하 실제 상황 가정",
+              "bold": false
+            },
+            {
+              "label": "재량",
+              "text": "장성급 이상 지휘관 판단에 따라 실시 가능",
+              "bold": true
+            }
+          ]
+        },
+        "right": {
+          "title": "적용",
+          "subtitle": "다목",
+          "items": [
+            {
+              "label": "국방부 통제훈련",
+              "text": "연합연습·충무훈련 등",
+              "bold": false
+            },
+            {
+              "label": "그 밖의 통제훈련",
+              "text": "합동참모본부와 각 군 통제훈련",
+              "bold": false
+            }
+          ]
+        },
+        "sourceArticle": "교육훈련 훈령 제13조",
+        "sourceClauses": [
+          "제2항제4호",
+          "제2항제10호가목",
+          "제2항제10호다목"
+        ],
+        "note": "정해진 실시 횟수는 없음.",
+        "evidence": [
+          {
+            "claim": "훈련단위별 소집권자는",
+            "quote": "나. 훈련단위별 소집권자는 군단급 단위 이상은 국방부 장관, 사단급 단위는 참모총장(해병대의 경우에는 해병대사령관을 말한다.), 여단(연대) 단위는 군단장급 지휘관, 대대급 단위는 사ㆍ여단장급 지휘관이다."
+          }
+        ],
+        "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000286712#J13-0:0",
+        "sourceVersion": "국방부훈령 제3216호",
+        "effectiveDate": "2026-10-14",
+        "scriptRef": "DR-057",
+        "scriptEvidence": {
+          "source_git_blob": "ffc96c8e4216b282083166576b224cc1e7e1a741",
+          "source_sha256": "1f0481d9cee437ba98d3d72508f5d33a7206185a6cea9cc82b2a6c1c7808f81c",
+          "lines": [
+            65,
+            105,
+            107,
+            113,
+            187
+          ]
+        }
+      },
+      "learning_purpose": "불시 동원훈련Ⅰ형 통제훈련 적용 범위",
+      "source_ranges": [
+        65,
+        105,
+        107,
+        113,
+        187
+      ],
+      "deduplication_key": "DR-057|1f0481d9cee437ba98d3d72508f5d33a7206185a6cea9cc82b2a6c1c7808f81c|65,105,107,113,187|불시 동원훈련Ⅰ형 통제훈련 적용 범위|editorial-v1",
+      "before": {
+        "text": "기존 D03은 소집권자 중심, 통제훈련 적용 범위 누락"
+      },
+      "after": {
+        "text": "불시 동원훈련Ⅰ형 통제훈련 적용 범위"
+      }
+    }
+  ],
+  "review_result": {
+    "scope": "원고 1~197행 및 기존 구조화 D01~D14 대조; 누락 조건 및 비교 보완, 173행 사격 표현은 원고 충돌 기록",
+    "source_blob_verified": true,
+    "source_sha256_basis": "latest private blob matches pinned mapping",
+    "visual_review": "pending",
+    "render_status": "pending",
+    "full_review_completed": false,
+    "execution_mode": "sequential fallback; independent subagent unavailable",
+    "source_conflicts": [
+      {
+        "line": 173,
+        "issue": "원고 내 사격 횟수와 합계 표현이 산술상 모호함. 추정 교정 없이 해당 구절 시각화 보류."
+      }
+    ]
+  },
+  "status": "candidate_ready_render_pending"
+}
