@@ -2,15 +2,13 @@
   "schema_version": 1,
   "worker_id": "C",
   "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
-  "status": "active",
-  "owner_run_id": "C-20261130-1544-09",
-  "lease_token": "C-20261130-1544-09-5f636c119e59-1796021121464",
+  "status": "idle",
+  "owner_run_id": null,
+  "lease_token": null,
   "claimed_at": "2026-11-30T06:45:21.464Z",
-  "heartbeat_at": "2026-11-30T06:48:35.920Z",
-  "expires_at": "2026-11-30T07:33:35.920Z",
-  "claimed_lecture_ids": [
-    "MS-112"
-  ],
+  "heartbeat_at": "2026-11-30T06:49:11.076Z",
+  "expires_at": null,
+  "claimed_lecture_ids": [],
   "ready_bundle_refs": [
     {
       "lecture_id": "MS-094",
@@ -234,16 +232,17 @@
     }
   ],
   "last_run_summary": {
-    "run_id": "C-20261130-1450-08",
+    "run_id": "C-20261130-1544-09",
     "full_script_reviewed": 1,
-    "svg_new": 4,
+    "svg_new": 2,
     "svg_corrected": 0,
-    "local_rasters": 4,
+    "local_rasters": 2,
     "ready_to_integrate_new": 0,
     "main_completed": 3,
-    "pending_webp_pages": 41,
-    "notes": "Direct GitHub access DNS failure; connector SVG Git blob match; local raster pixel match and visual QA.",
-    "remote_svg_verified": 4,
-    "new_draft_commit": "7d4d1a12e6d1ac6564de31a5612e30b3f7cada82"
+    "pending_webp_pages": 43,
+    "remote_svg_verified": 2,
+    "new_draft_commit": "b5dd152615f04df3fd0a04fb137b33c0c3e05d6f",
+    "bundle_git_blob_sha": "19e40b12283a4a671312962c02cf4481b4f2e92b",
+    "notes": "SVG Git blob match; WebP local pixels identical, no remote object found; direct GitHub DNS failed."
   }
 }
