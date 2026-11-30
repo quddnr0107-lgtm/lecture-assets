@@ -1,0 +1,385 @@
+{
+  "schema_version": 1,
+  "worker_id": "C",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "lecture_id": "MS-104",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_66.txt",
+  "script_git_blob_sha": "d1b2b75bfa5fd8dcf0c91cf3d601748bc28bdd00",
+  "script_sha256": "e0cbc0ceaefc822d39b5deab9a90c7be05ebc4900ea84cb95ab44edd2c8b0370",
+  "base_main_commit": "8f47b960c86e97c6f3ba6c4bc4e497197501bdbe",
+  "lease_token": "C-20261130T1546Z-seal18-lease-2d8958634d9f",
+  "lease_claimed_at": "2026-11-30T15:46:35.739Z",
+  "lease_expires_at_at_seal": "2026-11-30T16:31:35.739Z",
+  "sealed_at": "2026-11-30T15:49:35.335Z",
+  "full_script_read": true,
+  "coverage_evidence": {
+    "line_count": 205,
+    "existing_reviewed": [
+      {
+        "diagram_id": "MS-104-D01-editorial-v1",
+        "git_blob_sha": "69bef03adc3831410162cbb2a24a382972b45a88",
+        "source_line_spans": [
+          [
+            19,
+            49
+          ],
+          [
+            55,
+            85
+          ]
+        ],
+        "action": "reuse",
+        "summary": "기본 편입·취소·비소급·체력 예외 유지; 간부 계급 명확화 D03",
+        "webp_git_blob_sha": "4f08c301629334215212c16bfd5b0ba5625bbcc2"
+      },
+      {
+        "diagram_id": "MS-104-D02-editorial-v1",
+        "git_blob_sha": "121f5ac013be906dc0eb614026dd8a623cbb6b78",
+        "source_line_spans": [
+          [
+            89,
+            105
+          ]
+        ],
+        "action": "reuse",
+        "summary": "취소일 기준 연령정년·예비역·퇴역 유지",
+        "webp_git_blob_sha": "958621ebd7ed5219c0c22b65b7c1333164a8cb35"
+      }
+    ],
+    "verified_existing_diagram_ids": [
+      "MS-104-D01-editorial-v1",
+      "MS-104-D02-editorial-v1"
+    ],
+    "new": [
+      {
+        "diagram_id": "MS-104-D03-editorial-v1",
+        "source_line_spans": [
+          [
+            19,
+            37
+          ],
+          [
+            127,
+            151
+          ]
+        ],
+        "summary": "편입 계급·처분 및 위임 권한·취소 기준·효력 상실",
+        "action": "add"
+      },
+      {
+        "diagram_id": "MS-104-D04-editorial-v1",
+        "source_line_spans": [
+          [
+            109,
+            125
+          ],
+          [
+            155,
+            185
+          ]
+        ],
+        "summary": "신청서류·공동이용·통보 상대·명부·병적 정리",
+        "action": "add"
+      }
+    ],
+    "remaining": [
+      "기존 D02 본문의 취소일 수식어가 계급 취소로 읽힐 수 있어 다음 교정 필요. D03·D04 신규 보완은 독립적으로 검수됨."
+    ],
+    "prior_review": "military-service-act/parallel/results/C/MS-104/C-20261130-1848-12/bundle.json",
+    "remote_raster_receipt": "military-service-act/parallel/results/C/MS-104/C-20261130T1451Z-transport17/raster-receipt.json",
+    "remote_raster_commit": "2d8958634d9faa544a7d6575b94b74d220a7729c"
+  },
+  "outcome": "partial_publication_ready_recovered_rasters",
+  "full_lecture_complete": false,
+  "file_changes": [
+    {
+      "staging_path": "military-service-act/parallel/results/C/MS-104/C-20261130T1546Z-seal18/MS-104-D03-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-104/diagrams/MS-104-D03-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "3830f0ea580ef270c2595c4f37882bc58f89e952ec94821e973e59f183f19b24",
+      "bytes": 3692,
+      "git_blob_sha": "594f8996cc2a23dbd4c7eb13fdd7974e552d9ca9"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/C/MS-104/C-20261130T1546Z-seal18/MS-104-D03-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-104/diagrams/MS-104-D03-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "2568e0ebca8cf17384667431f8f70cd5bbcf44d03f2ad27e6c19c38c1fd1a0c9",
+      "bytes": 56092,
+      "git_blob_sha": "a60e6d4ac5f75267fce801b5db91e110f713c09d"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/C/MS-104/C-20261130T1546Z-seal18/MS-104-D04-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-104/diagrams/MS-104-D04-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "8b4c08e8576a4aa32e5e09601a26913155ca120ba7cc00a51e37bd222e71932d",
+      "bytes": 3828,
+      "git_blob_sha": "012490ebdba7c9e46c500ce9c6283fa32738c6d3"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/C/MS-104/C-20261130T1546Z-seal18/MS-104-D04-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-104/diagrams/MS-104-D04-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "d6b1defbb814463e1352d7ba3c3e5fcdd6a37a7982b7fb0b44ca81c2163ed7a8",
+      "bytes": 59934,
+      "git_blob_sha": "58975eac1c71309d840f4c32bf3fa4c2a3f573f6"
+    }
+  ],
+  "editorial_fragment": [
+    {
+      "id": "MS-104-D03-editorial-v1",
+      "lecture_id": "MS-104",
+      "title": "보충역 편입·취소의 권한",
+      "subtitle": "법 제66조 · 영 제140조~제141조 · 규칙 제102조",
+      "layout": "compare",
+      "source_keys": [],
+      "sections": [
+        {
+          "heading": "나가는 경우",
+          "items": [
+            {
+              "label": "1",
+              "text": "현역·예비역 간부: 임용결격으로 제적·신분상실",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "2",
+              "text": "보충역의 장교·준사관·부사관 편입",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "3",
+              "text": "예비역: 지방병무청장 처분",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "4",
+              "text": "해당 군 참모총장에게 명단 송부",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "5",
+              "text": "현역: 국방부장관이 보충역 계급 부여",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "6",
+              "text": "군 참모총장·소속 부대장에 위임 가능",
+              "ref": "제80회 강의 원고"
+            }
+          ]
+        },
+        {
+          "heading": "되돌아오는 경우",
+          "items": [
+            {
+              "label": "1",
+              "text": "취소·예비역 편입·퇴역: 국방부장관",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "2",
+              "text": "편입 당시 대령 이하 장교·준사관·부사관",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "3",
+              "text": "각 군 참모총장에게 위임",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "4",
+              "text": "장성급 사건 관련자는 위임 제외",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "5",
+              "text": "취소 요건: 현역 간부 임용 기준 적용",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "6",
+              "text": "정년 미초과 장애인: 전역 기준 준용",
+              "ref": "제80회 강의 원고"
+            }
+          ]
+        }
+      ],
+      "takeaway": "편입 취소일에 기존 보충역 계급 부여 처분도 효력 상실",
+      "content_authority": "existing_exam80_lecture_script",
+      "script_line_spans": [
+        [
+          19,
+          37
+        ],
+        [
+          127,
+          151
+        ]
+      ]
+    },
+    {
+      "id": "MS-104-D04-editorial-v1",
+      "lecture_id": "MS-104",
+      "title": "편입처분 취소 신청과 통보",
+      "subtitle": "규칙 제100조·제103조·제104조 · 법 제66조 제5항",
+      "layout": "compare",
+      "source_keys": [],
+      "sections": [
+        {
+          "heading": "신청 단계",
+          "items": [
+            {
+              "label": "1",
+              "text": "신청서: 별지 제121호(전자문서 가능)",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "2",
+              "text": "국방부장관 또는 각 군 참모총장에게",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "3",
+              "text": "편입처분 사유 증명서류",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "4",
+              "text": "편입사유 소멸 증명서류",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "5",
+              "text": "병원급 이상 건강진단서 1부",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "6",
+              "text": "연령정년 미초과자만 진단서 첨부",
+              "ref": "제80회 강의 원고"
+            }
+          ]
+        },
+        {
+          "heading": "결정 이후",
+          "items": [
+            {
+              "label": "1",
+              "text": "취소: 별지 제122호 심사결과 통보서",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "2",
+              "text": "장관 → 각 군 참모총장·병무청장·신청인",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "3",
+              "text": "참모총장 → 장관·병무청장·신청인",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "4",
+              "text": "불취소: 사유 명시하여 신청인에게 통지",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "5",
+              "text": "국방부장관: 별지 제123호 명부 관리",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "6",
+              "text": "병무청장: 통보받으면 병적 즉시 정리",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "7",
+              "text": "퇴역처분 절차는 규칙 제95조 준용",
+              "ref": "제80회 강의 원고"
+            }
+          ]
+        }
+      ],
+      "takeaway": "병적증명서는 공동이용 확인 / 미동의 시 첨부 · 절차 위임: 대통령령",
+      "content_authority": "existing_exam80_lecture_script",
+      "script_line_spans": [
+        [
+          109,
+          125
+        ],
+        [
+          155,
+          185
+        ]
+      ]
+    }
+  ],
+  "visual_qa": {
+    "status": "pass",
+    "method": "원격 WebP 실제 화면 직접 확인; SVG/WebP 바이트 SHA-256 재계산, VP8L 1600×1120 검사; 원고 문구·주체·조건·예외 대조. 원격 렌더 decoded pixel match 기록 확인.",
+    "pages": [
+      {
+        "id": "MS-104-D03-editorial-v1",
+        "source_line_spans": [
+          [
+            19,
+            37
+          ],
+          [
+            127,
+            151
+          ]
+        ],
+        "artifacts": {
+          "svg": {
+            "sha256": "3830f0ea580ef270c2595c4f37882bc58f89e952ec94821e973e59f183f19b24",
+            "git_blob_sha": "594f8996cc2a23dbd4c7eb13fdd7974e552d9ca9",
+            "bytes": 3692,
+            "source_path": "military-service-act/parallel/results/C/MS-104/C-20261130T1451Z-transport17/MS-104-D03-editorial-v1.svg"
+          },
+          "webp": {
+            "sha256": "2568e0ebca8cf17384667431f8f70cd5bbcf44d03f2ad27e6c19c38c1fd1a0c9",
+            "git_blob_sha": "a60e6d4ac5f75267fce801b5db91e110f713c09d",
+            "bytes": 56092,
+            "source_path": "military-service-act/parallel/results/C/MS-104/C-20261130T1451Z-transport17/MS-104-D03-editorial-v1.webp"
+          }
+        },
+        "rendered_visual": "pass: actual remote WebP inspected; no clipping, overlap, broken Korean or mid-word wrap; columns readable"
+      },
+      {
+        "id": "MS-104-D04-editorial-v1",
+        "source_line_spans": [
+          [
+            109,
+            125
+          ],
+          [
+            155,
+            185
+          ]
+        ],
+        "artifacts": {
+          "svg": {
+            "sha256": "8b4c08e8576a4aa32e5e09601a26913155ca120ba7cc00a51e37bd222e71932d",
+            "git_blob_sha": "012490ebdba7c9e46c500ce9c6283fa32738c6d3",
+            "bytes": 3828,
+            "source_path": "military-service-act/parallel/results/C/MS-104/C-20261130T1451Z-transport17/MS-104-D04-editorial-v1.svg"
+          },
+          "webp": {
+            "sha256": "d6b1defbb814463e1352d7ba3c3e5fcdd6a37a7982b7fb0b44ca81c2163ed7a8",
+            "git_blob_sha": "58975eac1c71309d840f4c32bf3fa4c2a3f573f6",
+            "bytes": 59934,
+            "source_path": "military-service-act/parallel/results/C/MS-104/C-20261130T1451Z-transport17/MS-104-D04-editorial-v1.webp"
+          }
+        },
+        "rendered_visual": "pass: actual remote WebP inspected; no clipping, overlap, broken Korean or mid-word wrap; columns readable"
+      }
+    ]
+  },
+  "ready_to_integrate": true
+}
