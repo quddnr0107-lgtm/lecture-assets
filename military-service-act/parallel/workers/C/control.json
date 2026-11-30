@@ -379,13 +379,16 @@
     }
   ],
   "last_run_summary": {
-    "run_id": "C-20261130T1945Z-seal22",
+    "run_id": "C-20261130T2050Z-preflight23",
     "main_completed": 3,
-    "overall_main_completed": 39,
-    "source_fulltext_retrieved_lines": 571,
-    "remote_rendered_pages_reviewed": 7,
-    "verified_and_sealed_pages": 5,
-    "held_pages": [
+    "overall_main_completed": 45,
+    "source_fulltext_retrieved_lines": 604,
+    "verified_svg_pages": 5,
+    "remote_raster_pending": 5,
+    "prior_local_review_reused": true,
+    "new_visual_review": false,
+    "new_sealed_pages": 0,
+    "held_previous_pages": [
       {
         "id": "MS-095-D05-editorial-v1",
         "reason": "원고 131행의 '복무기간이 6개월로 단축'을 그대로 구분하고 복귀/전환 대상 소제목을 명확히 할 필요."
@@ -401,10 +404,9 @@
       "MS-095-D04"
     ],
     "handoff_to": "A",
-    "handoff_reason": "85·89강 5장 부분 봉인 완료. 95·100강 교정 후 별도 요청. 기존 봉인 보존.",
+    "handoff_reason": "Four existing drafts revalidated and normalized for remote transport; existing content holds preserved. No new visual review or sealing.",
     "approval_status": "existing approval reused",
-    "verified_main": "a0b23f9a45dd134e1ace0a51fd66041f94aab202",
-    "verified_at": "2026-11-30T19:49:45.000Z"
+    "verified_main": "9f4ef201bf4c645b225704a1510e195d2a36ecfd"
   },
   "raster_recovery_request_refs": [
     {
@@ -504,10 +506,46 @@
       "draft_git_blob_sha": "e6547bdc137d72795d932b2ea792e2b813e89545",
       "draft_commit": "f62cd992c5e400675a21093430a5ea9ac0fe73bc",
       "remote_svg_verified": true
+    },
+    {
+      "lecture_id": "MS-086",
+      "path": "military-service-act/parallel/results/C/MS-086/C-20261130T2050Z-preflight23/draft.json",
+      "pages": 2,
+      "state": "dispatch_input_ready",
+      "previous_draft_path": "military-service-act/parallel/results/C/MS-086/C-20261129-2149-04/bundle.json",
+      "previous_draft_git_blob_sha": "aed4d07ed81ff3ccf5cb499d100ce220e3a0ba81",
+      "remote_svg_verified": true
+    },
+    {
+      "lecture_id": "MS-087",
+      "path": "military-service-act/parallel/results/C/MS-087/C-20261130T2050Z-preflight23/draft.json",
+      "pages": 1,
+      "state": "dispatch_input_ready",
+      "previous_draft_path": "military-service-act/parallel/results/C/MS-087/C-20261129-2149-04/bundle.json",
+      "previous_draft_git_blob_sha": "af284eeaf7b5b325729961f347c00919f11690b0",
+      "remote_svg_verified": true
+    },
+    {
+      "lecture_id": "MS-088",
+      "path": "military-service-act/parallel/results/C/MS-088/C-20261130T2050Z-preflight23/draft.json",
+      "pages": 1,
+      "state": "dispatch_input_ready",
+      "previous_draft_path": "military-service-act/parallel/results/C/MS-088/C-20261129-2149-04/bundle.json",
+      "previous_draft_git_blob_sha": "b8962e4d47314a397c4fa06179bcf013228a2d68",
+      "remote_svg_verified": true
+    },
+    {
+      "lecture_id": "MS-090",
+      "path": "military-service-act/parallel/results/C/MS-090/C-20261130T2050Z-preflight23/draft.json",
+      "pages": 1,
+      "state": "dispatch_input_ready",
+      "previous_draft_path": "military-service-act/parallel/results/C/MS-090/C-20261130-1150-05/bundle.json",
+      "previous_draft_git_blob_sha": "0adaf9ef8b75bb0f7c8b499c9df2204d8f488daa",
+      "remote_svg_verified": true
     }
   ],
   "transport_dispatch_queue": {
-    "status": "returned_7_pages_reviewed_5_sealed_2_held",
+    "status": "verified_inputs_waiting_for_A_dispatch",
     "request_limit": {
       "lectures": 4,
       "pages": 20
@@ -515,23 +553,23 @@
     "batches": [
       {
         "lecture_ids": [
-          "MS-085",
-          "MS-089",
-          "MS-095",
-          "MS-100"
+          "MS-086",
+          "MS-087",
+          "MS-088",
+          "MS-090"
         ],
         "checkpoint_paths": [
-          "military-service-act/parallel/results/C/MS-085/C-20261130T1850Z-preflight21/draft.json",
-          "military-service-act/parallel/results/C/MS-089/C-20261130T1850Z-preflight21/draft.json",
-          "military-service-act/parallel/results/C/MS-095/C-20261130T1850Z-preflight21/draft.json",
-          "military-service-act/parallel/results/C/MS-100/C-20261130T1850Z-preflight21/draft.json"
+          "military-service-act/parallel/results/C/MS-086/C-20261130T2050Z-preflight23/draft.json",
+          "military-service-act/parallel/results/C/MS-087/C-20261130T2050Z-preflight23/draft.json",
+          "military-service-act/parallel/results/C/MS-088/C-20261130T2050Z-preflight23/draft.json",
+          "military-service-act/parallel/results/C/MS-090/C-20261130T2050Z-preflight23/draft.json"
         ],
-        "pages": 7
+        "pages": 5
       }
     ],
     "requires_fresh_C_lease_and_A_main_dispatch": true,
     "ready_to_integrate": false,
-    "request_id": "C-20261130T1850Z-preflight21-raster"
+    "request_id": "C-20261130T2050Z-preflight23-raster"
   },
   "last_raster_dispatch_request": {
     "schema_version": 1,
@@ -549,6 +587,24 @@
       "military-service-act/parallel/results/C/MS-089/C-20261130T1850Z-preflight21/draft.json",
       "military-service-act/parallel/results/C/MS-095/C-20261130T1850Z-preflight21/draft.json",
       "military-service-act/parallel/results/C/MS-100/C-20261130T1850Z-preflight21/draft.json"
+    ]
+  },
+  "raster_dispatch_request": {
+    "schema_version": 1,
+    "request_id": "C-20261130T2050Z-preflight23-raster",
+    "worker_id": "C",
+    "branch": "work/ms-exam80-c-20261129",
+    "branch_head": null,
+    "lease_token": "C-20261130T2050Z-preflight23-lease-v1",
+    "epoch": "exam80-ms-parallel-v1-20261129",
+    "generation": 2,
+    "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+    "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+    "checkpoint_paths": [
+      "military-service-act/parallel/results/C/MS-086/C-20261130T2050Z-preflight23/draft.json",
+      "military-service-act/parallel/results/C/MS-087/C-20261130T2050Z-preflight23/draft.json",
+      "military-service-act/parallel/results/C/MS-088/C-20261130T2050Z-preflight23/draft.json",
+      "military-service-act/parallel/results/C/MS-090/C-20261130T2050Z-preflight23/draft.json"
     ]
   }
 }

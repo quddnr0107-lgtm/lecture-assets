@@ -1,0 +1,126 @@
+{
+  "schema_version": 1,
+  "worker_id": "C",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "lecture_id": "MS-087",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_51.txt",
+  "script_git_blob_sha": "78489bf8e22f92a7457160061f9f47ca660f733b",
+  "base_main_commit": "9f4ef201bf4c645b225704a1510e195d2a36ecfd",
+  "lease_token": "C-20261130T2050Z-preflight23-lease-v1",
+  "lease_claimed_at": "2026-11-30T20:50:03Z",
+  "lease_expires_at_at_seal": null,
+  "sealed_at": null,
+  "full_script_read": true,
+  "coverage_evidence": {
+    "existing_reviewed": [
+      {
+        "diagram_id": "MS-087-D01-editorial-v1",
+        "git_blob_sha": "3b3e767180ce60badf0b4447ad6e3220580600ff"
+      }
+    ],
+    "new": [
+      {
+        "diagram_id": "MS-087-D02-editorial-v1",
+        "source_line_spans": [
+          [
+            55,
+            107
+          ]
+        ],
+        "summary": "귀가 후 재소집과 준용"
+      }
+    ],
+    "limitations": [
+      "제47조와 귀가 조건 차이 추가 검토 필요"
+    ],
+    "source_line_count": 126,
+    "current_source_and_existing_svg_review": "55–107행 재소집·그 해 면제·준용·명부 치환. 제47조 귀가조건 비교는 후속 검토.",
+    "previous_draft_path": "military-service-act/parallel/results/C/MS-087/C-20261129-2149-04/bundle.json",
+    "previous_draft_git_blob_sha": "af284eeaf7b5b325729961f347c00919f11690b0"
+  },
+  "outcome": "unchanged_svg_revalidated_prior_render_evidence_normalized_remote_transport_pending",
+  "file_changes": [
+    {
+      "staging_path": "military-service-act/parallel/results/C/MS-087/C-20261130T2050Z-preflight23/MS-087-D02-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-087/diagrams/MS-087-D02-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "9867dcd228dbf0fe7ad3dfc7b2642d612cbbc5602e92b09ad7813d030c7ee7cf",
+      "bytes": 4720,
+      "git_blob_sha": "6b10a92b7d82de0f8eaaa8ed1d70362d7c57603d",
+      "diagram_id": "MS-087-D02-editorial-v1",
+      "remote_verified": true,
+      "local_render_verified": true
+    },
+    {
+      "diagram_id": "MS-087-D02-editorial-v1",
+      "staging_path": "military-service-act/parallel/results/C/MS-087/C-20261130T2050Z-preflight23/MS-087-D02-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-087/diagrams/MS-087-D02-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "3de1c00e342bad1b0e61544bda66a1ac6c499172c1f471987cbd53a6b009cd4d",
+      "bytes": 44780,
+      "remote_verified": false,
+      "local_render_verified": true
+    }
+  ],
+  "editorial_fragment": [
+    {
+      "diagram_id": "MS-087-D02-editorial-v1",
+      "title": "귀가 후 재소집과 준용",
+      "subtitle": "법 제51조 제3항 · 시행령 제103조",
+      "columns": [
+        [
+          "재소집 또는 면제",
+          "결정 주체",
+          [
+            "지방병무청장"
+          ],
+          "재소집 시점",
+          [
+            "해당 입영부대의 다음 입영일시",
+            "면제 범위: 그 해의 훈련소집",
+            "제49조의 해당 연도·다음 연도와 구분"
+          ]
+        ],
+        [
+          "입영신체검사 절차",
+          "준용 조항",
+          [
+            "시행령 제18조의8 제2항 후단",
+            "및 제3항부터 제5항까지"
+          ],
+          "명부 명칭 변경",
+          [
+            "현역 편입자 명부",
+            "→ 병력동원훈련소집자 명부"
+          ]
+        ]
+      ],
+      "summary": "검사·귀가는 입영부대의 장, 재소집·면제는 지방병무청장.",
+      "svg_path": "military-service-act/lesson-087/diagrams/MS-087-D02-editorial-v1.svg",
+      "webp_path": "military-service-act/lesson-087/diagrams/MS-087-D02-editorial-v1.webp",
+      "local_webp_sha256": "3de1c00e342bad1b0e61544bda66a1ac6c499172c1f471987cbd53a6b009cd4d",
+      "local_webp_bytes": 44780
+    }
+  ],
+  "visual_qa": {
+    "status": "prior_local_render_evidence_reused_for_identical_svg_pending_new_remote_visual_review",
+    "contact_sheet_reviewed": true,
+    "dimensions": [
+      1600,
+      1120
+    ],
+    "local_lossless_webp": true,
+    "pixel_match": true,
+    "renderer": "Inkscape + Pillow",
+    "contact_sheet_review": "4장 확인; 글자·줄바꿈·겹침·잘림 점검",
+    "review_provenance": "Prior local raster evidence reused for identical remote SVG blob; current run source/asset text review only, no new raster review. Final remote visual review required.",
+    "previous_review_blob": "af284eeaf7b5b325729961f347c00919f11690b0",
+    "remote_webp_verified": false
+  },
+  "ready_to_integrate": false,
+  "script_sha256": "3959a15f64b01adddde35ebbdd49e31b99fead8fa282318736a447dae6f9f8b4",
+  "full_lecture_complete": false
+}

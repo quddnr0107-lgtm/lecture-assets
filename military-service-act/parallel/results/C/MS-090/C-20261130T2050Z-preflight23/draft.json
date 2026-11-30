@@ -1,0 +1,128 @@
+{
+  "schema_version": 1,
+  "worker_id": "C",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "lecture_id": "MS-090",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_54.txt",
+  "script_git_blob_sha": "e589161de701b98de12ddc9e0711e2750d0d593f",
+  "base_main_commit": "9f4ef201bf4c645b225704a1510e195d2a36ecfd",
+  "lease_token": "C-20261130T2050Z-preflight23-lease-v1",
+  "lease_claimed_at": "2026-11-30T20:50:03Z",
+  "lease_expires_at_at_seal": null,
+  "sealed_at": null,
+  "full_script_read": true,
+  "coverage_evidence": {
+    "existing_reviewed": [
+      {
+        "diagram_id": "MS-090-D01-editorial-v1",
+        "git_blob_sha": "8602c65ee6c61b89f9f394f91e4e791be8fbc9f7"
+      }
+    ],
+    "new": [
+      {
+        "diagram_id": "MS-090-D02-editorial-v1",
+        "source_line_spans": [
+          [
+            19,
+            77
+          ]
+        ],
+        "summary": "전시근로소집의 준용 범위",
+        "action": "add"
+      }
+    ],
+    "limitations": [
+      "WebP 바이너리 원격 저장 미완료; 정식 통합 금지"
+    ],
+    "source_line_count": 144,
+    "current_source_and_existing_svg_review": "19–77행 법45~48조, 규칙67~71조, 검사2일·귀가15일·서식88/89·문서 치환. 기존 복무 특례 보존.",
+    "previous_draft_path": "military-service-act/parallel/results/C/MS-090/C-20261130-1150-05/bundle.json",
+    "previous_draft_git_blob_sha": "0adaf9ef8b75bb0f7c8b499c9df2204d8f488daa"
+  },
+  "outcome": "unchanged_svg_revalidated_prior_render_evidence_normalized_remote_transport_pending",
+  "file_changes": [
+    {
+      "staging_path": "military-service-act/parallel/results/C/MS-090/C-20261130T2050Z-preflight23/MS-090-D02-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-090/diagrams/MS-090-D02-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "9016c20b2bf3c26974b17a90fc4b61493ced8ad04048b6b04eb4bb033763a6db",
+      "bytes": 3902,
+      "git_blob_sha": "917c8f1bf58c9c1d893e72412bc19fa1f1efcb3b",
+      "diagram_id": "MS-090-D02-editorial-v1",
+      "remote_verified": true,
+      "local_render_verified": true
+    },
+    {
+      "diagram_id": "MS-090-D02-editorial-v1",
+      "staging_path": "military-service-act/parallel/results/C/MS-090/C-20261130T2050Z-preflight23/MS-090-D02-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-090/diagrams/MS-090-D02-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "c2bd1f42aeb7f8ce9d7f9e1927e4c589d9d2550a065f709f126868411146e545",
+      "bytes": 46024,
+      "remote_verified": false,
+      "local_render_verified": true
+    }
+  ],
+  "editorial_fragment": [
+    {
+      "diagram_id": "MS-090-D02-editorial-v1",
+      "title": "전시근로소집의 준용 범위",
+      "subtitle": "법 제54조제1항 · 시행규칙 제74조",
+      "columns": [
+        [
+          "본법 제45~48조",
+          [
+            "제45조 · 지정",
+            "제46조 · 소집",
+            "제47조 · 입영신체검사 및 귀가",
+            "제48조 · 복무"
+          ],
+          [
+            "검사: 입영한 날부터 2일 이내",
+            "귀가: 15일 이상 치유기간 등"
+          ]
+        ],
+        [
+          "시행규칙 제67~71조",
+          [
+            "지정·대체지정",
+            "통지서 송달 보고·공고",
+            "입영 현황 보고"
+          ],
+          [
+            "명부: 별지 제88호서식",
+            "통지서: 별지 제89호서식",
+            "명부·대상자·통지서·입영 현황서",
+            "명칭: 병력동원소집 → 전시근로소집"
+          ]
+        ]
+      ],
+      "summary": "제47조에서 끝나지 않는다. 복무까지 준용 → 제48조.",
+      "svg_path": "military-service-act/lesson-090/diagrams/MS-090-D02-editorial-v1.svg",
+      "webp_path": "military-service-act/lesson-090/diagrams/MS-090-D02-editorial-v1.webp",
+      "local_webp_sha256": "c2bd1f42aeb7f8ce9d7f9e1927e4c589d9d2550a065f709f126868411146e545",
+      "local_webp_bytes": 46024
+    }
+  ],
+  "visual_qa": {
+    "status": "prior_local_render_evidence_reused_for_identical_svg_pending_new_remote_visual_review",
+    "contact_sheet_reviewed": true,
+    "dimensions": [
+      1600,
+      1120
+    ],
+    "local_lossless_webp": true,
+    "pixel_match": true,
+    "renderer": "Inkscape + Pillow",
+    "contact_sheet_review": "수정본 6장 800×560 축소 화면에서 글자·겹침·잘림·줄바꿈 대조",
+    "review_provenance": "Prior local raster evidence reused for identical remote SVG blob; current run source/asset text review only, no new raster review. Final remote visual review required.",
+    "previous_review_blob": "0adaf9ef8b75bb0f7c8b499c9df2204d8f488daa",
+    "remote_webp_verified": false
+  },
+  "ready_to_integrate": false,
+  "script_sha256": "e66e87969438d1f077ca986d2613918023996aab5b6322b0fdcc859806e8c218",
+  "full_lecture_complete": false
+}
