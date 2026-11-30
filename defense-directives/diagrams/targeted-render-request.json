@@ -1,344 +1,93 @@
 {
   "schema_version": 2,
   "exam": 80,
-  "run_id": "dr-20261129-2128-parallel-integrated",
+  "run_id": "dr-20261130-1121-coordinator-next",
   "groups": [
     {
-      "lesson_id": "DR-019",
-      "expected_source_blob": "869f06a2c12804edccd9e7d040d3be5cb4d3273e",
-      "expected_script_sha256": "2e4e1a2954909f14b34528887b7978d291991ce184e551bd371a97ef64e6608b",
-      "existing_max": 5,
+      "lesson_id": "DR-059",
+      "expected_source_blob": "2c8e8e9e2688b980ded7df4f24b6e4ac21edb8b8",
+      "expected_script_sha256": "c9cb3dcfabb360af5861983aeccbd4bb7a611f23babc26a52daec2c07e3d90a9",
+      "existing_max": 4,
       "items": [
         {
-          "id": "DR-019-D06",
-          "job_id": "DR-019-D06-parallel-2128-a",
-          "mode": "new",
+          "id": "DR-059-D02",
+          "job_id": "DR-059-D02-parallel-1121-a",
+          "mode": "revision",
           "slide": {
-            "lessonId": "DR-019",
-            "articleKey": "1-19",
-            "title": "특전예비군 해체 판단 기준",
-            "subtitle": "여성예비군부대의 해체 절차를 동일하게 적용한다.",
+            "lessonId": "DR-059",
+            "articleKey": "2-15",
+            "title": "부임교육과 보수교육 주기",
+            "subtitle": "신규 업무담당자 교육과 재직 중 보수교육을 나누어 본다.",
             "layout": "equal",
             "left": {
-              "title": "해체 판단 사유",
-              "subtitle": "제3항 · 제18조 절차 준용",
+              "title": "부임교육",
+              "subtitle": "제3항제1호",
               "items": [
                 {
-                  "label": "사회적 물의",
-                  "text": "사회적 물의가 있을 때",
+                  "label": "대상",
+                  "text": "신규 예비전력관리 업무담당자",
                   "bold": false
                 },
                 {
-                  "label": "훈련",
-                  "text": "군기 저하 또는 참석률 저조",
-                  "bold": false
-                },
-                {
-                  "label": "편성기준",
-                  "text": "부족한 기간이 1년 이상 지속",
-                  "bold": true
-                },
-                {
-                  "label": "그 밖의 사유",
-                  "text": "그 밖에 필요하다고 판단할 때",
+                  "label": "중점",
+                  "text": "동원·예비군업무, 훈련지도·지휘기법",
                   "bold": false
                 }
               ]
             },
             "right": {
-              "title": "승인과 통보",
-              "subtitle": "수임군부대장의 판단",
+              "title": "보수교육",
+              "subtitle": "제3항제2호",
               "items": [
                 {
-                  "label": "보고·승인",
-                  "text": "수임군부대장 → 각 군 참모총장",
-                  "bold": true
+                  "label": "예비전력관리 군무원",
+                  "text": "신규 임용·승진 시 해당 직급별 실시",
+                  "bold": false
                 },
                 {
-                  "label": "해체 결과",
-                  "text": "승인 후 해체, 지방병무청장·지방자치단체장에게 통보",
+                  "label": "직장예비군지휘관",
+                  "text": "임용 후 4년 주기로 실시",
                   "bold": false
                 }
               ]
             },
-            "sourceArticle": "조직·편성 훈령 제19조",
+            "sourceArticle": "교육훈련 훈령 제15조",
             "sourceClauses": [
-              "제3항"
+              "제3항제1호",
+              "제3항제2호"
             ],
-            "note": "창설·해체 승인: 모두 각 군 참모총장.",
-            "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000268674#J19-0:0",
-            "sourceVersion": "국방부훈령 제3104호",
-            "effectiveDate": "2025-11-14",
+            "note": "",
             "evidence": [],
-            "scriptRef": "DR-019",
+            "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000286712#J15-0:0",
+            "sourceVersion": "국방부훈령 제3216호",
+            "effectiveDate": "2026-10-14",
+            "scriptRef": "DR-059",
             "scriptEvidence": {
-              "source_git_blob": "869f06a2c12804edccd9e7d040d3be5cb4d3273e",
-              "source_sha256": "2e4e1a2954909f14b34528887b7978d291991ce184e551bd371a97ef64e6608b",
+              "source_git_blob": "2c8e8e9e2688b980ded7df4f24b6e4ac21edb8b8",
+              "source_sha256": "c9cb3dcfabb360af5861983aeccbd4bb7a611f23babc26a52daec2c07e3d90a9",
               "lines": [
-                203,
-                207,
-                211,
-                215
-              ],
-              "ranges": [
-                [
-                  203,
-                  207
-                ],
-                [
-                  211,
-                  215
-                ]
-              ]
-            }
-          }
-        },
-        {
-          "id": "DR-019-D07",
-          "job_id": "DR-019-D07-parallel-2128-a",
-          "mode": "new",
-          "slide": {
-            "lessonId": "DR-019",
-            "articleKey": "1-19",
-            "title": "지역대 본부와 중대의 인원 편성",
-            "subtitle": "별표 16의 직책별 인원과 인원 부족 시 편성을 비교한다.",
-            "layout": "equal",
-            "left": {
-              "title": "지역대 본부 7명",
-              "subtitle": "지휘부 2 · 지원반 3 · 통신반 2",
-              "items": [
-                {
-                  "label": "지휘부",
-                  "text": "지역대장: 소령·대위 / 부지역대장: 중위·대위",
-                  "bold": false
-                },
-                {
-                  "label": "지원반",
-                  "text": "지원담당관 1명(원사·상사), 특전부사관 2명(중사·상사)",
-                  "bold": false
-                },
-                {
-                  "label": "통신반",
-                  "text": "특전부사관 2명(중사·상사)",
-                  "bold": false
-                }
-              ]
-            },
-            "right": {
-              "title": "중대 8~12명",
-              "subtitle": "인원이 부족한 경우",
-              "items": [
-                {
-                  "label": "중대장 계급",
-                  "text": "대위·중위 또는 원사·상사",
-                  "bold": false
-                },
-                {
-                  "label": "팀장·부팀장 외",
-                  "text": "6~10명, 지원자 주특기 고려",
-                  "bold": true
-                },
-                {
-                  "label": "융통성 있는 편성",
-                  "text": "특전반 2~6명, 의무반 1~2명, 통신반 1~2명",
-                  "bold": false
-                }
-              ]
-            },
-            "sourceArticle": "조직·편성 훈령 제19조",
-            "sourceClauses": [
-              "제1항제5호",
-              "별표 16"
-            ],
-            "note": "계급 자원이 부족하면 지역대·중대 모두 2단계 아래 계급까지 편성 가능.",
-            "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000268674#J19-0:0",
-            "sourceVersion": "국방부훈령 제3104호",
-            "effectiveDate": "2025-11-14",
-            "evidence": [],
-            "scriptRef": "DR-019",
-            "scriptEvidence": {
-              "source_git_blob": "869f06a2c12804edccd9e7d040d3be5cb4d3273e",
-              "source_sha256": "2e4e1a2954909f14b34528887b7978d291991ce184e551bd371a97ef64e6608b",
-              "lines": [
+                69,
+                73,
+                75,
+                79,
+                81,
                 83,
-                93
+                114,
+                129,
+                130
               ],
               "ranges": [
                 [
-                  83,
-                  93
-                ]
-              ]
-            }
-          }
-        }
-      ]
-    },
-    {
-      "lesson_id": "DR-035",
-      "expected_source_blob": "4fbb17daa28256cbe32c65d568ce9171fd0134b7",
-      "expected_script_sha256": "f34aa53a8ce916322a4d0a4c6a8b03f1f69ab6fe537bfc57c560e841de6c4b21",
-      "existing_max": 5,
-      "items": [
-        {
-          "id": "DR-035-D01",
-          "job_id": "DR-035-D01-parallel-2128-a",
-          "mode": "revision",
-          "slide": {
-            "lessonId": "DR-035",
-            "articleKey": "1-46",
-            "title": "탄약 보충과 원거리 통제",
-            "subtitle": "군수참모·작전참모·각 군의 역할과 통제권 위임 범위를 확인한다.",
-            "layout": "split",
-            "left": {
-              "title": "탄약 소모보충",
-              "subtitle": "전·평시 작전으로 인한 기본휴대량 소모",
-              "items": [
-                {
-                  "label": "제1항제1호 · 보급",
-                  "text": "수임군부대 군수참모가 작전참모의 협조를 받아 보급한다.",
-                  "bold": true
-                },
-                {
-                  "label": "제1항제1호 · 재고부족",
-                  "text": "재고가 부족하면 각 군에서 조치한다.",
-                  "bold": false
-                }
-              ]
-            },
-            "right": {
-              "title": "원거리 작전",
-              "subtitle": "수임군부대와 원거리에 위치하여 작전하는 예비군",
-              "items": [
-                {
-                  "label": "제1항제2호 · 통제권",
-                  "text": "가장 가까운 여단(연대)급 이상 부대장에게 통제권을 위임할 수 있다.",
-                  "bold": true
-                }
-              ]
-            },
-            "sourceArticle": "조직·편성 훈령 제46조",
-            "sourceClauses": [
-              "제1항"
-            ],
-            "note": "",
-            "evidence": [
-              {
-                "claim": "탄약 소모보충 주체",
-                "quote": "1. 전ㆍ평시 작전으로 인한 탄약 기본휴대량의 소모보충은 수임군부대의 군수참모가 작전참모의 협조를 받아 보급하고, 재고부족 시는 각 군에서 조치한다."
-              },
-              {
-                "claim": "원거리 통제권 위임 가능",
-                "quote": "2. 수임군부대와 원거리에 위치하여 작전하는 예비군은 가장 가까운 여단(연대)급 이상 부대장에게 통제권을 위임할 수 있다."
-              }
-            ],
-            "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000268674#J46-0:0",
-            "sourceVersion": "국방부훈령 제3104호",
-            "effectiveDate": "2025-11-14",
-            "scriptRef": "DR-035",
-            "scriptEvidence": {
-              "source_git_blob": "4fbb17daa28256cbe32c65d568ce9171fd0134b7",
-              "source_sha256": "f34aa53a8ce916322a4d0a4c6a8b03f1f69ab6fe537bfc57c560e841de6c4b21",
-              "lines": [
-                21,
-                35,
-                37,
-                49
-              ],
-              "ranges": [
-                [
-                  21,
-                  35
+                  69,
+                  85
                 ],
                 [
-                  37,
-                  49
-                ]
-              ]
-            }
-          }
-        },
-        {
-          "id": "DR-035-D03",
-          "job_id": "DR-035-D03-parallel-2128-a",
-          "mode": "revision",
-          "slide": {
-            "lessonId": "DR-035",
-            "articleKey": "1-46",
-            "title": "무기의 출고와 즉시 회수",
-            "subtitle": "출고 명령권자·긴급 예외·목적 종료 후 점검절차를 비교한다.",
-            "layout": "split",
-            "left": {
-              "title": "출고",
-              "subtitle": "무기고 관리책임자가 수행",
-              "items": [
-                {
-                  "label": "제3항제1호 · 원칙",
-                  "text": "관리대대장, 위탁 시 경찰서장의 명을 받아 출고한다.",
-                  "bold": true
-                },
-                {
-                  "label": "제3항제1호 · 긴급",
-                  "text": "긴급사태 발생 등으로 시간적 여유가 없으면 관리책임자 책임으로 출고 후 대여 가능",
-                  "bold": false
-                },
-                {
-                  "label": "제3항제3호 · 일상",
-                  "text": "일상경비근무·정기 손질용 무기는 해당 무기고 관리책임자가 출고한다.",
-                  "bold": false
-                }
-              ]
-            },
-            "right": {
-              "title": "회수",
-              "subtitle": "목적사항이 종료되었을 때 즉시",
-              "items": [
-                {
-                  "label": "제3항제2호 · 점검",
-                  "text": "회수 후 고장·파손·망실품·손질상태를 점검한다.",
-                  "bold": false
-                },
-                {
-                  "label": "제3항제2호 · 입고",
-                  "text": "이상 없음을 확인한 후 대장에 기록하고 입고 조치하여야 한다.",
-                  "bold": true
-                }
-              ]
-            },
-            "sourceArticle": "조직·편성 훈령 제46조",
-            "sourceClauses": [
-              "제3항"
-            ],
-            "note": "",
-            "evidence": [
-              {
-                "claim": "무기출고 원칙과 긴급 예외",
-                "quote": "1. 무기의 출고는 무기고 관리 책임자가 관리대대장(위탁 시 경찰서장)의 명을받아 출고한다. 다만, 긴급사태 발생 등으로 인하여 시간적 여유가 없을 때에는무기고 관리책임자가 책임을 지고 출고 후 대여할 수 있다."
-              },
-              {
-                "claim": "목적종료 즉시회수",
-                "quote": "2. 무기를 출고한 후 그 목적사항이 종료되었을 때 즉시 회수하여 고장, 파손여부, 망실품의 유무 및 손질상태를 점검하고 이상 없음을 확인한 후 대장에기록하고 입고 조치하여야 한다."
-              },
-              {
-                "claim": "일상출고",
-                "quote": "3. 일상경비근무용 무기와 정기적인 손질을 위한 무기의 출고는 위 조항에 불구하고 해당 무기고 관리책임자가 행한다."
-              }
-            ],
-            "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000268674#J46-0:0",
-            "sourceVersion": "국방부훈령 제3104호",
-            "effectiveDate": "2025-11-14",
-            "scriptRef": "DR-035",
-            "scriptEvidence": {
-              "source_git_blob": "4fbb17daa28256cbe32c65d568ce9171fd0134b7",
-              "source_sha256": "f34aa53a8ce916322a4d0a4c6a8b03f1f69ab6fe537bfc57c560e841de6c4b21",
-              "lines": [
-                91,
-                107
-              ],
-              "ranges": [
+                  114,
+                  114
+                ],
                 [
-                  91,
-                  107
+                  129,
+                  130
                 ]
               ]
             }

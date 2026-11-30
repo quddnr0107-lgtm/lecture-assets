@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "generation": "dr-exam80-parallel-20261129-v1",
+  "worker_key": "A",
+  "batch_id": "dr-a-20261129-2126-03",
+  "status": "accepted_for_render",
+  "run_id": "dr-20261130-1121-coordinator-next",
+  "updated_at": "2026-11-30T11:21:15+09:00",
+  "lessons": [
+    {
+      "lesson_id": "DR-059",
+      "candidate_commit": "1c21cdeb8f4812027f6566ba3d447e49d00e7ab4",
+      "candidate_blob": "d604fc4dbfb0ef66322ef904da25afc8ecbef89a",
+      "accepted": [
+        {
+          "id": "DR-059-D02",
+          "mode": "revision",
+          "job_id": "DR-059-D02-parallel-1121-a",
+          "final_qa": "pending_canonical_render"
+        }
+      ],
+      "held": [],
+      "source_validation": {
+        "script_git_blob": "2c8e8e9e2688b980ded7df4f24b6e4ac21edb8b8",
+        "existing_manifest_hashes_match": true,
+        "existing_asset_git_blobs_match_base": true,
+        "source_range_review": "matched",
+        "duplicate_keys": 0
+      }
+    }
+  ]
+}
