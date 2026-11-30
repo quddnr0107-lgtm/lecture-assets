@@ -1,0 +1,342 @@
+{
+  "schema_version": 1,
+  "worker_id": "B",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "lecture_id": "MS-071",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_36.txt",
+  "script_git_blob_sha": "a2d98068e1933085cd0316e021ac6050fc259a23",
+  "base_main_commit": "a66321333ec18c84bb71f9fc733254335fcbc555",
+  "lease_token": "B-20261130T174238Z-seal-review-v1",
+  "lease_claimed_at": "2026-11-30T17:42:38.000Z",
+  "lease_expires_at_at_seal": "2026-11-30T18:27:38.000Z",
+  "sealed_at": "2026-11-30T17:50:00Z",
+  "full_script_read": true,
+  "coverage_evidence": {
+    "existing_diagram_ids": [
+      "MS-071-D01-editorial-v1"
+    ],
+    "supplements": [
+      {
+        "diagram_id": "MS-071-D02-editorial-v1",
+        "source_line_spans": [
+          [
+            37,
+            39
+          ]
+        ]
+      },
+      {
+        "diagram_id": "MS-071-D03-editorial-v1",
+        "source_line_spans": [
+          [
+            41,
+            64
+          ],
+          [
+            108,
+            108
+          ]
+        ]
+      }
+    ],
+    "remaining_review": "D04의 2년 미배정 또는 미채용 요건과 선택적 취소 구분을 명시해야 함. 선정취소 전체 사유, 인수 기준, 편입 연령·추천권자 세부 예외 보완.",
+    "script_line_count": 175,
+    "full_lecture_complete": false,
+    "held_diagram_ids": [
+      "MS-071-D04-editorial-v1"
+    ]
+  },
+  "outcome": "added_missing",
+  "file_changes": [
+    {
+      "staging_path": "military-service-act/parallel/results/B/MS-071/B-20261130T174238Z-seal-review/MS-071-D02-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-071/diagrams/MS-071-D02-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "ff66f9683fcffebc47cdf26916fddd9798b7d51cd595fb9f532e701e56da6c95",
+      "bytes": 2993,
+      "git_blob_sha": "79d5db352d80d1bb1c9696e8e1e3236eeccc5b44"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/B/MS-071/B-20261130T174238Z-seal-review/MS-071-D02-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-071/diagrams/MS-071-D02-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "a57e8a33d33115a6680c2cfe42fa5e510529dc4d5085fbff7b2a16a7640f1b33",
+      "bytes": 50754,
+      "git_blob_sha": "848df52196e505f74d2ae43b8718d05506b81f90"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/B/MS-071/B-20261130T174238Z-seal-review/MS-071-D03-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-071/diagrams/MS-071-D03-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "1d9f9a1e7fe01390828644b0e399c00ef52703c77c4458847bca8677eca90a6f",
+      "bytes": 3396,
+      "git_blob_sha": "b816a3e5e0666593bda1d64f37c381d2d765ab33"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/B/MS-071/B-20261130T174238Z-seal-review/MS-071-D03-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-071/diagrams/MS-071-D03-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "f2961bbeeb65f47fb2361bbc182ebad6b915c9994e05adfc467d494801df508f",
+      "bytes": 57068,
+      "git_blob_sha": "dea456f7e57f870fc8db4ea57f225794ba24e59e"
+    }
+  ],
+  "editorial_fragment": [
+    {
+      "diagram_id": "MS-071-D02-editorial-v1",
+      "operation": "insert",
+      "content": {
+        "lecture_id": "MS-071",
+        "title": "병역지정업체 선정 기준",
+        "subtitle": "시행령 제72조 · 연구기관과 기간산업체",
+        "layout": "compare",
+        "sections": [
+          {
+            "heading": "연구전담요원 기준",
+            "items": [
+              {
+                "label": "",
+                "text": "자연계 석사 이상: 5명 이상",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "",
+                "text": "창업기업 부설: 1명 이상",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "",
+                "text": "기타 중소기업 부설: 2명 이상",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "",
+                "text": "인문사회계 석사 이상: 10명 이상",
+                "ref": "제80회 강의 원고"
+              }
+            ]
+          },
+          {
+            "heading": "기간산업체 기준",
+            "items": [
+              {
+                "label": "",
+                "text": "광업: 종업원 10명 이상 채굴업",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "",
+                "text": "또는 석탄 연 1만 2천 톤 이상",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "",
+                "text": "건설업: 종업원 100명 이상",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "",
+                "text": "수산: 어선 5척 이상 또는 500톤 이상",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "",
+                "text": "해운: 1,500톤 이상",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "",
+                "text": "외항선박 관리업: 5,000톤 이상",
+                "ref": "제80회 강의 원고"
+              }
+            ]
+          }
+        ],
+        "takeaway": "",
+        "source_keys": [],
+        "content_authority": "existing_exam80_lecture_script",
+        "script_line_spans": [
+          [
+            37,
+            39
+          ]
+        ]
+      }
+    },
+    {
+      "diagram_id": "MS-071-D03-editorial-v1",
+      "operation": "insert",
+      "content": {
+        "lecture_id": "MS-071",
+        "title": "선정 추천과 제출 기한",
+        "subtitle": "시행령 제73조·제74조·제77조",
+        "layout": "compare",
+        "sections": [
+          {
+            "heading": "추천 주체",
+            "items": [
+              {
+                "label": "",
+                "text": "자연계 등: 과학기술정보통신부장관",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "",
+                "text": "인문사회계·기간산업: 소관 중앙행정기관장",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "",
+                "text": "대학연구기관: 교육부장관",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "",
+                "text": "해당 법률상 정부출연기관: 국무조정실장",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "",
+                "text": "산업기술기반: 산업통상부장관",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "",
+                "text": "방위 연구: 국방과학연구소장",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "",
+                "text": "방위산업체: 방위산업진흥회장",
+                "ref": "제80회 강의 원고"
+              }
+            ]
+          },
+          {
+            "heading": "날짜의 짝",
+            "items": [
+              {
+                "label": "",
+                "text": "선정원서: 매년 6월 30일까지",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "",
+                "text": "추천명부: 매년 7월 31일까지",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "",
+                "text": "중소기업 부설 연구기관 특례",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "",
+                "text": "1월 31일 → 2월 말일까지",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "",
+                "text": "병무청장 선정 후 결과 통보",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "",
+                "text": "필요인원 통보도 6월 말·7월 말",
+                "ref": "제80회 강의 원고"
+              }
+            ]
+          }
+        ],
+        "takeaway": "",
+        "source_keys": [],
+        "content_authority": "existing_exam80_lecture_script",
+        "script_line_spans": [
+          [
+            41,
+            64
+          ],
+          [
+            108,
+            108
+          ]
+        ]
+      }
+    }
+  ],
+  "visual_qa": [
+    {
+      "diagram_id": "MS-071-D02-editorial-v1",
+      "visual_review": "pass",
+      "actual_webp_displayed_in_current_run": true,
+      "dimensions": [
+        1600,
+        1120
+      ],
+      "lossless": true,
+      "decoded_pixel_match": true,
+      "text_clipping": false,
+      "overlap": false,
+      "korean_word_split": false,
+      "review_preview_size": [
+        1462,
+        1024
+      ],
+      "remote_webp_sha256": "a57e8a33d33115a6680c2cfe42fa5e510529dc4d5085fbff7b2a16a7640f1b33",
+      "source_line_spans": [
+        [
+          37,
+          39
+        ]
+      ],
+      "notes": "원격 이미지 육안 검수 및 원격 파일 SHA-256 재계산 일치. 부분 보완."
+    },
+    {
+      "diagram_id": "MS-071-D03-editorial-v1",
+      "visual_review": "pass",
+      "actual_webp_displayed_in_current_run": true,
+      "dimensions": [
+        1600,
+        1120
+      ],
+      "lossless": true,
+      "decoded_pixel_match": true,
+      "text_clipping": false,
+      "overlap": false,
+      "korean_word_split": false,
+      "review_preview_size": [
+        1462,
+        1024
+      ],
+      "remote_webp_sha256": "f2961bbeeb65f47fb2361bbc182ebad6b915c9994e05adfc467d494801df508f",
+      "source_line_spans": [
+        [
+          41,
+          64
+        ],
+        [
+          108,
+          108
+        ]
+      ],
+      "notes": "원격 이미지 육안 검수 및 원격 파일 SHA-256 재계산 일치. 부분 보완."
+    }
+  ],
+  "raster_receipt": {
+    "path": "military-service-act/parallel/results/B/MS-071/B-20261130T164236Z-recovery-raster-batch2/raster-receipt.json",
+    "sha256": "088a79b782d066166577742082ec6a63946ceb529ecd5a4dc12e24d26be05a63",
+    "git_blob_sha": "9d35365c11f98e95450dceee52c32ac6c0a6b329",
+    "commit": "8e7dd1e73bb6c110ff98c0a80dd856c56d594fa9",
+    "workflow_run_id": 46466653533
+  },
+  "prior_checkpoint": {
+    "path": "military-service-act/parallel/results/B/MS-071/B-20261130T1302-raster-normalize/draft.json",
+    "git_blob_sha": "ddf707c1a4b83df9a39473c0aeb0ac0d1c5956a2"
+  },
+  "status": "ready_to_integrate",
+  "ready_to_integrate": true,
+  "full_lecture_complete": false
+}
