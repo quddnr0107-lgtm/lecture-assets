@@ -1,0 +1,320 @@
+{
+  "schema_version": 1,
+  "worker_id": "C",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "lecture_id": "MS-093",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_57.txt",
+  "script_git_blob_sha": "9e4620e5bd80ed3688b165a52a6adbea9327190f",
+  "base_main_commit": "b8e9f2b7f82f5856d13351b5a123f3fa4eed60c7",
+  "lease_token": "c1450-08-2e5908b7-5f3a-49ab",
+  "lease_claimed_at": "2026-11-30T05:50:52.541Z",
+  "lease_expires_at_at_seal": null,
+  "sealed_at": null,
+  "full_script_read": true,
+  "coverage_evidence": {
+    "existing_reviewed": [
+      {
+        "diagram_id": "MS-093-D01-editorial-v1",
+        "git_blob_sha": "c3df8095e874f376a1e5735b3621cceaa2407db6",
+        "source_line_spans": [
+          [
+            19,
+            63
+          ],
+          [
+            69,
+            91
+          ]
+        ],
+        "action": "reuse",
+        "summary": "일반교육·학군 과정 기본 구조와 지정 병원 검사를 유지. 빠진 대상·대통령령·시행령 세부를 추가 페이지에 반영."
+      }
+    ],
+    "new": [
+      {
+        "diagram_id": "MS-093-D02-editorial-v1",
+        "source_line_spans": [
+          [
+            99,
+            115
+          ]
+        ],
+        "summary": "신체검사 병원과 검사 종류",
+        "action": "add"
+      },
+      {
+        "diagram_id": "MS-093-D03-editorial-v1",
+        "source_line_spans": [
+          [
+            117,
+            125
+          ]
+        ],
+        "summary": "신체검사 결과와 편입자 명부",
+        "action": "add"
+      },
+      {
+        "diagram_id": "MS-093-D04-editorial-v1",
+        "source_line_spans": [
+          [
+            147,
+            165
+          ]
+        ],
+        "summary": "학군 군간부후보생 제적",
+        "action": "add"
+      },
+      {
+        "diagram_id": "MS-093-D05-editorial-v1",
+        "source_line_spans": [
+          [
+            19,
+            51
+          ],
+          [
+            69,
+            83
+          ],
+          [
+            95,
+            97
+          ],
+          [
+            129,
+            143
+          ]
+        ],
+        "summary": "복무 단축과 군사교육 지원",
+        "action": "add"
+      }
+    ],
+    "limitations": [
+      "WebP 원격 저장 미완료; 정식 통합 금지"
+    ]
+  },
+  "outcome": "svg_staged_local_webp_remote_pending",
+  "file_changes": [
+    {
+      "staging_path": "military-service-act/parallel/results/C/MS-093/C-20261130-1450-08/MS-093-D02-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-093/diagrams/MS-093-D02-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "5865229a74f7ea84bc5d3076ee0d47938aa44cab37e9b646e4a060d8dbbaab1b",
+      "bytes": 4484,
+      "git_blob_sha": "30cfe4f13306caa85ef88f59b968ba59173dd970"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/C/MS-093/C-20261130-1450-08/MS-093-D03-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-093/diagrams/MS-093-D03-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "12c0ec950e5e134558cb408ee765f41d09e2310d648cd1e2ac966b0326f0510f",
+      "bytes": 4443,
+      "git_blob_sha": "960f2e0eaaafbb528e78e5f00abca17623cb4a2f"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/C/MS-093/C-20261130-1450-08/MS-093-D04-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-093/diagrams/MS-093-D04-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "27171eae5a2c06a1ad4c2fb2080d425e76d3a1d50f9c0f0062d22eba4efd205a",
+      "bytes": 4905,
+      "git_blob_sha": "5faf2f80c1ceda8022c670484f92c9418f196deb"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/C/MS-093/C-20261130-1450-08/MS-093-D05-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-093/diagrams/MS-093-D05-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "8d61e316fa46ca1523973edffae3beada512a584b75e6d9ec109ca4cea3903c4",
+      "bytes": 4702,
+      "git_blob_sha": "1d0b69e4a0f0b4ac7dcf91e3410efbc31b8a6021"
+    }
+  ],
+  "pending_raster_changes": [
+    {
+      "diagram_id": "MS-093-D02-editorial-v1",
+      "staging_path": "military-service-act/parallel/results/C/MS-093/C-20261130-1450-08/MS-093-D02-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-093/diagrams/MS-093-D02-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "e1bfc1ba54d4a4088bdf38ec4eeb963536633d6effadf3a5959db3e072069bd7",
+      "bytes": 45434,
+      "expected_git_blob_sha": "54d429d578a9a99d92b753ea7e456de504bf15d1",
+      "remote_verified": false
+    },
+    {
+      "diagram_id": "MS-093-D03-editorial-v1",
+      "staging_path": "military-service-act/parallel/results/C/MS-093/C-20261130-1450-08/MS-093-D03-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-093/diagrams/MS-093-D03-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "78b9988fe57ea391739f13a814beaafdb6c735d03f16b08d23ac8f8c2f260c6a",
+      "bytes": 43282,
+      "expected_git_blob_sha": "b6c308ab834eb45cad43bde0d942d66e3f1d6ac5",
+      "remote_verified": false
+    },
+    {
+      "diagram_id": "MS-093-D04-editorial-v1",
+      "staging_path": "military-service-act/parallel/results/C/MS-093/C-20261130-1450-08/MS-093-D04-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-093/diagrams/MS-093-D04-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "6d7ee6e76b4a6de14b136b4a5783ffb71b30a79fede8c2016cb0c5a3c89db248",
+      "bytes": 52044,
+      "expected_git_blob_sha": "1876c8395b05a49532cf98b619f8a43b4223a77f",
+      "remote_verified": false
+    },
+    {
+      "diagram_id": "MS-093-D05-editorial-v1",
+      "staging_path": "military-service-act/parallel/results/C/MS-093/C-20261130-1450-08/MS-093-D05-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-093/diagrams/MS-093-D05-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "75168df53b12f2af8f973216f593443e40c17500fbe253ad7748da970ad04eb0",
+      "bytes": 47366,
+      "expected_git_blob_sha": "3ffa857af7b5dcea2a1185586edcc7d8abbff1af",
+      "remote_verified": false
+    }
+  ],
+  "editorial_fragment": [
+    {
+      "diagram_id": "MS-093-D02-editorial-v1",
+      "title": "신체검사 병원과 검사 종류",
+      "subtitle": "시행령 제116조제2항·제3항",
+      "columns": [
+        [
+          "병원 지정 기준",
+          [
+            "각 군 참모총장이 지정",
+            "지원자 수",
+            "교통상의 거리",
+            "병원의 시설 등",
+            "세 가지를 고려해야 한다"
+          ]
+        ],
+        [
+          "신체검사 종류",
+          [
+            "기본: 신장·체중·시력·혈압",
+            "흉부방사선 촬영·병리검사",
+            "진료과별 검사 (9개 분야)",
+            "산부인과는 여성만 해당",
+            "각 군 참모총장이 정한 필요 검사"
+          ]
+        ]
+      ],
+      "summary": "안과·정신건강의학과·내과·외과·이비인후과·피부과·비뇨의학과·치과·산부인과",
+      "svg_path": "military-service-act/lesson-093/diagrams/MS-093-D02-editorial-v1.svg",
+      "webp_path": "military-service-act/lesson-093/diagrams/MS-093-D02-editorial-v1.webp",
+      "local_webp_sha256": "e1bfc1ba54d4a4088bdf38ec4eeb963536633d6effadf3a5959db3e072069bd7",
+      "local_webp_bytes": 45434
+    },
+    {
+      "diagram_id": "MS-093-D03-editorial-v1",
+      "title": "신체검사 결과와 편입자 명부",
+      "subtitle": "시행령 제116조제4항~제6항",
+      "columns": [
+        [
+          "지정 병원 검사 결과",
+          [
+            "지정 병원에서 검사받은 사람",
+            "↓",
+            "학생군사교육단의 장을 거쳐",
+            "↓",
+            "군병원에 제출해야 한다"
+          ]
+        ],
+        [
+          "현역 편입자 기록",
+          [
+            "각 군 참모총장",
+            "↓ 현역 편입자 명부",
+            "지방병무청장 (병무지청장 포함)",
+            "↓ 병적기록표",
+            "입영부대의 장"
+          ]
+        ]
+      ],
+      "summary": "현역 편입자 명부는 인사명령서로 갈음 가능 · 검사 절차·방법 세부: 각 군 참모총장",
+      "svg_path": "military-service-act/lesson-093/diagrams/MS-093-D03-editorial-v1.svg",
+      "webp_path": "military-service-act/lesson-093/diagrams/MS-093-D03-editorial-v1.webp",
+      "local_webp_sha256": "78b9988fe57ea391739f13a814beaafdb6c735d03f16b08d23ac8f8c2f260c6a",
+      "local_webp_bytes": 43282
+    },
+    {
+      "diagram_id": "MS-093-D04-editorial-v1",
+      "title": "학군 군간부후보생 제적",
+      "subtitle": "시행령 제117조제1항·제2항",
+      "columns": [
+        [
+          "제적자 명단 송부",
+          [
+            "각 군 참모총장",
+            "↓ 14일 이내 사유·명단",
+            "병무청장",
+            "↓ 지체 없이",
+            "지방병무청장: 편입 전 신분 복귀",
+            "현역병 입영 또는 사회복무요원 소집"
+          ]
+        ],
+        [
+          "계속 연기·별도 처분",
+          [
+            "19세 이하: 편입 전 신분 관리",
+            "학교별 제한연령까지 연기 가능",
+            "임용결격·교육 미이수/불합격",
+            "또는 과정 이수 전 졸업 불가",
+            "질병·심신장애: 신체검사 후",
+            "제135조⑤ 준용 병역처분 가능"
+          ]
+        ]
+      ],
+      "summary": "질병·심신장애 검사 장소: 병역판정검사장 또는 군병원 · 처분 주체: 지방병무청장",
+      "svg_path": "military-service-act/lesson-093/diagrams/MS-093-D04-editorial-v1.svg",
+      "webp_path": "military-service-act/lesson-093/diagrams/MS-093-D04-editorial-v1.webp",
+      "local_webp_sha256": "6d7ee6e76b4a6de14b136b4a5783ffb71b30a79fede8c2016cb0c5a3c89db248",
+      "local_webp_bytes": 52044
+    },
+    {
+      "diagram_id": "MS-093-D05-editorial-v1",
+      "title": "복무 단축과 군사교육 지원",
+      "subtitle": "법 제57조제1항·제3항·제4항",
+      "columns": [
+        [
+          "단축 및 신체검사",
+          [
+            "일반군사교육 이수자",
+            "현역병 (제21조·제25조 포함)",
+            "또는 사회복무요원",
+            "복무기간 단축 가능",
+            "학군 과정 지원자 신체검사",
+            "대통령령에 따라 받아야 함"
+          ]
+        ],
+        [
+          "보수·급식·실비",
+          [
+            "제1항·제2항 군사교육 이수자",
+            "대통령령으로 정하는 바에 따라",
+            "예산의 범위에서",
+            "보수, 급식 또는 실비 지급 등",
+            "할 수 있다"
+          ]
+        ]
+      ],
+      "summary": "군사교육·복무기간 단축·현역 병적 편입 세부 사항은 따로 대통령령으로 정함 (영 제116조①)",
+      "svg_path": "military-service-act/lesson-093/diagrams/MS-093-D05-editorial-v1.svg",
+      "webp_path": "military-service-act/lesson-093/diagrams/MS-093-D05-editorial-v1.webp",
+      "local_webp_sha256": "75168df53b12f2af8f973216f593443e40c17500fbe253ad7748da970ad04eb0",
+      "local_webp_bytes": 47366
+    }
+  ],
+  "visual_qa": {
+    "status": "local_render_reviewed",
+    "size": [
+      1600,
+      1120
+    ],
+    "lossless_pixel_match": true,
+    "renderer": "Inkscape + Pillow",
+    "contact_sheet_review": "800×560 축소 미리보기 4장 육안 검토, 잘림·겹침·단어 중간 줄바꿈 없음",
+    "remote_webp_verified": false
+  },
+  "ready_to_integrate": false
+}
