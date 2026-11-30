@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "generation": "dr-exam80-parallel-20261129-v1",
+  "worker_key": "B",
+  "batch_id": "dr-b-20261130-1529-10",
+  "status": "accepted_render_pending",
+  "run_id": "dr-20261130-1534-b-render",
+  "updated_at": "2026-11-30T06:36:00.297Z",
+  "lessons": [
+    {
+      "lesson_id": "DR-061",
+      "candidate_commit": "7d92c71ea6bd9a9816d68a770d191e2aa47bd80d",
+      "candidate_blob": "dce6725a901e8b0441c5aec542e1196718b9907b",
+      "accepted": [
+        {
+          "id": "DR-061-D01",
+          "mode": "revision",
+          "job_id": "DR-061-D01-parallel-1534-b",
+          "final_qa": "pending",
+          "preview_qa": "pending"
+        },
+        {
+          "id": "DR-061-D02",
+          "mode": "revision",
+          "job_id": "DR-061-D02-parallel-1534-b",
+          "final_qa": "pending",
+          "preview_qa": "pending"
+        },
+        {
+          "id": "DR-061-D03",
+          "mode": "new",
+          "job_id": "DR-061-D03-parallel-1534-b",
+          "final_qa": "pending",
+          "preview_qa": "pending"
+        },
+        {
+          "id": "DR-061-D04",
+          "mode": "new",
+          "job_id": "DR-061-D04-parallel-1534-b",
+          "final_qa": "pending",
+          "preview_qa": "pending"
+        }
+      ],
+      "held": [],
+      "final_qa": "pending",
+      "note": "Latest main manifest and private source blob matched. Four candidates accepted for targeted rendering only."
+    }
+  ]
+}

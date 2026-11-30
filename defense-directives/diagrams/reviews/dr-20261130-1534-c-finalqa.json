@@ -1,0 +1,126 @@
+{
+  "run_id": "dr-20261130-1534-c-finalqa",
+  "exam": 80,
+  "checked_at": "2026-11-30T06:36:00.297Z",
+  "source_basis": "existing_exam80_scripts",
+  "asset_snapshot": "7c16d6b19363f45029927de38b5180a18dbccb9d",
+  "records": [
+    {
+      "id": "DR-058-D05",
+      "lesson_id": "DR-058",
+      "job_id": "DR-058-D05-parallel-1529-c",
+      "mode": "revision",
+      "visual_review": "passed_no_clipping_overlap",
+      "content_review": "passed_for_targeted_scope",
+      "script_evidence": [
+        {
+          "source_path": "docs/merged-lectures/훈령/본훈_2-14.txt",
+          "source_git_blob": "ed736f79b3265ee998f543622d310d467876b545",
+          "source_sha256": "182a21b7ac545d1ae91da0c880653391950036b8677ec8d6793278a7bf6a21c9",
+          "line_numbers": [
+            155,
+            159,
+            161,
+            165,
+            167,
+            169,
+            171,
+            185
+          ]
+        }
+      ],
+      "files": [
+        {
+          "path": "defense-directives/lesson-058/diagrams/DR-058-D05-editorial-v1.svg",
+          "bytes": 6146,
+          "sha256": "69f22ed7484ac07cf2b0be232cdd26b39fbbf73614f9e8e0406f93c500faa903",
+          "git_blob": "0d96636326ef4b8198dcc04566b4ad3bfac0d5c8"
+        },
+        {
+          "path": "defense-directives/lesson-058/diagrams/DR-058-D05-editorial-v1.png",
+          "bytes": 156381,
+          "sha256": "318945f3333032e2795fc884b5ecdaf930f46e370fdf64b2931d1efcead0f1b9",
+          "git_blob": "016cb67a154f0f8800e941911762dc13793a2049"
+        },
+        {
+          "path": "defense-directives/lesson-058/diagrams/DR-058-D05-editorial-v1.webp",
+          "bytes": 48838,
+          "sha256": "ddb6e1e9002f75ae5c8568610be00031cb2b2c57b93467aa482902d9a63bf9d0",
+          "git_blob": "d59bd5f5cf3de2e1a24990601748f67495aa5fd5"
+        }
+      ],
+      "independent_sha256_recomputed": true,
+      "renderer_pixel_equality": true,
+      "independent_pixel_equality_recomputed": false,
+      "details": "169·171행 불시훈련의 계획·실시 가능 및 소집 방법 구별 명시"
+    },
+    {
+      "id": "DR-058-D07",
+      "lesson_id": "DR-058",
+      "job_id": "DR-058-D07-parallel-1529-c",
+      "mode": "new",
+      "visual_review": "passed_no_clipping_overlap",
+      "content_review": "passed_for_targeted_scope",
+      "script_evidence": [
+        {
+          "source_path": "docs/merged-lectures/훈령/본훈_2-14.txt",
+          "source_git_blob": "ed736f79b3265ee998f543622d310d467876b545",
+          "source_sha256": "182a21b7ac545d1ae91da0c880653391950036b8677ec8d6793278a7bf6a21c9",
+          "line_numbers": [
+            91,
+            93,
+            95
+          ]
+        }
+      ],
+      "files": [
+        {
+          "path": "defense-directives/lesson-058/diagrams/DR-058-D07-editorial-v1.svg",
+          "bytes": 6294,
+          "sha256": "ca66f894b0735ba1bf6169985aac19a2b038e4fbf6e26981bef2798367c81f48",
+          "git_blob": "2fefe10124d9efd8c042c8ad5c21293f3915c432"
+        },
+        {
+          "path": "defense-directives/lesson-058/diagrams/DR-058-D07-editorial-v1.png",
+          "bytes": 167086,
+          "sha256": "bc17ec4480b5cb9c2664dd78c47f1b467814101f3e9363535aa9217011198b05",
+          "git_blob": "03d6d454479d0e05376c310b294a19630eed0325"
+        },
+        {
+          "path": "defense-directives/lesson-058/diagrams/DR-058-D07-editorial-v1.webp",
+          "bytes": 50456,
+          "sha256": "f9df6272af0525411e0d30c4640c83cef4711db9e3ff8ebd03de4500f932e6bd",
+          "git_blob": "c57feabea84fb6dee5131310c8ff6b5916e5dc32"
+        }
+      ],
+      "independent_sha256_recomputed": true,
+      "renderer_pixel_equality": true,
+      "independent_pixel_equality_recomputed": false,
+      "details": "91·93·95행 목적, 시기, 참가, 작전계획 기초, 장소, 실전적 방법 일치"
+    }
+  ],
+  "existing_reuse_visual_review": {
+    "ids": [
+      "DR-058-D01",
+      "DR-058-D02",
+      "DR-058-D03",
+      "DR-058-D04",
+      "DR-058-D06"
+    ],
+    "basis": "prior completed visual QA, current manifest matches production output hashes"
+  },
+  "completed_lessons": [
+    "DR-058"
+  ],
+  "remaining_lessons": [
+    "DR-057",
+    "DR-038",
+    "DR-028",
+    "DR-061"
+  ],
+  "new_followups": [],
+  "worker_slots_used": 0,
+  "role_execution_max_concurrency": 1,
+  "duplicate_render_count": 0,
+  "integrity_method": "direct WebP viewing; independent SHA256 and byte count for all six new files; renderer PNG/WebP pixel equality"
+}

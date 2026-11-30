@@ -1,158 +1,325 @@
 {
   "schema_version": 2,
   "exam": 80,
-  "run_id": "dr-20261130-1529-bc-render",
+  "run_id": "dr-20261130-1534-b-render",
   "groups": [
     {
-      "lesson_id": "DR-058",
-      "expected_source_blob": "ed736f79b3265ee998f543622d310d467876b545",
-      "expected_script_sha256": "182a21b7ac545d1ae91da0c880653391950036b8677ec8d6793278a7bf6a21c9",
-      "existing_max": 6,
+      "lesson_id": "DR-061",
+      "expected_source_blob": "74766f884a7bf034fa21a61e312f65ab3f297d95",
+      "expected_script_sha256": "b9f11187f63ebc620de1b7db05a6d27f0029825a24039b5ed5c79f0e4ab0705b",
+      "existing_max": 2,
       "items": [
         {
-          "id": "DR-058-D05",
-          "job_id": "DR-058-D05-parallel-1529-c",
+          "id": "DR-061-D01",
+          "job_id": "DR-061-D01-parallel-1534-b",
           "mode": "revision",
           "slide": {
-            "lessonId": "DR-058",
-            "articleKey": "2-14",
-            "title": "지역예비군훈련의 책임·판단",
-            "subtitle": "제2호 바~아목: 수송·지급 원칙과 불시훈련의 책임을 구분한다.",
+            "lessonId": "DR-061",
+            "articleKey": "2-17",
+            "title": "훈련관리의 순환",
+            "subtitle": "제1항·제5항제1호: 네 단계와 평가결과 환류",
             "layout": "equal",
             "left": {
-              "title": "무기 수송",
-              "subtitle": "제2호 바목",
+              "title": "관리 절차",
+              "subtitle": "계획 → 준비 → 실시 → 평가",
               "items": [
                 {
-                  "label": "차량계약·수송",
-                  "text": "각 수임군부대별 여건 고려 실시",
+                  "label": "계획·준비",
+                  "text": "계획 수립 및 훈련개시 전 준비",
                   "bold": true
                 },
                 {
-                  "label": "안전대책",
-                  "text": "도난·피탈 방지 위해 호송 등 안전대책 강구",
+                  "label": "실시·평가",
+                  "text": "훈련 실시 및 평가",
+                  "bold": true
+                },
+                {
+                  "label": "환류",
+                  "text": "평가결과를 차후 훈련계획에 구체적으로 반영",
                   "bold": true
                 }
               ]
             },
             "right": {
-              "title": "지급·불시훈련",
-              "subtitle": "제2호 사목·아목",
+              "title": "평가·분석",
+              "subtitle": "각 부대 지휘관",
               "items": [
                 {
-                  "label": "개인별 지급",
-                  "text": "수임군부대장, 개인별 무기 지급 원칙",
+                  "label": "목적",
+                  "text": "기본정책·훈련지침 수립에 필요한 자료수집 및 성과측정",
                   "bold": true
                 },
                 {
-                  "label": "예외",
-                  "text": "무기 불필요한 진지공사 등 특별한 경우",
+                  "label": "대상",
+                  "text": "훈련 내용·방법·성과 등",
                   "bold": true
                 },
                 {
-                  "label": "불시훈련",
-                  "text": "동원태세 점검 목적 · 수임군부대장 계획·실시 가능 / 전화 또는 기타 방법으로 소집",
+                  "label": "시기",
+                  "text": "정기 또는 수시",
                   "bold": true
                 }
               ]
             },
-            "sourceArticle": "교육훈련 훈령 제14조",
+            "sourceArticle": "교육훈련 훈령 제17조",
             "sourceClauses": [
-              "제2호바목",
-              "제2호사목",
-              "제2호아목"
+              "제1항",
+              "제3항",
+              "제5항제1호"
             ],
-            "note": "불시훈련 실시 자체는 재량 사항이다.",
+            "note": "평가·분석은 각 부대 지휘관, 연간 실시결과 보고는 각 군 참모총장.",
             "evidence": [],
-            "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000286712#J14-0:0",
+            "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000286712#J17-0:0",
             "sourceVersion": "국방부훈령 제3216호",
             "effectiveDate": "2026-10-14",
-            "scriptRef": "DR-058",
+            "scriptRef": "DR-061",
             "scriptEvidence": {
-              "source_git_blob": "ed736f79b3265ee998f543622d310d467876b545",
-              "source_sha256": "182a21b7ac545d1ae91da0c880653391950036b8677ec8d6793278a7bf6a21c9",
+              "source_git_blob": "74766f884a7bf034fa21a61e312f65ab3f297d95",
+              "source_sha256": "b9f11187f63ebc620de1b7db05a6d27f0029825a24039b5ed5c79f0e4ab0705b",
               "lines": [
-                155,
-                159,
-                161,
-                165,
-                167,
-                169,
-                171,
-                185
+                15,
+                17,
+                49,
+                87,
+                89,
+                93,
+                95,
+                99,
+                133,
+                140
               ]
             }
           }
         },
         {
-          "id": "DR-058-D07",
-          "job_id": "DR-058-D07-parallel-1529-c",
-          "mode": "new",
+          "id": "DR-061-D02",
+          "job_id": "DR-061-D02-parallel-1534-b",
+          "mode": "revision",
           "slide": {
-            "lessonId": "DR-058",
-            "articleKey": "2-14",
-            "title": "작전통제부대장 통제훈련",
-            "subtitle": "제2호 다목: 목적·시기·참가 범위·훈련 기준",
+            "lessonId": "DR-061",
+            "articleKey": "2-17",
+            "title": "계획·변경·결과의 제출 기한",
+            "subtitle": "제2항제2호·제4항제3호·제5항제2호: 날짜와 근거 법령",
             "layout": "equal",
             "left": {
-              "title": "목적과 실시 시기",
-              "subtitle": "통합방위 능력 배양",
+              "title": "다음 해의 계획",
+              "subtitle": "각 군 참모총장",
               "items": [
                 {
-                  "label": "목적",
-                  "text": "민·관·군 통합방위 능력 배양",
+                  "label": "매년 10월 31일까지",
+                  "text": "병력동원훈련 운영계획서 제출·승인\n병역법 시행령 제100조제1항",
                   "bold": true
                 },
                 {
-                  "label": "시기",
-                  "text": "동맹연습·지상협동훈련·호국·충무·화랑훈련 등 주요 부대훈련 시",
+                  "label": "매년 12월 31일까지",
+                  "text": "교육훈련계획·대상인원 승인 후 작전사·수임군부대 하달\n예비군법 시행규칙 제16조",
                   "bold": true
-                },
-                {
-                  "label": "그 밖의 예",
-                  "text": "연합연습·전술훈련 평가·지휘검열 등",
-                  "bold": false
                 }
               ]
             },
             "right": {
-              "title": "참가와 훈련 기준",
-              "subtitle": "통합 훈련",
+              "title": "변경·결과",
+              "subtitle": "승인과 보고의 구별",
               "items": [
                 {
-                  "label": "참가",
-                  "text": "지역·직장예비군부대를 포함한 전 작전요소(민·군·경·예비군)",
+                  "label": "동원훈련 60일 전까지",
+                  "text": "각 군 참모총장·국방부 직할부대장: 변경계획서 제출·승인\n병역법 시행령 제100조제1항",
                   "bold": true
                 },
                 {
-                  "label": "기초·장소",
-                  "text": "작전계획에 기초 · 작계지역 또는 유사지역",
-                  "bold": true
-                },
-                {
-                  "label": "방법",
-                  "text": "대항군 운용·상황 부여 등 실전적 훈련",
+                  "label": "매년 12월 31일까지",
+                  "text": "각 군 참모총장: 연간 실시결과 국방부장관 보고\n예비군법 시행규칙 제16조제2항",
                   "bold": true
                 }
               ]
             },
-            "sourceArticle": "교육훈련 훈령 제14조",
+            "sourceArticle": "교육훈련 훈령 제17조",
             "sourceClauses": [
-              "제2호다목"
+              "제2항제2호",
+              "제4항제3호",
+              "제5항제2호"
             ],
-            "note": "일반 작계훈련의 장소 원칙과 구분한다.",
+            "note": "계획과 변경은 국방부장관 승인. 연간 실시결과는 보고.",
             "evidence": [],
-            "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000286712#J14-0:0",
+            "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000286712#J17-0:0",
             "sourceVersion": "국방부훈령 제3216호",
             "effectiveDate": "2026-10-14",
-            "scriptRef": "DR-058",
+            "scriptRef": "DR-061",
             "scriptEvidence": {
-              "source_git_blob": "ed736f79b3265ee998f543622d310d467876b545",
-              "source_sha256": "182a21b7ac545d1ae91da0c880653391950036b8677ec8d6793278a7bf6a21c9",
+              "source_git_blob": "74766f884a7bf034fa21a61e312f65ab3f297d95",
+              "source_sha256": "b9f11187f63ebc620de1b7db05a6d27f0029825a24039b5ed5c79f0e4ab0705b",
               "lines": [
-                91,
-                93,
-                95
+                29,
+                33,
+                35,
+                45,
+                77,
+                81,
+                103,
+                111,
+                117,
+                121,
+                122,
+                123,
+                124
+              ]
+            }
+          }
+        },
+        {
+          "id": "DR-061-D03",
+          "job_id": "DR-061-D03-parallel-1534-b",
+          "mode": "new",
+          "slide": {
+            "lessonId": "DR-061",
+            "articleKey": "2-17",
+            "title": "훈령 하달·훈련준비",
+            "subtitle": "제2항제1호·제3항: 정책과 현장 준비의 주체 구별",
+            "layout": "equal",
+            "left": {
+              "title": "정책·훈령",
+              "subtitle": "국방부장관",
+              "items": [
+                {
+                  "label": "목적",
+                  "text": "국방정책 목적 달성",
+                  "bold": true
+                },
+                {
+                  "label": "조치",
+                  "text": "예비군훈련 정책 구체화",
+                  "bold": true
+                },
+                {
+                  "label": "하달",
+                  "text": "모든 훈련 활동에 시행·적용되도록 교육훈련 훈령 하달",
+                  "bold": true
+                }
+              ]
+            },
+            "right": {
+              "title": "훈련준비",
+              "subtitle": "각 군 및 국방부 직할부대",
+              "items": [
+                {
+                  "label": "기한",
+                  "text": "훈련개시 전 모든 훈련준비 완료",
+                  "bold": true
+                },
+                {
+                  "label": "준비세미나 등",
+                  "text": "훈련내용과 방법 제시",
+                  "bold": true
+                },
+                {
+                  "label": "지침 제공",
+                  "text": "훈련담당부대의 교육준비에 필요한 지침",
+                  "bold": true
+                }
+              ]
+            },
+            "sourceArticle": "교육훈련 훈령 제17조",
+            "sourceClauses": [
+              "제2항제1호",
+              "제3항"
+            ],
+            "note": "훈령 하달 주체와 훈련준비 주체를 바꾸지 않는다.",
+            "evidence": [],
+            "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000286712#J17-0:0",
+            "sourceVersion": "국방부훈령 제3216호",
+            "effectiveDate": "2026-10-14",
+            "scriptRef": "DR-061",
+            "scriptEvidence": {
+              "source_git_blob": "74766f884a7bf034fa21a61e312f65ab3f297d95",
+              "source_sha256": "b9f11187f63ebc620de1b7db05a6d27f0029825a24039b5ed5c79f0e4ab0705b",
+              "lines": [
+                23,
+                25,
+                49,
+                51,
+                53,
+                55,
+                134,
+                137
+              ]
+            }
+          }
+        },
+        {
+          "id": "DR-061-D04",
+          "job_id": "DR-061-D04-parallel-1534-b",
+          "mode": "new",
+          "slide": {
+            "lessonId": "DR-061",
+            "articleKey": "2-17",
+            "title": "학급편성과 실습훈련",
+            "subtitle": "제4항제1·2호: 훈련 실시의 원칙·조정 조건",
+            "layout": "equal",
+            "left": {
+              "title": "학급편성·입소 통제",
+              "subtitle": "각 군(해병대사령부) 및 국방부 직할부대",
+              "items": [
+                {
+                  "label": "학급편성",
+                  "text": "훈련담당부대의 훈련장 여건 고려",
+                  "bold": true
+                },
+                {
+                  "label": "일일 입소인원",
+                  "text": "수용능력과 순환식 훈련 가능 여부 고려",
+                  "bold": true
+                },
+                {
+                  "label": "인접훈련장 조정",
+                  "text": "자원과다로 훈련 제한 시 수임군부대장 판단 하 가능",
+                  "bold": true
+                }
+              ]
+            },
+            "right": {
+              "title": "훈련 실시",
+              "subtitle": "성과달성 보장",
+              "items": [
+                {
+                  "label": "원칙",
+                  "text": "전 인원 동시 실습위주",
+                  "bold": true
+                },
+                {
+                  "label": "교보재 활용",
+                  "text": "과학화 교전훈련장비·영상모의 사격장비·서바이벌 마일즈 장비 등",
+                  "bold": true
+                },
+                {
+                  "label": "발전",
+                  "text": "창의적인 훈련방법 발전",
+                  "bold": true
+                }
+              ]
+            },
+            "sourceArticle": "교육훈련 훈령 제17조",
+            "sourceClauses": [
+              "제4항제1호",
+              "제4항제2호"
+            ],
+            "note": "자원과다와 자원부족을 구별한다.",
+            "evidence": [],
+            "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000286712#J17-0:0",
+            "sourceVersion": "국방부훈령 제3216호",
+            "effectiveDate": "2026-10-14",
+            "scriptRef": "DR-061",
+            "scriptEvidence": {
+              "source_git_blob": "74766f884a7bf034fa21a61e312f65ab3f297d95",
+              "source_sha256": "b9f11187f63ebc620de1b7db05a6d27f0029825a24039b5ed5c79f0e4ab0705b",
+              "lines": [
+                61,
+                63,
+                65,
+                69,
+                71,
+                73,
+                138,
+                139
               ]
             }
           }

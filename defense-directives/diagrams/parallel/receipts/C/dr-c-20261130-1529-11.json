@@ -3,9 +3,9 @@
   "generation": "dr-exam80-parallel-20261129-v1",
   "worker_key": "C",
   "batch_id": "dr-c-20261130-1529-11",
-  "status": "accepted_render_pending",
+  "status": "completed",
   "run_id": "dr-20261130-1529-bc-render",
-  "updated_at": "2026-11-30T15:29:00+09:00",
+  "updated_at": "2026-11-30T06:36:00.297Z",
   "lessons": [
     {
       "lesson_id": "DR-058",
@@ -16,20 +16,25 @@
           "id": "DR-058-D05",
           "mode": "revision",
           "job_id": "DR-058-D05-parallel-1529-c",
-          "final_qa": "pending",
-          "preview_qa": "pending"
+          "final_qa": "passed_for_targeted_scope",
+          "preview_qa": "pending",
+          "visual_qa": "passed_no_clipping_overlap",
+          "webp_git_blob": "d59bd5f5cf3de2e1a24990601748f67495aa5fd5"
         },
         {
           "id": "DR-058-D07",
           "mode": "new",
           "job_id": "DR-058-D07-parallel-1529-c",
-          "final_qa": "pending",
-          "preview_qa": "pending"
+          "final_qa": "passed_for_targeted_scope",
+          "preview_qa": "pending",
+          "visual_qa": "passed_no_clipping_overlap",
+          "webp_git_blob": "c57feabea84fb6dee5131310c8ff6b5916e5dc32"
         }
       ],
       "held": [],
-      "final_qa": "pending",
-      "note": "Latest main manifest and private original Git blob matched; two requested followups accepted for targeted rendering only."
+      "final_qa": "completed",
+      "note": "Both precision and coverage followups passed; seven current diagrams verified."
     }
-  ]
+  ],
+  "review_record": "defense-directives/diagrams/reviews/dr-20261130-1534-c-finalqa.json"
 }
