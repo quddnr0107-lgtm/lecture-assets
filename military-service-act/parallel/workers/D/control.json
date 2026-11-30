@@ -6,9 +6,14 @@
   "owner_run_id": "D-20261130T1746Z-seal18",
   "lease_token": "D-20261130T1746Z-seal18-lease-6007cf",
   "claimed_at": "2026-11-30T17:46:54.975Z",
-  "heartbeat_at": "2026-11-30T17:53:00.869Z",
-  "expires_at": "2026-11-30T18:38:00.869Z",
-  "claimed_lecture_ids": [],
+  "heartbeat_at": "2026-11-30T17:57:12.099Z",
+  "expires_at": "2026-11-30T18:42:12.099Z",
+  "claimed_lecture_ids": [
+    "MS-126",
+    "MS-127",
+    "MS-135",
+    "MS-144"
+  ],
   "ready_bundle_refs": [
     {
       "lecture_id": "MS-165",
@@ -104,8 +109,10 @@
     },
     {
       "lecture_id": "MS-127",
-      "path": "military-service-act/parallel/results/D/MS-127/D-20261129T1043Z-run02/revision-02/draft.json",
-      "state": "local_render_reviewed_remote_webp_pending"
+      "path": "military-service-act/parallel/results/D/MS-127/D-20261130T1746Z-next18/draft.json",
+      "state": "local_render_reviewed_remote_webp_pending",
+      "previous_path": "military-service-act/parallel/results/D/MS-127/D-20261129T1043Z-run02/revision-02/draft.json",
+      "commit_sha": "3e4c96400561e4b4056fd4b96dc335b059b171f7"
     },
     {
       "lecture_id": "MS-132",
@@ -117,10 +124,10 @@
     },
     {
       "lecture_id": "MS-144",
-      "path": "military-service-act/parallel/results/D/MS-144/D-20261130T0748Z-render08/draft.json",
+      "path": "military-service-act/parallel/results/D/MS-144/D-20261130T1746Z-next18/draft.json",
       "state": "local_render_reviewed_remote_webp_pending",
-      "previous_path": "military-service-act/parallel/results/D/MS-144/D-20261129T1043Z-run02/draft.json",
-      "commit_sha": "ec7d8afe9c9602f3b0cd89631d6087d698c44f2a"
+      "previous_path": "military-service-act/parallel/results/D/MS-144/D-20261130T0748Z-render08/draft.json",
+      "commit_sha": "3e4c96400561e4b4056fd4b96dc335b059b171f7"
     },
     {
       "lecture_id": "MS-151",
@@ -183,15 +190,17 @@
     },
     {
       "lecture_id": "MS-126",
-      "path": "military-service-act/parallel/results/D/MS-126/D-20261130T0350Z-run04/draft.json",
+      "path": "military-service-act/parallel/results/D/MS-126/D-20261130T1746Z-next18/draft.json",
       "state": "local_render_reviewed_remote_webp_pending",
-      "commit_sha": "db4cd773b3b4c6df7f338a206fe9e0fd27019295"
+      "commit_sha": "3e4c96400561e4b4056fd4b96dc335b059b171f7",
+      "previous_path": "military-service-act/parallel/results/D/MS-126/D-20261130T0350Z-run04/draft.json"
     },
     {
       "lecture_id": "MS-135",
-      "path": "military-service-act/parallel/results/D/MS-135/D-20261130T0350Z-run04/draft.json",
+      "path": "military-service-act/parallel/results/D/MS-135/D-20261130T1746Z-next18/draft.json",
       "state": "local_render_reviewed_remote_webp_pending",
-      "commit_sha": "db4cd773b3b4c6df7f338a206fe9e0fd27019295"
+      "commit_sha": "3e4c96400561e4b4056fd4b96dc335b059b171f7",
+      "previous_path": "military-service-act/parallel/results/D/MS-135/D-20261130T0350Z-run04/draft.json"
     },
     {
       "lecture_id": "MS-138",
@@ -215,8 +224,8 @@
   "last_released_at": "2026-11-30T11:56:03.988Z",
   "last_run_checkpoint": {
     "run_id": "D-20261130T1746Z-seal18",
-    "at": "2026-11-30T17:53:00.869Z",
-    "base_main_commit": "61d49fb361d4b7ef31e40a4101ef2f62d5119678",
+    "at": "2026-11-30T17:57:12.099Z",
+    "base_main_commit": "6f728aafb130545fc468cbb3ee186cc548a7fd68",
     "reviewed_lecture_ids": [
       "MS-132",
       "MS-151",
@@ -230,7 +239,15 @@
     "full_coverage_ready": 3,
     "partial_ready": 1,
     "approval_required": false,
-    "handoff": "132·151·166 전체 정합 봉인, 152 5장 부분 봉인(잔여 명시). 총괄 A의 main 반영 확인 전 완료 처리 금지."
+    "handoff": "132·151·166 전체 봉인, 152 부분 봉인. 후속 126·127·135·144 14장 원격 렌더 요청. 실행 전이며 A의 단일 렌더 슬롯에서 처리. 승인 추가 없음.",
+    "next_lecture_ids": [
+      "MS-126",
+      "MS-127",
+      "MS-135",
+      "MS-144"
+    ],
+    "next_images": 14,
+    "dispatch_state": "waiting_for_A_coordinator_single_slot"
   },
   "raster_transport_handoff": {
     "request_id": "D-20261130T1245Z-raster-pilot13",
@@ -283,5 +300,23 @@
     ],
     "status": "remote_render_success_pending_owner_review",
     "receipt_commit": "6007cf21d633c77ca0ab719c8c6a329d33221da7"
+  },
+  "raster_dispatch_request": {
+    "schema_version": 1,
+    "request_id": "D-20261130T1746Z-next18-transport",
+    "worker_id": "D",
+    "branch": "work/ms-exam80-d-20261129",
+    "lease_token": "D-20261130T1746Z-seal18-lease-6007cf",
+    "epoch": "exam80-ms-parallel-v1-20261129",
+    "generation": 2,
+    "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+    "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+    "checkpoint_paths": [
+      "military-service-act/parallel/results/D/MS-126/D-20261130T1746Z-next18/draft.json",
+      "military-service-act/parallel/results/D/MS-127/D-20261130T1746Z-next18/draft.json",
+      "military-service-act/parallel/results/D/MS-135/D-20261130T1746Z-next18/draft.json",
+      "military-service-act/parallel/results/D/MS-144/D-20261130T1746Z-next18/draft.json"
+    ],
+    "status": "waiting_for_A_coordinator_single_slot"
   }
 }
