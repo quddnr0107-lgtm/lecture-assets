@@ -1,0 +1,1085 @@
+{
+  "schema_version": 1,
+  "worker_id": "C",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "lecture_id": "MS-091",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_55.txt",
+  "script_git_blob_sha": "f1c66934bde36004befb0712caedaa3d32e39cb7",
+  "script_sha256": "897130a437dcbfc0cccf4adebad81a28ef85607cf36898cd3c589a5b5ba81de8",
+  "base_main_commit": "a66321333ec18c84bb71f9fc733254335fcbc555",
+  "lease_token": "C-20261130T1746Z-seal20-lease-v1",
+  "lease_claimed_at": "2026-11-30T17:46:26.570Z",
+  "lease_expires_at_at_seal": "2026-11-30T18:36:33.349Z",
+  "sealed_at": "2026-11-30T17:51:33.349Z",
+  "full_script_read": true,
+  "coverage_evidence": {
+    "line_count": 400,
+    "existing_reviewed": [
+      {
+        "diagram_id": "MS-091-D01-editorial-v1",
+        "git_blob_sha": "1a370a7a5c0d5dd58f999f919cecc7e17fbd3bc4",
+        "source_line_spans": [
+          [
+            17,
+            87
+          ]
+        ],
+        "action": "reuse",
+        "summary": "기본/간부 교육 기간과 대상 유지; 기준 주체 D04 보완",
+        "review_status": "prior review reference"
+      },
+      {
+        "diagram_id": "MS-091-D02-editorial-v1",
+        "git_blob_sha": "24efa1118890da972abbcbddd528b9c9f85fb60b",
+        "source_line_spans": [
+          [
+            137,
+            159
+          ]
+        ],
+        "action": "reuse",
+        "summary": "보충역 유형별 시기 유지; 국외왕래 선원·협의 주체 D04 보완",
+        "review_status": "prior review reference"
+      }
+    ],
+    "new": [
+      {
+        "diagram_id": "MS-091-D03-editorial-v1",
+        "source_line_spans": [
+          [
+            89,
+            119
+          ]
+        ],
+        "summary": "군사교육소집 연간 계획",
+        "action": "add"
+      },
+      {
+        "diagram_id": "MS-091-D06-editorial-v1",
+        "source_line_spans": [
+          [
+            193,
+            223
+          ]
+        ],
+        "summary": "퇴영과 재소집의 기준",
+        "action": "add"
+      },
+      {
+        "diagram_id": "MS-091-D07-editorial-v1",
+        "source_line_spans": [
+          [
+            225,
+            255
+          ]
+        ],
+        "summary": "해제·승선근무·전시근로역",
+        "action": "add"
+      },
+      {
+        "diagram_id": "MS-091-D08-editorial-v1",
+        "source_line_spans": [
+          [
+            257,
+            301
+          ]
+        ],
+        "summary": "진급 교육과 최저 복무기간",
+        "action": "add"
+      },
+      {
+        "diagram_id": "MS-091-D09-editorial-v1",
+        "source_line_spans": [
+          [
+            303,
+            335
+          ]
+        ],
+        "summary": "예비역 임용과 발령 권한",
+        "action": "add"
+      },
+      {
+        "diagram_id": "MS-091-D10-editorial-v1",
+        "source_line_spans": [
+          [
+            337,
+            353
+          ]
+        ],
+        "summary": "선발 공고와 지원서류",
+        "action": "add"
+      },
+      {
+        "diagram_id": "MS-091-D11-editorial-v1",
+        "source_line_spans": [
+          [
+            355,
+            373
+          ]
+        ],
+        "summary": "교육 중 해제와 발령 통보",
+        "action": "add"
+      }
+    ],
+    "remaining": [
+      {
+        "id": "MS-091-D04-editorial-v1",
+        "reason": "대상별 시기 및 공익상 필요 조건, 사회복무요원 동시 소집 명부 대체, 전문연구·산업기능 월별 보고 보완",
+        "lines": [
+          125,
+          159
+        ]
+      },
+      {
+        "id": "MS-091-D05-editorial-v1",
+        "reason": "7일 예외 첫 대상 사회복무요원 명시, 동시 소집 통지서 기재 조건 및 입영부대장 명부 송부 보완",
+        "lines": [
+          169,
+          191
+        ]
+      },
+      {
+        "id": "MS-091-D07-editorial-v1",
+        "reason": "해제 후 인도 및 준용 조항과 주체 추가 설명 필요",
+        "lines": [
+          225,
+          251
+        ]
+      },
+      {
+        "id": "MS-091-D10-editorial-v1",
+        "reason": "선발평가 세부 및 임용 검정 평가 주체 보완",
+        "lines": [
+          325,
+          337
+        ]
+      }
+    ],
+    "prior_review": "military-service-act/parallel/results/C/MS-091/C-20261130-2147-15-normalize/draft.json",
+    "remote_raster_receipt": "military-service-act/parallel/results/C/MS-091/C-20261130T1651Z-raster-recovery19/raster-receipt.json",
+    "remote_raster_commit": "2a95674801d237252e74eaaeef0a9045132fd027",
+    "before_blob_verification": "renderer checked at receipt base; complete compare to current main has no target changes"
+  },
+  "outcome": "partial_publication_ready_recovered_rasters",
+  "full_lecture_complete": false,
+  "file_changes": [
+    {
+      "staging_path": "military-service-act/parallel/results/C/MS-091/C-20261130T1746Z-seal20/MS-091-D03-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-091/diagrams/MS-091-D03-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "2f5ef2ed23377edec2f2af82ec85d11c9ce364f9d4592dd03c0e1ba8c5ab1a9e",
+      "bytes": 3597,
+      "git_blob_sha": "7f5531961dcb609ad9b4105c751984624f4c3aac"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/C/MS-091/C-20261130T1746Z-seal20/MS-091-D03-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-091/diagrams/MS-091-D03-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "c15c3f4f1885a30b79672c8b31f0026f252db4b8b2fc415fa1fb4240f480e6c1",
+      "bytes": 55020,
+      "git_blob_sha": "c7c414b99b677b68a423d295bbd904a9a3056247"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/C/MS-091/C-20261130T1746Z-seal20/MS-091-D06-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-091/diagrams/MS-091-D06-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "b02519816231994b674b281080d558b6399e39e4eca2cb8002a901082d1ef3e0",
+      "bytes": 3777,
+      "git_blob_sha": "c61dbb58b5d1f63cb8ebf46bbe6dd658624ba48d"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/C/MS-091/C-20261130T1746Z-seal20/MS-091-D06-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-091/diagrams/MS-091-D06-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "b6e0afdb57652d1a4db1afe1140a0e387b9ab777eeaa31dbafdbb347610d4caf",
+      "bytes": 56468,
+      "git_blob_sha": "aba874df2b540da5ee7712411231615197b2356b"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/C/MS-091/C-20261130T1746Z-seal20/MS-091-D07-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-091/diagrams/MS-091-D07-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "e9c121bd13094e0b1d8271e32a94629c1c1b0ecf96c4348f9d3a2e5b5e385a56",
+      "bytes": 3803,
+      "git_blob_sha": "a61fa01f6c63eb6bc666b01ba6cc0f4b741f4055"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/C/MS-091/C-20261130T1746Z-seal20/MS-091-D07-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-091/diagrams/MS-091-D07-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "939cd6cbfd19f5d4ea53074450bfee400de49de0bdc20905a2cf5ce8e10b7a43",
+      "bytes": 59068,
+      "git_blob_sha": "f496cbfce289964393c402093973853e7428b54f"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/C/MS-091/C-20261130T1746Z-seal20/MS-091-D08-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-091/diagrams/MS-091-D08-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "584fa39f8f007b14adad1a742a813fe807742f325468f5abe2cb1d99d4001fc4",
+      "bytes": 3521,
+      "git_blob_sha": "d650a46305df18b4974b5973968c995587796dce"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/C/MS-091/C-20261130T1746Z-seal20/MS-091-D08-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-091/diagrams/MS-091-D08-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "8fcf46a731fe8ce8e3e50bcbc8419a9367316683f59ab12aa7659c3aa4265e68",
+      "bytes": 43130,
+      "git_blob_sha": "03e74d51cce942a401a83f7de90021c02b91ca7c"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/C/MS-091/C-20261130T1746Z-seal20/MS-091-D09-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-091/diagrams/MS-091-D09-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "fb4844e47600c99808cbc0a7c69e1b2ba9f8f57aa8d7a67b3c570a710db4d2cd",
+      "bytes": 3625,
+      "git_blob_sha": "cb3a83c57c0b3154d78b05feb33a01e38aa97e4e"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/C/MS-091/C-20261130T1746Z-seal20/MS-091-D09-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-091/diagrams/MS-091-D09-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "cfcbdc0df8f7f71087e040a1dbe5dc5e06a32286e1091c84f22f380e7928ac69",
+      "bytes": 52204,
+      "git_blob_sha": "fa06c8d90c63f77214eeba64868d6d24270bf26a"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/C/MS-091/C-20261130T1746Z-seal20/MS-091-D10-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-091/diagrams/MS-091-D10-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "a20fcc50e027a2367bb1a7b7a9f36c1a1b7c0bfbb154152581f5fc255aaa1f66",
+      "bytes": 3599,
+      "git_blob_sha": "bce39f87092af3451ef4eb66441025fa4d1af909"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/C/MS-091/C-20261130T1746Z-seal20/MS-091-D10-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-091/diagrams/MS-091-D10-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "4560fb70edf5c5e3b3d4285896403ce036524bafe7e9609b128d86fbfb02aee8",
+      "bytes": 53476,
+      "git_blob_sha": "6fbd2b2ecee880483645e9046008280173d486c8"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/C/MS-091/C-20261130T1746Z-seal20/MS-091-D11-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-091/diagrams/MS-091-D11-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "aaaca8fd93f3ea2121f32250c953b342b9d93507da3225804c7e07478f5bacc3",
+      "bytes": 3577,
+      "git_blob_sha": "fb6365b0f0a16d14e3bfe520c75502389a44f59a"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/C/MS-091/C-20261130T1746Z-seal20/MS-091-D11-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-091/diagrams/MS-091-D11-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "fed75ce233f01d6e2e4c61177b5bbb8df7e98195ca5434fb044520739d2b4ed5",
+      "bytes": 51130,
+      "git_blob_sha": "f0692987087dab34ff204ea107331cb1fe119223"
+    }
+  ],
+  "editorial_fragment": [
+    {
+      "id": "MS-091-D03-editorial-v1",
+      "lecture_id": "MS-091",
+      "title": "군사교육소집 연간 계획",
+      "subtitle": "영 제106조 · 규칙 제75조",
+      "layout": "compare",
+      "source_keys": [],
+      "sections": [
+        {
+          "heading": "상향 보고·승인",
+          "items": [
+            {
+              "label": "1",
+              "text": "7월 31일까지: 지방병무청장 보고",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "2",
+              "text": "다음 해 보충역 소집 대상 인원",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "3",
+              "text": "병무청장 → 각 군 참모총장 통보",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "4",
+              "text": "9월 30일까지: 장관 승인",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "5",
+              "text": "각 군 참모총장 운영계획서 작성",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "6",
+              "text": "입영부대별·입영일별 필요인원",
+              "ref": "제80회 강의 원고"
+            }
+          ]
+        },
+        {
+          "heading": "하향 송부·집행",
+          "items": [
+            {
+              "label": "1",
+              "text": "10월 15일까지: 장관 승인계획 송부",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "2",
+              "text": "병무청장 → 지방병무청장 입영계획",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "3",
+              "text": "참모총장 → 입영부대장 운영계획",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "4",
+              "text": "두 경로 모두 지체 없이 송부",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "5",
+              "text": "11월 30일까지: 부대장 → 지방청장",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "6",
+              "text": "입영일별 계획인원 통보",
+              "ref": "제80회 강의 원고"
+            }
+          ]
+        }
+      ],
+      "takeaway": "지방병무청장 집행계획 → 병무청장 보고·입영부대장 송부",
+      "content_authority": "existing_exam80_lecture_script",
+      "script_line_spans": [
+        [
+          89,
+          119
+        ]
+      ]
+    },
+    {
+      "id": "MS-091-D06-editorial-v1",
+      "lecture_id": "MS-091",
+      "title": "퇴영과 재소집의 기준",
+      "subtitle": "영 제111조 · 규칙 제76조",
+      "layout": "compare",
+      "source_keys": [],
+      "sections": [
+        {
+          "heading": "퇴영 가능 시점",
+          "items": [
+            {
+              "label": "1",
+              "text": "질병 등으로 교육 완료 곤란",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "2",
+              "text": "입영부대의 장이 퇴영 가능",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "3",
+              "text": "입영판정검사: 입영일 지난 때",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "4",
+              "text": "입영신체검사: 입영 후 7일 지난 때",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "5",
+              "text": "토요일·공휴일 포함",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "6",
+              "text": "사유 소멸 후 지방병무청장 재소집",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "7",
+              "text": "군병원 정밀검사 질병: 병역처분 절차",
+              "ref": "제80회 강의 원고"
+            }
+          ]
+        },
+        {
+          "heading": "복무 산입과 서류",
+          "items": [
+            {
+              "label": "1",
+              "text": "사회복무 동시 소집: 입영~퇴영 산입",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "2",
+              "text": "공상자 희망: 퇴영 없이 치료 후 재소집",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "3",
+              "text": "최초 입영~재개 전날까지 산입",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "4",
+              "text": "군사교육소집부대의 장: 치유기간 명시",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "5",
+              "text": "병적기록표·인사명령 관계 서류",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "6",
+              "text": "소집 실시 지방병무청장에게 송부",
+              "ref": "제80회 강의 원고"
+            }
+          ]
+        }
+      ],
+      "takeaway": "영의 주체는 입영부대의 장 / 규칙 제76조는 군사교육소집부대의 장",
+      "content_authority": "existing_exam80_lecture_script",
+      "script_line_spans": [
+        [
+          193,
+          223
+        ]
+      ]
+    },
+    {
+      "id": "MS-091-D07-editorial-v1",
+      "lecture_id": "MS-091",
+      "title": "해제·승선근무·전시근로역",
+      "subtitle": "영 제112조~제114조 · 규칙 제77조~제77조의2",
+      "layout": "compare",
+      "source_keys": [],
+      "sections": [
+        {
+          "heading": "해제와 보고",
+          "items": [
+            {
+              "label": "1",
+              "text": "입영부대장: 기간 만료 시 해제",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "2",
+              "text": "국방부장관 불필요 인정 시 해제",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "3",
+              "text": "해제명부(인사명령서 갈음 가능)",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "4",
+              "text": "병적기록표 → 지방병무청장",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "5",
+              "text": "보충역: 군번·계급·군사특기 부여",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "6",
+              "text": "해제현황 → 참모총장·지방청장",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "7",
+              "text": "지방청장 → 병무청장 지체 없이 보고",
+              "ref": "제80회 강의 원고"
+            }
+          ]
+        },
+        {
+          "heading": "승선·전시근로역",
+          "items": [
+            {
+              "label": "1",
+              "text": "승선: 편입 후 첫 승선 전 교육",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "2",
+              "text": "이미 승선 중이면 하선 시 교육",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "3",
+              "text": "관할 지방청장: 월말 현황 작성",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "4",
+              "text": "다음 달 10일까지 병무청장 보고",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "5",
+              "text": "전시근로역: 영106·107 본문 준용",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "6",
+              "text": "영108~113 준용, 107 각 호 제외",
+              "ref": "제80회 강의 원고"
+            }
+          ]
+        }
+      ],
+      "takeaway": "복무기간 산입: 예술·체육 및 승선근무 / 공중보건·병역판정전담의사는 제외",
+      "content_authority": "existing_exam80_lecture_script",
+      "script_line_spans": [
+        [
+          225,
+          255
+        ]
+      ]
+    },
+    {
+      "id": "MS-091-D08-editorial-v1",
+      "lecture_id": "MS-091",
+      "title": "진급 교육과 최저 복무기간",
+      "subtitle": "영 제115조~제115조의2",
+      "layout": "compare",
+      "source_keys": [],
+      "sections": [
+        {
+          "heading": "진급·임용 계획",
+          "items": [
+            {
+              "label": "1",
+              "text": "각 군 참모총장 운영계획서 작성",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "2",
+              "text": "입영일 60일 전까지 장관 승인",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "3",
+              "text": "입영일 40일 전까지 장관 송부",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "4",
+              "text": "참모총장 → 소집부대장 지체 없이",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "5",
+              "text": "선발·통지·훈련·자격: 장관 기준",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "6",
+              "text": "최저기간 경과·교육 수료·본인 희망",
+              "ref": "제80회 강의 원고"
+            }
+          ]
+        },
+        {
+          "heading": "예비역 장교 진급",
+          "items": [
+            {
+              "label": "1",
+              "text": "중령 → 대령: 7년",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "2",
+              "text": "소령 → 중령: 7년",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "3",
+              "text": "대위 → 소령: 7년",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "4",
+              "text": "중위 → 대위: 6년",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "5",
+              "text": "소위 → 중위: 2년",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "6",
+              "text": "부사관·병 최저기간: 국방부장관",
+              "ref": "제80회 강의 원고"
+            }
+          ]
+        }
+      ],
+      "takeaway": "최저 복무기간에는 전역 당시 계급의 현역 복무기간도 포함",
+      "content_authority": "existing_exam80_lecture_script",
+      "script_line_spans": [
+        [
+          257,
+          301
+        ]
+      ]
+    },
+    {
+      "id": "MS-091-D09-editorial-v1",
+      "lecture_id": "MS-091",
+      "title": "예비역 임용과 발령 권한",
+      "subtitle": "영 제115조의3~제115조의4 · 규칙 제77조의7~8",
+      "layout": "compare",
+      "source_keys": [],
+      "sections": [
+        {
+          "heading": "임용 조건",
+          "items": [
+            {
+              "label": "1",
+              "text": "장교: 예비역 부사관 또는 병",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "2",
+              "text": "부사관: 예비역 병",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "3",
+              "text": "현역 또는 소집 군복무 18개월 이상",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "4",
+              "text": "고졸 이상 또는 동등 학력",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "5",
+              "text": "군사교육 수료·검정 합격·본인 희망",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "6",
+              "text": "검정: 국방부령, 필요 시 이론·실기",
+              "ref": "제80회 강의 원고"
+            }
+          ]
+        },
+        {
+          "heading": "결정과 발령 보류",
+          "items": [
+            {
+              "label": "1",
+              "text": "장교 진급·임용: 참모총장 추천",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "2",
+              "text": "국방부장관이 행함",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "3",
+              "text": "부사관·병 진급 및 부사관 임용",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "4",
+              "text": "각 군 참모총장(일부 위임 가능)",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "5",
+              "text": "발령 전 기소·공무원 감봉 이상 보류",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "6",
+              "text": "무죄 확정·징계 취소 또는 견책 이하",
+              "ref": "제80회 강의 원고"
+            }
+          ]
+        }
+      ],
+      "takeaway": "보류 해소 시 해당 월의 다음 달 1일 발령 / 위임: 장성급 장교 지휘 부대장",
+      "content_authority": "existing_exam80_lecture_script",
+      "script_line_spans": [
+        [
+          303,
+          335
+        ]
+      ]
+    },
+    {
+      "id": "MS-091-D10-editorial-v1",
+      "lecture_id": "MS-091",
+      "title": "선발 공고와 지원서류",
+      "subtitle": "규칙 제77조의3~제77조의4",
+      "layout": "compare",
+      "source_keys": [],
+      "sections": [
+        {
+          "heading": "선발 평가·공고",
+          "items": [
+            {
+              "label": "1",
+              "text": "경력·복무성과·기타 자질 종합평가",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "2",
+              "text": "선발예정일 1개월 전 공고",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "3",
+              "text": "① 선발인원 ② 대상자격·기준",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "4",
+              "text": "③ 제출서류 ④ 지원서 교부·접수",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "5",
+              "text": "장소 및 접수기간 ⑤ 선발예정일",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "6",
+              "text": "기밀보호 시 선발인원 공고 생략 가능",
+              "ref": "제80회 강의 원고"
+            }
+          ]
+        },
+        {
+          "heading": "지원과 통지",
+          "items": [
+            {
+              "label": "1",
+              "text": "진급: 지원서·군경력증명서",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "2",
+              "text": "해당 시 병과·특기 자격증",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "3",
+              "text": "임용: 최종학력증명서 추가",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "4",
+              "text": "주민등록표 등본 공동이용 확인",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "5",
+              "text": "미동의 시 등본 제출",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "6",
+              "text": "참모총장 → 병무청장·입영부대장",
+              "ref": "제80회 강의 원고"
+            }
+          ]
+        }
+      ],
+      "takeaway": "병무청장 → 지방병무청장 → 대상자 통지 / 공고 생략 가능 항목은 선발인원",
+      "content_authority": "existing_exam80_lecture_script",
+      "script_line_spans": [
+        [
+          337,
+          353
+        ]
+      ]
+    },
+    {
+      "id": "MS-091-D11-editorial-v1",
+      "lecture_id": "MS-091",
+      "title": "교육 중 해제와 발령 통보",
+      "subtitle": "규칙 제77조의5~제77조의6",
+      "layout": "compare",
+      "source_keys": [],
+      "sections": [
+        {
+          "heading": "기간 전 해제 사유",
+          "items": [
+            {
+              "label": "1",
+              "text": "각 군 참모총장이 해제 가능",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "2",
+              "text": "① 군사학과목별 성적 60% 미달",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "3",
+              "text": "전체 평균이 아닌 과목별 성적",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "4",
+              "text": "② 신체적 결함으로 교육 완료 곤란",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "5",
+              "text": "③ 품행 극히 불량 또는",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "6",
+              "text": "간부 부적합 특별사유 인정",
+              "ref": "제80회 강의 원고"
+            }
+          ]
+        },
+        {
+          "heading": "발령 명부 송부",
+          "items": [
+            {
+              "label": "1",
+              "text": "장교 진급: 국방부장관 →",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "2",
+              "text": "병무청장·각 군 참모총장",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "3",
+              "text": "부사관·병 진급: 참모총장 → 병무청장",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "4",
+              "text": "장교 임용: 장관이 송부",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "5",
+              "text": "부사관 임용: 참모총장이 송부",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "6",
+              "text": "위임 부대장 → 참모총장 → 병무청장",
+              "ref": "제80회 강의 원고"
+            }
+          ]
+        }
+      ],
+      "takeaway": "교육 중 해제는 각 군 참모총장의 권한 / 100분의 60 미달 기준",
+      "content_authority": "existing_exam80_lecture_script",
+      "script_line_spans": [
+        [
+          355,
+          373
+        ]
+      ]
+    }
+  ],
+  "visual_qa": {
+    "status": "pass",
+    "method": "Actual remote WebP individually inspected; SHA-256 independently recalculated; VP8L dimensions and renderer pixel match verified.",
+    "pages": [
+      {
+        "id": "MS-091-D03-editorial-v1",
+        "artifacts": {
+          "svg": {
+            "sha256": "2f5ef2ed23377edec2f2af82ec85d11c9ce364f9d4592dd03c0e1ba8c5ab1a9e",
+            "git_blob_sha": "7f5531961dcb609ad9b4105c751984624f4c3aac",
+            "bytes": 3597,
+            "source_path": "military-service-act/parallel/results/C/MS-091/C-20261130T1651Z-raster-recovery19/MS-091-D03-editorial-v1.svg"
+          },
+          "webp": {
+            "sha256": "c15c3f4f1885a30b79672c8b31f0026f252db4b8b2fc415fa1fb4240f480e6c1",
+            "git_blob_sha": "c7c414b99b677b68a423d295bbd904a9a3056247",
+            "bytes": 55020,
+            "source_path": "military-service-act/parallel/results/C/MS-091/C-20261130T1651Z-raster-recovery19/MS-091-D03-editorial-v1.webp"
+          }
+        },
+        "source_line_spans": [
+          [
+            89,
+            119
+          ]
+        ],
+        "rendered_visual": "pass: actual remote WebP individually inspected; no clipping, overlap, broken Korean"
+      },
+      {
+        "id": "MS-091-D06-editorial-v1",
+        "artifacts": {
+          "svg": {
+            "sha256": "b02519816231994b674b281080d558b6399e39e4eca2cb8002a901082d1ef3e0",
+            "git_blob_sha": "c61dbb58b5d1f63cb8ebf46bbe6dd658624ba48d",
+            "bytes": 3777,
+            "source_path": "military-service-act/parallel/results/C/MS-091/C-20261130T1651Z-raster-recovery19/MS-091-D06-editorial-v1.svg"
+          },
+          "webp": {
+            "sha256": "b6e0afdb57652d1a4db1afe1140a0e387b9ab777eeaa31dbafdbb347610d4caf",
+            "git_blob_sha": "aba874df2b540da5ee7712411231615197b2356b",
+            "bytes": 56468,
+            "source_path": "military-service-act/parallel/results/C/MS-091/C-20261130T1651Z-raster-recovery19/MS-091-D06-editorial-v1.webp"
+          }
+        },
+        "source_line_spans": [
+          [
+            193,
+            223
+          ]
+        ],
+        "rendered_visual": "pass: actual remote WebP individually inspected; no clipping, overlap, broken Korean"
+      },
+      {
+        "id": "MS-091-D07-editorial-v1",
+        "artifacts": {
+          "svg": {
+            "sha256": "e9c121bd13094e0b1d8271e32a94629c1c1b0ecf96c4348f9d3a2e5b5e385a56",
+            "git_blob_sha": "a61fa01f6c63eb6bc666b01ba6cc0f4b741f4055",
+            "bytes": 3803,
+            "source_path": "military-service-act/parallel/results/C/MS-091/C-20261130T1651Z-raster-recovery19/MS-091-D07-editorial-v1.svg"
+          },
+          "webp": {
+            "sha256": "939cd6cbfd19f5d4ea53074450bfee400de49de0bdc20905a2cf5ce8e10b7a43",
+            "git_blob_sha": "f496cbfce289964393c402093973853e7428b54f",
+            "bytes": 59068,
+            "source_path": "military-service-act/parallel/results/C/MS-091/C-20261130T1651Z-raster-recovery19/MS-091-D07-editorial-v1.webp"
+          }
+        },
+        "source_line_spans": [
+          [
+            225,
+            255
+          ]
+        ],
+        "rendered_visual": "pass: actual remote WebP individually inspected; no clipping, overlap, broken Korean"
+      },
+      {
+        "id": "MS-091-D08-editorial-v1",
+        "artifacts": {
+          "svg": {
+            "sha256": "584fa39f8f007b14adad1a742a813fe807742f325468f5abe2cb1d99d4001fc4",
+            "git_blob_sha": "d650a46305df18b4974b5973968c995587796dce",
+            "bytes": 3521,
+            "source_path": "military-service-act/parallel/results/C/MS-091/C-20261130T1651Z-raster-recovery19/MS-091-D08-editorial-v1.svg"
+          },
+          "webp": {
+            "sha256": "8fcf46a731fe8ce8e3e50bcbc8419a9367316683f59ab12aa7659c3aa4265e68",
+            "git_blob_sha": "03e74d51cce942a401a83f7de90021c02b91ca7c",
+            "bytes": 43130,
+            "source_path": "military-service-act/parallel/results/C/MS-091/C-20261130T1651Z-raster-recovery19/MS-091-D08-editorial-v1.webp"
+          }
+        },
+        "source_line_spans": [
+          [
+            257,
+            301
+          ]
+        ],
+        "rendered_visual": "pass: actual remote WebP individually inspected; no clipping, overlap, broken Korean"
+      },
+      {
+        "id": "MS-091-D09-editorial-v1",
+        "artifacts": {
+          "svg": {
+            "sha256": "fb4844e47600c99808cbc0a7c69e1b2ba9f8f57aa8d7a67b3c570a710db4d2cd",
+            "git_blob_sha": "cb3a83c57c0b3154d78b05feb33a01e38aa97e4e",
+            "bytes": 3625,
+            "source_path": "military-service-act/parallel/results/C/MS-091/C-20261130T1651Z-raster-recovery19/MS-091-D09-editorial-v1.svg"
+          },
+          "webp": {
+            "sha256": "cfcbdc0df8f7f71087e040a1dbe5dc5e06a32286e1091c84f22f380e7928ac69",
+            "git_blob_sha": "fa06c8d90c63f77214eeba64868d6d24270bf26a",
+            "bytes": 52204,
+            "source_path": "military-service-act/parallel/results/C/MS-091/C-20261130T1651Z-raster-recovery19/MS-091-D09-editorial-v1.webp"
+          }
+        },
+        "source_line_spans": [
+          [
+            303,
+            335
+          ]
+        ],
+        "rendered_visual": "pass: actual remote WebP individually inspected; no clipping, overlap, broken Korean"
+      },
+      {
+        "id": "MS-091-D10-editorial-v1",
+        "artifacts": {
+          "svg": {
+            "sha256": "a20fcc50e027a2367bb1a7b7a9f36c1a1b7c0bfbb154152581f5fc255aaa1f66",
+            "git_blob_sha": "bce39f87092af3451ef4eb66441025fa4d1af909",
+            "bytes": 3599,
+            "source_path": "military-service-act/parallel/results/C/MS-091/C-20261130T1651Z-raster-recovery19/MS-091-D10-editorial-v1.svg"
+          },
+          "webp": {
+            "sha256": "4560fb70edf5c5e3b3d4285896403ce036524bafe7e9609b128d86fbfb02aee8",
+            "git_blob_sha": "6fbd2b2ecee880483645e9046008280173d486c8",
+            "bytes": 53476,
+            "source_path": "military-service-act/parallel/results/C/MS-091/C-20261130T1651Z-raster-recovery19/MS-091-D10-editorial-v1.webp"
+          }
+        },
+        "source_line_spans": [
+          [
+            337,
+            353
+          ]
+        ],
+        "rendered_visual": "pass: actual remote WebP individually inspected; no clipping, overlap, broken Korean"
+      },
+      {
+        "id": "MS-091-D11-editorial-v1",
+        "artifacts": {
+          "svg": {
+            "sha256": "aaaca8fd93f3ea2121f32250c953b342b9d93507da3225804c7e07478f5bacc3",
+            "git_blob_sha": "fb6365b0f0a16d14e3bfe520c75502389a44f59a",
+            "bytes": 3577,
+            "source_path": "military-service-act/parallel/results/C/MS-091/C-20261130T1651Z-raster-recovery19/MS-091-D11-editorial-v1.svg"
+          },
+          "webp": {
+            "sha256": "fed75ce233f01d6e2e4c61177b5bbb8df7e98195ca5434fb044520739d2b4ed5",
+            "git_blob_sha": "f0692987087dab34ff204ea107331cb1fe119223",
+            "bytes": 51130,
+            "source_path": "military-service-act/parallel/results/C/MS-091/C-20261130T1651Z-raster-recovery19/MS-091-D11-editorial-v1.webp"
+          }
+        },
+        "source_line_spans": [
+          [
+            355,
+            373
+          ]
+        ],
+        "rendered_visual": "pass: actual remote WebP individually inspected; no clipping, overlap, broken Korean"
+      }
+    ]
+  },
+  "ready_to_integrate": true
+}
