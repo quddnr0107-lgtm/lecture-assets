@@ -1,0 +1,141 @@
+{
+  "schema_version": 1,
+  "worker_id": "A",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "lecture_id": "MS-003",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_3.txt",
+  "script_git_blob_sha": "ba913acb0d18fe5258942504ea5aba1f6625b0f3",
+  "base_main_commit": "6e8c2e490f138198d161c843d3b642792a63899b",
+  "lease_token": "A-20261130T1451Z-integrator-v1",
+  "lease_claimed_at": "2026-11-30T14:51:26.016Z",
+  "lease_expires_at_at_seal": "2026-11-30T15:36:26.016Z",
+  "sealed_at": "2026-11-30T14:54:23.766Z",
+  "full_script_read": true,
+  "source_line_count": 140,
+  "coverage_evidence": [
+    {
+      "source_lines": [
+        17,
+        77
+      ],
+      "diagram": "MS-003-D01-editorial-v1",
+      "result": "남성 의무·여성 지원의 역종 제한·특례 및 차별금지 원칙 포함. 실제 WebP 화면 재확인."
+    },
+    {
+      "source_lines": [
+        81,
+        109
+      ],
+      "diagram": "MS-003-D02-editorial-v1",
+      "result": "사형·무기·6년 이상 징역/금고·복무불가 및 제적 포함"
+    },
+    {
+      "source_lines": [
+        113,
+        123
+      ],
+      "diagram": "MS-003-D02-editorial-v1",
+      "result": "전환복무자 포함의 수식 대상이 군복무 중인 사람임을 명확히 교정"
+    }
+  ],
+  "outcome": "correct_existing",
+  "file_changes": [
+    {
+      "staging_path": "military-service-act/parallel/results/A/MS-003/A-20261130T1451Z-integrator/MS-003-D02-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-003/diagrams/MS-003-D02-editorial-v1.svg",
+      "before_git_blob_sha": "8537f5335d9da12bd19b7e938861ab2286e483e3",
+      "after_sha256": "103dcf4500d88aad6b6737432760cd6dacb3dd89cb0d5180d73f184f87d44b95",
+      "after_git_blob_sha": "b9e0d127881fc1b1700bc6c4359f86b213d422d6",
+      "bytes": 6000,
+      "git_blob_sha": "b9e0d127881fc1b1700bc6c4359f86b213d422d6",
+      "remote_verified": true,
+      "remote_saved": true
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/A/MS-003/A-20261130T1451Z-integrator/MS-003-D02-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-003/diagrams/MS-003-D02-editorial-v1.webp",
+      "before_git_blob_sha": "5bca37a1f8a32777890c34e0b11bff166c7a4fcd",
+      "after_sha256": "5076fbc2ad3a879f93d9976bd3c0ff44960d9016adbae309276b59ae87ef1d6e",
+      "after_git_blob_sha": "61dcb18304d02c57625c8874cde862581e7f79c1",
+      "bytes": 41490,
+      "remote_saved": true,
+      "git_blob_sha": "61dcb18304d02c57625c8874cde862581e7f79c1",
+      "remote_verified": true
+    }
+  ],
+  "editorial_fragment": [
+    {
+      "id": "MS-003-D02-editorial-v1",
+      "content": {
+        "lecture_id": "MS-003",
+        "title": "형 선고와 병적 제적",
+        "subtitle": "복무 제한 요건과 제적처분 주체",
+        "layout": "compare",
+        "source_keys": [
+          "병역법|본법|3",
+          "병역법|시행규칙|4"
+        ],
+        "sections": [
+          {
+            "heading": "복무 제한",
+            "items": [
+              {
+                "label": "형 선고",
+                "text": "사형, 무기 또는 6년 이상의 징역이나 금고를 선고받은 병역의무자",
+                "ref": "법 제3조제4항"
+              },
+              {
+                "label": "법적 효과",
+                "text": "병역에 복무할 수 없으며 병적에서 제적",
+                "ref": "법 제3조제4항"
+              }
+            ]
+          },
+          {
+            "heading": "제적처분 주체",
+            "items": [
+              {
+                "label": "군복무 중(전환복무자 포함)",
+                "text": "각 군 참모총장",
+                "ref": "시행규칙 제4조"
+              },
+              {
+                "label": "그 밖의 사람",
+                "text": "거주지 지방병무청장·병무지청장",
+                "ref": "시행규칙 제4조"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "visual_qa": {
+    "actual_webp_visual_review": true,
+    "dimensions": [
+      1600,
+      1120
+    ],
+    "lossless": true,
+    "exact_pixel_match_to_inkscape_render": true,
+    "checks": [
+      "한글 잘림·겹침 없음",
+      "전환복무자 포함 문구가 처분 대상에 연결됨",
+      "가로 화면 글자 간격과 대비 유지"
+    ],
+    "new_render_only_changed_svg": true,
+    "actual_remote_sha256_verified": true,
+    "remote_webp_verified": true,
+    "remote_visual_review": "Remote SVG and WebP independently SHA-256 checked; exact identity to prior visually inspected local bytes; no new visual review claimed.",
+    "renderer_run_id": 46431671514,
+    "raster_receipt": "military-service-act/parallel/results/A/MS-003/A-20261130T1344Z-raster-retry/raster-receipt.json"
+  },
+  "source_checkpoint": "military-service-act/parallel/results/A/MS-003/A-20261130T034608460Z-integration/draft.json",
+  "source_raster_receipt_git_blob": "5e6c37bddc53de0f9cd920e5aeece21e6b2511f7",
+  "full_lecture_complete": true,
+  "ready_to_integrate": true,
+  "status": "ready_to_integrate"
+}
