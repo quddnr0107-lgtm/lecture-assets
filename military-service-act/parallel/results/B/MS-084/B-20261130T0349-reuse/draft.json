@@ -1,0 +1,160 @@
+{
+  "schema_version": 1,
+  "worker_id": "B",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "lecture_id": "MS-084",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_48.txt",
+  "script_git_blob_sha": "ff0e3a168ec91f7c85f3c038949ca09188819445",
+  "base_main_commit": "c56daf754c8f6b2f947c5291d4da9306efa4cc5e",
+  "lease_token": "B-20261130T0349-reuse-2d75a93f",
+  "lease_claimed_at": "2026-11-30T03:49:14.251Z",
+  "checkpoint_at": "2026-11-30T03:53:45.801Z",
+  "full_script_read": true,
+  "coverage_evidence": {
+    "script_line_count": 236,
+    "existing_assets_reused": [
+      "MS-084-D01-editorial-v1"
+    ],
+    "existing_svg_git_blob_sha": "93738799010c928466c2a6a4bf7bc5ad4e40c1dd",
+    "existing_webp_git_blob_sha": "b034840a3155c908fa7e305919c95677a38c5d15",
+    "existing_source_line_spans": [
+      [
+        17,
+        75
+      ]
+    ],
+    "new_source_line_spans": [
+      [
+        79,
+        87
+      ],
+      [
+        109,
+        149
+      ],
+      [
+        171,
+        201
+      ],
+      [
+        205,
+        213
+      ]
+    ],
+    "remaining": "운영계획 기재 사항, 입영사무 준용 및 인접 조문 추가 검토",
+    "full_lecture_complete": false
+  },
+  "outcome": "in_progress",
+  "ready_to_integrate": false,
+  "full_lecture_complete": false,
+  "file_changes": [
+    {
+      "staging_path": "military-service-act/parallel/results/B/MS-084/B-20261130T0349-reuse/MS-084-D02-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-084/diagrams/MS-084-D02-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "a5f248f88f59881b04c8cd648f901468eacdbed96d7c614d2eb6629090fb221c",
+      "bytes": 3327,
+      "git_blob_sha": "9d71ee4bc6118e12ab70e98b7b4f6fceef637b11"
+    }
+  ],
+  "pending_binaries": [
+    {
+      "target_path": "military-service-act/lesson-084/diagrams/MS-084-D02-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "expected_sha256": "e5ecefaefe9c74253841bb6b7131237680615fa333a85dfeba1b34a65eecc810",
+      "expected_git_blob_sha": "19507412a2081c3a2f6dd78193cdbc49436ae48f",
+      "bytes": 41486,
+      "local_render_exists": true,
+      "remote_uploaded": false
+    }
+  ],
+  "editorial_fragment": [
+    {
+      "diagram_id": "MS-084-D02-editorial-v1",
+      "operation": "insert",
+      "content": {
+        "lecture_id": "MS-084",
+        "title": "병력동원훈련계획의 날짜",
+        "subtitle": "시행령 제100조 · 정기 계획과 변경 기한",
+        "layout": "compare",
+        "sections": [
+          {
+            "heading": "정기 계획의 흐름",
+            "items": [
+              {
+                "label": "10월 31일 → 11월 20일",
+                "text": "각 군 참모총장 → 국방부장관 승인 / 국방부장관 → 병무청장·각 군 참모총장",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "12월 10일 → 12월 31일",
+                "text": "병무청장 → 지방병무청장 (소집계획) / 각 군 참모총장 → 입영부대장 (운영계획)",
+                "ref": "제80회 강의 원고"
+              }
+            ]
+          },
+          {
+            "heading": "변경 계획 및 유의점",
+            "items": [
+              {
+                "label": "60일 전 → 40일 전 → 30일 전",
+                "text": "입영일 기준 · 위 세 단계의 변경 기한 / 지방병무청장 집행계획 변경은 지체 없이",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "다음 해 2월 말일",
+                "text": "지방병무청장 → 입영부대의 장 / 수송·급식 등 세부 집행계획 송부",
+                "ref": "제80회 강의 원고"
+              }
+            ]
+          }
+        ],
+        "takeaway": "12월 31일: 지방병무청장 → 병무청장 보고 · 입영부대장 송부. 불시훈련·점검은 제1~3항의 작성·송부 날짜 단축 가능.",
+        "source_keys": [],
+        "content_authority": "existing_exam80_lecture_script",
+        "script_line_spans": [
+          [
+            79,
+            87
+          ],
+          [
+            109,
+            149
+          ],
+          [
+            171,
+            201
+          ],
+          [
+            205,
+            213
+          ]
+        ]
+      }
+    }
+  ],
+  "visual_qa": [
+    {
+      "diagram_id": "MS-084-D02-editorial-v1",
+      "visual_review": "pass_local",
+      "dimensions": [
+        1600,
+        1120
+      ],
+      "lossless": true,
+      "pixel_match_svg_raster": true,
+      "text_clipping": false,
+      "overlap": false,
+      "korean_word_split": false,
+      "review_preview_size": [
+        800,
+        560
+      ],
+      "remote_webp_verified": false
+    }
+  ],
+  "notes": "로컬 실제 렌더 및 화면 검수 완료. WebP 원격 전송 후 새 경로에서만 봉인. 미완료 범위 추가 검토 필요."
+}
