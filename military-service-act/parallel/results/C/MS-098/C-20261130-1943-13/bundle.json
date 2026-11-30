@@ -1,0 +1,518 @@
+{
+  "schema_version": 1,
+  "worker_id": "C",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "lecture_id": "MS-098",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_62.txt",
+  "script_git_blob_sha": "afc68d2d511c45e4c4053b642306747c8678dc93",
+  "base_main_commit": "f57d0341ba16144f9a971c2501fa84aeb22edb7f",
+  "lease_token": "C-20261130-1943-13-f649d69ee1fb",
+  "lease_claimed_at": "2026-11-30T10:43:59.354Z",
+  "lease_expires_at_at_seal": null,
+  "sealed_at": null,
+  "full_script_read": true,
+  "coverage_evidence": {
+    "source_lines": 308,
+    "existing_reviewed": [
+      {
+        "diagram_id": "MS-098-D01-editorial-v1",
+        "git_blob_sha": "98a97a0f3ca0e35d608d080a75696d6a7cf402d9",
+        "source_line_spans": [
+          [
+            21,
+            61
+          ],
+          [
+            77,
+            95
+          ]
+        ],
+        "action": "reuse",
+        "summary": "생계곤란·전사순직 사유별 처분 및 위임 유지"
+      }
+    ],
+    "new": [
+      {
+        "diagram_id": "MS-098-D02-editorial-v1",
+        "source_line_spans": [
+          [
+            99,
+            131
+          ],
+          [
+            147,
+            151
+          ]
+        ],
+        "summary": "생계곤란 판단의 기본 구조",
+        "action": "add"
+      },
+      {
+        "diagram_id": "MS-098-D03-editorial-v1",
+        "source_line_spans": [
+          [
+            133,
+            161
+          ]
+        ],
+        "summary": "부양 분류와 기준 밖의 처분",
+        "action": "add"
+      },
+      {
+        "diagram_id": "MS-098-D04-editorial-v1",
+        "source_line_spans": [
+          [
+            163,
+            177
+          ]
+        ],
+        "summary": "한 가정에서 여러 명이 해당될 때",
+        "action": "add"
+      },
+      {
+        "diagram_id": "MS-098-D05-editorial-v1",
+        "source_line_spans": [
+          [
+            29,
+            33
+          ],
+          [
+            55,
+            55
+          ],
+          [
+            179,
+            193
+          ]
+        ],
+        "summary": "전사·순직 등 가족의 범위",
+        "action": "add"
+      },
+      {
+        "diagram_id": "MS-098-D06-editorial-v1",
+        "source_line_spans": [
+          [
+            195,
+            207
+          ]
+        ],
+        "summary": "생계와 국외이주의 가족 범위",
+        "action": "add"
+      },
+      {
+        "diagram_id": "MS-098-D07-editorial-v1",
+        "source_line_spans": [
+          [
+            213,
+            241
+          ]
+        ],
+        "summary": "병역감면 신청과 심의위원회",
+        "action": "add"
+      },
+      {
+        "diagram_id": "MS-098-D08-editorial-v1",
+        "source_line_spans": [
+          [
+            231,
+            231
+          ],
+          [
+            245,
+            273
+          ]
+        ],
+        "summary": "감면원서 첨부와 처리",
+        "action": "add"
+      }
+    ],
+    "limitations": [
+      "원격 WebP 미저장. 봉인 금지.",
+      "공동이용 세부 자료·법정 입양 범위·동원 중 신청·인접 조문 비교 추가 검토 필요."
+    ]
+  },
+  "outcome": "svg_staged_local_webp_remote_pending",
+  "file_changes": [
+    {
+      "staging_path": "military-service-act/parallel/results/C/MS-098/C-20261130-1943-13/MS-098-D02-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-098/diagrams/MS-098-D02-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "199591f680fe5ee6533cbb61978ab6a879a04a60bac11267b0ec31fd8a52a81e",
+      "bytes": 3544,
+      "git_blob_sha": "af096ea9723a732c10bb556a32fa0b9af1d8b6ba"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/C/MS-098/C-20261130-1943-13/MS-098-D03-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-098/diagrams/MS-098-D03-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "9e1becab2a08933d5f7527d1e1901140a322cdc92156591317d21954307f6ea6",
+      "bytes": 3674,
+      "git_blob_sha": "08ce1d07e16561a4a3c4798f906eb96238000aab"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/C/MS-098/C-20261130-1943-13/MS-098-D04-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-098/diagrams/MS-098-D04-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "3fbdcadc353bc2a93cd2548dc199f450a7f671c7d697eb7d728e76658648a5c0",
+      "bytes": 3368,
+      "git_blob_sha": "58fedd31b67748972d1c1d08688094fa60e181ee"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/C/MS-098/C-20261130-1943-13/MS-098-D05-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-098/diagrams/MS-098-D05-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "4c53c828cd7aafc8cc294af0b9a6539c3213442b5486c71e4d71d9ac0e1bc65f",
+      "bytes": 3643,
+      "git_blob_sha": "543576b26e8d43a9b1970ae603bf5b55bb4426d0"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/C/MS-098/C-20261130-1943-13/MS-098-D06-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-098/diagrams/MS-098-D06-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "d101680c8c99ad8ca8a48d777bec1c18150e0744c4b960a6f958941332060578",
+      "bytes": 3494,
+      "git_blob_sha": "c6da3e3e4b47bb5378eb0a413e74fe22c4ada40e"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/C/MS-098/C-20261130-1943-13/MS-098-D07-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-098/diagrams/MS-098-D07-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "f8177384566fd3b83812b694715177ff62e5be8b20894a243b31de1689eae7a0",
+      "bytes": 3641,
+      "git_blob_sha": "b3940877edab5ba60a967b4409cc5a2a218ce1b4"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/C/MS-098/C-20261130-1943-13/MS-098-D08-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-098/diagrams/MS-098-D08-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "233d5f53ded8c4f85136c40704c6a9e5a5416c84206c6f701f81252d53d88465",
+      "bytes": 3698,
+      "git_blob_sha": "618eaebf397f3db86462ee671f419e453188ddf6"
+    }
+  ],
+  "pending_raster_changes": [
+    {
+      "diagram_id": "MS-098-D02-editorial-v1",
+      "staging_path": "military-service-act/parallel/results/C/MS-098/C-20261130-1943-13/MS-098-D02-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-098/diagrams/MS-098-D02-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "21dc62963c92aa39a64cf94551726a2a4b0115f90c7eff04f4b9e31ff4f44bcd",
+      "bytes": 41308,
+      "expected_git_blob_sha": "47867503633db0a041194eb0cfd8d06b7c215860",
+      "remote_verified": false
+    },
+    {
+      "diagram_id": "MS-098-D03-editorial-v1",
+      "staging_path": "military-service-act/parallel/results/C/MS-098/C-20261130-1943-13/MS-098-D03-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-098/diagrams/MS-098-D03-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "a0b68a3be2746318d6b83de37a3f9c87e0af5e7dc4524725acfaff89b9a00137",
+      "bytes": 51196,
+      "expected_git_blob_sha": "34c8df1d0286026a4c69b98aeca21137f998fc6c",
+      "remote_verified": false
+    },
+    {
+      "diagram_id": "MS-098-D04-editorial-v1",
+      "staging_path": "military-service-act/parallel/results/C/MS-098/C-20261130-1943-13/MS-098-D04-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-098/diagrams/MS-098-D04-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "bf767094d6da10c2bc283d6d4b3fb3b350a0e361b01b9bdc89c169ca54e59ba3",
+      "bytes": 46468,
+      "expected_git_blob_sha": "751f28385523e885003429a50e86e8f02a253688",
+      "remote_verified": false
+    },
+    {
+      "diagram_id": "MS-098-D05-editorial-v1",
+      "staging_path": "military-service-act/parallel/results/C/MS-098/C-20261130-1943-13/MS-098-D05-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-098/diagrams/MS-098-D05-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "312f9361dba3e5da799a2998edfe9e1401721eb5c95b37557dc7843e246a9e29",
+      "bytes": 53606,
+      "expected_git_blob_sha": "14cf3ba6500aa92f42d725effbf78c7e14d12080",
+      "remote_verified": false
+    },
+    {
+      "diagram_id": "MS-098-D06-editorial-v1",
+      "staging_path": "military-service-act/parallel/results/C/MS-098/C-20261130-1943-13/MS-098-D06-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-098/diagrams/MS-098-D06-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "bcc46b79bc9da679a47ecb05ef21e43e7b2c7b9872d64ee3720c6b478484e1f5",
+      "bytes": 46594,
+      "expected_git_blob_sha": "00ce3e312a6d470c6f4747fe911011cb68fcbdce",
+      "remote_verified": false
+    },
+    {
+      "diagram_id": "MS-098-D07-editorial-v1",
+      "staging_path": "military-service-act/parallel/results/C/MS-098/C-20261130-1943-13/MS-098-D07-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-098/diagrams/MS-098-D07-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "ac37f07a2206d54a2548b23d5dfe62a9906387be176d22dc3d4b0753efab2b61",
+      "bytes": 48452,
+      "expected_git_blob_sha": "59aeca48d42fedcd0bf39c0646fed6eff15dbe98",
+      "remote_verified": false
+    },
+    {
+      "diagram_id": "MS-098-D08-editorial-v1",
+      "staging_path": "military-service-act/parallel/results/C/MS-098/C-20261130-1943-13/MS-098-D08-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-098/diagrams/MS-098-D08-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "75919b9aad68fbaec7713d5a245c40a885e7f934548aa02f2addb6e0e59d7448",
+      "bytes": 52186,
+      "expected_git_blob_sha": "ea285bef4716c56d619c01069b6df34ffda72778",
+      "remote_verified": false
+    }
+  ],
+  "editorial_fragment": [
+    {
+      "diagram_id": "MS-098-D02-editorial-v1",
+      "title": "생계곤란 판단의 기본 구조",
+      "subtitle": "영 제130조 제1항",
+      "columns": [
+        [
+          "가족 구분 · 나이",
+          [
+            "19세 미만: 피부양자",
+            "19~59세: 부양의무자",
+            "60~64세: 자활가능자",
+            "65세 이상: 피부양자",
+            "19세 고교 이하 재학: 피부양자",
+            "가족에 본인도 포함"
+          ]
+        ],
+        [
+          "부양능력 · 재산",
+          [
+            "부양의무자 없이 피부양자만",
+            "또는 부양능력 초과 가구",
+            "남성 1명: 피부양자 3명 이상",
+            "여성 1명: 피부양자 2명 이상",
+            "두 경우 모두 재산·수입 기준 충족",
+            "재산·수입 기준: 병무청장"
+          ]
+        ]
+      ],
+      "summary": "나이·부양능력·재산 및 수입을 함께 판단",
+      "svg_path": "military-service-act/lesson-098/diagrams/MS-098-D02-editorial-v1.svg",
+      "webp_path": "military-service-act/lesson-098/diagrams/MS-098-D02-editorial-v1.webp",
+      "local_webp_sha256": "21dc62963c92aa39a64cf94551726a2a4b0115f90c7eff04f4b9e31ff4f44bcd",
+      "local_webp_bytes": 41308
+    },
+    {
+      "diagram_id": "MS-098-D03-editorial-v1",
+      "title": "부양 분류와 기준 밖의 처분",
+      "subtitle": "영 제130조 제1항 제5호~제7호 · 제2항",
+      "columns": [
+        [
+          "치료·복무 상태",
+          [
+            "부양의무자 또는 자활가능자",
+            "질병·심신장애로 6개월 이상 치료",
+            "근로능력 기준 미달 인정: 피부양자",
+            "상근예비역·사회복무요원: 피부양자",
+            "현역병·대체복무요원: 자활가능자",
+            "해당 통지 수령자도 포함"
+          ]
+        ],
+        [
+          "사실상 생계곤란",
+          [
+            "정해진 기준에 맞지 않아도",
+            "사실상 생계유지 불가능 인정 시",
+            "지방병무청장이 사실 확인 후",
+            "전시근로역 편입 또는",
+            "대체복무요원 소집 면제·해제 가능",
+            "예외 처분 기준: 병무청장"
+          ]
+        ]
+      ],
+      "summary": "6개월 이상 치료와 근로능력 기준 미달을 함께 확인",
+      "svg_path": "military-service-act/lesson-098/diagrams/MS-098-D03-editorial-v1.svg",
+      "webp_path": "military-service-act/lesson-098/diagrams/MS-098-D03-editorial-v1.webp",
+      "local_webp_sha256": "a0b68a3be2746318d6b83de37a3f9c87e0af5e7dc4524725acfaff89b9a00137",
+      "local_webp_bytes": 51196
+    },
+    {
+      "diagram_id": "MS-098-D04-editorial-v1",
+      "title": "한 가정에서 여러 명이 해당될 때",
+      "subtitle": "영 제130조 제3항",
+      "columns": [
+        [
+          "입영·소집 대상자와 복무자",
+          [
+            "가족 중 대상자 1명 + 복무자 1명",
+            "복무자의 남은 기간 6개월 미만",
+            "→ 복무 중인 사람에게 감면 처분",
+            "남은 기간 6개월 이상",
+            "→ 가족이 원하는 1명에게 처분"
+          ]
+        ],
+        [
+          "2명 이상 동시에 복무",
+          [
+            "원칙: 가족이 원하는 1명",
+            "단, 남은 기간 6개월 미만인",
+            "사람이 있으면 그 사람에게 처분",
+            "적용: 현역병·보충역·대체역",
+            "생계곤란 사유에 해당하는 경우"
+          ]
+        ]
+      ],
+      "summary": "6개월 미만인 복무자가 우선 · 6개월 이상은 가족 선택",
+      "svg_path": "military-service-act/lesson-098/diagrams/MS-098-D04-editorial-v1.svg",
+      "webp_path": "military-service-act/lesson-098/diagrams/MS-098-D04-editorial-v1.webp",
+      "local_webp_sha256": "bf767094d6da10c2bc283d6d4b3fb3b350a0e361b01b9bdc89c169ca54e59ba3",
+      "local_webp_bytes": 46468
+    },
+    {
+      "diagram_id": "MS-098-D05-editorial-v1",
+      "title": "전사·순직 등 가족의 범위",
+      "subtitle": "영 제130조 제4항 · 법 제62조 제1항 제2호",
+      "columns": [
+        [
+          "대상 관계와 입양",
+          [
+            "부모·배우자·형제자매 중",
+            "전사·순직 또는 전상·공상 장애인",
+            "현역병입영 대상자 1명",
+            "원하면 보충역 처분 가능",
+            "양자: 13세 이전 입양",
+            "친양자 등 법정 입양 요건"
+          ]
+        ],
+        [
+          "전사·순직·장애인 4갈래",
+          [
+            "① 전몰군경·순직군인 등",
+            "② 예비역·보충역·전시근로역·대체역",
+            "소집 또는 동원 중 해당자",
+            "③ 전환복무 중 의무소방·의무경찰",
+            "④ 전환복무 중 경비교도",
+            "전상·공상: 상이 정도 6급 이상"
+          ]
+        ]
+      ],
+      "summary": "13세 이전은 입양 시점 · 6급 이상은 상이 정도",
+      "svg_path": "military-service-act/lesson-098/diagrams/MS-098-D05-editorial-v1.svg",
+      "webp_path": "military-service-act/lesson-098/diagrams/MS-098-D05-editorial-v1.webp",
+      "local_webp_sha256": "312f9361dba3e5da799a2998edfe9e1401721eb5c95b37557dc7843e246a9e29",
+      "local_webp_bytes": 53606
+    },
+    {
+      "diagram_id": "MS-098-D06-editorial-v1",
+      "title": "생계와 국외이주의 가족 범위",
+      "subtitle": "영 제131조",
+      "columns": [
+        [
+          "생계곤란 가족",
+          [
+            "부모·배우자·직계비속",
+            "미혼의 형제자매",
+            "사실상 생계를 같이하면 생모 등",
+            "부모·배우자의 직계존속 포함",
+            "기혼 형제자매와 배우자·직계비속 등",
+            "생계 동일 판단 기준: 병무청장"
+          ]
+        ],
+        [
+          "국외이주 가족",
+          [
+            "등록부의 부모(양부모 포함)",
+            "배우자·직계비속",
+            "제외 ① 혼인 중·혼인했던 복무자의 부모",
+            "② 양자인 복무자의 친생부모",
+            "③ 이혼한 부모 중 함께 이주하지 않는 자"
+          ]
+        ]
+      ],
+      "summary": "생계 사유는 실제 공동생계 · 이주 사유는 등록부와 제외 조건",
+      "svg_path": "military-service-act/lesson-098/diagrams/MS-098-D06-editorial-v1.svg",
+      "webp_path": "military-service-act/lesson-098/diagrams/MS-098-D06-editorial-v1.webp",
+      "local_webp_sha256": "bcc46b79bc9da679a47ecb05ef21e43e7b2c7b9872d64ee3720c6b478484e1f5",
+      "local_webp_bytes": 46594
+    },
+    {
+      "diagram_id": "MS-098-D07-editorial-v1",
+      "title": "병역감면 신청과 심의위원회",
+      "subtitle": "영 제132조 · 제130조의2",
+      "columns": [
+        [
+          "신청 시기와 접수",
+          [
+            "지방병무청장에게 감면원서 제출",
+            "현역: 통지 후~입영일 5일 전",
+            "대체: 통지 후~소집일 5일 전",
+            "보충역: 병역판정검사 다음 해부터",
+            "가족관계·재산·수입 확인",
+            "관련 기관에 자료 확인 협조"
+          ]
+        ],
+        [
+          "생계곤란 심의위원회",
+          [
+            "지방병무청·병무지청에 설치",
+            "위원장 포함 10명 이내",
+            "위원장: 병역판정관·담당 과장급",
+            "지방병무청장·병무지청장이 지명",
+            "위원: 과장급·담당 6급 또는 7급 등",
+            "구성·운영 세부: 병무청장"
+          ]
+        ]
+      ],
+      "summary": "입영·소집 5일 전 · 위원장 포함 10명 이내",
+      "svg_path": "military-service-act/lesson-098/diagrams/MS-098-D07-editorial-v1.svg",
+      "webp_path": "military-service-act/lesson-098/diagrams/MS-098-D07-editorial-v1.webp",
+      "local_webp_sha256": "ac37f07a2206d54a2548b23d5dfe62a9906387be176d22dc3d4b0753efab2b61",
+      "local_webp_bytes": 48452
+    },
+    {
+      "diagram_id": "MS-098-D08-editorial-v1",
+      "title": "감면원서 첨부와 처리",
+      "subtitle": "영 제132조 제3항 · 규칙 제88조~제90조",
+      "columns": [
+        [
+          "생계곤란 서류",
+          [
+            "제108호 신청서 + 제공동의서 1부",
+            "가사상황 신고서 1부",
+            "제적 등본: 가족 증명 불가 시 1부",
+            "병무용진단서: 가족 노동력 상실 시",
+            "기타 필요한 서류 각 1부",
+            "공동이용 확인 · 해당 서류 미동의 시 첨부"
+          ]
+        ],
+        [
+          "전사·순직 등과 공통 처리",
+          [
+            "보충역 편입원서·전사·전상 사실확인서",
+            "요청받은 보훈관서장은 발급해야 함",
+            "제108호 신청서 + 조건부 제적 등본",
+            "가족관계·국가유공자 증명 공동이용",
+            "지방병무청장: 처리부에 기재",
+            "감면 여부 결정 후 처리결과 정리"
+          ]
+        ]
+      ],
+      "summary": "사유에 맞는 서류와 처리부를 구별",
+      "svg_path": "military-service-act/lesson-098/diagrams/MS-098-D08-editorial-v1.svg",
+      "webp_path": "military-service-act/lesson-098/diagrams/MS-098-D08-editorial-v1.webp",
+      "local_webp_sha256": "75919b9aad68fbaec7713d5a245c40a885e7f934548aa02f2addb6e0e59d7448",
+      "local_webp_bytes": 52186
+    }
+  ],
+  "visual_qa": {
+    "status": "local_render_reviewed",
+    "size": [
+      1600,
+      1120
+    ],
+    "lossless_pixel_match": true,
+    "renderer": "Inkscape + Pillow",
+    "text_width_check": "Noto Sans CJK font measured; all within columns",
+    "contact_sheet_review": "800×560 축소본 및 텍스트 폭 검토; 한글 줄바꿈 없음",
+    "remote_webp_verified": false
+  },
+  "ready_to_integrate": false
+}
