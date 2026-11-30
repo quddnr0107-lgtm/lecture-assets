@@ -1,0 +1,152 @@
+{
+  "schema_version": 1,
+  "worker_id": "D",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "lecture_id": "MS-136",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_81의3.txt",
+  "script_git_blob_sha": "994349aca94ad968835f66ff6a1afd2649fba541",
+  "script_sha256": "ab62d96bdbf3cff0c901631ceabb4d4f73b2e444e3262f7f0d6a0f49b675b61c",
+  "base_main_commit": "1313acf1f78acfc4d44d39b4eaf92fe072568bdb",
+  "lease_token": "D-20261130T2345Z-recovery24-798d2bae3ba7",
+  "lease_claimed_at": "2026-11-30T23:47:01.560Z",
+  "checkpoint_at": "2026-11-30T23:57:24.023Z",
+  "full_script_read": true,
+  "script_line_count": 129,
+  "existing_diagram_ids": [
+    "MS-136-D01-editorial-v1"
+  ],
+  "coverage_evidence": [
+    {
+      "source_lines": [
+        [
+          39,
+          57
+        ],
+        [
+          95,
+          124
+        ]
+      ],
+      "topic": "금지 정보의 결정과 제보 처리",
+      "proposed_diagram_id": "MS-136-D02-editorial-v1"
+    }
+  ],
+  "outcome": "local_raster_reviewed_remote_webp_pending",
+  "file_changes": [
+    {
+      "staging_path": "military-service-act/parallel/results/D/MS-136/D-20261130T2345Z-recovery24/MS-136-D02-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-136/diagrams/MS-136-D02-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "da034ed9114bf766c0f5ff90d5350837c06874494c30799ac8adf6a5abd128c2",
+      "bytes": 5919,
+      "git_blob_sha": "ef956c4784c28ba7cb19b44b6034c354b9e9d10d",
+      "remote_verified": true,
+      "local_render_verified": true
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/D/MS-136/D-20261130T2345Z-recovery24/MS-136-D02-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-136/diagrams/MS-136-D02-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "c035822578099ea21af88b18bdbe7ce289c165c958d19b54b8e80b7517927227",
+      "bytes": 41460,
+      "remote_verified": false,
+      "local_render_verified": true
+    }
+  ],
+  "editorial_fragment": [
+    {
+      "lecture_id": "MS-136",
+      "diagram_id": "MS-136-D02-editorial-v1",
+      "total": 2,
+      "title": "금지 정보의 결정과 제보 처리",
+      "subtitle": "본법과 시행령의 제2항을 구별",
+      "layout": "compare",
+      "source_keys": [
+        "병역법|본법|81의3"
+      ],
+      "sections": [
+        {
+          "heading": "금지 정보 종류",
+          "items": [
+            {
+              "label": "결정 기준",
+              "text": "대통령령으로 정함",
+              "ref": "법 제81조의3제2항"
+            },
+            {
+              "label": "시험 구별",
+              "text": "국방부령 또는 병무청장이 정하는 것이 아님",
+              "ref": "원고 비교"
+            }
+          ]
+        },
+        {
+          "heading": "제보와 처리",
+          "items": [
+            {
+              "label": "결정 주체",
+              "text": "병무청장이 정함",
+              "ref": "영 제162조제2항"
+            },
+            {
+              "label": "대상",
+              "text": "시행령 제162조제1항의 금지 정보에 관한 제보와 처리",
+              "ref": "영 제162조제2항"
+            }
+          ]
+        }
+      ],
+      "script_line_spans": [
+        [
+          39,
+          57
+        ],
+        [
+          95,
+          124
+        ]
+      ]
+    }
+  ],
+  "visual_qa": {
+    "status": "local_raster_reviewed_remote_webp_pending",
+    "reviewed_at": "2026-11-30T23:57:24.023Z",
+    "tool": "Inkscape + Pillow lossless VP8L; 1600×1120 original, 800×560 visual inspection",
+    "dimensions": [
+      1600,
+      1120
+    ],
+    "local_lossless_webp": true,
+    "pixel_match": true,
+    "contact_sheet_reviewed": true,
+    "files": [
+      {
+        "diagram_id": "MS-136-D02-editorial-v1",
+        "svg_sha256": "da034ed9114bf766c0f5ff90d5350837c06874494c30799ac8adf6a5abd128c2",
+        "svg_git_blob_sha": "ef956c4784c28ba7cb19b44b6034c354b9e9d10d",
+        "local_webp_sha256": "c035822578099ea21af88b18bdbe7ce289c165c958d19b54b8e80b7517927227",
+        "local_webp_bytes": 41460,
+        "canvas": [
+          1600,
+          1120
+        ],
+        "lossless_vp8l": true,
+        "decoded_pixels_match_render": true,
+        "visual_check": "800×560 actual decoded WebP inspection: no visible clipping or overlap; body readable",
+        "remote_webp_staged": false,
+        "prior_webp_byte_match": true
+      }
+    ],
+    "corrections": [],
+    "provenance": "Original SVG exact SHA-256 reconstructed and rerendered; unchanged WebP bytes matched historic SHA; corrected SVG Git blob verified. Each decoded WebP pixel-identical to Inkscape RGB render. Remote WebP still pending."
+  },
+  "ready_to_integrate": false,
+  "lease_expires_at_at_checkpoint": "2026-12-01T00:42:24.023Z",
+  "previous_draft_path": "military-service-act/parallel/results/D/MS-136/D-20261129T1143Z-run03/draft.json",
+  "previous_draft_git_blob_sha": "cc1f7e32c44df5df80a163b3dbaf42e3ce410ea5",
+  "full_script_fetched": true,
+  "state": "verified_input_waiting_for_coordinator_transport"
+}

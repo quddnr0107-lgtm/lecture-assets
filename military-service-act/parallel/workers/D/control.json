@@ -6,8 +6,8 @@
   "owner_run_id": "D-20261130T2345Z-recovery24",
   "lease_token": "D-20261130T2345Z-recovery24-798d2bae3ba7",
   "claimed_at": "2026-11-30T23:47:01.560Z",
-  "heartbeat_at": "2026-11-30T23:48:06.437Z",
-  "expires_at": "2026-12-01T00:33:06.437Z",
+  "heartbeat_at": "2026-11-30T23:57:24.023Z",
+  "expires_at": "2026-12-01T00:42:24.023Z",
   "claimed_lecture_ids": [
     "MS-136",
     "MS-142",
@@ -224,23 +224,27 @@
     },
     {
       "lecture_id": "MS-136",
-      "path": "military-service-act/parallel/results/D/MS-136/D-20261129T1143Z-run03/draft.json",
-      "state": "local_render_reviewed_remote_webp_pending"
+      "path": "military-service-act/parallel/results/D/MS-136/D-20261130T2345Z-recovery24/draft.json",
+      "state": "verified_input_waiting_for_coordinator_transport",
+      "previous_path": "military-service-act/parallel/results/D/MS-136/D-20261129T1143Z-run03/draft.json"
     },
     {
       "lecture_id": "MS-146",
-      "path": "military-service-act/parallel/results/D/MS-146/D-20261129T1143Z-run03/draft.json",
-      "state": "local_render_reviewed_remote_webp_pending"
+      "path": "military-service-act/parallel/results/D/MS-146/D-20261130T2345Z-recovery24/draft.json",
+      "state": "verified_input_waiting_for_coordinator_transport",
+      "previous_path": "military-service-act/parallel/results/D/MS-146/D-20261129T1143Z-run03/draft.json"
     },
     {
       "lecture_id": "MS-162",
-      "path": "military-service-act/parallel/results/D/MS-162/D-20261129T1143Z-run03/draft.json",
-      "state": "local_render_reviewed_remote_webp_pending"
+      "path": "military-service-act/parallel/results/D/MS-162/D-20261130T2345Z-recovery24/draft.json",
+      "state": "verified_input_waiting_for_coordinator_transport",
+      "previous_path": "military-service-act/parallel/results/D/MS-162/D-20261129T1143Z-run03/draft.json"
     },
     {
       "lecture_id": "MS-142",
-      "path": "military-service-act/parallel/results/D/MS-142/D-20261129T1143Z-run03/draft.json",
-      "state": "local_render_reviewed_remote_webp_pending"
+      "path": "military-service-act/parallel/results/D/MS-142/D-20261130T2345Z-recovery24/draft.json",
+      "state": "verified_input_waiting_for_coordinator_transport",
+      "previous_path": "military-service-act/parallel/results/D/MS-142/D-20261129T1143Z-run03/draft.json"
     },
     {
       "lecture_id": "MS-129",
@@ -339,24 +343,42 @@
   ],
   "last_released_at": "2026-11-30T22:59:19.005Z",
   "last_run_checkpoint": {
-    "run_id": "D-20261130T2250Z-seal23",
-    "status": "handoff_complete",
-    "timestamp": "2026-11-30T22:59:19.005Z",
+    "run_id": "D-20261130T2345Z-recovery24",
+    "status": "raster_request_handoff",
+    "timestamp": "2026-11-30T23:57:24.023Z",
     "source_lectures": 4,
-    "source_lines": 882,
-    "new_visual_reviews": 12,
-    "existing_visual_reviews": 11,
-    "new_ready_diagrams": 9,
-    "new_ready_lectures": [
-      "MS-138",
-      "MS-140",
-      "MS-141"
+    "source_lines": 442,
+    "local_pixel_verified": 12,
+    "local_content_corrections": 3,
+    "remote_webp_stored": 0,
+    "ready_new": 0,
+    "details": [
+      {
+        "id": "MS-136",
+        "lines": 129,
+        "images": 1,
+        "corrections": 0
+      },
+      {
+        "id": "MS-142",
+        "lines": 133,
+        "images": 5,
+        "corrections": 2
+      },
+      {
+        "id": "MS-146",
+        "lines": 90,
+        "images": 3,
+        "corrections": 0
+      },
+      {
+        "id": "MS-162",
+        "lines": 90,
+        "images": 3,
+        "corrections": 1
+      }
     ],
-    "full_ready_lectures": [
-      "MS-140"
-    ],
-    "revision_review_path": "military-service-act/parallel/results/D/MS-164/D-20261130T2250Z-seal23/qa-review.json",
-    "notes": "A 통합 대기. 138 D03, 141 D02/D06/D09, 164 D04 교정. 기존 ready 파일 재제작 금지."
+    "notes": "4개 강의 12장 실제 로컬 무손실 재렌더·검수, 3장 조건 보완. A 공용 렌더러 단일 슬롯 인계. 원격 WebP 후 실제 재검수·봉인 필요."
   },
   "raster_transport_handoff": {
     "request_id": "D-20261130T1245Z-raster-pilot13",
@@ -415,32 +437,40 @@
     "review_run_id": "D-20261130T2250Z-seal23"
   },
   "latest_preflight": {
-    "checked_at": "2026-11-30T21:45:43.923Z",
+    "checked_at": "2026-11-30T23:57:24.023Z",
     "lecture_ids": [
-      "MS-138",
-      "MS-140",
-      "MS-141",
-      "MS-164"
+      "MS-136",
+      "MS-142",
+      "MS-146",
+      "MS-162"
     ],
     "images": 12,
     "status": "waiting_for_A_coordinator_single_slot",
-    "deferred": [
-      {
-        "lecture_id": "MS-136/MS-142/MS-146/MS-162",
-        "reason": "Legacy evidence lacks explicit decoded-pixel equality; fresh rerender/review needed."
-      },
-      {
-        "lecture_id": "MS-134",
-        "reason": "D04/D06/D07 semantic correction required; sealed partial must not be duplicated."
-      }
-    ],
-    "base_main_commit": "0f22c8a43ccf2f389c890206530b622f87a6b8a5",
-    "source_lines_retrieved": 882,
+    "base_main_commit": "1313acf1f78acfc4d44d39b4eaf92fe072568bdb",
     "source_blobs_verified": 4,
-    "svg_blobs_verified": 12,
     "target_before_blobs_verified": 24,
-    "existing_visual_evidence_reused": true,
-    "new_remote_render": false,
-    "reason": "Previous lease expired before dispatch. Existing four verified checkpoints preserved without regeneration."
+    "local_pixel_match_verified": 12,
+    "corrected_svg": 3,
+    "remote_webp_verified": 0
+  },
+  "raster_dispatch_request": {
+    "schema_version": 1,
+    "request_id": "D-20261130T2345Z-recovery24-transport",
+    "worker_id": "D",
+    "branch": "work/ms-exam80-d-20261129",
+    "lease_token": "D-20261130T2345Z-recovery24-798d2bae3ba7",
+    "epoch": "exam80-ms-parallel-v1-20261129",
+    "generation": 2,
+    "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+    "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+    "checkpoint_paths": [
+      "military-service-act/parallel/results/D/MS-136/D-20261130T2345Z-recovery24/draft.json",
+      "military-service-act/parallel/results/D/MS-142/D-20261130T2345Z-recovery24/draft.json",
+      "military-service-act/parallel/results/D/MS-146/D-20261130T2345Z-recovery24/draft.json",
+      "military-service-act/parallel/results/D/MS-162/D-20261130T2345Z-recovery24/draft.json"
+    ],
+    "status": "waiting_for_A_coordinator_single_slot",
+    "requested_at": "2026-11-30T23:57:24.023Z",
+    "approval_required": false
   }
 }
