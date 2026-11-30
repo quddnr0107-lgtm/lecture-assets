@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
   "generation": "dr-exam80-parallel-20261129-v1",
-  "state": "idle",
-  "owner_run_id": null,
-  "lease_expires_at": null,
+  "state": "claimed",
+  "owner_run_id": "dr-20261130-1424-bc-finalqa",
+  "lease_expires_at": "2026-11-30T16:35:00+09:00",
   "current_batch_ids": [
     "B/dr-b-20261130-1424-09",
     "C/dr-c-20261130-1424-10"
   ],
-  "last_checkpoint": "dr-20261130-1424-bc-render: two isolated sequential role batches accepted for canonical render; five previews passed, final QA pending; remaining reviews six",
-  "claimed_at": "2026-11-30T14:24:16+09:00",
+  "last_checkpoint": "final QA against published render 46360966844; five actual images inspected; 15 files hashed",
+  "claimed_at": "2026-11-30T14:35:00+09:00",
   "released_at": "2026-11-30T14:24:16+09:00",
-  "heartbeat_at": "2026-11-30T14:24:16+09:00"
+  "heartbeat_at": "2026-11-30T14:35:00+09:00"
 }
