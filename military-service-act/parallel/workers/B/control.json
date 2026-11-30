@@ -6,8 +6,8 @@
   "owner_run_id": "B-20261130T0850-coverage",
   "lease_token": "B-20261130T0850-coverage-v1",
   "claimed_at": "2026-11-30T08:50:01.636Z",
-  "heartbeat_at": "2026-11-30T08:50:01.636Z",
-  "expires_at": "2026-11-30T09:35:01.636Z",
+  "heartbeat_at": "2026-11-30T08:59:29.737Z",
+  "expires_at": "2026-11-30T09:44:29.737Z",
   "claimed_lecture_ids": [
     "MS-044",
     "MS-066",
@@ -226,26 +226,62 @@
         "d872d0788f956f448025ee77f139e4ef6c8d4a0a",
         "c6e81e19b8825b3ca693e0c97cc41190d7af7f39"
       ]
+    },
+    {
+      "lecture_id": "MS-044",
+      "path": "military-service-act/parallel/results/B/MS-044/B-20261130T0850-coverage/draft.json",
+      "status": "in_progress",
+      "svg_git_blob_shas": [
+        "3ae5f821249e193205cf1fa041b94d8525166faa",
+        "cf6a4b97d569a2feb1a92cf5baf7bd1b96f1772c",
+        "39eee39b41ced7ecc1bf7a2e841d34205fd34cdf",
+        "4779211c392d0d7183546b0918d4466606d7f784",
+        "87eb004ff0a0017c6a406061b8bbae615bba94fa"
+      ],
+      "webp_git_blob_shas": [
+        "6f450944a822afb03604a4ba6f9ece72a0af3c4d",
+        "953bde09587466e6f97dbe802b3497e7fb94b805",
+        "8f7a28d6a7a998835d9ae9add6c38290291ef7c2",
+        "080dd5bdbc300685b7694a0273ae83be4df68ec0",
+        "bf9b66c50b383688ad4e3af3189c99129ddc923c"
+      ]
+    },
+    {
+      "lecture_id": "MS-066",
+      "path": "military-service-act/parallel/results/B/MS-066/B-20261130T0850-coverage/draft.json",
+      "status": "in_progress",
+      "svg_git_blob_shas": [
+        "ff68ea1226372d1a0475b49f193495ede7fa9d25"
+      ],
+      "webp_git_blob_shas": [
+        "87bb725d2866c1d523f91fa3f54a4769b8d0651f"
+      ]
+    },
+    {
+      "lecture_id": "MS-067",
+      "path": "military-service-act/parallel/results/B/MS-067/B-20261130T0850-coverage/draft.json",
+      "status": "in_progress",
+      "svg_git_blob_shas": [
+        "05047b38f457838ac3f86b8ec86030b3fb53acf6"
+      ],
+      "webp_git_blob_shas": [
+        "14262fe5031bbc52fc8640e4b0a6cca1496642ca"
+      ]
     }
   ],
   "last_run_summary": {
     "source_reviewed": [
-      "MS-043",
-      "MS-047"
+      "MS-044",
+      "MS-066",
+      "MS-067"
     ],
-    "staged_svg_count": 4,
-    "local_lossless_webp_count": 4,
+    "staged_svg_count": 7,
+    "local_lossless_webp_count": 7,
     "remote_webp_count": 0,
     "new_ready_bundle_count": 0,
     "approval_requests": 0,
-    "blocker": "Direct git DNS resolution failed; original binary transfer between render environment and connector not yet verified.",
-    "verified_remote_svg_count": 4,
-    "main_completed_B": 4,
-    "main_completed_all": 26,
-    "approval_request_id": null,
     "additional_approval_required": false,
-    "verified_staging_commit": "d445fc80e6d2ddb09f2d46e929109a114940529b",
-    "coordinator_handoff": "SVG and evidence saved; no sealed bundle. Direct Git DNS failure and missing remote WebP require technical transport resolution, not duplicate authorization."
+    "blocker": "git DNS failure; local WebP byte transfer to connector remains unverified"
   },
   "released_at": "2026-11-30T07:56:26.284Z"
 }

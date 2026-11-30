@@ -1,0 +1,157 @@
+{
+  "schema_version": 1,
+  "worker_id": "B",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "lecture_id": "MS-067",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_34의7.txt",
+  "script_git_blob_sha": "3120ab96a2711aff69c7b23097bf864f3052e677",
+  "base_main_commit": "fe8a3c2a251e88c0d10f536827178e192a077eb5",
+  "lease_token": "B-20261130T0850-coverage-v1",
+  "lease_claimed_at": "2026-11-30T08:50:01.636Z",
+  "checkpoint_at": "2026-11-30T08:59:29.737Z",
+  "full_script_read": true,
+  "script_line_count": 164,
+  "coverage_evidence": {
+    "existing_diagram_ids": [
+      "MS-067-D01-editorial-v1"
+    ],
+    "retained": [
+      "MS-067-D01-editorial-v1"
+    ],
+    "existing_support": [
+      {
+        "id": "MS-067-D01-editorial-v1",
+        "spans": [
+          [
+            19,
+            39
+          ],
+          [
+            45,
+            77
+          ],
+          [
+            83,
+            123
+          ]
+        ]
+      }
+    ],
+    "supplements": [
+      {
+        "diagram_id": "MS-067-D02-editorial-v1",
+        "source_line_spans": [
+          [
+            19,
+            77
+          ],
+          [
+            101,
+            135
+          ]
+        ]
+      }
+    ],
+    "remaining_review": "Remote WebP delivery and final manifest verification required. Not sealed."
+  },
+  "outcome": "added_missing",
+  "file_changes": [
+    {
+      "staging_path": "military-service-act/parallel/results/B/MS-067/B-20261130T0850-coverage/MS-067-D02-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-067/diagrams/MS-067-D02-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "2fce1d5e94bc7316d1b11431a2d67f77a819fc3b66f41b9403d121f0ed461c90",
+      "after_git_blob_sha": "05047b38f457838ac3f86b8ec86030b3fb53acf6",
+      "bytes": 4212,
+      "remote_verified": true,
+      "storage_status": "blob_created"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/B/MS-067/B-20261130T0850-coverage/MS-067-D02-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-067/diagrams/MS-067-D02-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "cebecce7347a8368588a862346c807fb39348e59c6798a971dfacd3668986ceb",
+      "after_git_blob_sha": "14262fe5031bbc52fc8640e4b0a6cca1496642ca",
+      "bytes": 57436,
+      "remote_verified": false,
+      "storage_status": "local_only"
+    }
+  ],
+  "editorial_fragment": [
+    {
+      "diagram_id": "MS-067-D02-editorial-v1",
+      "title": "공중방역수의사 편입 대상 세 가지",
+      "subtitle": "병역법 제34조의7 · 제58조·제55조 비교",
+      "groups": [
+        [
+          "제1호 · 현역장교 지원",
+          [
+            "현역병입영 대상자",
+            "제58조제1항제4호",
+            "수의 분야 현역장교 편입 지원",
+            "편입되지 않은 사람"
+          ]
+        ],
+        [
+          "제2호 · 수의사관후보생",
+          [
+            "제58조제2항제4호",
+            "수의사관후보생 병적에 편입",
+            "수의 분야 현역장교 병적에",
+            "편입되지 않은 사람"
+          ]
+        ],
+        [
+          "제3호 · 보충역",
+          [
+            "수의사 자격이 있는 사람",
+            "사회복무요원 소집 대상 보충역",
+            "세 대상 모두 본인 희망 필요",
+            "병무청장이 편입할 수 있음"
+          ]
+        ],
+        [
+          "교육 주체와 위임",
+          [
+            "병무청장이 제55조 군사교육소집",
+            "복무기간에 산입하지 않음",
+            "승선근무예비역은 교육기간 산입",
+            "편입·복무 등에 필요한 사항: 대통령령"
+          ]
+        ]
+      ],
+      "takeaway": "수의 분야는 제58조제1항·제2항 모두 제4호이다.",
+      "source_line_spans": [
+        [
+          19,
+          77
+        ],
+        [
+          101,
+          135
+        ]
+      ]
+    }
+  ],
+  "visual_qa": {
+    "dimensions": [
+      1600,
+      1120
+    ],
+    "local_lossless_webp": true,
+    "pixel_match": true,
+    "text_width_check": "pass",
+    "contact_sheet_review": "pass",
+    "remote_webp": false
+  },
+  "status": "in_progress",
+  "ready_to_integrate": false,
+  "approval": {
+    "request_id": null,
+    "additional_approval_required": false,
+    "reason": "Already authorized B scope; binary transfer is technical."
+  }
+}
