@@ -3,7 +3,7 @@
   "subject": "defense-directives",
   "subject_name": "훈령",
   "created_at": "2026-11-27T10:25:00+09:00",
-  "updated_at": "2026-11-30T08:30:42.209Z",
+  "updated_at": "2026-11-30T09:31:00Z",
   "purpose": "제80회 기존 강의 스크립트 78편에 도식을 맞추고, 스크립트에 있는 학습 목적 중 필요한 내용만 보강한다.",
   "baseline": {
     "status": "files_completed",
@@ -66,7 +66,20 @@
     ]
   },
   "state": {
-    "active_run": null,
+    "active_run": {
+      "id": "dr-20261130-1828-b-render",
+      "status": "running",
+      "claimed_at": "2026-11-30T09:31:00Z",
+      "lease_expires_at": "2026-11-30T11:31:00Z",
+      "worker_slots_used": 0,
+      "role_execution_max_concurrency": 1,
+      "lesson_ids": [
+        "DR-057"
+      ],
+      "production_job_ids": [
+        "DR-057-D14-parallel-1828-b"
+      ]
+    },
     "last_successful_run": {
       "id": "dr-20261130-1724-coordinator",
       "status": "visual_checkpoint_completed_with_followup",
@@ -113,9 +126,9 @@
       "visual_review": "3 rendered PNGs visually checked: no clipping or overlap"
     },
     "production_jobs_queued": 0,
-    "production_jobs_qa": 1,
+    "production_jobs_qa": 0,
     "production_jobs_completed": 286,
-    "production_jobs_running": 0,
+    "production_jobs_running": 1,
     "full_audit": {
       "id": "dr-full-audit-20261128",
       "status": "in_progress",
@@ -20941,7 +20954,7 @@
           ]
         }
       ],
-      "status": "qa",
+      "status": "superseded",
       "claimed_by": null,
       "claimed_at": null,
       "lease_expires_at": null,
@@ -20968,7 +20981,8 @@
       "content_review": "held_condition_missing",
       "webp_git_blob": "658eb4ad01bd6fde76c286c41642632533bca48a",
       "review_record": "defense-directives/diagrams/reviews/dr-20261130-1724-b-finalqa.json",
-      "hold_reason": "제4항제1호의 Ⅰ형 미참석(빠진 뒤) 선행조건 누락. '추가훈련 없으면 Ⅱ형 참석'만 표기하면 Ⅰ형 이수자도 해당하는 것으로 읽힐 수 있음. 원고 173행 근거로 해당 조건을 명시하는 B 소유 follow-up 1장 필요."
+      "hold_reason": "제4항제1호의 Ⅰ형 미참석(빠진 뒤) 선행조건 누락. '추가훈련 없으면 Ⅱ형 참석'만 표기하면 Ⅰ형 이수자도 해당하는 것으로 읽힐 수 있음. 원고 173행 근거로 해당 조건을 명시하는 B 소유 follow-up 1장 필요.",
+      "superseded_by": "DR-057-D14-parallel-1828-b"
     },
     {
       "id": "DR-057-D15-parallel-1621-b",
@@ -21023,6 +21037,37 @@
       "webp_git_blob": "db065e559c1113a949abf531b9ee04d29a6765b0",
       "review_record": "defense-directives/diagrams/reviews/dr-20261130-1724-b-finalqa.json",
       "completed_at": "2026-11-30T08:30:42.209Z"
+    },
+    {
+      "id": "DR-057-D14-parallel-1828-b",
+      "lesson_id": "DR-057",
+      "type": "script_alignment_revision",
+      "diagram_id": "DR-057-D14",
+      "learning_objective": "Ⅱ형 간부·공군 병의 참석 조건과 실시·행정",
+      "script_ref": "DR-057",
+      "script_section": "173,175",
+      "script_sha256": "1f0481d9cee437ba98d3d72508f5d33a7206185a6cea9cc82b2a6c1c7808f81c",
+      "design_version": "editorial-v1",
+      "deduplication_key": "DR-057|1f0481d9cee437ba98d3d72508f5d33a7206185a6cea9cc82b2a6c1c7808f81c|173,175|Ⅱ형 간부·공군 병의 참석 조건과 실시·행정|editorial-v1",
+      "evidence": [
+        {
+          "source_path": "docs/merged-lectures/훈령/본훈_2-13.txt",
+          "source_git_blob": "ffc96c8e4216b282083166576b224cc1e7e1a741",
+          "source_sha256": "1f0481d9cee437ba98d3d72508f5d33a7206185a6cea9cc82b2a6c1c7808f81c",
+          "line_numbers": [
+            173,
+            175
+          ]
+        }
+      ],
+      "status": "running",
+      "claimed_by": "dr-20261130-1828-b-render",
+      "claimed_at": "2026-11-30T09:31:00Z",
+      "lease_expires_at": "2026-11-30T11:31:00Z",
+      "outputs": [],
+      "supersedes": "DR-057-D14-parallel-1621-b",
+      "candidate_commit": "9cf03157baf0a5f8740b935f80572493f9daf8d0",
+      "candidate_blob": "bdad4c6092dbfab7b94df6d88aa19ca1cfe6b8df"
     }
   ],
   "runs": [
