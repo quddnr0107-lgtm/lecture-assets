@@ -1,0 +1,209 @@
+{
+  "schema_version": 1,
+  "worker_id": "B",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "lecture_id": "MS-050",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_31의6.txt",
+  "script_git_blob_sha": "bc7630348d55c58fe0abd05556057c216b4dc925",
+  "base_main_commit": "f97f3d9b495cd8be0dafeb38b0a815c1adf04df6",
+  "lease_token": "B-20261130T214937Z-raster-preflight-v1",
+  "lease_claimed_at": "2026-11-30T21:49:37.918Z",
+  "checkpoint_at": "2026-11-30T21:52:34.852Z",
+  "full_script_read": true,
+  "script_line_count": 177,
+  "coverage_evidence": {
+    "existing_diagram_ids": [
+      "MS-050-D01-editorial-v1",
+      "MS-050-D02-editorial-v1",
+      "MS-050-D03-editorial-v1",
+      "MS-050-D04-editorial-v1"
+    ],
+    "retained": [
+      "MS-050-D01-editorial-v1",
+      "MS-050-D02-editorial-v1",
+      "MS-050-D03-editorial-v1",
+      "MS-050-D04-editorial-v1"
+    ],
+    "existing_support": [
+      {
+        "id": "MS-050-D01-editorial-v1",
+        "git_blob_sha": "abfd9909c4a8ae07dfde411548425ccab7fce222",
+        "spans": [
+          [
+            19,
+            39
+          ]
+        ]
+      },
+      {
+        "id": "MS-050-D02-editorial-v1",
+        "git_blob_sha": "66e0b6b7e819d70cffc32ac3eb51cb34852c891d",
+        "spans": [
+          [
+            45,
+            57
+          ],
+          [
+            115,
+            127
+          ]
+        ]
+      },
+      {
+        "id": "MS-050-D03-editorial-v1",
+        "git_blob_sha": "63cbbed8071662417bbdacc5926a0202a2cdaf39",
+        "spans": [
+          [
+            63,
+            111
+          ]
+        ]
+      },
+      {
+        "id": "MS-050-D04-editorial-v1",
+        "git_blob_sha": "1142c363b1eebf73abddf09d9662e7aa887611fe",
+        "spans": [
+          [
+            133,
+            143
+          ]
+        ]
+      }
+    ],
+    "supplements": [
+      {
+        "diagram_id": "MS-050-D05-editorial-v1",
+        "source_line_spans": [
+          [
+            41,
+            57
+          ],
+          [
+            115,
+            127
+          ],
+          [
+            149,
+            157
+          ]
+        ]
+      }
+    ],
+    "remaining_review": "Remote WebP delivery and final manifest verification required; not sealed."
+  },
+  "outcome": "added_missing",
+  "file_changes": [
+    {
+      "staging_path": "military-service-act/parallel/results/B/MS-050/B-20261130T214937Z-raster-preflight/MS-050-D05-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-050/diagrams/MS-050-D05-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "2fc7154960af8a7278bbf7200360b9c649d82adea71a2634baa28616752ab32e",
+      "after_git_blob_sha": "3f9dc24fbafce98942444450ad016513f4e102a0",
+      "bytes": 4141,
+      "remote_verified": true,
+      "storage_status": "remote_svg_reverified"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/B/MS-050/B-20261130T214937Z-raster-preflight/MS-050-D05-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-050/diagrams/MS-050-D05-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "93ec37610340a773733ab7f7e2d896ce97f3bf7376b83fae20e7287dcbe2c07f",
+      "after_git_blob_sha": "ab8b89eb5559eab3f21d8ca20bd50c8440e31593",
+      "bytes": 59002,
+      "remote_verified": false,
+      "storage_status": "pending_remote_raster"
+    }
+  ],
+  "editorial_fragment": [
+    {
+      "diagram_id": "MS-050-D05-editorial-v1",
+      "title": "괴롭힘 조사와 보고의 기준",
+      "subtitle": "병역법 제31조의6 · 시행령 제65조의2",
+      "groups": [
+        [
+          "조사 방법과 자료 요청",
+          [
+            "서면조사·대면조사·현장조사 등",
+            "지방병무청장이 대체 조사 여부 판단 시",
+            "기관장에게 조사 내용 및 진행 현황",
+            "자료를 요청할 수 있음"
+          ]
+        ],
+        [
+          "조사 종료 시 통보",
+          [
+            "복무기관의 장 → 지방병무청장",
+            "지방병무청장 → 복무기관의 장",
+            "양쪽 모두 지체 없이 결과 통보"
+          ]
+        ],
+        [
+          "조사 및 조치결과 보고 범위",
+          [
+            "복무기관의 장 → 지방병무청장",
+            "제2항: 조사",
+            "제4항~제6항: 피해자·행위자 조치",
+            "제7항~제9항 전체가 아님"
+          ]
+        ],
+        [
+          "조사절차와 방법의 위임",
+          [
+            "법 제31조의6제10항: 대통령령",
+            "영 제65조의2제6항:",
+            "제1항~제5항 외 필요한 사항은",
+            "병무청장이 정함"
+          ]
+        ]
+      ],
+      "takeaway": "법의 위임은 대통령령, 시행령의 나머지 사항은 병무청장.",
+      "source_line_spans": [
+        [
+          41,
+          57
+        ],
+        [
+          115,
+          127
+        ],
+        [
+          149,
+          157
+        ]
+      ]
+    }
+  ],
+  "visual_qa": {
+    "dimensions": [
+      1600,
+      1120
+    ],
+    "local_lossless_webp": true,
+    "pixel_match": true,
+    "contact_sheet_review": "pass",
+    "text_overlap_and_clipping": "none observed",
+    "remote_webp": false,
+    "contact_sheet_reviewed": true,
+    "final_visual_review_pending": true,
+    "normalization_basis": "Prior local contact-sheet evidence; remote SVG blob and bytes rechecked, not new visual review."
+  },
+  "status": "in_progress",
+  "ready_to_integrate": false,
+  "approval": {
+    "request_id": null,
+    "additional_approval_required": false,
+    "reason": "Authorized B scope; binary transfer is technical."
+  },
+  "prior_checkpoint": "military-service-act/parallel/results/B/MS-050/B-20261130T0950-review/draft.json",
+  "full_lecture_complete": false,
+  "transport_preflight": {
+    "main": "f97f3d9b495cd8be0dafeb38b0a815c1adf04df6",
+    "source_blob_reverified": "bc7630348d55c58fe0abd05556057c216b4dc925",
+    "fulltext_retrieved": true,
+    "target_paths_checked": 2,
+    "remote_webp_absent": 1
+  }
+}
