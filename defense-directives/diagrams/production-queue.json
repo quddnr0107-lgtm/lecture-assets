@@ -66,20 +66,7 @@
     ]
   },
   "state": {
-    "active_run": {
-      "id": "dr-20261130-1828-b-render",
-      "status": "running",
-      "claimed_at": "2026-11-30T09:31:00Z",
-      "lease_expires_at": "2026-11-30T11:31:00Z",
-      "worker_slots_used": 0,
-      "role_execution_max_concurrency": 1,
-      "lesson_ids": [
-        "DR-057"
-      ],
-      "production_job_ids": [
-        "DR-057-D14-parallel-1828-b"
-      ]
-    },
+    "active_run": null,
     "last_successful_run": {
       "id": "dr-20261130-1724-coordinator",
       "status": "visual_checkpoint_completed_with_followup",
@@ -126,7 +113,7 @@
       "visual_review": "3 rendered PNGs visually checked: no clipping or overlap"
     },
     "production_jobs_queued": 0,
-    "production_jobs_qa": 0,
+    "production_jobs_qa": 1,
     "production_jobs_completed": 286,
     "production_jobs_running": 1,
     "full_audit": {
@@ -21060,14 +21047,33 @@
           ]
         }
       ],
-      "status": "running",
-      "claimed_by": "dr-20261130-1828-b-render",
-      "claimed_at": "2026-11-30T09:31:00Z",
-      "lease_expires_at": "2026-11-30T11:31:00Z",
-      "outputs": [],
+      "status": "qa",
+      "claimed_by": null,
+      "claimed_at": null,
+      "lease_expires_at": null,
+      "outputs": [
+        {
+          "path": "defense-directives/lesson-057/diagrams/DR-057-D14-editorial-v1.svg",
+          "bytes": 6071,
+          "sha256": "d223b9df140e5ad6de0ad3c41a82b26da3cffbe5a8bafc4a1629adf2bac48216"
+        },
+        {
+          "path": "defense-directives/lesson-057/diagrams/DR-057-D14-editorial-v1.png",
+          "bytes": 160423,
+          "sha256": "7335f584e785de6e0c7ed6f793f10a94b2959fff3b890ffe463227a2be959397"
+        },
+        {
+          "path": "defense-directives/lesson-057/diagrams/DR-057-D14-editorial-v1.webp",
+          "bytes": 47448,
+          "sha256": "176c6ec6705ef1130e9742ec917d33344806dd80bcb1324f2c3d92b3851e7cb1"
+        }
+      ],
       "supersedes": "DR-057-D14-parallel-1621-b",
       "candidate_commit": "9cf03157baf0a5f8740b935f80572493f9daf8d0",
-      "candidate_blob": "bdad4c6092dbfab7b94df6d88aa19ca1cfe6b8df"
+      "candidate_blob": "bdad4c6092dbfab7b94df6d88aa19ca1cfe6b8df",
+      "layout_errors": [],
+      "png_webp_pixel_equal": true,
+      "visual_review": "pending"
     }
   ],
   "runs": [
@@ -23186,6 +23192,16 @@
       "worker_slots_used": 0,
       "role_execution_max_concurrency": 1,
       "held_diagrams": [
+        "DR-057-D14"
+      ]
+    },
+    {
+      "id": "dr-20261130-1828-b-render",
+      "status": "rendered_pending_visual_qa",
+      "new_diagrams": 0,
+      "revised_diagrams": 1,
+      "completed_reviews": 0,
+      "diagram_ids": [
         "DR-057-D14"
       ]
     }
