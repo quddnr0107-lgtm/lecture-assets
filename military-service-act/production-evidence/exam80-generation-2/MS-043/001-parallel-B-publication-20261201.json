@@ -1,0 +1,204 @@
+{
+  "schema_version": 1,
+  "worker_id": "B",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "bundle_commit": "542860ed77f300c9bf304ac070e2e2693eab911c",
+  "bundle_path": "military-service-act/parallel/results/B/MS-043/B-20261130T204718Z-seal-review/bundle.json",
+  "bundle_sha256": "5a6a606843cc1c0985fcaff356e3e9dfe29fc089b410053ccbdc88bc342ac245",
+  "lecture_id": "MS-043",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_29.txt",
+  "script_git_blob_sha": "46d7d38533817602e179f630995c305dda3ed294",
+  "full_script_read": true,
+  "coverage_evidence": {
+    "existing_diagram_ids": [
+      "MS-043-D01-editorial-v1",
+      "MS-043-D02-editorial-v1"
+    ],
+    "retained": [
+      "MS-043-D01-editorial-v1",
+      "MS-043-D02-editorial-v1"
+    ],
+    "existing_support": [
+      {
+        "id": "MS-043-D01-editorial-v1",
+        "spans": [
+          [
+            19,
+            81
+          ],
+          [
+            109,
+            121
+          ]
+        ]
+      },
+      {
+        "id": "MS-043-D02-editorial-v1",
+        "spans": [
+          [
+            145,
+            165
+          ]
+        ]
+      }
+    ],
+    "supplements": [
+      {
+        "diagram_id": "MS-043-D03-editorial-v1",
+        "source_line_spans": [
+          [
+            83,
+            107
+          ]
+        ]
+      },
+      {
+        "diagram_id": "MS-043-D04-editorial-v1",
+        "source_line_spans": [
+          [
+            109,
+            139
+          ],
+          [
+            169,
+            171
+          ]
+        ]
+      }
+    ],
+    "remaining_review": "없음",
+    "script_line_count": 186,
+    "full_lecture_complete": true,
+    "retained_asset_git_blobs": [
+      {
+        "path": "military-service-act/lesson-043/diagrams/MS-043-D01-editorial-v1.svg",
+        "git_blob_sha": "c9d17bee453428fb50be887e7c44dbbae52c0a99"
+      },
+      {
+        "path": "military-service-act/lesson-043/diagrams/MS-043-D01-editorial-v1.webp",
+        "git_blob_sha": "2dc8d66bc783389d15c6b864ab883037cee492ee"
+      },
+      {
+        "path": "military-service-act/lesson-043/diagrams/MS-043-D02-editorial-v1.svg",
+        "git_blob_sha": "666d60b5187dc63bb1ea3370c0895db9c9e6586c"
+      },
+      {
+        "path": "military-service-act/lesson-043/diagrams/MS-043-D02-editorial-v1.webp",
+        "git_blob_sha": "9ec5425e1833ec9f44bf9c52abe59b59f9c2ac39"
+      }
+    ],
+    "current_review": "기존 D01 소집·군사교육, D02 형 선고 관련 정보 제공, 신규 D03 별도 소집 9호, D04 기산·인도인접. 원고 전체 법정 조건을 대조함."
+  },
+  "visual_qa": [
+    {
+      "diagram_id": "MS-043-D03-editorial-v1",
+      "visual_review": "pass",
+      "actual_webp_displayed_in_current_run": true,
+      "dimensions": [
+        1600,
+        1120
+      ],
+      "lossless": true,
+      "decoded_pixel_match": true,
+      "text_clipping": false,
+      "overlap": false,
+      "korean_word_split": false,
+      "remote_webp_sha256": "a392d83d3417980daf2175aa3a590cc1dab4cab8d8d458c2a2d0671bbdce6747",
+      "source_line_spans": [
+        [
+          83,
+          107
+        ]
+      ],
+      "notes": "실제 원격 WebP 시각검수 및 원격 SVG/WebP SHA-256 재계산 완료. 픽셀 일치 근거: 원격 렌더 receipt."
+    },
+    {
+      "diagram_id": "MS-043-D04-editorial-v1",
+      "visual_review": "pass",
+      "actual_webp_displayed_in_current_run": true,
+      "dimensions": [
+        1600,
+        1120
+      ],
+      "lossless": true,
+      "decoded_pixel_match": true,
+      "text_clipping": false,
+      "overlap": false,
+      "korean_word_split": false,
+      "remote_webp_sha256": "f13392ce431990ebf555e3472808b8beac3272360cbbbec3245223e3955de8c8",
+      "source_line_spans": [
+        [
+          109,
+          139
+        ],
+        [
+          169,
+          171
+        ]
+      ],
+      "notes": "실제 원격 WebP 시각검수 및 원격 SVG/WebP SHA-256 재계산 완료. 픽셀 일치 근거: 원격 렌더 receipt."
+    }
+  ],
+  "integrator_review": {
+    "source_fulltext_retrieved": true,
+    "source_sha256_verified": true,
+    "bundle_sha256_verified": true,
+    "seal_lease_verified": true,
+    "asset_sha256_verified": true,
+    "webp_vp8l_dimensions_verified": true,
+    "target_before_blob_verified": true,
+    "existing_diagram_retained": true,
+    "visual_evidence_basis": "sealed owner actual remote visual review; no new independent glyph measurement",
+    "validated_main": "1dda54ca9c5e5d4ac464b31caf049993c7669698"
+  },
+  "file_changes": [
+    {
+      "staging_path": "military-service-act/parallel/results/B/MS-043/B-20261130T204718Z-seal-review/MS-043-D03-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-043/diagrams/MS-043-D03-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "e4d378bbfc39ec42823ec2b5b8dab25f7397fd2d1dbbd9f8505883ca4dde389e",
+      "bytes": 5910,
+      "git_blob_sha": "79e4f3cce2131f7b8bd8c05a04351cbc535de689"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/B/MS-043/B-20261130T204718Z-seal-review/MS-043-D03-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-043/diagrams/MS-043-D03-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "a392d83d3417980daf2175aa3a590cc1dab4cab8d8d458c2a2d0671bbdce6747",
+      "bytes": 65010,
+      "git_blob_sha": "b67a9c07c0462b763e72cf43823124f9ed2c33f8"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/B/MS-043/B-20261130T204718Z-seal-review/MS-043-D04-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-043/diagrams/MS-043-D04-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "98b4563b33cc9afba0bf2f6a4e81aebe22b5adf3d21bc9f654695e9f9ce3ef39",
+      "bytes": 3668,
+      "git_blob_sha": "453ce9349076f743ee617e2a8a8ae48aa8561644"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/B/MS-043/B-20261130T204718Z-seal-review/MS-043-D04-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-043/diagrams/MS-043-D04-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "f13392ce431990ebf555e3472808b8beac3272360cbbbec3245223e3955de8c8",
+      "bytes": 49716,
+      "git_blob_sha": "1944d007d84cf0c57d75ac4814daac090a832729"
+    }
+  ],
+  "outcome": "added_missing",
+  "reused_diagram_ids": [
+    "MS-043-D01-editorial-v1",
+    "MS-043-D02-editorial-v1"
+  ],
+  "new_diagram_ids": [
+    "MS-043-D03-editorial-v1",
+    "MS-043-D04-editorial-v1"
+  ],
+  "corrected_diagram_ids": [],
+  "remaining": [],
+  "full_lecture_complete": true,
+  "publication_readback_pending": true
+}

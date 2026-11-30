@@ -1,0 +1,193 @@
+{
+  "schema_version": 1,
+  "worker_id": "D",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "bundle_commit": "7ead56e8b8e37cefba0e8c83b9e6f47cdf6056db",
+  "bundle_path": "military-service-act/parallel/results/D/MS-129/D-20261130T2045Z-seal21/bundle.json",
+  "bundle_sha256": "2cf2c9c419339ec241b338bb1060690e7229cdec235e156965910bed0570ea79",
+  "lecture_id": "MS-129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_78.txt",
+  "script_git_blob_sha": "a59df0bbd045fb796e1d6bb715eb88b39068f4e7",
+  "full_script_read": true,
+  "coverage_evidence": {
+    "source_checkpoint_coverage": [
+      {
+        "id": "MS-129-D03-editorial-v1",
+        "script_line_span": [
+          43,
+          57
+        ],
+        "topic": "국외여행허가 관할의 세 갈래"
+      },
+      {
+        "id": "MS-129-D04-editorial-v1",
+        "script_line_span": [
+          25,
+          93
+        ],
+        "topic": "병무청장·지방병무청장의 위임"
+      },
+      {
+        "id": "MS-129-D05-editorial-v1",
+        "script_line_span": [
+          99,
+          131
+        ],
+        "topic": "재외공관의 위임 업무"
+      }
+    ],
+    "existing_review": "D01·02의 위임 근거와 결정권 제외, D03~05의 세 목별 관할·국내 권한·재외공관 업무가 상호 보완됨.",
+    "existing_svg_blobs": [
+      {
+        "id": "MS-129-D01-editorial-v1",
+        "svg_git_blob_sha": "826d0b39e04fb036b4a065917422a25d9306c395",
+        "webp_git_blob_sha": "0d4c283ef39273da1853a5131e32184b6c9e320e"
+      },
+      {
+        "id": "MS-129-D02-editorial-v1",
+        "svg_git_blob_sha": "c92976c3cb76d8094ccca474b432cf65044744d3",
+        "webp_git_blob_sha": "5b48419607d1ed119456a13c0928909b3a74bbff"
+      }
+    ],
+    "accepted_diagram_ids": [
+      "MS-129-D03-editorial-v1",
+      "MS-129-D04-editorial-v1",
+      "MS-129-D05-editorial-v1"
+    ]
+  },
+  "visual_qa": {
+    "status": "pass",
+    "dimensions": [
+      1600,
+      1120
+    ],
+    "webp_lossless": true,
+    "webp_pixel_equal": true,
+    "remote_file_hashes_verified": true,
+    "fresh_visual_inspection": true,
+    "inspection": "원격 신규 3장 및 기존 2장 시각검수: 잘림·겹침·단어 중간 줄바꿈 없음. 신규 SHA-256/VP8L 헤더와 렌더 영수증 픽셀 일치 확인.",
+    "per_diagram": [
+      {
+        "diagram_id": "MS-129-D03-editorial-v1",
+        "actual_remote_visual_review": "pass",
+        "content_review": "pass",
+        "sha256_recomputed": true,
+        "dimensions": [
+          1600,
+          1120
+        ],
+        "webp_lossless": true,
+        "decoded_pixel_match_to_renderer_png": true
+      },
+      {
+        "diagram_id": "MS-129-D04-editorial-v1",
+        "actual_remote_visual_review": "pass",
+        "content_review": "pass",
+        "sha256_recomputed": true,
+        "dimensions": [
+          1600,
+          1120
+        ],
+        "webp_lossless": true,
+        "decoded_pixel_match_to_renderer_png": true
+      },
+      {
+        "diagram_id": "MS-129-D05-editorial-v1",
+        "actual_remote_visual_review": "pass",
+        "content_review": "pass",
+        "sha256_recomputed": true,
+        "dimensions": [
+          1600,
+          1120
+        ],
+        "webp_lossless": true,
+        "decoded_pixel_match_to_renderer_png": true
+      }
+    ]
+  },
+  "integrator_review": {
+    "source_fulltext_retrieved": true,
+    "source_sha256_verified": true,
+    "bundle_sha256_verified": true,
+    "seal_lease_verified": true,
+    "asset_sha256_verified": true,
+    "webp_vp8l_dimensions_verified": true,
+    "target_before_blob_verified": true,
+    "existing_diagram_retained": true,
+    "visual_evidence_basis": "sealed owner actual remote visual review; no new independent glyph measurement",
+    "validated_main": "1dda54ca9c5e5d4ac464b31caf049993c7669698"
+  },
+  "file_changes": [
+    {
+      "staging_path": "military-service-act/parallel/results/D/MS-129/D-20261130T2045Z-seal21/MS-129-D03-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-129/diagrams/MS-129-D03-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "d099a6ea50c6eef85181701546e5bfaa29fbef71c5617b9a40261b833d40953e",
+      "after_git_blob_sha": "104426a20236b6c0256007157f86a077c738e688",
+      "bytes": 3584,
+      "diagram_id": "MS-129-D03-editorial-v1"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/D/MS-129/D-20261130T2045Z-seal21/MS-129-D03-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-129/diagrams/MS-129-D03-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "257b24ef2b51e710ccedd31fbe073b4d66a43bf9b7c9aa57c06f4aeb62c031ab",
+      "after_git_blob_sha": "f55f253e04a70054369a7d0dfac6cdcdeace6637",
+      "bytes": 30826,
+      "diagram_id": "MS-129-D03-editorial-v1"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/D/MS-129/D-20261130T2045Z-seal21/MS-129-D04-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-129/diagrams/MS-129-D04-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "03d5eb390f22490dcebc8e37fcb6afd77c47d51eb80575f864c192a64d6fe503",
+      "after_git_blob_sha": "daa406b544987ece6fff8b05a1a5b24a62edd6fe",
+      "bytes": 4909,
+      "diagram_id": "MS-129-D04-editorial-v1"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/D/MS-129/D-20261130T2045Z-seal21/MS-129-D04-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-129/diagrams/MS-129-D04-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "daaafa7b2662156dd60f1d5f7f3ddc90777cfea3c90b0a95b381e2862ec34da4",
+      "after_git_blob_sha": "ddd511da49db2992db694c11180e661cb9f4fc52",
+      "bytes": 46950,
+      "diagram_id": "MS-129-D04-editorial-v1"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/D/MS-129/D-20261130T2045Z-seal21/MS-129-D05-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-129/diagrams/MS-129-D05-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "fab65f6dcecee0c804399c32d33fce9a688dd35ccfc51ad9b8007911539e80d6",
+      "after_git_blob_sha": "e8cfd848f8dd47bcfedf6c98096b670e283afd10",
+      "bytes": 4882,
+      "diagram_id": "MS-129-D05-editorial-v1"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/D/MS-129/D-20261130T2045Z-seal21/MS-129-D05-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-129/diagrams/MS-129-D05-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "7f3b97b374798b1921f4ffe4340d9135860f987a64f4fbb0661d6bfc123c1153",
+      "after_git_blob_sha": "b57420bba6c90862bca810a7e1456ff037df24cb",
+      "bytes": 43896,
+      "diagram_id": "MS-129-D05-editorial-v1"
+    }
+  ],
+  "outcome": "added_missing",
+  "reused_diagram_ids": [
+    "MS-129-D01-editorial-v1",
+    "MS-129-D02-editorial-v1"
+  ],
+  "new_diagram_ids": [
+    "MS-129-D03-editorial-v1",
+    "MS-129-D04-editorial-v1",
+    "MS-129-D05-editorial-v1"
+  ],
+  "corrected_diagram_ids": [],
+  "remaining": [],
+  "full_lecture_complete": true,
+  "publication_readback_pending": true
+}

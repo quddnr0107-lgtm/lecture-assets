@@ -1,0 +1,193 @@
+{
+  "schema_version": 1,
+  "worker_id": "D",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "bundle_commit": "9c5ec23a7f66e4bd1047a5886a5f06086b8b62da",
+  "bundle_path": "military-service-act/parallel/results/D/MS-130/D-20261130T2045Z-seal21/bundle.json",
+  "bundle_sha256": "88624e85f829713810216931d544edffbc0b8b56279c8a9d51af8124d7fe75e1",
+  "lecture_id": "MS-130",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_79.txt",
+  "script_git_blob_sha": "e4472f8d666b774f937309369a43c320d7c00659",
+  "full_script_read": true,
+  "coverage_evidence": {
+    "source_checkpoint_coverage": [
+      {
+        "id": "MS-130-D03-editorial-v1",
+        "script_line_span": [
+          47,
+          55
+        ],
+        "topic": "재신체검사·재검사의 여비"
+      },
+      {
+        "id": "MS-130-D04-editorial-v1",
+        "script_line_span": [
+          41,
+          119
+        ],
+        "topic": "비용 지급 기준과 환수 주체"
+      },
+      {
+        "id": "MS-130-D05-editorial-v1",
+        "script_line_span": [
+          65,
+          93
+        ],
+        "topic": "피복·급식과 위탁검사 비용"
+      }
+    ],
+    "existing_review": "D01·02의 국고 부담·환수 사유·서면통지·30일 이상, D03~05의 재검사 대상·비용 주체·피복/급식/위탁검사 기준이 상호 보완됨.",
+    "existing_svg_blobs": [
+      {
+        "id": "MS-130-D01-editorial-v1",
+        "svg_git_blob_sha": "64fd36e9eae372a254c8ee92549b052c97e11b7d",
+        "webp_git_blob_sha": "7afca16c089bee04276034152a57e836dbff0af7"
+      },
+      {
+        "id": "MS-130-D02-editorial-v1",
+        "svg_git_blob_sha": "921121e452b57bc180d185cce900dc379a0d0980",
+        "webp_git_blob_sha": "42b1c98c960008726aa62cd8010b3b2325ee8613"
+      }
+    ],
+    "accepted_diagram_ids": [
+      "MS-130-D03-editorial-v1",
+      "MS-130-D04-editorial-v1",
+      "MS-130-D05-editorial-v1"
+    ]
+  },
+  "visual_qa": {
+    "status": "pass",
+    "dimensions": [
+      1600,
+      1120
+    ],
+    "webp_lossless": true,
+    "webp_pixel_equal": true,
+    "remote_file_hashes_verified": true,
+    "fresh_visual_inspection": true,
+    "inspection": "원격 신규 3장 및 기존 2장 시각검수: 잘림·겹침·단어 중간 줄바꿈 없음. 신규 SHA-256/VP8L 헤더와 렌더 영수증 픽셀 일치 확인.",
+    "per_diagram": [
+      {
+        "diagram_id": "MS-130-D03-editorial-v1",
+        "actual_remote_visual_review": "pass",
+        "content_review": "pass",
+        "sha256_recomputed": true,
+        "dimensions": [
+          1600,
+          1120
+        ],
+        "webp_lossless": true,
+        "decoded_pixel_match_to_renderer_png": true
+      },
+      {
+        "diagram_id": "MS-130-D04-editorial-v1",
+        "actual_remote_visual_review": "pass",
+        "content_review": "pass",
+        "sha256_recomputed": true,
+        "dimensions": [
+          1600,
+          1120
+        ],
+        "webp_lossless": true,
+        "decoded_pixel_match_to_renderer_png": true
+      },
+      {
+        "diagram_id": "MS-130-D05-editorial-v1",
+        "actual_remote_visual_review": "pass",
+        "content_review": "pass",
+        "sha256_recomputed": true,
+        "dimensions": [
+          1600,
+          1120
+        ],
+        "webp_lossless": true,
+        "decoded_pixel_match_to_renderer_png": true
+      }
+    ]
+  },
+  "integrator_review": {
+    "source_fulltext_retrieved": true,
+    "source_sha256_verified": true,
+    "bundle_sha256_verified": true,
+    "seal_lease_verified": true,
+    "asset_sha256_verified": true,
+    "webp_vp8l_dimensions_verified": true,
+    "target_before_blob_verified": true,
+    "existing_diagram_retained": true,
+    "visual_evidence_basis": "sealed owner actual remote visual review; no new independent glyph measurement",
+    "validated_main": "1dda54ca9c5e5d4ac464b31caf049993c7669698"
+  },
+  "file_changes": [
+    {
+      "staging_path": "military-service-act/parallel/results/D/MS-130/D-20261130T2045Z-seal21/MS-130-D03-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-130/diagrams/MS-130-D03-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "5e4cc3094d02734e96f6d09339d5e93c1f753a905b82f8fa75b243496e4ad641",
+      "after_git_blob_sha": "c47c73b3b5a014f4364807cf856872c51800b942",
+      "bytes": 4508,
+      "diagram_id": "MS-130-D03-editorial-v1"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/D/MS-130/D-20261130T2045Z-seal21/MS-130-D03-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-130/diagrams/MS-130-D03-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "540fb1184bb8a7742b463eb1325aac11af7850cac8959cd56432b3d079b1ea36",
+      "after_git_blob_sha": "7fe9646ab8effe93e4f2b9b5baa1f01e6c42e17c",
+      "bytes": 40372,
+      "diagram_id": "MS-130-D03-editorial-v1"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/D/MS-130/D-20261130T2045Z-seal21/MS-130-D04-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-130/diagrams/MS-130-D04-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "5c878356df5806e30f8cd6ec7ad3ad223a9144af91f30c384c59da04493ae2fc",
+      "after_git_blob_sha": "2c03613bc84a45ed6e65c6ba97a8c73c604640b6",
+      "bytes": 4917,
+      "diagram_id": "MS-130-D04-editorial-v1"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/D/MS-130/D-20261130T2045Z-seal21/MS-130-D04-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-130/diagrams/MS-130-D04-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "5c9c0234b841bd1825f3d3478cfee82f1b5a44312603cf9620538cc57cda72ea",
+      "after_git_blob_sha": "8febcd3c7254ef0de7f707f6b56a117c0e9134ea",
+      "bytes": 44436,
+      "diagram_id": "MS-130-D04-editorial-v1"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/D/MS-130/D-20261130T2045Z-seal21/MS-130-D05-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-130/diagrams/MS-130-D05-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "ddfc23aaa7b9c7625bbfaea2807293568ca8ff28ecdac793834b760e475cccd3",
+      "after_git_blob_sha": "a2a6a6b974ba90853fd01447b51185975f3bf65b",
+      "bytes": 4920,
+      "diagram_id": "MS-130-D05-editorial-v1"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/D/MS-130/D-20261130T2045Z-seal21/MS-130-D05-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-130/diagrams/MS-130-D05-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "d5210466136c4153e715f36f3815a978e0fa3dc2ec0257333b10f98f08a32bf8",
+      "after_git_blob_sha": "8a6bc3838abaea524c872af28e3529943b9ff35e",
+      "bytes": 44356,
+      "diagram_id": "MS-130-D05-editorial-v1"
+    }
+  ],
+  "outcome": "added_missing",
+  "reused_diagram_ids": [
+    "MS-130-D01-editorial-v1",
+    "MS-130-D02-editorial-v1"
+  ],
+  "new_diagram_ids": [
+    "MS-130-D03-editorial-v1",
+    "MS-130-D04-editorial-v1",
+    "MS-130-D05-editorial-v1"
+  ],
+  "corrected_diagram_ids": [],
+  "remaining": [],
+  "full_lecture_complete": true,
+  "publication_readback_pending": true
+}
