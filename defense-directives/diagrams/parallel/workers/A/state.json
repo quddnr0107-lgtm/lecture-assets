@@ -2,14 +2,12 @@
   "schema_version": 1,
   "generation": "dr-exam80-parallel-20261129-v1",
   "worker_key": "A",
-  "state": "running",
-  "owner_run_id": "dr-a-20261130-1129-05",
-  "claimed_at": "2026-11-30T02:29:47Z",
-  "heartbeat_at": "2026-11-30T02:29:47Z",
-  "lease_expires_at": "2026-11-30T04:29:47Z",
-  "current_lesson_ids": [
-    "DR-059"
-  ],
+  "state": "idle",
+  "owner_run_id": null,
+  "claimed_at": null,
+  "heartbeat_at": "2026-11-30T02:30:09Z",
+  "lease_expires_at": null,
+  "current_lesson_ids": [],
   "pending_batches": [
     {
       "batch_id": "dr-a-20261129-1825-01",
@@ -76,12 +74,15 @@
           "blob_sha": "e35c67bad05c263ca6c495d1bf553c09d57e183f"
         }
       ],
-      "status": "submitted_pending_coordinator",
+      "status": "completed",
       "new_diagrams": 2,
       "modified_diagrams": 2,
-      "render_status": "pending_canonical",
-      "visual_qa": "pending_canonical",
-      "local_preview_checked": 4
+      "render_status": "canonical_rendered",
+      "visual_qa": "completed",
+      "local_preview_checked": 4,
+      "coordinator_receipt_status": "completed",
+      "coordinator_receipt_blob_sha": "912e10504de38c9da0ae332e1acc5b312db5069a",
+      "coordinator_receipt_path": "defense-directives/diagrams/parallel/receipts/A/dr-a-20261129-1930-02.json"
     },
     {
       "batch_id": "dr-a-20261129-2126-03",
@@ -97,30 +98,37 @@
           "blob_sha": "d604fc4dbfb0ef66322ef904da25afc8ecbef89a"
         }
       ],
-      "status": "submitted_pending_coordinator",
+      "status": "canonical_rendered_pending_final_qa",
       "new_diagrams": 0,
       "modified_diagrams": 1,
-      "render_status": "pending_canonical",
+      "render_status": "canonical_rendered",
       "visual_qa": "pending_canonical",
       "local_preview_checked": 1,
-      "followup_of": "dr-a-20261129-1825-01"
+      "followup_of": "dr-a-20261129-1825-01",
+      "coordinator_receipt_status": "accepted_for_render",
+      "coordinator_receipt_blob_sha": "2c39b8f3e0dcd9b96a5241ccb759abdd085d167b",
+      "coordinator_receipt_path": "defense-directives/diagrams/parallel/receipts/A/dr-a-20261129-2126-03.json",
+      "workflow_run_id": 46340806911
     }
   ],
   "last_checkpoint": {
-    "run_id": "dr-a-20261129-2126-03",
-    "submitted": [
-      "DR-059"
-    ],
+    "run_id": "dr-a-20261130-1129-05",
+    "submitted": [],
     "remaining_review": [],
-    "coordinator_qa": [],
-    "coordinator_acceptance_pending": [
-      "DR-019",
-      "DR-035",
+    "coordinator_qa": [
       "DR-059"
     ],
+    "coordinator_acceptance_pending": [],
     "canonical_completed_since_prior": [
-      "DR-073"
+      "DR-019",
+      "DR-035"
     ],
-    "note": "DR-059-D02 only: corrected two recipient names per coordinator receipt, full script re-read with matching Git blob, local SVG/PNG/lossless WebP rendered and PNG viewed, pixel parity checked. Submitted immutable candidate and preview SVG; final canonical render and QA pending. No duplicate work or main writes."
+    "canonical_completed_count": 25,
+    "owned_lesson_count": 26,
+    "script_blobs_matched": 26,
+    "completed_review_manifest_fingerprints_matched": 25,
+    "queue_blob_sha": "dcc16c6daf78916646839bbd721e35785aab8ab3",
+    "manifest_blob_sha": "919dc9425202a78ac631b5fe6f51d9c764144eb5",
+    "note": "Current main receipts confirm DR-019 and DR-035 final QA. DR-059-D02 render workflow 46340806911 succeeded; queue job remains qa, final visual review reserved for coordinator. Current SVG includes both corrected recipient names. All 26 private script blobs match basis; exam metadata and integrated map unchanged; catalog only version/timelineVersion changed. All 25 completed owned review fingerprints match current manifest. No duplicate candidate, no main writes."
   }
 }
