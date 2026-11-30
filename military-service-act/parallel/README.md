@@ -49,3 +49,17 @@ A는 새 제작보다 도착한 결과 통합을 먼저 처리하고 실행 중�
 B/C/D는 자기 범위의 모든 강의가 main 완료 상태로 확인된 후 자기 예약만 종료합니다. 통합대기·보류는 완료가 아닙니다. A는 자기 42강이 끝나도 통합을 계속하며 전체 166강의 최종 검수·공개 확인 후 자기 예약을 종료합니다. 외부 법령으로 새 작업을 채우지 않습니다.
 
 다른 과목, 사진·음성·303편 영상 제작, 실제 강의 사이트 및 23시 영상 배포 예약은 별도 작업입니다.
+
+## 원격 WebP 복구 인계 (2026-11-30)
+
+기존 `military-service-act/tools/parallel_raster_transport.py`를 고정 소유자 A/B/C/D 검증으로 확장했다. 공용 요청 파일 및 main 변경 권한은 여전히 A만 갖는다. 이는 원격 렌더·저장 경로이며 자동 봉인 또는 공개 권한이 아니다. B/C/D 실제 성공은 각각의 원격 실행 및 파일 재조회 이후에만 기록한다.
+
+- 각 제작자는 자기 임대를 획득한 상태에서 1~4개 강의(합계 1~20장)의 검수 완료 체크포인트를 선택한다. 실제 claimed_lecture_ids, branch HEAD, lease_token, epoch, source_basis, source_commit을 일치시킨다. B/D는 SVG/WebP 쌍이 포함된 draft.json, C는 원본 bundle.json 및 그 SHA에 연결된 raster-recovery-request.json 형식을 지원한다. 오래된 이종 스키마는 자기 결과 디렉터리에 새 검수 체크포인트로 정규화한다. 기존 불변 파일을 수정하지 않는다.
+- 각 작업자는 자신의 control.json에 `raster_dispatch_request`로 아래 요청 구조를 남겨 A에게 인계한다. control commit 후 실제 HEAD가 바뀌므로 branch_head는 A가 최신 control commit의 실제 HEAD에서 채운다. 요청의 토큰·범위·체크포인트는 원격 control에 있는 값만 사용한다. 활성 임대 없이 A가 B/C/D 임대를 대신 취득하거나 제작하지 않는다.
+- A는 현재 유효한 자기 통합 임대와 각 worker의 유효 임대를 재검증하고, 기존 main의 `production-evidence/exam80-generation-2/draft-batches/render-request-20261127.json`의 `parallel_transport` 항목에 요청 한 건을 원자 반영한다. 기존 workflow는 한 번에 한 runner로 동작하므로 진행 중인 요청을 덮어쓰지 않는다. 예약 실행 시간이 겹치지 않으면 해당 요청은 다음 실제 활성 임대에서 다시 인계한다.
+- runner는 고정 소유권, 원고 경로/blob, 최신 main의 기존 target blob, 요청의 branch HEAD와 lease_token, 로컬 시각검수 근거 및 원격 SVG 해시를 대조한 뒤 새 결과 디렉터리에만 무손실 WebP 및 raster-receipt.json을 저장한다. 기존 request_id를 재사용하지 않는다. 요청을 수행 중에는 owner branch의 HEAD를 변경하지 않고, 만료나 충돌이 발생하면 실패를 기록한 뒤 새 요청으로 재시도한다. force push는 사용하지 않는다.
+- owner는 실제 원격 SVG/WebP 및 해시와 시각검수를 다시 확인한 후에만 자기 임대 안에서 새 bundle을 봉인한다. 원격 렌더 성공과 전체 원고 완결성은 별개다. A가 정확한 봉인 결과를 검수하여 main 반영을 확인하기 전에는 정식 완료가 아니다.
+
+요청 키: schema_version=1, request_id=고유 owner-prefix ID, worker_id, branch, branch_head(A가 최신 HEAD에서 확인), lease_token, epoch, generation=2, source_basis_sha256, source_commit, checkpoint_paths. 현재 renderer의 실제 동시 실행 상한은 1이다. 네 구간의 독립 제작은 그대로 유지한다.
+
+기존 렌더링 워크플로와 승인 범위를 재사용한다. 별도 서비스 승인 요구가 실제로 나타나기 전까지 중복 승인 요청을 하지 않는다.
