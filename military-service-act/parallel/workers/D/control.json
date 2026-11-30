@@ -3,11 +3,11 @@
   "worker_id": "D",
   "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
   "status": "active",
-  "owner_run_id": "D-20261130T1342Z-transport14",
-  "lease_token": "D-20261130T1342Z-transport14-9b27e3b5",
-  "claimed_at": "2026-11-30T13:44:09.220Z",
-  "heartbeat_at": "2026-11-30T13:44:09.220Z",
-  "expires_at": "2026-11-30T14:29:09.220Z",
+  "owner_run_id": "D-20261130T144527Z-transport15",
+  "lease_token": "D-20261130T144527Z-transport15-84d6a1",
+  "claimed_at": "2026-11-30T14:45:27Z",
+  "heartbeat_at": "2026-11-30T14:45:27Z",
+  "expires_at": "2026-11-30T15:30:27Z",
   "claimed_lecture_ids": [
     "MS-153",
     "MS-159",
@@ -203,8 +203,8 @@
   ],
   "last_released_at": "2026-11-30T11:56:03.988Z",
   "last_run_checkpoint": {
-    "run_id": "D-20261130T1342Z-transport14",
-    "at": "2026-11-30T13:44:09.220Z",
+    "run_id": "D-20261130T144527Z-transport15",
+    "at": "2026-11-30T14:45:27Z",
     "reviewed_lecture_ids": [
       "MS-153",
       "MS-159",
@@ -214,19 +214,19 @@
     "source_lines_retrieved": 616,
     "verified_remote_svg_count": 9,
     "verified_main_before_targets": 18,
-    "base_main_commit": "5432f602503d5a0fb57284858d0f2ae4bc3a4992",
-    "prior_checkpoint_head": "6ac1c3fe51f0cbeebbd7e3a69f5b5663e4013fe6",
+    "base_main_commit": "682048e83745dfbf0b51446b5f48fba9dfad20c6",
+    "prior_checkpoint_head": "f1ea8ecae74b4354f0cc7e3f1de38c6124580b07",
     "ready_count": 0,
     "remote_webp_pending": 9,
     "approval_required": false,
     "completed_main_count": 28,
     "dispatch_state": "waiting_for_A_coordinator_single_slot",
     "prior_workflow": {
-      "id": 46422140247,
-      "conclusion": "cancelled",
-      "updated_at": "2026-11-30T13:00:35Z"
+      "id": 46431671514,
+      "conclusion": "success",
+      "worker_id": "A"
     },
-    "handoff": "Use raster_dispatch_request; populate branch_head from actual D control commit, verify live D and A lease, then A alone updates common request. D leaves branch HEAD unchanged while request pending or running. Prior checkpoint evidence reused; no new raster or sealing claimed."
+    "handoff": "Previous D request expired without remote WebP. A renderer success confirmed; no active runner at preflight. Four source blobs and nine SVGs matched, 18 before targets unchanged. New request and lease registered. A alone may dispatch with actual current D HEAD. Do not write D branch while transport active."
   },
   "raster_transport_handoff": {
     "request_id": "D-20261130T1245Z-raster-pilot13",
@@ -263,10 +263,10 @@
   },
   "raster_dispatch_request": {
     "schema_version": 1,
-    "request_id": "D-20261130T1342Z-transport14",
+    "request_id": "D-20261130T144527Z-transport15",
     "worker_id": "D",
     "branch": "work/ms-exam80-d-20261129",
-    "lease_token": "D-20261130T1342Z-transport14-9b27e3b5",
+    "lease_token": "D-20261130T144527Z-transport15-84d6a1",
     "epoch": "exam80-ms-parallel-v1-20261129",
     "generation": 2,
     "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
@@ -277,5 +277,12 @@
       "military-service-act/parallel/results/D/MS-161/D-20261130T1245Z-preflight13/draft.json",
       "military-service-act/parallel/results/D/MS-163/D-20261130T1245Z-preflight13/draft.json"
     ]
+  },
+  "previous_raster_dispatch_request": {
+    "request_id": "D-20261130T1342Z-transport14",
+    "lease_expires_at": "2026-11-30T14:29:09.220Z",
+    "branch_head": "f1ea8ecae74b4354f0cc7e3f1de38c6124580b07",
+    "status": "expired_no_remote_webp",
+    "superseded_by": "D-20261130T144527Z-transport15"
   }
 }
