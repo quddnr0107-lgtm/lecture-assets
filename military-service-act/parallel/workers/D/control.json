@@ -6,8 +6,8 @@
   "owner_run_id": "D-20261130T0350Z-run04",
   "lease_token": "D-20261130T0350Z-run04-a7c9b5",
   "claimed_at": "2026-11-30T03:50:16.719Z",
-  "heartbeat_at": "2026-11-30T03:50:16.719Z",
-  "expires_at": "2026-11-30T04:35:16.719Z",
+  "heartbeat_at": "2026-11-30T03:59:01.947Z",
+  "expires_at": "2026-11-30T04:44:01.947Z",
   "claimed_lecture_ids": [
     "MS-126",
     "MS-135"
@@ -142,21 +142,29 @@
       "path": "military-service-act/parallel/results/D/MS-159/D-20261130T0248Z-recovery/draft.json",
       "state": "svg_correction_pending_render",
       "commit_sha": "dc9037deccbda2ca301953a6f54cbc9a7f6f892e"
+    },
+    {
+      "lecture_id": "MS-126",
+      "path": "military-service-act/parallel/results/D/MS-126/D-20261130T0350Z-run04/draft.json",
+      "state": "local_render_reviewed_remote_webp_pending"
+    },
+    {
+      "lecture_id": "MS-135",
+      "path": "military-service-act/parallel/results/D/MS-135/D-20261130T0350Z-run04/draft.json",
+      "state": "local_render_reviewed_remote_webp_pending"
     }
   ],
   "last_released_at": "2026-11-30T02:53:22.171Z",
   "last_run_checkpoint": {
-    "run_id": "D-20261130T0248Z-recovery",
+    "run_id": "D-20261130T0350Z-run04",
     "reviewed_lecture_ids": [
-      "MS-149",
-      "MS-159"
+      "MS-126",
+      "MS-135"
     ],
-    "ready_count": 1,
-    "reused_assets": 3,
-    "corrected_svg_count": 2,
-    "local_render_count": 0,
-    "remote_webp_pending": 2,
-    "verified_remote_svg_count": 2,
-    "at": "2026-11-30T02:53:22.171Z"
+    "new_svg_count": 8,
+    "local_render_count": 8,
+    "remote_webp_pending": 8,
+    "ready_count": 0,
+    "at": "2026-11-30T03:59:01.947Z"
   }
 }

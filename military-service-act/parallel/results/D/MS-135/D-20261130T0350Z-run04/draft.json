@@ -1,0 +1,410 @@
+{
+  "schema_version": 1,
+  "worker_id": "D",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "lecture_id": "MS-135",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_81의2.txt",
+  "script_git_blob_sha": "c96ea18dc2509405b2981ed2e5869790e86b4b19",
+  "base_main_commit": "c56daf754c8f6b2f947c5291d4da9306efa4cc5e",
+  "lease_token": "D-20261130T0350Z-run04-a7c9b5",
+  "lease_claimed_at": "2026-11-30T03:50:16.719Z",
+  "lease_expires_at_at_checkpoint": "2026-11-30T04:44:01.947Z",
+  "checkpoint_at": "2026-11-30T03:59:01.947Z",
+  "full_script_read": true,
+  "coverage_evidence": {
+    "script_lines": 215,
+    "reused_existing_diagram_ids": [
+      "MS-135-D01-editorial-v1",
+      "MS-135-D02-editorial-v1",
+      "MS-135-D03-editorial-v1"
+    ],
+    "existing_svg_blobs": [
+      "93277d12a35b8d0e2263a20fafb6649451fa49e2",
+      "2f5744329eb94cd0bbd57e68cf689ddb2b5b892b",
+      "8b27fc08fae44acb33513839ea475b86a0e1e9a0"
+    ],
+    "added_coverage": [
+      {
+        "id": "MS-135-D04-editorial-v1",
+        "script_line_spans": [
+          [
+            17,
+            57
+          ]
+        ],
+        "topic": "병역의무 기피자 공개 대상"
+      },
+      {
+        "id": "MS-135-D05-editorial-v1",
+        "script_line_spans": [
+          [
+            61,
+            109
+          ]
+        ],
+        "topic": "공개 관련 주체와 위임 범위"
+      },
+      {
+        "id": "MS-135-D06-editorial-v1",
+        "script_line_spans": [
+          [
+            125,
+            127
+          ],
+          [
+            147,
+            165
+          ]
+        ],
+        "topic": "공개 통지 및 게시자료 삭제"
+      },
+      {
+        "id": "MS-135-D07-editorial-v1",
+        "script_line_spans": [
+          [
+            169,
+            191
+          ]
+        ],
+        "topic": "공개심의위원회 위원 선정"
+      }
+    ],
+    "scope": "existing script only; no final completion claim; check DB operation detail in MS-126 at seal"
+  },
+  "outcome": "added_missing",
+  "file_changes": [
+    {
+      "id": "MS-135-D04-editorial-v1",
+      "svg": {
+        "staging_path": "military-service-act/parallel/results/D/MS-135/D-20261130T0350Z-run04/MS-135-D04-editorial-v1.svg",
+        "target_path": "military-service-act/lesson-135/diagrams/MS-135-D04-editorial-v1.svg",
+        "before_git_blob_sha": null,
+        "after_sha256": "68b0149924d81210d45471a531c9e259e0234ec18bd1b94c92047be1d78c14e8",
+        "git_blob_sha": "fbd10dfc848894fd7d10d5c6737baadcb73f6e2e",
+        "bytes": 5020
+      },
+      "webp": {
+        "staging_path": "military-service-act/parallel/results/D/MS-135/D-20261130T0350Z-run04/MS-135-D04-editorial-v1.webp",
+        "target_path": "military-service-act/lesson-135/diagrams/MS-135-D04-editorial-v1.webp",
+        "before_git_blob_sha": null,
+        "after_sha256": "4af61004c5ca1da000a91874509cf87be3ab1d117b807d33fa6a6c5c398d1b02",
+        "git_blob_sha": "b7d728f56643a766383abe8ec54d9eca9da3046e",
+        "bytes": 53164,
+        "remote_verified": false,
+        "local_lossless_pixel_exact": true
+      }
+    },
+    {
+      "id": "MS-135-D05-editorial-v1",
+      "svg": {
+        "staging_path": "military-service-act/parallel/results/D/MS-135/D-20261130T0350Z-run04/MS-135-D05-editorial-v1.svg",
+        "target_path": "military-service-act/lesson-135/diagrams/MS-135-D05-editorial-v1.svg",
+        "before_git_blob_sha": null,
+        "after_sha256": "e50f921af8b81efeccaae7682e62cc096c366884ca4f8a8ab62d55b71ab8712e",
+        "git_blob_sha": "970c20480502866dbcd84d2351fba3d69759fe89",
+        "bytes": 4645
+      },
+      "webp": {
+        "staging_path": "military-service-act/parallel/results/D/MS-135/D-20261130T0350Z-run04/MS-135-D05-editorial-v1.webp",
+        "target_path": "military-service-act/lesson-135/diagrams/MS-135-D05-editorial-v1.webp",
+        "before_git_blob_sha": null,
+        "after_sha256": "d34d3fd914d2f54adb2548e145176b5bbe331d7f32acaa6695e12dc422f697af",
+        "git_blob_sha": "b423000db1cec9a4cb3d3a70b2960848940b2271",
+        "bytes": 50386,
+        "remote_verified": false,
+        "local_lossless_pixel_exact": true
+      }
+    },
+    {
+      "id": "MS-135-D06-editorial-v1",
+      "svg": {
+        "staging_path": "military-service-act/parallel/results/D/MS-135/D-20261130T0350Z-run04/MS-135-D06-editorial-v1.svg",
+        "target_path": "military-service-act/lesson-135/diagrams/MS-135-D06-editorial-v1.svg",
+        "before_git_blob_sha": null,
+        "after_sha256": "644ad832fdda130caa19cbea3878bd879ad61c10947588639a4630d8e60a0b31",
+        "git_blob_sha": "4f0e774605333be76576d8b4ca9e6a6ac292741c",
+        "bytes": 4445
+      },
+      "webp": {
+        "staging_path": "military-service-act/parallel/results/D/MS-135/D-20261130T0350Z-run04/MS-135-D06-editorial-v1.webp",
+        "target_path": "military-service-act/lesson-135/diagrams/MS-135-D06-editorial-v1.webp",
+        "before_git_blob_sha": null,
+        "after_sha256": "936bef801746e82eb84a0de5b31c2bf7314eb4cbfc90635189a912e30772e4eb",
+        "git_blob_sha": "a9abb82fe8cd258f4ef4affec488d36fd8c22214",
+        "bytes": 45984,
+        "remote_verified": false,
+        "local_lossless_pixel_exact": true
+      }
+    },
+    {
+      "id": "MS-135-D07-editorial-v1",
+      "svg": {
+        "staging_path": "military-service-act/parallel/results/D/MS-135/D-20261130T0350Z-run04/MS-135-D07-editorial-v1.svg",
+        "target_path": "military-service-act/lesson-135/diagrams/MS-135-D07-editorial-v1.svg",
+        "before_git_blob_sha": null,
+        "after_sha256": "a40695fc64a43b90246f60092c32a6631b31227fae64320479c799a4112cf714",
+        "git_blob_sha": "7f23fb0b61384553af1e5e9fadeb7f856c2ef225",
+        "bytes": 4998
+      },
+      "webp": {
+        "staging_path": "military-service-act/parallel/results/D/MS-135/D-20261130T0350Z-run04/MS-135-D07-editorial-v1.webp",
+        "target_path": "military-service-act/lesson-135/diagrams/MS-135-D07-editorial-v1.webp",
+        "before_git_blob_sha": null,
+        "after_sha256": "861be8ad9a77a02e9055c4e004b362f20fd85a05d9a3656596b7423769dc61a7",
+        "git_blob_sha": "5be6f2d6942d7e936774c73f78491a6ffba9247f",
+        "bytes": 53140,
+        "remote_verified": false,
+        "local_lossless_pixel_exact": true
+      }
+    }
+  ],
+  "editorial_fragment": [
+    {
+      "id": "MS-135-D04-editorial-v1",
+      "lecture_id": "MS-135",
+      "diagram_number": 4,
+      "title": "병역의무 기피자 공개 대상",
+      "subtitle": "병무청장이 공개할 수 있는 세 갈래",
+      "source_keys": [
+        "병역법|본법|81의2"
+      ],
+      "script_line_spans": [
+        [
+          17,
+          57
+        ]
+      ],
+      "layout": "compare",
+      "sections": [
+        {
+          "heading": "국외여행 관련",
+          "items": [
+            {
+              "text": "제70조 제1항·제3항 허가 없이 출국·국외 체류 정당한 사유 없이 허가 기간 내 미귀국(귀국명령 위반 포함)",
+              "ref": "법 제81조의2 제1항"
+            }
+          ]
+        },
+        {
+          "heading": "검사 불응",
+          "items": [
+            {
+              "text": "정당한 사유 없이 병역판정검사·재병역판정검사, 신체검사·확인신체검사를 받지 않은 사람",
+              "ref": "법 제81조의2 제1항"
+            }
+          ]
+        },
+        {
+          "heading": "입영·소집 불응",
+          "items": [
+            {
+              "text": "정당한 사유 없이 현역 입영, 사회복무요원· 대체복무요원 소집 또는 군사교육소집에 불응",
+              "ref": "법 제81조의2 제1항"
+            }
+          ]
+        },
+        {
+          "heading": "공개 제외",
+          "items": [
+            {
+              "text": "질병·수감 등 대통령령에서 정하는 사유가 있는 경우 공개하지 않음",
+              "ref": "법 제81조의2 제1항"
+            }
+          ]
+        }
+      ],
+      "takeaway": "공개 주체: 병무청장 · 지방병무청장이 아님"
+    },
+    {
+      "id": "MS-135-D05-editorial-v1",
+      "lecture_id": "MS-135",
+      "diagram_number": 5,
+      "title": "공개 관련 주체와 위임 범위",
+      "subtitle": "공개·심의·통지·기준 설정의 구별",
+      "source_keys": [
+        "병역법|본법|81의2"
+      ],
+      "script_line_spans": [
+        [
+          61,
+          109
+        ]
+      ],
+      "layout": "compare",
+      "sections": [
+        {
+          "heading": "제1항 · 공개",
+          "items": [
+            {
+              "text": "병무청장: 인적사항 등 공개 가능",
+              "ref": "법 제81조의2 제1~4항"
+            }
+          ]
+        },
+        {
+          "heading": "제2항 · 위원회",
+          "items": [
+            {
+              "text": "관할 지방병무청(지청 포함)에 공개심의위원회 설치",
+              "ref": "법 제81조의2 제1~4항"
+            }
+          ]
+        },
+        {
+          "heading": "제3항 · 통지·결정",
+          "items": [
+            {
+              "text": "관할 지방병무청장: 잠정 대상 통지·소명 기회 부여 통지일부터 6개월 경과 후 위원회 재심의 → 공개 대상 결정",
+              "ref": "법 제81조의2 제1~4항"
+            }
+          ]
+        },
+        {
+          "heading": "제4항 · 위임",
+          "items": [
+            {
+              "text": "제1~3항의 공개 사항·방법·절차, 위원회 구성·운영 필요 사항은 대통령령으로 정함",
+              "ref": "법 제81조의2 제1~4항"
+            }
+          ]
+        }
+      ],
+      "takeaway": "공개는 본청 · 심의와 통지·결정은 관할 지방병무청 측"
+    },
+    {
+      "id": "MS-135-D06-editorial-v1",
+      "lecture_id": "MS-135",
+      "diagram_number": 6,
+      "title": "공개 통지 및 게시자료 삭제",
+      "subtitle": "통지 때 안내할 내용과 게시 위치별 삭제 주체",
+      "source_keys": [
+        "병역법|시행령|160",
+        "병역법|시행규칙|118"
+      ],
+      "script_line_spans": [
+        [
+          125,
+          127
+        ],
+        [
+          147,
+          165
+        ]
+      ],
+      "layout": "compare",
+      "sections": [
+        {
+          "heading": "잠정 공개 통지",
+          "items": [
+            {
+              "text": "관할 지방병무청장: 병역의무 이행 촉구 부득이한 사유가 있다면 소명자료 제출 안내",
+              "ref": "영 제160조 제2·5·6항 · 규칙 제118조"
+            }
+          ]
+        },
+        {
+          "heading": "통지 서식",
+          "items": [
+            {
+              "text": "별지 제148호의3서식",
+              "ref": "영 제160조 제2·5·6항 · 규칙 제118조"
+            }
+          ]
+        },
+        {
+          "heading": "병무청 홈페이지",
+          "items": [
+            {
+              "text": "병역의무 이행 등 공개 실익이 없으면 병무청장이 삭제",
+              "ref": "영 제160조 제2·5·6항 · 규칙 제118조"
+            }
+          ]
+        },
+        {
+          "heading": "관할 지방병무청 홈페이지",
+          "items": [
+            {
+              "text": "병무청장이 관할 지방병무청장으로 하여금 삭제하도록 함",
+              "ref": "영 제160조 제2·5·6항 · 규칙 제118조"
+            }
+          ]
+        }
+      ],
+      "takeaway": "삭제 기준·절차 등 세부사항은 병무청장이 정함"
+    },
+    {
+      "id": "MS-135-D07-editorial-v1",
+      "lecture_id": "MS-135",
+      "diagram_number": 7,
+      "title": "공개심의위원회 위원 선정",
+      "subtitle": "위원장 1명 + 임명위원 4명 + 위촉위원 6명",
+      "source_keys": [
+        "병역법|시행령|161"
+      ],
+      "script_line_spans": [
+        [
+          169,
+          191
+        ]
+      ],
+      "layout": "compare",
+      "sections": [
+        {
+          "heading": "위원장 · 1명",
+          "items": [
+            {
+              "text": "관할 지방병무청 병역판정관 또는 징집·소집 등 담당 과장급 공무원 중 관할 지방병무청장이 지명",
+              "ref": "영 제161조 제1~5항"
+            }
+          ]
+        },
+        {
+          "heading": "임명 · 4명",
+          "items": [
+            {
+              "text": "관할 지방병무청 과장급 공무원 또는 기피 관련 업무 담당 6급 공무원 중 관할 지방병무청장이 임명",
+              "ref": "영 제161조 제1~5항"
+            }
+          ]
+        },
+        {
+          "heading": "위촉 · 6명",
+          "items": [
+            {
+              "text": "병무 법령·행정 학식과 경험이 풍부한 사람 중 관할 지방병무청장이 위촉 · 임기 2년",
+              "ref": "영 제161조 제1~5항"
+            }
+          ]
+        },
+        {
+          "heading": "나머지 구성·운영",
+          "items": [
+            {
+              "text": "시행령 제161조 제1~4항 외 필요한 사항은 병무청장이 정함",
+              "ref": "영 제161조 제1~5항"
+            }
+          ]
+        }
+      ],
+      "takeaway": "임명 4명 · 위촉 6명 · 위촉위원 임기 2년"
+    }
+  ],
+  "visual_qa": {
+    "canvas": [
+      1600,
+      1120
+    ],
+    "local_svg_rendered": true,
+    "local_webp_lossless": true,
+    "local_contact_sheet_reviewed": true,
+    "local_pixel_exact": true,
+    "text_width_check": "pass",
+    "remote_webp_verified": false,
+    "layout": "monochrome editorial, four comparison rows"
+  },
+  "ready_to_integrate": false,
+  "state": "local_render_reviewed_remote_webp_pending"
+}
