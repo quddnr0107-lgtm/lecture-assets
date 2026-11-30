@@ -2,16 +2,13 @@
   "schema_version": 1,
   "worker_id": "B",
   "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
-  "status": "active",
+  "status": "idle",
   "owner_run_id": "B-20261130T0750-coverage",
   "lease_token": "B-20261130T0750-coverage-v1",
   "claimed_at": "2026-11-30T07:50:40.305Z",
-  "heartbeat_at": "2026-11-30T07:54:54.757Z",
-  "expires_at": "2026-11-30T08:39:54.757Z",
-  "claimed_lecture_ids": [
-    "MS-043",
-    "MS-047"
-  ],
+  "heartbeat_at": "2026-11-30T07:56:26.284Z",
+  "expires_at": "2026-11-30T07:56:26.284Z",
+  "claimed_lecture_ids": [],
   "ready_bundle_refs": [
     {
       "lecture_id": "MS-065",
@@ -237,6 +234,14 @@
     "remote_webp_count": 0,
     "new_ready_bundle_count": 0,
     "approval_requests": 0,
-    "blocker": "Direct git DNS resolution failed; original binary transfer between render environment and connector not yet verified."
-  }
+    "blocker": "Direct git DNS resolution failed; original binary transfer between render environment and connector not yet verified.",
+    "verified_remote_svg_count": 4,
+    "main_completed_B": 4,
+    "main_completed_all": 26,
+    "approval_request_id": null,
+    "additional_approval_required": false,
+    "verified_staging_commit": "d445fc80e6d2ddb09f2d46e929109a114940529b",
+    "coordinator_handoff": "SVG and evidence saved; no sealed bundle. Direct Git DNS failure and missing remote WebP require technical transport resolution, not duplicate authorization."
+  },
+  "released_at": "2026-11-30T07:56:26.284Z"
 }
