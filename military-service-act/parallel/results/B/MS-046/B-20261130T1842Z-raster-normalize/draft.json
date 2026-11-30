@@ -1,0 +1,197 @@
+{
+  "schema_version": 1,
+  "worker_id": "B",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "lecture_id": "MS-046",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_31의2.txt",
+  "script_git_blob_sha": "e6318ea2c2a21eab930d729f89dacae1f35e498a",
+  "base_main_commit": "59b994049aaee189875ca389a5514db4d328c0b1",
+  "lease_token": "B-20261130T1842Z-preflight-v1",
+  "lease_claimed_at": "2026-11-30T18:42:24.900Z",
+  "checkpoint_at": "2026-11-30T18:44:23.514Z",
+  "full_script_read": true,
+  "coverage_evidence": {
+    "script_line_count": 115,
+    "existing_assets_reused": [
+      "MS-046-D01-editorial-v1"
+    ],
+    "existing_source_line_spans": [
+      [
+        17,
+        35
+      ],
+      [
+        37,
+        49
+      ],
+      [
+        51,
+        71
+      ]
+    ],
+    "new_source_line_spans": [
+      [
+        73,
+        88
+      ],
+      [
+        90,
+        98
+      ]
+    ],
+    "existing_svg_git_blob_sha": "fa6f0898b2a7c4e73947b0c6c33a4a430df8d39b",
+    "existing_webp_git_blob_sha": "f283c48984d2495bfef074f4710bba7de91fec20",
+    "review": "기존 D01은 기관장 지정·사회복지시설 지방병무청장 예외·정보시스템·병무청장 감독과 협조를 정확히 담음. 신규 D02는 시행령 63조 4개 감독 범위와 64조 청구·불이익 금지·공정처리·30일 및 연장·사유 통지. 원고의 개정 전 인용 항 번호 차이는 하단에서 분리.",
+    "full_lecture_complete": false
+  },
+  "outcome": "in_progress",
+  "ready_to_integrate": false,
+  "full_lecture_complete": false,
+  "file_changes": [
+    {
+      "staging_path": "military-service-act/parallel/results/B/MS-046/B-20261130T1842Z-raster-normalize/MS-046-D02-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-046/diagrams/MS-046-D02-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "cb8f1f172578c99319e20d8f68edb47161c01653c7b1fc13649241314b6a8cdb",
+      "bytes": 4362,
+      "git_blob_sha": "9441af20610d3339ffdea68a7a6b6a320429f684",
+      "after_git_blob_sha": "9441af20610d3339ffdea68a7a6b6a320429f684",
+      "remote_verified": true,
+      "storage_status": "remote_svg_reverified"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/B/MS-046/B-20261130T1842Z-raster-normalize/MS-046-D02-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-046/diagrams/MS-046-D02-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "2c3e82b4d0b13341e725a4681fa284a2add6e57ca4b317ccbc86ea0f9d6e01a4",
+      "after_git_blob_sha": "9ef06150c2f29691e6f0fd2924589b5f9e514462",
+      "bytes": 42912,
+      "remote_verified": false,
+      "storage_status": "pending_remote_raster"
+    }
+  ],
+  "editorial_fragment": [
+    {
+      "diagram_id": "MS-046-D02-editorial-v1",
+      "operation": "insert",
+      "content": {
+        "lecture_id": "MS-046",
+        "title": "사회복무 감독·고충처리",
+        "subtitle": "시행령 제63·64조 · 관리 범위와 처리 절차",
+        "layout": "compare",
+        "sections": [
+          {
+            "heading": "병무청장의 감독 범위",
+            "items": [
+              {
+                "label": "복무부실 예방",
+                "text": "현장 복무실태 점검·교정지도",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "권익보호",
+                "text": "상담 및 고충처리",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "의무 위반",
+                "text": "복무의무 위반자 등의 고발",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "기타",
+                "text": "병무청장이 필요하다고 인정하는 사항",
+                "ref": "제80회 강의 원고"
+              }
+            ]
+          },
+          {
+            "heading": "복무기관의 고충처리",
+            "items": [
+              {
+                "label": "청구",
+                "text": "사회복무요원 → 복무기관의 장 / 청구를 이유로 불이익 금지",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "처리",
+                "text": "정당한 절차에 따른 심사·상담 / 공정하게 처리",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "기한",
+                "text": "청구서 접수일부터 30일 이내 / 부득이하면 30일 범위 연장 / 연장 사유를 청구인에게 통지",
+                "ref": "제80회 강의 원고"
+              }
+            ]
+          }
+        ],
+        "takeaway": "법 제31조의2③ 관리·감독 / 영 제63조는 개정 전 ② 인용",
+        "source_keys": [],
+        "content_authority": "existing_exam80_lecture_script",
+        "script_line_spans": [
+          [
+            73,
+            88
+          ],
+          [
+            90,
+            98
+          ]
+        ]
+      }
+    }
+  ],
+  "visual_qa": {
+    "dimensions": [
+      1600,
+      1120
+    ],
+    "local_lossless_webp": true,
+    "pixel_match": true,
+    "contact_sheet_review": "prior local preview 800×560; current remote final visual review pending",
+    "remote_webp": false
+  },
+  "notes": "SVG·fragment·원고 대조 근거 저장. 원격 WebP 전송 후 새로운 run/revision에서 봉인 필요. 기존 초안은 다시 제작하지 말 것.",
+  "historical_visual_qa": [
+    {
+      "diagram_id": "MS-046-D02-editorial-v1",
+      "visual_review": "pass_local",
+      "dimensions": [
+        1600,
+        1120
+      ],
+      "lossless": true,
+      "pixel_match_svg_raster": true,
+      "text_clipping": false,
+      "overlap": false,
+      "korean_word_split": false,
+      "source_line_spans": [
+        [
+          73,
+          88
+        ],
+        [
+          90,
+          98
+        ]
+      ],
+      "notes": "로컬 WebP 무손실 인코딩 확인, 디코딩 픽셀과 SVG 렌더 일치. 축소 800×560 화면 검토. 원격 WebP 미전송으로 미봉인."
+    }
+  ],
+  "prior_checkpoint": "military-service-act/parallel/results/B/MS-046/B-20261129T124148-r3/draft.json",
+  "status": "in_progress",
+  "transport_preflight": {
+    "source_blob_verified": true,
+    "source_line_count": 115,
+    "svg_git_blob_verified": 1,
+    "target_before_blob_matches": true,
+    "main_commit": "59b994049aaee189875ca389a5514db4d328c0b1",
+    "source_branch_commit": "27ba50e8699d989285ee5ea7a7a21c76d7d5587b",
+    "remote_raster_review_pending": true,
+    "notes": "Existing draft SVG content reread against pinned source; historical local lossless and pixel QA preserved, remote visual inspection not yet performed. No complete lecture claim."
+  }
+}

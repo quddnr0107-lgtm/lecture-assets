@@ -1,0 +1,409 @@
+{
+  "schema_version": 1,
+  "worker_id": "B",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "lecture_id": "MS-045",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_31.txt",
+  "script_git_blob_sha": "1f5644d06c710b987d16c7df7cefd8018d3c6be5",
+  "base_main_commit": "59b994049aaee189875ca389a5514db4d328c0b1",
+  "lease_token": "B-20261130T1842Z-preflight-v1",
+  "lease_claimed_at": "2026-11-30T18:42:24.900Z",
+  "checkpoint_at": "2026-11-30T18:44:23.514Z",
+  "full_script_read": true,
+  "script_line_count": 164,
+  "coverage_evidence": {
+    "retained": [
+      "MS-045-D01-editorial-v1",
+      "MS-045-D02-editorial-v1",
+      "MS-045-D03-editorial-v1"
+    ],
+    "existing_support": [
+      {
+        "id": "MS-045-D01-editorial-v1",
+        "svg_manifest_sha256": "8983ac93710885bcce434e0b35eb801f9e21236dc39275ca66db8e3b4183c924",
+        "webp_manifest_sha256": "1f0bb181141dd963fe792b9a827c50664774ee9727ff644089ac95c334819d02",
+        "spans": [
+          [
+            19,
+            63
+          ],
+          [
+            88,
+            104
+          ]
+        ]
+      },
+      {
+        "id": "MS-045-D02-editorial-v1",
+        "svg_manifest_sha256": "99ae1f41c2ddcbf7b2079bc05c068486092862c24d0dfe51e6081c9d12313d63",
+        "webp_manifest_sha256": "8ba514cefdf075b1f272f878ea4a26e464a2c95992e76c03a381d90c4cae3693",
+        "spans": [
+          [
+            108,
+            125
+          ]
+        ]
+      },
+      {
+        "id": "MS-045-D03-editorial-v1",
+        "svg_manifest_sha256": "63e750427d053879c340b722f0c0181dd52171c50d59dd76a5bfbf414f83d0a8",
+        "webp_manifest_sha256": "ef18035256fddd98a7629323257ac518da61d32fb85dfd6c5df8422a921ec543",
+        "spans": [
+          [
+            69,
+            80
+          ]
+        ]
+      }
+    ],
+    "supplements": [
+      {
+        "diagram_id": "MS-045-D04-editorial-v1",
+        "source_line_spans": [
+          [
+            19,
+            67
+          ],
+          [
+            88,
+            104
+          ]
+        ]
+      },
+      {
+        "diagram_id": "MS-045-D05-editorial-v1",
+        "source_line_spans": [
+          [
+            121,
+            123
+          ]
+        ]
+      },
+      {
+        "diagram_id": "MS-045-D06-editorial-v1",
+        "source_line_spans": [
+          [
+            127,
+            131
+          ]
+        ]
+      },
+      {
+        "diagram_id": "MS-045-D07-editorial-v1",
+        "source_line_spans": [
+          [
+            137,
+            143
+          ]
+        ]
+      }
+    ],
+    "remaining_review": "Remote WebP transfer, final file verification and sealing required; no existing asset changed."
+  },
+  "outcome": "added_missing",
+  "file_changes": [
+    {
+      "staging_path": "military-service-act/parallel/results/B/MS-045/B-20261130T1842Z-raster-normalize/MS-045-D04-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-045/diagrams/MS-045-D04-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "bytes": 3922,
+      "after_sha256": "633b943dee7abe7522ad728107a08c9bddcd391f6653deb89277d9d0ad5c742c",
+      "after_git_blob_sha": "d6be69c5bd33453426d48bf053e0be28916928ff",
+      "remote_verified": true,
+      "storage_status": "remote_svg_reverified"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/B/MS-045/B-20261130T1842Z-raster-normalize/MS-045-D04-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-045/diagrams/MS-045-D04-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "bytes": 55224,
+      "after_sha256": "1893f106c4c606873299e6ca42e94ca02eb4a12aabee2d80dcdf6522dca6b92d",
+      "after_git_blob_sha": "b48db7691ab7928df5afb68c888b7af09cdec354",
+      "remote_verified": false,
+      "storage_status": "pending_remote_raster"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/B/MS-045/B-20261130T1842Z-raster-normalize/MS-045-D05-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-045/diagrams/MS-045-D05-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "bytes": 3919,
+      "after_sha256": "4a6369cce3628c621e5179567a52a878424657088b8a4f026b6c9e0896b04581",
+      "after_git_blob_sha": "dbbd2e3300c2d7bda4f398ec4e5179dcc444412d",
+      "remote_verified": true,
+      "storage_status": "remote_svg_reverified"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/B/MS-045/B-20261130T1842Z-raster-normalize/MS-045-D05-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-045/diagrams/MS-045-D05-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "bytes": 57150,
+      "after_sha256": "aeff99b48a867afc2e573471f349fb9a93239234823e005aae1cd1d40497ff89",
+      "after_git_blob_sha": "42bae6423683c3dcb3076f57ac2d9964319ddbd2",
+      "remote_verified": false,
+      "storage_status": "pending_remote_raster"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/B/MS-045/B-20261130T1842Z-raster-normalize/MS-045-D06-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-045/diagrams/MS-045-D06-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "bytes": 3485,
+      "after_sha256": "9d3e622bafe730d1b9ab3327a985dad66a9aa07e8969996fe4fcf41e1feb43a2",
+      "after_git_blob_sha": "f2ed741c795d3ca3ae687032df648038405af4bc",
+      "remote_verified": true,
+      "storage_status": "remote_svg_reverified"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/B/MS-045/B-20261130T1842Z-raster-normalize/MS-045-D06-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-045/diagrams/MS-045-D06-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "bytes": 49730,
+      "after_sha256": "dfc4a91ca328d376277361899833d96ae379bfc0f3dc1071e3e4f77d2fe3206d",
+      "after_git_blob_sha": "fbc56d8405e4d015291d1a727b98a5ee19b8f2d0",
+      "remote_verified": false,
+      "storage_status": "pending_remote_raster"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/B/MS-045/B-20261130T1842Z-raster-normalize/MS-045-D07-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-045/diagrams/MS-045-D07-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "bytes": 3652,
+      "after_sha256": "a4d2502263c1944d10a46cc988993a16755bf81557e0cd07788dd664c4ab0dfb",
+      "after_git_blob_sha": "8098169c1de1d0d0935c20d5ec9bee798c883d49",
+      "remote_verified": true,
+      "storage_status": "remote_svg_reverified"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/B/MS-045/B-20261130T1842Z-raster-normalize/MS-045-D07-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-045/diagrams/MS-045-D07-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "bytes": 51478,
+      "after_sha256": "7965515172fe0c6e6782a9ea9d65058078d4b8c6dc5c83778d21f3cc79e23afd",
+      "after_git_blob_sha": "365c9e8bd8bad9ccd81b0f45cfab3204ae630ea5",
+      "remote_verified": false,
+      "storage_status": "pending_remote_raster"
+    }
+  ],
+  "editorial_fragment": [
+    {
+      "diagram_id": "MS-045-D04-editorial-v1",
+      "title": "복무 지휘와 보수의 법적 기준",
+      "subtitle": "병역법 제31조 · 시행령 제39조",
+      "groups": [
+        [
+          "사회복무요원",
+          [
+            "복무분야 지정·변경 전 관할청과 협의",
+            "직무상 행위를 공무수행으로 봄",
+            "공무원으로 임용되는 것은 아님"
+          ]
+        ],
+        [
+          "상근예비역과 비교",
+          [
+            "사회복무요원: 출퇴근 원칙",
+            "지휘·감독: 소속기관장",
+            "군부대 외 파견 상근예비역:",
+            "복무형태에 따라 부대장 또는 기관장"
+          ]
+        ],
+        [
+          "보수와 여비",
+          [
+            "국가·지자체·공공단체의 장이 지급",
+            "기준은 대통령령으로 정함",
+            "국방부령이 아님"
+          ]
+        ],
+        [
+          "사회서비스업무 예외",
+          [
+            "보수와 직무수행 여비 등은",
+            "국고에서 부담할 수 있음",
+            "복무분야와 복무형태를 구별"
+          ]
+        ]
+      ],
+      "takeaway": "복무분야는 기관장, 사전 협의는 관할 지방병무청장, 보수 기준은 대통령령.",
+      "source_line_spans": [
+        [
+          19,
+          67
+        ],
+        [
+          88,
+          104
+        ]
+      ]
+    },
+    {
+      "diagram_id": "MS-045-D05-editorial-v1",
+      "title": "보수 산정기간의 합산 대상",
+      "subtitle": "병역법 시행령 제62조제2항 · 일곱 갈래",
+      "groups": [
+        [
+          "①~③ 편입취소 등",
+          [
+            "승선근무예비역",
+            "예술·체육요원",
+            "공중보건의사·전담의사·공익법무관",
+            "공중방역수의사"
+          ]
+        ],
+        [
+          "④·⑥·⑦ 신분 변경 등",
+          [
+            "전문연구요원·산업기능요원",
+            "현역에서 보충역으로 편입된 사람",
+            "대체역 편입이 취소된 사람"
+          ]
+        ],
+        [
+          "⑤ 교육기관 퇴교",
+          [
+            "입교 전 신분으로 복귀한 사람 중",
+            "사회복무요원으로 소집된 사람",
+            "퇴교 전 교육기관의 교육기간 합산"
+          ]
+        ],
+        [
+          "나머지 여섯 갈래",
+          [
+            "사회복무요원 의무복무기간에서",
+            "따로 산출된 복무기간을 뺀 기간 합산",
+            "⑤는 교육기간 자체를 합산"
+          ]
+        ]
+      ],
+      "takeaway": "보수 단계 계산: ⑤는 퇴교 전 교육기간, 나머지 여섯은 차감한 기간.",
+      "source_line_spans": [
+        [
+          121,
+          123
+        ]
+      ]
+    },
+    {
+      "diagram_id": "MS-045-D06-editorial-v1",
+      "title": "복제 기준과 지급 책임",
+      "subtitle": "병역법 시행령 제62조제4항~제6항",
+      "groups": [
+        [
+          "복제 기준",
+          [
+            "병무청장이 제복·이름표·모자 등의",
+            "복제 기준을 정함"
+          ]
+        ],
+        [
+          "업무 특성상 별도 기준",
+          [
+            "필요한 경우 복무기관의 장이",
+            "병무청장과 협의하여 따로 정할 수 있음"
+          ]
+        ],
+        [
+          "제복 등의 비용",
+          [
+            "복무기관의 장이 기관 부담으로 지급",
+            "사회복무요원에게 착용하거나 달게 함"
+          ]
+        ],
+        [
+          "사회서비스업무 보수·여비",
+          [
+            "병무청장 또는 복무기관을 관장하는",
+            "중앙행정기관의 장이 지급 가능",
+            "예산의 범위에서 지급"
+          ]
+        ]
+      ],
+      "takeaway": "복제 기준은 병무청장, 지급 비용은 복무기관. 국고 지원은 예산 범위.",
+      "source_line_spans": [
+        [
+          127,
+          131
+        ]
+      ]
+    },
+    {
+      "diagram_id": "MS-045-D07-editorial-v1",
+      "title": "사회복무요원의 고충처리",
+      "subtitle": "병역법 시행령 제64조 · 처리기간 30일",
+      "groups": [
+        [
+          "청구",
+          [
+            "사회복무요원 → 복무기관의 장",
+            "신상문제 등에 대한 상담이나",
+            "고충의 심사를 청구할 수 있음"
+          ]
+        ],
+        [
+          "공정한 처리",
+          [
+            "복무기관의 장은 정당한 절차로 심사",
+            "또는 상담을 통해 고충을 해소",
+            "청구를 이유로 불이익한 처우 금지"
+          ]
+        ],
+        [
+          "기본 처리기간",
+          [
+            "고충 심사: 청구서 접수일부터",
+            "30일 이내 처리"
+          ]
+        ],
+        [
+          "부득이한 사유",
+          [
+            "30일의 범위에서 기간 연장 가능",
+            "연장 사유를 청구인에게 알림",
+            "기본 30일 + 연장 최대 30일"
+          ]
+        ]
+      ],
+      "takeaway": "고충 심사는 접수일부터 30일 이내, 부득이하면 최대 30일 연장.",
+      "source_line_spans": [
+        [
+          137,
+          143
+        ]
+      ]
+    }
+  ],
+  "visual_qa": {
+    "dimensions": [
+      1600,
+      1120
+    ],
+    "local_lossless_webp": true,
+    "pixel_match": true,
+    "contact_sheet_review": "pass",
+    "text_width_check": "Noto Sans CJK KR font metrics: zero overflow",
+    "text_overlap_and_clipping": "none observed",
+    "remote_webp": false,
+    "renderer": "Inkscape 1.4; Pillow 12.3.0 RGB lossless method 6"
+  },
+  "status": "in_progress",
+  "ready_to_integrate": false,
+  "approval": {
+    "request_id": null,
+    "additional_approval_required": false,
+    "reason": "Existing B production authorization; binary transport issue."
+  },
+  "prior_checkpoint": "military-service-act/parallel/results/B/MS-045/B-20261130T1043-recovery/draft.json",
+  "full_lecture_complete": false,
+  "transport_preflight": {
+    "source_blob_verified": true,
+    "source_line_count": 164,
+    "svg_git_blob_verified": 4,
+    "target_before_blob_matches": true,
+    "main_commit": "59b994049aaee189875ca389a5514db4d328c0b1",
+    "source_branch_commit": "27ba50e8699d989285ee5ea7a7a21c76d7d5587b",
+    "remote_raster_review_pending": true,
+    "notes": "Existing draft SVG content reread against pinned source; historical local lossless and pixel QA preserved, remote visual inspection not yet performed. No complete lecture claim."
+  }
+}

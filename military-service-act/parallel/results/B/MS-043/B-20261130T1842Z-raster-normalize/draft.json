@@ -1,0 +1,278 @@
+{
+  "schema_version": 1,
+  "worker_id": "B",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "lecture_id": "MS-043",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_29.txt",
+  "script_git_blob_sha": "46d7d38533817602e179f630995c305dda3ed294",
+  "base_main_commit": "59b994049aaee189875ca389a5514db4d328c0b1",
+  "lease_token": "B-20261130T1842Z-preflight-v1",
+  "lease_claimed_at": "2026-11-30T18:42:24.900Z",
+  "checkpoint_at": "2026-11-30T18:44:23.514Z",
+  "full_script_read": true,
+  "script_line_count": 186,
+  "coverage_evidence": {
+    "existing_diagram_ids": [
+      "MS-043-D01-editorial-v1",
+      "MS-043-D02-editorial-v1"
+    ],
+    "retained": [
+      "MS-043-D01-editorial-v1",
+      "MS-043-D02-editorial-v1"
+    ],
+    "existing_support": [
+      {
+        "id": "MS-043-D01-editorial-v1",
+        "spans": [
+          [
+            19,
+            81
+          ],
+          [
+            109,
+            121
+          ]
+        ]
+      },
+      {
+        "id": "MS-043-D02-editorial-v1",
+        "spans": [
+          [
+            145,
+            165
+          ]
+        ]
+      }
+    ],
+    "supplements": [
+      {
+        "diagram_id": "MS-043-D03-editorial-v1",
+        "source_line_spans": [
+          [
+            83,
+            107
+          ]
+        ]
+      },
+      {
+        "diagram_id": "MS-043-D04-editorial-v1",
+        "source_line_spans": [
+          [
+            109,
+            139
+          ],
+          [
+            169,
+            171
+          ]
+        ]
+      }
+    ],
+    "remaining_review": "Final target before-blob/manifest verification and remote lossless WebP delivery before sealing."
+  },
+  "outcome": "added_missing",
+  "file_changes": [
+    {
+      "staging_path": "military-service-act/parallel/results/B/MS-043/B-20261130T1842Z-raster-normalize/MS-043-D03-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-043/diagrams/MS-043-D03-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "e4d378bbfc39ec42823ec2b5b8dab25f7397fd2d1dbbd9f8505883ca4dde389e",
+      "after_git_blob_sha": "79e4f3cce2131f7b8bd8c05a04351cbc535de689",
+      "bytes": 5910,
+      "remote_verified": true,
+      "storage_status": "remote_svg_reverified"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/B/MS-043/B-20261130T1842Z-raster-normalize/MS-043-D03-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-043/diagrams/MS-043-D03-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "908d556ce2db9551d33901264960de00ee2a58c179c6cdcb88990ceaa084c123",
+      "after_git_blob_sha": "b91e15b983dd199bf95a33d016b320a1252e3236",
+      "bytes": 45172,
+      "remote_verified": false,
+      "storage_status": "pending_remote_raster"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/B/MS-043/B-20261130T1842Z-raster-normalize/MS-043-D04-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-043/diagrams/MS-043-D04-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "98b4563b33cc9afba0bf2f6a4e81aebe22b5adf3d21bc9f654695e9f9ce3ef39",
+      "after_git_blob_sha": "453ce9349076f743ee617e2a8a8ae48aa8561644",
+      "bytes": 3668,
+      "remote_verified": true,
+      "storage_status": "remote_svg_reverified"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/B/MS-043/B-20261130T1842Z-raster-normalize/MS-043-D04-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-043/diagrams/MS-043-D04-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "0745760caad6ef317d34b8530dbc4e2675e120cabfdae3bc29637ee4988f9f8a",
+      "after_git_blob_sha": "efcc63cc8892ef32b5fe94f5a0a30c80dea7cf94",
+      "bytes": 36622,
+      "remote_verified": false,
+      "storage_status": "pending_remote_raster"
+    }
+  ],
+  "editorial_fragment": [
+    {
+      "diagram_id": "MS-043-D03-editorial-v1",
+      "title": "순서 밖 별도 소집 대상",
+      "subtitle": "시행령 제52조 · 총 9개 호",
+      "groups": [
+        [
+          "01 검사받은 해 소집 희망",
+          [
+            "병역판정검사를 받고",
+            "그 해 소집을 희망"
+          ]
+        ],
+        [
+          "02 후보생 제적",
+          [
+            "학군 군간부후보생 또는",
+            "의무·법무·군종·수의사관후보생",
+            "병적에서 제적되어 소집할 사람"
+          ]
+        ],
+        [
+          "03 연기 사유 소멸",
+          [
+            "사회복무요원 소집 연기 사유가",
+            "없어진 사람"
+          ]
+        ],
+        [
+          "04 국외 귀국",
+          [
+            "국외에서 귀국하여",
+            "소집할 사람"
+          ]
+        ],
+        [
+          "05 소집 기피",
+          [
+            "사회복무요원 소집 기피죄",
+            "형사처분 종료 또는 공소시효 완성"
+          ]
+        ],
+        [
+          "06 편입취소",
+          [
+            "예술·체육, 공중보건의사,",
+            "병역판정전담의사, 공익법무관,",
+            "공중방역수의사, 전문연구요원,",
+            "산업기능요원 편입취소 후 소집 대상"
+          ]
+        ],
+        [
+          "07 보충역 편입",
+          [
+            "영 제137조제7항에 따른 편입"
+          ]
+        ],
+        [
+          "08 대체역 편입취소",
+          [
+            "대체역법 제25조제2항에 따른",
+            "편입취소 후 소집 대상"
+          ]
+        ],
+        [
+          "09 그 밖의 대상",
+          [
+            "병무청장이 필요하다고 인정"
+          ]
+        ]
+      ],
+      "takeaway": "병무청장은 지방병무청장으로 하여금 따로 소집하게 할 수 있다.",
+      "source_line_spans": [
+        [
+          83,
+          107
+        ]
+      ]
+    },
+    {
+      "diagram_id": "MS-043-D04-editorial-v1",
+      "title": "소집된 날부터 복무기간 계산",
+      "subtitle": "시행령 제54조·제56조 / 인도·인접",
+      "groups": [
+        [
+          "복무기간 기산",
+          [
+            "소집된 날부터 계산",
+            "군사교육소집 기간도 복무기간에 산입",
+            "불산입 일수 계산은 영 제27조제3항 준용"
+          ]
+        ],
+        [
+          "인도·인접사무소",
+          [
+            "지방병무청장이 복무기관의 장과",
+            "협의하여 설치할 수 있음"
+          ]
+        ],
+        [
+          "파견 주체",
+          [
+            "지방병무청장 → 인도관",
+            "복무기관의 장 → 인접관",
+            "각각 파견하여야 함"
+          ]
+        ],
+        [
+          "명부와 인도·인접서",
+          [
+            "영 제53조제1항·제3항 명부에 따라 인도",
+            "인도·인접서 2부 작성",
+            "1부는 인접관에게 교부"
+          ]
+        ]
+      ],
+      "takeaway": "인도·인접서는 인계 문서이며 범죄정보 제공과 수사 통보는 별개이다.",
+      "source_line_spans": [
+        [
+          109,
+          139
+        ],
+        [
+          169,
+          171
+        ]
+      ]
+    }
+  ],
+  "visual_qa": {
+    "dimensions": [
+      1600,
+      1120
+    ],
+    "local_lossless_webp": true,
+    "pixel_match": true,
+    "text_width_check": "pass",
+    "contact_sheet_review": "pass at 800x560 each",
+    "remote_webp": false
+  },
+  "status": "in_progress",
+  "ready_to_integrate": false,
+  "approval": {
+    "request_id": null,
+    "additional_approval_required": false,
+    "reason": "User-approved B scope; binary delivery limitation is technical, not a request for authorization."
+  },
+  "prior_checkpoint": "military-service-act/parallel/results/B/MS-043/B-20261130T0750-coverage/draft.json",
+  "full_lecture_complete": false,
+  "transport_preflight": {
+    "source_blob_verified": true,
+    "source_line_count": 186,
+    "svg_git_blob_verified": 2,
+    "target_before_blob_matches": true,
+    "main_commit": "59b994049aaee189875ca389a5514db4d328c0b1",
+    "source_branch_commit": "27ba50e8699d989285ee5ea7a7a21c76d7d5587b",
+    "remote_raster_review_pending": true,
+    "notes": "Existing draft SVG content reread against pinned source; historical local lossless and pixel QA preserved, remote visual inspection not yet performed. No complete lecture claim."
+  }
+}
