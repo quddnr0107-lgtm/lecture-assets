@@ -2,15 +2,13 @@
   "schema_version": 1,
   "worker_id": "D",
   "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
-  "status": "active",
+  "status": "idle",
   "owner_run_id": "D-20261130T0848Z-render09",
   "lease_token": "D-20261130T0848Z-render09-f592a",
   "claimed_at": "2026-11-30T08:49:18.161Z",
-  "heartbeat_at": "2026-11-30T08:52:00.558Z",
-  "expires_at": "2026-11-30T09:37:00.558Z",
-  "claimed_lecture_ids": [
-    "MS-151"
-  ],
+  "heartbeat_at": "2026-11-30T08:52:30.681Z",
+  "expires_at": "2026-11-30T08:52:30.681Z",
+  "claimed_lecture_ids": [],
   "ready_bundle_refs": [
     {
       "lecture_id": "MS-165",
@@ -79,7 +77,8 @@
       "lecture_id": "MS-151",
       "path": "military-service-act/parallel/results/D/MS-151/D-20261130T0848Z-render09/draft.json",
       "state": "local_render_reviewed_remote_webp_pending",
-      "previous_path": "military-service-act/parallel/results/D/MS-151/D-20261129T1043Z-run02/draft.json"
+      "previous_path": "military-service-act/parallel/results/D/MS-151/D-20261129T1043Z-run02/draft.json",
+      "commit_sha": "625bd2f496cbd8e12e6ab25e24c91b5eaa2caa8d"
     },
     {
       "lecture_id": "MS-152",
@@ -178,37 +177,20 @@
       "commit_sha": "ac0ce7f4fef7232c51d1537aa74533046d3e185c"
     }
   ],
-  "last_released_at": "2026-11-30T07:52:41.392Z",
+  "last_released_at": "2026-11-30T08:52:30.681Z",
   "last_run_checkpoint": {
-    "run_id": "D-20261130T0748Z-render08",
+    "run_id": "D-20261130T0848Z-render09",
     "reviewed_lecture_ids": [
-      "MS-144"
+      "MS-151"
     ],
-    "rendered_existing_draft_pages": 3,
-    "verified_remote_svg_count": 3,
-    "remote_webp_pending": 3,
+    "rendered_existing_draft_pages": 1,
+    "verified_remote_svg_count": 1,
+    "remote_webp_pending": 1,
     "ready_count": 0,
-    "checkpoint_commit": "ec7d8afe9c9602f3b0cd89631d6087d698c44f2a",
-    "at": "2026-11-30T07:52:41.392Z",
-    "remote_webp_blocker": "Local lossless WebP files verified; direct DNS resolution unavailable; remote binary blob lookup results recorded; no staged WebP; not sealed.",
-    "remote_webp_lookup": [
-      {
-        "svg": "0421540404074669cd528ac2510269b6d6ca957d",
-        "webp": "cac17cdf5f2327a59b9f6b9cee929095ec01935b",
-        "webp_check": "NOT_FOUND: Error code: NOT_FOUND; Error: GitHub API error 404: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/git/blobs#get-a-blob\",\"status\":\"404\"}"
-      },
-      {
-        "svg": "4595ceb4beb5a0ad2ec4cab684a83eec55da7cc3",
-        "webp": "ab0eb02867059d1cc21e1f9580e95bfa01569fc0",
-        "webp_check": "NOT_FOUND: Error code: NOT_FOUND; Error: GitHub API error 404: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/git/blobs#get-a-blob\",\"status\":\"404\"}"
-      },
-      {
-        "svg": "4d7de1ea12355bac6a98ee3302f6a643f6d24add",
-        "webp": "199f8c1fd78de9b2bf2b878546cf56e2e9f38188",
-        "webp_check": "NOT_FOUND: Error code: NOT_FOUND; Error: GitHub API error 404: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/git/blobs#get-a-blob\",\"status\":\"404\"}"
-      }
-    ],
+    "checkpoint_commit": "625bd2f496cbd8e12e6ab25e24c91b5eaa2caa8d",
+    "at": "2026-11-30T08:52:30.681Z",
+    "remote_webp_blocker": "Local lossless WebP and pixel equality verified. Direct DNS unavailable; Git blob cd7f3825e9e9d5289738d6465adaa932782f7675 returned HTTP 404. No staged WebP; not sealed.",
     "approval_required": false,
-    "approval_handoff": "A coordinator: technical blocker only, no additional approval requested."
+    "approval_handoff": "A: no additional approval, technical transfer blocker only."
   }
 }
