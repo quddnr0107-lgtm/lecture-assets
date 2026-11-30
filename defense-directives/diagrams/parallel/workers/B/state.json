@@ -2,12 +2,14 @@
   "schema_version": 1,
   "generation": "dr-exam80-parallel-20261129-v1",
   "worker_key": "B",
-  "state": "idle",
-  "owner_run_id": null,
-  "claimed_at": "2026-11-30T14:24:16+09:00",
-  "heartbeat_at": "2026-11-30T14:24:16+09:00",
-  "lease_expires_at": null,
-  "current_lesson_ids": [],
+  "state": "claimed",
+  "owner_run_id": "dr-b-20261130-1529-10",
+  "claimed_at": "2026-11-30T15:29:00+09:00",
+  "heartbeat_at": "2026-11-30T15:29:00+09:00",
+  "lease_expires_at": "2026-11-30T17:29:00+09:00",
+  "current_lesson_ids": [
+    "DR-061"
+  ],
   "pending_batches": [
     {
       "batch_id": "dr-b-20261129-1828-08",
@@ -31,5 +33,5 @@
       "followup_of": "dr-b-20261129-1828-08"
     }
   ],
-  "last_checkpoint": "dr-b-20261130-1424-09: D04 revision/D05 new submitted; preview and final QA pending; original held batch retained"
+  "last_checkpoint": "DR-052 receipt completed; DR-061 source comparison"
 }
