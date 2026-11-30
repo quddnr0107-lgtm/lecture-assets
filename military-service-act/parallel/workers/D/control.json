@@ -2,17 +2,13 @@
   "schema_version": 1,
   "worker_id": "D",
   "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
-  "status": "active",
+  "status": "idle",
   "owner_run_id": "D-20261130T1146Z-render12",
   "lease_token": "D-20261130T1146Z-render12-f8b62",
   "claimed_at": "2026-11-30T11:47:10.778Z",
-  "heartbeat_at": "2026-11-30T11:47:10.778Z",
-  "expires_at": "2026-11-30T12:32:10.778Z",
-  "claimed_lecture_ids": [
-    "MS-159",
-    "MS-161",
-    "MS-163"
-  ],
+  "heartbeat_at": "2026-11-30T11:56:03.988Z",
+  "expires_at": "2026-11-30T11:56:03.988Z",
+  "claimed_lecture_ids": [],
   "ready_bundle_refs": [
     {
       "lecture_id": "MS-165",
@@ -100,13 +96,17 @@
     },
     {
       "lecture_id": "MS-161",
-      "path": "military-service-act/parallel/results/D/MS-161/D-20261129T1043Z-run02/draft.json",
-      "state": "editorial_fragment_pending_render"
+      "path": "military-service-act/parallel/results/D/MS-161/D-20261130T1146Z-render12/draft.json",
+      "state": "local_render_reviewed_remote_webp_pending",
+      "previous_path": "military-service-act/parallel/results/D/MS-161/D-20261129T1043Z-run02/draft.json",
+      "commit_sha": "ae2fc84a92ce9d52e7a3e356ec1ba87b01c47833"
     },
     {
       "lecture_id": "MS-163",
-      "path": "military-service-act/parallel/results/D/MS-163/D-20261129T1043Z-run02/draft.json",
-      "state": "editorial_fragment_pending_render"
+      "path": "military-service-act/parallel/results/D/MS-163/D-20261130T1146Z-render12/draft.json",
+      "state": "local_render_reviewed_remote_webp_pending",
+      "previous_path": "military-service-act/parallel/results/D/MS-163/D-20261129T1043Z-run02/draft.json",
+      "commit_sha": "ae2fc84a92ce9d52e7a3e356ec1ba87b01c47833"
     },
     {
       "lecture_id": "MS-166",
@@ -152,9 +152,10 @@
     },
     {
       "lecture_id": "MS-159",
-      "path": "military-service-act/parallel/results/D/MS-159/D-20261130T0248Z-recovery/draft.json",
-      "state": "svg_correction_pending_render",
-      "commit_sha": "dc9037deccbda2ca301953a6f54cbc9a7f6f892e"
+      "path": "military-service-act/parallel/results/D/MS-159/D-20261130T1146Z-render12/draft.json",
+      "state": "local_render_reviewed_remote_webp_pending",
+      "previous_path": "military-service-act/parallel/results/D/MS-159/D-20261130T0248Z-recovery/draft.json",
+      "commit_sha": "ae2fc84a92ce9d52e7a3e356ec1ba87b01c47833"
     },
     {
       "lecture_id": "MS-126",
@@ -187,24 +188,43 @@
       "commit_sha": "ac0ce7f4fef7232c51d1537aa74533046d3e185c"
     }
   ],
-  "last_released_at": "2026-11-30T10:54:19.859Z",
+  "last_released_at": "2026-11-30T11:56:03.988Z",
   "last_run_checkpoint": {
-    "run_id": "D-20261130T1049Z-render11",
+    "run_id": "D-20261130T1146Z-render12",
     "reviewed_lecture_ids": [
-      "MS-153",
-      "MS-166"
+      "MS-159",
+      "MS-161",
+      "MS-163"
     ],
-    "rendered_existing_draft_pages": 2,
-    "verified_remote_svg_count": 2,
-    "remote_webp_pending": 2,
+    "rendered_existing_draft_pages": 8,
+    "verified_remote_svg_count": 8,
+    "remote_webp_pending": 8,
     "ready_count": 0,
     "checkpoint_commits": [
-      "ca78874dd33b3cfdeb59ac76c6b668140f684df9",
-      "e5cd5df3a6dffc408dd3ff91a6cb13a0a36e7c12"
+      "ae2fc84a92ce9d52e7a3e356ec1ba87b01c47833"
     ],
-    "at": "2026-11-30T10:54:19.859Z",
-    "remote_webp_blocker": "Direct Git DNS failure; exact WebP blob lookup 404. Local PNG/WebP pixel equality verified, remote SVG blob SHA matched. A to use approved shared render path when available; no sealing until exact remote files and QA verified.",
+    "at": "2026-11-30T11:56:03.988Z",
+    "remote_webp_blocker": "A pilot succeeded; main parallel_raster_transport.py at blob 3d8d4c6a1dc2997c06944e9a5ff344b316a85c5e explicitly requires A only. D must not change common workflow or main. Direct Git DNS still fails. Handoff to A: extend the existing render transport to worker ownership from plan, D control token, allowed D range, per-worker request and destination; preserve bounded 4 lectures/20 images and CAS. Latest D drafts use SVG+WebP file_changes schema, contact_sheet_reviewed=true; check local expected hash or re-review actual remote bytes before sealing. Do not count until actual remote WebP verified.",
     "approval_required": false,
-    "approval_handoff": "A: existing technical blocker, no duplicate user approval."
+    "approval_handoff": "Existing technical recovery path; no duplicate approval. D branch request only.",
+    "completed_main_count": 28
+  },
+  "raster_transport_handoff": {
+    "request_id": "D-exam80-raster-recovery",
+    "status": "awaiting_A_worker_aware_transport",
+    "worker_id": "D",
+    "branch": "work/ms-exam80-d-20261129",
+    "epoch": "exam80-ms-parallel-v1-20261129",
+    "generation": 2,
+    "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+    "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+    "checkpoint_paths": [
+      "military-service-act/parallel/results/D/MS-159/D-20261130T1146Z-render12/draft.json",
+      "military-service-act/parallel/results/D/MS-161/D-20261130T1146Z-render12/draft.json",
+      "military-service-act/parallel/results/D/MS-163/D-20261130T1146Z-render12/draft.json"
+    ],
+    "requested_at": "2026-11-30T11:56:03.988Z",
+    "approval_required": false,
+    "reason": "A-only guard; no D-safe workflow entry point; preserve D lease and A-only common writes."
   }
 }
