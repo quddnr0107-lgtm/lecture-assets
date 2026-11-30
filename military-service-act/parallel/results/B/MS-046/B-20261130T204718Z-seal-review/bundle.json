@@ -1,0 +1,195 @@
+{
+  "schema_version": 1,
+  "worker_id": "B",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "lecture_id": "MS-046",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_31의2.txt",
+  "script_git_blob_sha": "e6318ea2c2a21eab930d729f89dacae1f35e498a",
+  "base_main_commit": "cfceb882f8640a7c28f3a1b206dba2533eee95fb",
+  "lease_token": "B-20261130T204718Z-seal-review-v1",
+  "lease_claimed_at": "2026-11-30T20:47:18.946Z",
+  "lease_expires_at_at_seal": "2026-11-30T21:32:18.946Z",
+  "sealed_at": "2026-11-30T20:51:15.678Z",
+  "full_script_read": true,
+  "coverage_evidence": {
+    "script_line_count": 115,
+    "existing_assets_reused": [
+      "MS-046-D01-editorial-v1"
+    ],
+    "existing_source_line_spans": [
+      [
+        17,
+        35
+      ],
+      [
+        37,
+        49
+      ],
+      [
+        51,
+        71
+      ]
+    ],
+    "new_source_line_spans": [
+      [
+        73,
+        88
+      ],
+      [
+        90,
+        98
+      ]
+    ],
+    "existing_svg_git_blob_sha": "fa6f0898b2a7c4e73947b0c6c33a4a430df8d39b",
+    "existing_webp_git_blob_sha": "f283c48984d2495bfef074f4710bba7de91fec20",
+    "review": "기존 D01은 기관장 지정·사회복지시설 지방병무청장 예외·정보시스템·병무청장 감독과 협조를 정확히 담음. 신규 D02는 시행령 63조 4개 감독 범위와 64조 청구·불이익 금지·공정처리·30일 및 연장·사유 통지. 원고의 개정 전 인용 항 번호 차이는 하단에서 분리.",
+    "full_lecture_complete": false,
+    "retained_asset_git_blobs": [
+      {
+        "path": "military-service-act/lesson-046/diagrams/MS-046-D01-editorial-v1.svg",
+        "git_blob_sha": "fa6f0898b2a7c4e73947b0c6c33a4a430df8d39b"
+      },
+      {
+        "path": "military-service-act/lesson-046/diagrams/MS-046-D01-editorial-v1.webp",
+        "git_blob_sha": "f283c48984d2495bfef074f4710bba7de91fec20"
+      }
+    ],
+    "current_review": "D01 담당자·감독, D02 감독 범위·고충처리. 정보시스템 사용 주체인 복무기관의 장을 명시하는 보완 필요.",
+    "remaining_review": "기존 D01 정보시스템 이용 주체 명시 검토"
+  },
+  "outcome": "added_missing",
+  "file_changes": [
+    {
+      "staging_path": "military-service-act/parallel/results/B/MS-046/B-20261130T204718Z-seal-review/MS-046-D02-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-046/diagrams/MS-046-D02-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "cb8f1f172578c99319e20d8f68edb47161c01653c7b1fc13649241314b6a8cdb",
+      "bytes": 4362,
+      "git_blob_sha": "9441af20610d3339ffdea68a7a6b6a320429f684"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/B/MS-046/B-20261130T204718Z-seal-review/MS-046-D02-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-046/diagrams/MS-046-D02-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "fac56b0698c6b16282c0c2512679b61f35334a2d8504eb9a86b26f4695f39330",
+      "bytes": 53362,
+      "git_blob_sha": "782ae496bb410bc3ceb29dd4bca8d77a6ae30d5f"
+    }
+  ],
+  "editorial_fragment": [
+    {
+      "diagram_id": "MS-046-D02-editorial-v1",
+      "operation": "insert",
+      "content": {
+        "lecture_id": "MS-046",
+        "title": "사회복무 감독·고충처리",
+        "subtitle": "시행령 제63·64조 · 관리 범위와 처리 절차",
+        "layout": "compare",
+        "sections": [
+          {
+            "heading": "병무청장의 감독 범위",
+            "items": [
+              {
+                "label": "복무부실 예방",
+                "text": "현장 복무실태 점검·교정지도",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "권익보호",
+                "text": "상담 및 고충처리",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "의무 위반",
+                "text": "복무의무 위반자 등의 고발",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "기타",
+                "text": "병무청장이 필요하다고 인정하는 사항",
+                "ref": "제80회 강의 원고"
+              }
+            ]
+          },
+          {
+            "heading": "복무기관의 고충처리",
+            "items": [
+              {
+                "label": "청구",
+                "text": "사회복무요원 → 복무기관의 장 / 청구를 이유로 불이익 금지",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "처리",
+                "text": "정당한 절차에 따른 심사·상담 / 공정하게 처리",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "기한",
+                "text": "청구서 접수일부터 30일 이내 / 부득이하면 30일 범위 연장 / 연장 사유를 청구인에게 통지",
+                "ref": "제80회 강의 원고"
+              }
+            ]
+          }
+        ],
+        "takeaway": "법 제31조의2③ 관리·감독 / 영 제63조는 개정 전 ② 인용",
+        "source_keys": [],
+        "content_authority": "existing_exam80_lecture_script",
+        "script_line_spans": [
+          [
+            73,
+            88
+          ],
+          [
+            90,
+            98
+          ]
+        ]
+      }
+    }
+  ],
+  "visual_qa": [
+    {
+      "diagram_id": "MS-046-D02-editorial-v1",
+      "visual_review": "pass",
+      "actual_webp_displayed_in_current_run": true,
+      "dimensions": [
+        1600,
+        1120
+      ],
+      "lossless": true,
+      "decoded_pixel_match": true,
+      "text_clipping": false,
+      "overlap": false,
+      "korean_word_split": false,
+      "remote_webp_sha256": "fac56b0698c6b16282c0c2512679b61f35334a2d8504eb9a86b26f4695f39330",
+      "source_line_spans": [
+        [
+          73,
+          88
+        ],
+        [
+          90,
+          98
+        ]
+      ],
+      "notes": "실제 원격 WebP 시각검수 및 원격 SVG/WebP SHA-256 재계산 완료. 픽셀 일치 근거: 원격 렌더 receipt."
+    }
+  ],
+  "raster_receipt": {
+    "path": "military-service-act/parallel/results/B/MS-046/B-20261130T195215Z-raster-batch3-retry/raster-receipt.json",
+    "git_blob_sha": "867fc0e7a9fdb39b28a2910fd6c7f054ff88add2",
+    "commit": "359c22fe58a00fe0a7ab43abee527206395eef91",
+    "workflow_run_id": 46501351303
+  },
+  "prior_checkpoint": {
+    "path": "military-service-act/parallel/results/B/MS-046/B-20261130T195215Z-qa-normalized/draft.json",
+    "git_blob_sha": "086d680da4958d575d0d16bde3ae62f25634f511"
+  },
+  "status": "ready_to_integrate",
+  "ready_to_integrate": true,
+  "full_lecture_complete": false
+}

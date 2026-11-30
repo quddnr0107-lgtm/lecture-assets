@@ -1,0 +1,458 @@
+{
+  "schema_version": 1,
+  "worker_id": "B",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "lecture_id": "MS-043",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_29.txt",
+  "script_git_blob_sha": "46d7d38533817602e179f630995c305dda3ed294",
+  "base_main_commit": "cfceb882f8640a7c28f3a1b206dba2533eee95fb",
+  "lease_token": "B-20261130T204718Z-seal-review-v1",
+  "lease_claimed_at": "2026-11-30T20:47:18.946Z",
+  "lease_expires_at_at_seal": "2026-11-30T21:32:18.946Z",
+  "sealed_at": "2026-11-30T20:51:15.678Z",
+  "full_script_read": true,
+  "coverage_evidence": {
+    "existing_diagram_ids": [
+      "MS-043-D01-editorial-v1",
+      "MS-043-D02-editorial-v1"
+    ],
+    "retained": [
+      "MS-043-D01-editorial-v1",
+      "MS-043-D02-editorial-v1"
+    ],
+    "existing_support": [
+      {
+        "id": "MS-043-D01-editorial-v1",
+        "spans": [
+          [
+            19,
+            81
+          ],
+          [
+            109,
+            121
+          ]
+        ]
+      },
+      {
+        "id": "MS-043-D02-editorial-v1",
+        "spans": [
+          [
+            145,
+            165
+          ]
+        ]
+      }
+    ],
+    "supplements": [
+      {
+        "diagram_id": "MS-043-D03-editorial-v1",
+        "source_line_spans": [
+          [
+            83,
+            107
+          ]
+        ]
+      },
+      {
+        "diagram_id": "MS-043-D04-editorial-v1",
+        "source_line_spans": [
+          [
+            109,
+            139
+          ],
+          [
+            169,
+            171
+          ]
+        ]
+      }
+    ],
+    "remaining_review": "없음",
+    "script_line_count": 186,
+    "full_lecture_complete": true,
+    "retained_asset_git_blobs": [
+      {
+        "path": "military-service-act/lesson-043/diagrams/MS-043-D01-editorial-v1.svg",
+        "git_blob_sha": "c9d17bee453428fb50be887e7c44dbbae52c0a99"
+      },
+      {
+        "path": "military-service-act/lesson-043/diagrams/MS-043-D01-editorial-v1.webp",
+        "git_blob_sha": "2dc8d66bc783389d15c6b864ab883037cee492ee"
+      },
+      {
+        "path": "military-service-act/lesson-043/diagrams/MS-043-D02-editorial-v1.svg",
+        "git_blob_sha": "666d60b5187dc63bb1ea3370c0895db9c9e6586c"
+      },
+      {
+        "path": "military-service-act/lesson-043/diagrams/MS-043-D02-editorial-v1.webp",
+        "git_blob_sha": "9ec5425e1833ec9f44bf9c52abe59b59f9c2ac39"
+      }
+    ],
+    "current_review": "기존 D01 소집·군사교육, D02 형 선고 관련 정보 제공, 신규 D03 별도 소집 9호, D04 기산·인도인접. 원고 전체 법정 조건을 대조함."
+  },
+  "outcome": "added_missing",
+  "file_changes": [
+    {
+      "staging_path": "military-service-act/parallel/results/B/MS-043/B-20261130T204718Z-seal-review/MS-043-D03-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-043/diagrams/MS-043-D03-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "e4d378bbfc39ec42823ec2b5b8dab25f7397fd2d1dbbd9f8505883ca4dde389e",
+      "bytes": 5910,
+      "git_blob_sha": "79e4f3cce2131f7b8bd8c05a04351cbc535de689"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/B/MS-043/B-20261130T204718Z-seal-review/MS-043-D03-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-043/diagrams/MS-043-D03-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "a392d83d3417980daf2175aa3a590cc1dab4cab8d8d458c2a2d0671bbdce6747",
+      "bytes": 65010,
+      "git_blob_sha": "b67a9c07c0462b763e72cf43823124f9ed2c33f8"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/B/MS-043/B-20261130T204718Z-seal-review/MS-043-D04-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-043/diagrams/MS-043-D04-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "98b4563b33cc9afba0bf2f6a4e81aebe22b5adf3d21bc9f654695e9f9ce3ef39",
+      "bytes": 3668,
+      "git_blob_sha": "453ce9349076f743ee617e2a8a8ae48aa8561644"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/B/MS-043/B-20261130T204718Z-seal-review/MS-043-D04-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-043/diagrams/MS-043-D04-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "f13392ce431990ebf555e3472808b8beac3272360cbbbec3245223e3955de8c8",
+      "bytes": 49716,
+      "git_blob_sha": "1944d007d84cf0c57d75ac4814daac090a832729"
+    }
+  ],
+  "editorial_fragment": [
+    {
+      "diagram_id": "MS-043-D03-editorial-v1",
+      "operation": "insert",
+      "content": {
+        "lecture_id": "MS-043",
+        "title": "순서 밖 별도 소집 대상",
+        "subtitle": "시행령 제52조 · 총 9개 호",
+        "layout": "compare",
+        "sections": [
+          {
+            "heading": "01 검사받은 해 소집 희망",
+            "items": [
+              {
+                "label": "",
+                "text": "병역판정검사를 받고",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "",
+                "text": "그 해 소집을 희망",
+                "ref": "제80회 강의 원고"
+              }
+            ]
+          },
+          {
+            "heading": "02 후보생 제적",
+            "items": [
+              {
+                "label": "",
+                "text": "학군 군간부후보생 또는",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "",
+                "text": "의무·법무·군종·수의사관후보생",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "",
+                "text": "병적에서 제적되어 소집할 사람",
+                "ref": "제80회 강의 원고"
+              }
+            ]
+          },
+          {
+            "heading": "03 연기 사유 소멸",
+            "items": [
+              {
+                "label": "",
+                "text": "사회복무요원 소집 연기 사유가",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "",
+                "text": "없어진 사람",
+                "ref": "제80회 강의 원고"
+              }
+            ]
+          },
+          {
+            "heading": "04 국외 귀국",
+            "items": [
+              {
+                "label": "",
+                "text": "국외에서 귀국하여",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "",
+                "text": "소집할 사람",
+                "ref": "제80회 강의 원고"
+              }
+            ]
+          },
+          {
+            "heading": "05 소집 기피",
+            "items": [
+              {
+                "label": "",
+                "text": "사회복무요원 소집 기피죄",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "",
+                "text": "형사처분 종료 또는 공소시효 완성",
+                "ref": "제80회 강의 원고"
+              }
+            ]
+          },
+          {
+            "heading": "06 편입취소",
+            "items": [
+              {
+                "label": "",
+                "text": "예술·체육, 공중보건의사,",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "",
+                "text": "병역판정전담의사, 공익법무관,",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "",
+                "text": "공중방역수의사, 전문연구요원,",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "",
+                "text": "산업기능요원 편입취소 후 소집 대상",
+                "ref": "제80회 강의 원고"
+              }
+            ]
+          },
+          {
+            "heading": "07 보충역 편입",
+            "items": [
+              {
+                "label": "",
+                "text": "영 제137조제7항에 따른 편입",
+                "ref": "제80회 강의 원고"
+              }
+            ]
+          },
+          {
+            "heading": "08 대체역 편입취소",
+            "items": [
+              {
+                "label": "",
+                "text": "대체역법 제25조제2항에 따른",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "",
+                "text": "편입취소 후 소집 대상",
+                "ref": "제80회 강의 원고"
+              }
+            ]
+          },
+          {
+            "heading": "09 그 밖의 대상",
+            "items": [
+              {
+                "label": "",
+                "text": "병무청장이 필요하다고 인정",
+                "ref": "제80회 강의 원고"
+              }
+            ]
+          }
+        ],
+        "takeaway": "병무청장은 지방병무청장으로 하여금 따로 소집하게 할 수 있다.",
+        "source_keys": [],
+        "content_authority": "existing_exam80_lecture_script",
+        "script_line_spans": [
+          [
+            83,
+            107
+          ]
+        ]
+      }
+    },
+    {
+      "diagram_id": "MS-043-D04-editorial-v1",
+      "operation": "insert",
+      "content": {
+        "lecture_id": "MS-043",
+        "title": "소집된 날부터 복무기간 계산",
+        "subtitle": "시행령 제54조·제56조 / 인도·인접",
+        "layout": "compare",
+        "sections": [
+          {
+            "heading": "복무기간 기산",
+            "items": [
+              {
+                "label": "",
+                "text": "소집된 날부터 계산",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "",
+                "text": "군사교육소집 기간도 복무기간에 산입",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "",
+                "text": "불산입 일수 계산은 영 제27조제3항 준용",
+                "ref": "제80회 강의 원고"
+              }
+            ]
+          },
+          {
+            "heading": "인도·인접사무소",
+            "items": [
+              {
+                "label": "",
+                "text": "지방병무청장이 복무기관의 장과",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "",
+                "text": "협의하여 설치할 수 있음",
+                "ref": "제80회 강의 원고"
+              }
+            ]
+          },
+          {
+            "heading": "파견 주체",
+            "items": [
+              {
+                "label": "",
+                "text": "지방병무청장 → 인도관",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "",
+                "text": "복무기관의 장 → 인접관",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "",
+                "text": "각각 파견하여야 함",
+                "ref": "제80회 강의 원고"
+              }
+            ]
+          },
+          {
+            "heading": "명부와 인도·인접서",
+            "items": [
+              {
+                "label": "",
+                "text": "영 제53조제1항·제3항 명부에 따라 인도",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "",
+                "text": "인도·인접서 2부 작성",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "",
+                "text": "1부는 인접관에게 교부",
+                "ref": "제80회 강의 원고"
+              }
+            ]
+          }
+        ],
+        "takeaway": "인도·인접서는 인계 문서이며 범죄정보 제공과 수사 통보는 별개이다.",
+        "source_keys": [],
+        "content_authority": "existing_exam80_lecture_script",
+        "script_line_spans": [
+          [
+            109,
+            139
+          ],
+          [
+            169,
+            171
+          ]
+        ]
+      }
+    }
+  ],
+  "visual_qa": [
+    {
+      "diagram_id": "MS-043-D03-editorial-v1",
+      "visual_review": "pass",
+      "actual_webp_displayed_in_current_run": true,
+      "dimensions": [
+        1600,
+        1120
+      ],
+      "lossless": true,
+      "decoded_pixel_match": true,
+      "text_clipping": false,
+      "overlap": false,
+      "korean_word_split": false,
+      "remote_webp_sha256": "a392d83d3417980daf2175aa3a590cc1dab4cab8d8d458c2a2d0671bbdce6747",
+      "source_line_spans": [
+        [
+          83,
+          107
+        ]
+      ],
+      "notes": "실제 원격 WebP 시각검수 및 원격 SVG/WebP SHA-256 재계산 완료. 픽셀 일치 근거: 원격 렌더 receipt."
+    },
+    {
+      "diagram_id": "MS-043-D04-editorial-v1",
+      "visual_review": "pass",
+      "actual_webp_displayed_in_current_run": true,
+      "dimensions": [
+        1600,
+        1120
+      ],
+      "lossless": true,
+      "decoded_pixel_match": true,
+      "text_clipping": false,
+      "overlap": false,
+      "korean_word_split": false,
+      "remote_webp_sha256": "f13392ce431990ebf555e3472808b8beac3272360cbbbec3245223e3955de8c8",
+      "source_line_spans": [
+        [
+          109,
+          139
+        ],
+        [
+          169,
+          171
+        ]
+      ],
+      "notes": "실제 원격 WebP 시각검수 및 원격 SVG/WebP SHA-256 재계산 완료. 픽셀 일치 근거: 원격 렌더 receipt."
+    }
+  ],
+  "raster_receipt": {
+    "path": "military-service-act/parallel/results/B/MS-043/B-20261130T195215Z-raster-batch3-retry/raster-receipt.json",
+    "git_blob_sha": "aec4bb32bad4c64e8e0c8d2ffa9724118812c2a9",
+    "commit": "359c22fe58a00fe0a7ab43abee527206395eef91",
+    "workflow_run_id": 46501351303
+  },
+  "prior_checkpoint": {
+    "path": "military-service-act/parallel/results/B/MS-043/B-20261130T195215Z-qa-normalized/draft.json",
+    "git_blob_sha": "092caf0e6f518b185b36428cd8b13ce923f3e99c"
+  },
+  "status": "ready_to_integrate",
+  "ready_to_integrate": true,
+  "full_lecture_complete": true
+}
