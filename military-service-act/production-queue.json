@@ -1929,8 +1929,8 @@
       "title": "병역법 제31조의3, 사회복무요원의 분할복무",
       "priority": 2,
       "generation": 2,
-      "status": "pending",
-      "script_alignment_status": "script_alignment_pending",
+      "status": "completed",
+      "script_alignment_status": "script_alignment_verified",
       "source": {
         "path": "docs/merged-lectures/병역법/본법_31의3.txt",
         "script_git_blob_sha": "ee27f99f20afb04faa7a1c59bc47a163197ce9ea"
@@ -1942,9 +1942,10 @@
       ],
       "full_script_read": true,
       "lease": null,
-      "checkpoint": 1,
+      "checkpoint": 2,
       "evidence_refs": [
-        "military-service-act/production-evidence/exam80-generation-2/MS-047/001-parallel-B-publication-20261201.json"
+        "military-service-act/production-evidence/exam80-generation-2/MS-047/001-parallel-B-publication-20261201.json",
+        "military-service-act/production-evidence/exam80-generation-2/MS-047/002-parallel-B-publication-receipt-20261201.json"
       ],
       "outcome": "added_missing",
       "changed_diagram_ids": [],
@@ -1966,21 +1967,21 @@
       },
       "partition_id": "B",
       "script_fulltext_retrieved": true,
-      "publication_readback_pending": true,
+      "publication_readback_pending": false,
       "partial_publication": {
         "published_supplements": 2,
-        "review_ref": "military-service-act/production-evidence/exam80-generation-2/MS-047/001-parallel-B-publication-20261201.json",
+        "review_ref": "military-service-act/production-evidence/exam80-generation-2/MS-047/002-parallel-B-publication-receipt-20261201.json",
         "remaining": [],
-        "full_lecture_complete": false,
-        "readback_pending": true
+        "full_lecture_complete": true,
+        "readback_pending": false
       },
-      "pending_bundle": {
-        "worker_id": "B",
-        "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+      "consumed_bundle": {
         "bundle_commit": "d54aa18c38480af45d3e8b0bf0ed3782e9da94ff",
         "bundle_path": "military-service-act/parallel/results/B/MS-047/B-20261130T234230Z-seal-review/bundle.json",
-        "bundle_sha256": "93d0bb7a7525521cd6ca01b22256672985f8b1db5d3d5d12e03129b4ec2ba0bd"
-      }
+        "bundle_sha256": "93d0bb7a7525521cd6ca01b22256672985f8b1db5d3d5d12e03129b4ec2ba0bd",
+        "publication_commit": "1313acf1f78acfc4d44d39b4eaf92fe072568bdb"
+      },
+      "publication_commit": "1313acf1f78acfc4d44d39b4eaf92fe072568bdb"
     },
     {
       "lecture_id": "MS-048",
@@ -2076,8 +2077,8 @@
       "title": "병역법 제31조의6, 복무기관 내 괴롭힘 발생 시 조치",
       "priority": 2,
       "generation": 2,
-      "status": "pending",
-      "script_alignment_status": "script_alignment_pending",
+      "status": "completed",
+      "script_alignment_status": "script_alignment_verified",
       "source": {
         "path": "docs/merged-lectures/병역법/본법_31의6.txt",
         "script_git_blob_sha": "bc7630348d55c58fe0abd05556057c216b4dc925"
@@ -2090,9 +2091,10 @@
       ],
       "full_script_read": true,
       "lease": null,
-      "checkpoint": 1,
+      "checkpoint": 2,
       "evidence_refs": [
-        "military-service-act/production-evidence/exam80-generation-2/MS-050/001-parallel-B-publication-20261201.json"
+        "military-service-act/production-evidence/exam80-generation-2/MS-050/001-parallel-B-publication-20261201.json",
+        "military-service-act/production-evidence/exam80-generation-2/MS-050/002-parallel-B-publication-receipt-20261201.json"
       ],
       "outcome": "added_missing",
       "changed_diagram_ids": [],
@@ -2114,21 +2116,21 @@
       },
       "partition_id": "B",
       "script_fulltext_retrieved": true,
-      "publication_readback_pending": true,
+      "publication_readback_pending": false,
       "partial_publication": {
         "published_supplements": 1,
-        "review_ref": "military-service-act/production-evidence/exam80-generation-2/MS-050/001-parallel-B-publication-20261201.json",
+        "review_ref": "military-service-act/production-evidence/exam80-generation-2/MS-050/002-parallel-B-publication-receipt-20261201.json",
         "remaining": [],
-        "full_lecture_complete": false,
-        "readback_pending": true
+        "full_lecture_complete": true,
+        "readback_pending": false
       },
-      "pending_bundle": {
-        "worker_id": "B",
-        "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+      "consumed_bundle": {
         "bundle_commit": "be0342a3b809101df55c0661654060c47a9a53bc",
         "bundle_path": "military-service-act/parallel/results/B/MS-050/B-20261130T234230Z-seal-review/bundle.json",
-        "bundle_sha256": "f6b5de2fa09a9b12602a78867f05e33d3d224f05d62f5d5f5e849d00c50e95df"
-      }
+        "bundle_sha256": "f6b5de2fa09a9b12602a78867f05e33d3d224f05d62f5d5f5e849d00c50e95df",
+        "publication_commit": "1313acf1f78acfc4d44d39b4eaf92fe072568bdb"
+      },
+      "publication_commit": "1313acf1f78acfc4d44d39b4eaf92fe072568bdb"
     },
     {
       "lecture_id": "MS-051",
@@ -2207,8 +2209,8 @@
       "title": "병역법 제32조의3, 사회복무요원의 정치 운동 금지",
       "priority": 2,
       "generation": 2,
-      "status": "pending",
-      "script_alignment_status": "script_alignment_pending",
+      "status": "completed",
+      "script_alignment_status": "script_alignment_verified",
       "source": {
         "path": "docs/merged-lectures/병역법/본법_32의3.txt",
         "script_git_blob_sha": "4c116f81a25dabb5812e22f57ab81311252337f8"
@@ -2219,9 +2221,10 @@
       ],
       "full_script_read": true,
       "lease": null,
-      "checkpoint": 1,
+      "checkpoint": 2,
       "evidence_refs": [
-        "military-service-act/production-evidence/exam80-generation-2/MS-053/001-parallel-B-publication-20261201.json"
+        "military-service-act/production-evidence/exam80-generation-2/MS-053/001-parallel-B-publication-20261201.json",
+        "military-service-act/production-evidence/exam80-generation-2/MS-053/002-parallel-B-publication-receipt-20261201.json"
       ],
       "outcome": "added_missing",
       "changed_diagram_ids": [],
@@ -2241,21 +2244,21 @@
       },
       "partition_id": "B",
       "script_fulltext_retrieved": true,
-      "publication_readback_pending": true,
+      "publication_readback_pending": false,
       "partial_publication": {
         "published_supplements": 1,
-        "review_ref": "military-service-act/production-evidence/exam80-generation-2/MS-053/001-parallel-B-publication-20261201.json",
+        "review_ref": "military-service-act/production-evidence/exam80-generation-2/MS-053/002-parallel-B-publication-receipt-20261201.json",
         "remaining": [],
-        "full_lecture_complete": false,
-        "readback_pending": true
+        "full_lecture_complete": true,
+        "readback_pending": false
       },
-      "pending_bundle": {
-        "worker_id": "B",
-        "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+      "consumed_bundle": {
         "bundle_commit": "56426b980e649517301f14feaa16dbad2b99529d",
         "bundle_path": "military-service-act/parallel/results/B/MS-053/B-20261130T234230Z-seal-review/bundle.json",
-        "bundle_sha256": "87652438e92dbb2bd3f790246ede73c3b5aa7594711aae32307e768d62edd9a5"
-      }
+        "bundle_sha256": "87652438e92dbb2bd3f790246ede73c3b5aa7594711aae32307e768d62edd9a5",
+        "publication_commit": "1313acf1f78acfc4d44d39b4eaf92fe072568bdb"
+      },
+      "publication_commit": "1313acf1f78acfc4d44d39b4eaf92fe072568bdb"
     },
     {
       "lecture_id": "MS-054",
@@ -6939,13 +6942,18 @@
     ],
     "published_new": 4,
     "published_corrections": 0,
-    "completed_lectures": [],
-    "evidence_refs": [
-      "military-service-act/production-evidence/exam80-generation-2/MS-047/001-parallel-B-publication-20261201.json",
-      "military-service-act/production-evidence/exam80-generation-2/MS-050/001-parallel-B-publication-20261201.json",
-      "military-service-act/production-evidence/exam80-generation-2/MS-053/001-parallel-B-publication-20261201.json"
+    "completed_lectures": [
+      "MS-047",
+      "MS-050",
+      "MS-053"
     ],
-    "readback_pending": true
+    "evidence_refs": [
+      "military-service-act/production-evidence/exam80-generation-2/MS-047/002-parallel-B-publication-receipt-20261201.json",
+      "military-service-act/production-evidence/exam80-generation-2/MS-050/002-parallel-B-publication-receipt-20261201.json",
+      "military-service-act/production-evidence/exam80-generation-2/MS-053/002-parallel-B-publication-receipt-20261201.json"
+    ],
+    "readback_pending": false,
+    "publication_commit": "1313acf1f78acfc4d44d39b4eaf92fe072568bdb"
   },
   "last_coverage_checkpoint": {
     "date_kst": "2026-11-30",

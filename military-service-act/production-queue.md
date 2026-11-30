@@ -2,7 +2,7 @@
 
 내용 기준은 **기존 제80회(27년 전반기) 병역법 강의 대본 166편**입니다. 2027-02-02는 요청된 학습 법령 기준일이며, 확정 시험일을 뜻하지 않습니다.
 
-현재 **386장(기존283장+보완103장)이 공개된 상태**이며, 신규 4장은 원격 재조회 대기입니다. 대본 전문과의 일치 여부와 중요한 설명의 누락 여부를 확인하는 강의별 검토 166건 중 50강은 검토 완료, 116강은 미완료입니다. 대본 전체 범위의 제작이 끝났다고 표시하지 않습니다.
+현재 **386장(기존283장+보완103장)이 공개된 상태**이며, 공개 파일 재조회까지 완료했습니다. 대본 전문과의 일치 여부와 중요한 설명의 누락 여부를 확인하는 강의별 검토 166건 중 53강은 검토 완료, 113강은 미완료입니다. 대본 전체 범위의 제작이 끝났다고 표시하지 않습니다.
 
 ## 진행 방법
 
@@ -199,3 +199,5 @@
 - 140강 정식 완료. 신규 SVG·WebP, 강의별·전체 manifest 및 갤러리 재조회 일치. [공개 검증](production-evidence/exam80-generation-2/MS-140/002-parallel-D-publication-receipt-20261201.json).
 
 - MS-047·050·053 신규 4장 공개 반영, 원격 재조회 대기. [MS-047 근거](production-evidence/exam80-generation-2/MS-047/001-parallel-B-publication-20261201.json) · [MS-050 근거](production-evidence/exam80-generation-2/MS-050/001-parallel-B-publication-20261201.json) · [MS-053 근거](production-evidence/exam80-generation-2/MS-053/001-parallel-B-publication-20261201.json).
+
+- 2026-12-01: MS-047·050·053 공개 재조회 및 정식 완료: [검증](production-evidence/exam80-generation-2/MS-047/002-parallel-B-publication-receipt-20261201.json) · [검증](production-evidence/exam80-generation-2/MS-050/002-parallel-B-publication-receipt-20261201.json) · [검증](production-evidence/exam80-generation-2/MS-053/002-parallel-B-publication-receipt-20261201.json)
