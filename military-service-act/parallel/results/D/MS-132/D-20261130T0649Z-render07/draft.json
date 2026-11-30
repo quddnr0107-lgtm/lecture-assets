@@ -1,0 +1,338 @@
+{
+  "schema_version": 1,
+  "worker_id": "D",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "lecture_id": "MS-132",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_80.txt",
+  "script_git_blob_sha": "4190c3975928822d7e5b80444326e0ee778928ba",
+  "script_sha256": "ec196e61c36608d7b9326e098594341b1208f29b3b71682541a997d447bbf90f",
+  "base_main_commit": "eadbc94fb89489affb5bb08a285dfffb6bf9cb52",
+  "lease_token": "D-20261130T0649Z-render07-8e42",
+  "lease_claimed_at": "2026-11-30T06:49:20.471Z",
+  "lease_expires_at_at_checkpoint": "2026-11-30T07:36:49.907Z",
+  "checkpoint_at": "2026-11-30T06:51:49.907Z",
+  "full_script_read": true,
+  "script_line_count": 139,
+  "prior_draft": "military-service-act/parallel/results/D/MS-132/D-20261129T1043Z-run02/draft.json",
+  "existing_diagram_ids": [
+    "MS-132-D01-editorial-v1"
+  ],
+  "coverage_evidence": [
+    {
+      "diagram_id": "MS-132-D01-editorial-v1",
+      "source_lines": [
+        [
+          17,
+          47
+        ]
+      ],
+      "conclusion": "협조 주체·요청 조건·상대·협조 의무 및 정당한 사유 예외 기존 도식 재사용",
+      "existing_svg_git_blob_sha": "187249652b6fd0e7249b4920e640eace5935c30e"
+    },
+    {
+      "diagram_id": "MS-132-D02-editorial-v1",
+      "source_lines": [
+        [
+          49,
+          87
+        ],
+        [
+          130,
+          132
+        ]
+      ],
+      "topic": "민감정보 처리 주체"
+    },
+    {
+      "diagram_id": "MS-132-D03-editorial-v1",
+      "source_lines": [
+        [
+          63,
+          75
+        ]
+      ],
+      "topic": "정보 처리의 대상 사무"
+    },
+    {
+      "diagram_id": "MS-132-D04-editorial-v1",
+      "source_lines": [
+        [
+          89,
+          119
+        ],
+        [
+          133,
+          134
+        ]
+      ],
+      "topic": "병역판정검사업무 종결"
+    }
+  ],
+  "outcome": "added_missing_draft",
+  "file_changes": [
+    {
+      "staging_path": "military-service-act/parallel/results/D/MS-132/D-20261130T0649Z-render07/MS-132-D02-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-132/diagrams/MS-132-D02-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "d019927d981476cbd7587dd7da6b3a1994ee28d979b699447b949b43fb6aaf03",
+      "after_git_blob_sha": "8ca38f7f108d3c6097b818d3d358ed2867e3b7a6",
+      "bytes": 4028,
+      "remote_verified": true
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/D/MS-132/D-20261130T0649Z-render07/MS-132-D02-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-132/diagrams/MS-132-D02-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "7691f8c0759291350289318ca2e9bd3fdecacdae5b39b075f3b6e311fdc20f64",
+      "after_git_blob_sha": "b4576fb5b9c4b21cde8450cbdd07effdb9cef5be",
+      "bytes": 43888,
+      "remote_verified": false
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/D/MS-132/D-20261130T0649Z-render07/MS-132-D03-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-132/diagrams/MS-132-D03-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "4e06a3bba2f4983dc5666795bfef670e6d2f5f42f071e729d886d55de88f95ff",
+      "after_git_blob_sha": "734b2d78412067142f08eec9249bd7e07f3f68ea",
+      "bytes": 3989,
+      "remote_verified": true
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/D/MS-132/D-20261130T0649Z-render07/MS-132-D03-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-132/diagrams/MS-132-D03-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "624cbe053da04d922f9be98beb4a2ab64cda5f5bb6071ee69ac4cb2e8e164163",
+      "after_git_blob_sha": "ba422ba85afb6287a6fc587862216197235ac5b7",
+      "bytes": 36786,
+      "remote_verified": false
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/D/MS-132/D-20261130T0649Z-render07/MS-132-D04-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-132/diagrams/MS-132-D04-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "d53743d1c7b20d64231164bcff4a843c99dfaa253207bf163ce3da9d76ddfced",
+      "after_git_blob_sha": "28fff0dc3845dcef1034156b91a6146e220b4395",
+      "bytes": 3638,
+      "remote_verified": true
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/D/MS-132/D-20261130T0649Z-render07/MS-132-D04-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-132/diagrams/MS-132-D04-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "2bfceb3f340ace6b21adb94188fa47ebae744d0d243fcd662cca62eed55640b7",
+      "after_git_blob_sha": "6792378348286cf12fccafd801d670f9a5fa01b7",
+      "bytes": 35694,
+      "remote_verified": false
+    }
+  ],
+  "editorial_fragment": [
+    {
+      "lecture_id": "MS-132",
+      "diagram_id": "MS-132-D02-editorial-v1",
+      "title": "민감정보 처리 주체",
+      "subtitle": "영 제157조 · 세 주체 모두 불가피한 경우에 한함",
+      "layout": "compare",
+      "source_keys": [
+        "병역법|본법|80"
+      ],
+      "sections": [
+        {
+          "heading": "국방부장관",
+          "items": [
+            {
+              "label": "핵심",
+              "text": "군종·의무·법무·수의 분야 현역장교 및 군종사관후보생 선발 → 주민등록번호 자료",
+              "ref": "영 제157조"
+            }
+          ]
+        },
+        {
+          "heading": "병무행정관서의 장",
+          "items": [
+            {
+              "label": "핵심",
+              "text": "병무행정 사무 → 건강정보·범죄경력자료 주민등록번호·여권번호·외국인등록번호",
+              "ref": "영 제157조"
+            }
+          ]
+        },
+        {
+          "heading": "요청받은 기관의 장",
+          "items": [
+            {
+              "label": "핵심",
+              "text": "법 제80조② 협조 또는 제81조② 후단 자료제공 → 제157조②의 개인정보 포함 자료",
+              "ref": "영 제157조"
+            }
+          ]
+        },
+        {
+          "heading": "시험 핵심",
+          "items": [
+            {
+              "label": "핵심",
+              "text": "국방부장관은 주민등록번호만 허용 세 주체 모두 불가피한 경우 처리 가능",
+              "ref": "영 제157조"
+            }
+          ]
+        }
+      ],
+      "script_line_spans": [
+        [
+          49,
+          87
+        ],
+        [
+          130,
+          132
+        ]
+      ]
+    },
+    {
+      "lecture_id": "MS-132",
+      "diagram_id": "MS-132-D03-editorial-v1",
+      "title": "정보 처리의 대상 사무",
+      "subtitle": "영 제157조② · 병무행정관서의 장",
+      "layout": "compare",
+      "source_keys": [
+        "병역법|본법|80"
+      ],
+      "sections": [
+        {
+          "heading": "편입·검사",
+          "items": [
+            {
+              "label": "핵심",
+              "text": "병역준비역 편입·병역판정검사·입영판정검사 병역판정검사에는 재병역판정·확인신체검사 포함",
+              "ref": "영 제157조"
+            }
+          ]
+        },
+        {
+          "heading": "인원 확보",
+          "items": [
+            {
+              "label": "핵심",
+              "text": "징집·모집·소집·입영",
+              "ref": "영 제157조"
+            }
+          ]
+        },
+        {
+          "heading": "복무 이후",
+          "items": [
+            {
+              "label": "핵심",
+              "text": "복무·전역",
+              "ref": "영 제157조"
+            }
+          ]
+        },
+        {
+          "heading": "추가 사무",
+          "items": [
+            {
+              "label": "핵심",
+              "text": "공직자 등의 병적 관리·병역명문가 선정 등",
+              "ref": "영 제157조"
+            }
+          ]
+        },
+        {
+          "heading": "허용 조건",
+          "items": [
+            {
+              "label": "핵심",
+              "text": "해당 사무를 수행하기 위하여 불가피한 경우",
+              "ref": "영 제157조"
+            }
+          ]
+        }
+      ],
+      "script_line_spans": [
+        [
+          63,
+          75
+        ]
+      ]
+    },
+    {
+      "lecture_id": "MS-132",
+      "diagram_id": "MS-132-D04-editorial-v1",
+      "title": "병역판정검사업무 종결",
+      "subtitle": "영 제18조 · 기간과 방법 결정 주체 구별",
+      "layout": "compare",
+      "source_keys": [
+        "병역법|본법|80"
+      ],
+      "sections": [
+        {
+          "heading": "종결 대상",
+          "items": [
+            {
+              "label": "핵심",
+              "text": "현역병입영 대상자 및 보충역 편입자 명부 작성 등 병역판정검사 종결에 필요한 업무",
+              "ref": "영 제18조"
+            }
+          ]
+        },
+        {
+          "heading": "기산점",
+          "items": [
+            {
+              "label": "핵심",
+              "text": "병역판정검사 기간이 끝난 날",
+              "ref": "영 제18조"
+            }
+          ]
+        },
+        {
+          "heading": "기한",
+          "items": [
+            {
+              "label": "핵심",
+              "text": "2개월 이내에 마쳐야 함 (3개월 아님)",
+              "ref": "영 제18조"
+            }
+          ]
+        },
+        {
+          "heading": "방법 및 절차",
+          "items": [
+            {
+              "label": "핵심",
+              "text": "병무청장이 필요한 사항을 정함 지방병무청장이 아님",
+              "ref": "영 제18조"
+            }
+          ]
+        }
+      ],
+      "script_line_spans": [
+        [
+          89,
+          119
+        ],
+        [
+          133,
+          134
+        ]
+      ]
+    }
+  ],
+  "visual_qa": {
+    "status": "local_render_reviewed_remote_webp_pending",
+    "canvas": [
+      1600,
+      1120
+    ],
+    "lossless_webp": true,
+    "pixel_match": true,
+    "layout_width_check": true,
+    "contact_sheet_review": true,
+    "notes": "기존 초안 D02~04 렌더, SVG blob 대조. WebP 원격 미확인으로 미봉인."
+  },
+  "ready_to_integrate": false
+}
