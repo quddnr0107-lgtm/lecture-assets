@@ -1,0 +1,130 @@
+{
+  "schema_version": 1,
+  "worker_id": "D",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "lecture_id": "MS-149",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_88.txt",
+  "script_git_blob_sha": "6944fa63d0587e7d0a5b447fabac3ba0a362e99b",
+  "script_sha256": "f12d24ff29db5e3016d013d4262dae8dbb097aeb7b077ae228492f3365ef22d7",
+  "base_main_commit": "64bb572132088438c96765d9c126279f08b98c95",
+  "lease_token": "D-20261130T0248Z-recovery-6f43c0",
+  "lease_claimed_at": "2026-11-30T02:49:10.286Z",
+  "lease_expires_at_at_seal": "2026-11-30T03:34:10.286Z",
+  "sealed_at": "2026-11-30T02:51:07.659Z",
+  "full_script_read": true,
+  "script_line_count": 113,
+  "coverage_evidence": [
+    {
+      "source_lines": [
+        15,
+        27
+      ],
+      "covered_by": "MS-149-D02-editorial-v1",
+      "topic": "대리입영·대리소집 처벌 주체와 1~3년 징역"
+    },
+    {
+      "source_lines": [
+        31,
+        61
+      ],
+      "covered_by": "MS-149-D03-editorial-v1",
+      "topic": "모집 통지 포함, 정당한 사유 없음, 기간 경과의 세 요건"
+    },
+    {
+      "source_lines": [
+        63,
+        82
+      ],
+      "covered_by": "MS-149-D01-editorial-v1",
+      "topic": "입영·소집별 3일/2일과 기산점"
+    },
+    {
+      "source_lines": [
+        84,
+        108
+      ],
+      "covered_by": "MS-149-D01-editorial-v1, MS-149-D02-editorial-v1, MS-149-D03-editorial-v1",
+      "topic": "본인 기피 3년 이하와 대리 1~3년, 징역만 규정, 기간 및 조건 재확인"
+    }
+  ],
+  "outcome": "reuse_existing",
+  "reused_diagram_ids": [
+    "MS-149-D01-editorial-v1",
+    "MS-149-D02-editorial-v1",
+    "MS-149-D03-editorial-v1"
+  ],
+  "reason_no_supplement": "제88조 자체의 두 행위, 세 요건, 각 소집의 기간과 기산점, 형량 비교는 기존 3장에 명시되어 있다. 96~98행은 타 조문과의 연결 설명이며 제88조에 대한 별도 조건·숫자는 이미 표현되어 있다. 반복 비유는 중복 제작하지 않는다.",
+  "file_changes": [],
+  "editorial_fragment": [],
+  "existing_assets": [
+    {
+      "id": "MS-149-D01-editorial-v1",
+      "svg": {
+        "path": "military-service-act/lesson-149/diagrams/MS-149-D01-editorial-v1.svg",
+        "bytes": 6418,
+        "sha256": "19fecd5b1123f647d61aadead54ec7e43b7a4e21d2518257b0ec9763ab027835",
+        "git_blob_sha": "c1db869eced91625eaaf6ef30573233ecf3da1db"
+      },
+      "webp": {
+        "path": "military-service-act/lesson-149/diagrams/MS-149-D01-editorial-v1.webp",
+        "bytes": 35362,
+        "sha256": "39c25108bbb14016644e50e47848a1b167fbd711608a78c96e9c292f20af31a9",
+        "git_blob_sha": "cfc048c80cf3dfa6e0605aae9228521a52d72ea6"
+      }
+    },
+    {
+      "id": "MS-149-D02-editorial-v1",
+      "svg": {
+        "path": "military-service-act/lesson-149/diagrams/MS-149-D02-editorial-v1.svg",
+        "bytes": 6256,
+        "sha256": "a5b7aab812af46c39dc8f015d446d7d7ed3aa003ccdd3015977cf047a65bb4ed",
+        "git_blob_sha": "a0b3b5d3d4c64636bce0ce08d8650b6f7e192f97"
+      },
+      "webp": {
+        "path": "military-service-act/lesson-149/diagrams/MS-149-D02-editorial-v1.webp",
+        "bytes": 44356,
+        "sha256": "6474766b99303fd06877aa53176951b818c2b1b1b622dcbbf5009d405e3bd21e",
+        "git_blob_sha": "1283fe364439140ddced9b3057581d80d7531d7b"
+      }
+    },
+    {
+      "id": "MS-149-D03-editorial-v1",
+      "svg": {
+        "path": "military-service-act/lesson-149/diagrams/MS-149-D03-editorial-v1.svg",
+        "bytes": 5902,
+        "sha256": "307bf1fb57b242c160f492c606feb5df5eed8e2efff5779fa8d5c13ce6f671ac",
+        "git_blob_sha": "83a9a957e9642e6410499af03da1cd94cd9b94fd"
+      },
+      "webp": {
+        "path": "military-service-act/lesson-149/diagrams/MS-149-D03-editorial-v1.webp",
+        "bytes": 48954,
+        "sha256": "8a4502f2e06c1f42ef367156784f3e8fd87f82552bac7e4a4e4776898b327a9a",
+        "git_blob_sha": "05f5ec84d1274532623ed5d6bb04a7f6b21ca12a"
+      }
+    }
+  ],
+  "visual_qa": {
+    "status": "unchanged_asset_reuse",
+    "new_render_required": false,
+    "actual_webp_header": "VP8L",
+    "dimensions": [
+      1600,
+      1120
+    ],
+    "hashes_match_manifest": true,
+    "previous_claim_audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-111-166.json",
+    "fresh_visual_inspection": false,
+    "note": "기존 SVG·WebP 원격 바이트의 SHA-256과 강의별 manifest 일치 확인. 신규 렌더·신규 화면 검수를 주장하지 않음."
+  },
+  "ready_to_integrate": true,
+  "bundle_commit": "a7210182bf7edf1fefbc1094ed9ccf84252ec0fa",
+  "bundle_path": "military-service-act/parallel/results/D/MS-149/D-20261130T0248Z-recovery/bundle.json",
+  "bundle_sha256": "77420392a321a420adacc03fec08af7362f6784665ea85e2ab842a5bc1496fd3",
+  "publication_parent": "27e0a7c78e8903946e0a514ebc6eaad276dc80f9",
+  "coordinator_verification": "원고 전문과 각 도식의 법정형·요건·기간을 재대조. 기존 3장에 제88조의 핵심 내용이 포함되며 이웃 조문의 비교는 별도 조문 설명이다. 원본·봉인·공개 SVG/WebP 6개 실제 바이트 SHA256 및 Git blob, manifest와 11월28일 실제 시각검수의 동일 해시, VP8L 1600×1120을 확인. 신규 렌더 없음.",
+  "prior_visual_evidence": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/visual-postfix-summary.json",
+  "actual_public_asset_count": 6
+}
