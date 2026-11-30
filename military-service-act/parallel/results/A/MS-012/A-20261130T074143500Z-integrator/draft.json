@@ -1,0 +1,138 @@
+{
+  "schema_version": 1,
+  "worker_id": "A",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "lecture_id": "MS-012",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_10.txt",
+  "script_git_blob_sha": "7ed3d9477e90f8aac2597c6b8442e9a5bc875511",
+  "script_sha256": "c0d07ccc51575a07f6c569a5aa1ddca98a3ac6dacf6a10a5552b26f23fc58f5e",
+  "base_main_commit": "a28aaa4926a148262da293543ce6c5d88aa99c81",
+  "lease_token": "A-20261130T074143500Z-integrator-lease",
+  "lease_claimed_at": "2026-11-30T07:41:43.500Z",
+  "checkpoint_at": "2026-11-30T07:46:11.155Z",
+  "full_script_read": true,
+  "script_line_count": 152,
+  "coverage_evidence": [
+    {
+      "diagram": "MS-012-D01-editorial-v1",
+      "lines": [
+        [
+          19,
+          47
+        ],
+        [
+          69,
+          91
+        ]
+      ],
+      "result": "기존 조사 주체·주민등록 조건·9월 일정 유지. 조사 대상과 입력 DB 명시 보완."
+    },
+    {
+      "diagram": "MS-012-D02-editorial-v1",
+      "lines": [
+        [
+          95,
+          134
+        ]
+      ],
+      "result": "10월 31일 군 필요인원 통보, 다음 해 검사기준과 시도별·적성별 배분, 12월 31일 통보 유지."
+    },
+    {
+      "diagram": "MS-012-D03-editorial-v1",
+      "lines": [
+        [
+          19,
+          33
+        ],
+        [
+          37,
+          47
+        ],
+        [
+          51,
+          65
+        ],
+        [
+          71,
+          85
+        ],
+        [
+          140,
+          144
+        ]
+      ],
+      "result": "법 제10조②의 결정 주체와 제1항 비교 및 병역준비역 조사 조건 추가."
+    }
+  ],
+  "outcome": "added_missing",
+  "status": "local_render_reviewed_remote_webp_pending",
+  "ready_to_integrate": false,
+  "full_lecture_complete": false,
+  "existing_assets": [
+    {
+      "id": "MS-012-D01-editorial-v1",
+      "svg_blob": "428d60ecf53e2b6f8f84ca7d72453af3a6c89a23",
+      "webp_blob": "d7b37776fabe06c973207c69ca4687fa43b318f5"
+    },
+    {
+      "id": "MS-012-D02-editorial-v1",
+      "svg_blob": "afb06ca2f88158d8594fdcd61c1fb0bd7e62c93d",
+      "webp_blob": "03725a4ad15b2735d800a79a7092e678390ffad9"
+    }
+  ],
+  "file_changes": [
+    {
+      "staging_path": "military-service-act/parallel/results/A/MS-012/A-20261130T074143500Z-integrator/MS-012-D03-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-012/diagrams/MS-012-D03-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "c9e0d27c1f6cac95be07a15e23a56be4f7612af8fa61221a7ca3a1c00aa5b6ed",
+      "git_blob_sha": "48a5a73c5704519da8b2a981ee165e6154c9fc73",
+      "bytes": 2991
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/A/MS-012/A-20261130T074143500Z-integrator/MS-012-D03-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-012/diagrams/MS-012-D03-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "537d461cbc065af6c566d6e057f8ff1b46189a6d0375d5996d815c3215166220",
+      "git_blob_sha": "4545204ee0641414edce199e8808578863d63b35",
+      "bytes": 43330,
+      "remote_present": false
+    }
+  ],
+  "editorial_fragment": {
+    "lecture_id": "MS-012",
+    "diagram_id": "MS-012-D03-editorial-v1",
+    "title": "조사하는 주체와 기준을 정하는 주체",
+    "sections": [
+      {
+        "heading": "제1항",
+        "body": "지방병무청장의 조사·작성·검사 의무"
+      },
+      {
+        "heading": "제2항",
+        "body": "병무청장의 조사 및 작성·관리 필요사항 결정"
+      },
+      {
+        "heading": "시행령 제8조",
+        "body": "병역준비역 편입자 조사 및 결과 입력"
+      }
+    ]
+  },
+  "visual_qa": {
+    "dimensions": [
+      1600,
+      1120
+    ],
+    "lossless_webp": true,
+    "local_pixel_equal": true,
+    "preview_inspected": true,
+    "clipping": false,
+    "overlap": false,
+    "word_break": false,
+    "notes": "기존 디자인 유지. 기한 문구 9월 15일까지로 교정 후 재렌더링."
+  },
+  "blocker": "Local WebP bytes not transferred; no separate service approval observed."
+}
