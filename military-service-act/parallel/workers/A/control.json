@@ -2,12 +2,12 @@
   "schema_version": 1,
   "worker_id": "A",
   "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
-  "status": "active",
-  "owner_run_id": "A-20261130T1950Z-integrator",
-  "lease_token": "A-20261130T1950Z-integrator-f5231d1570",
-  "claimed_at": "2026-11-30T19:50:26.026Z",
-  "heartbeat_at": "2026-11-30T19:50:26.026Z",
-  "expires_at": "2026-11-30T20:35:26.026Z",
+  "status": "idle",
+  "owner_run_id": null,
+  "lease_token": null,
+  "claimed_at": null,
+  "heartbeat_at": "2026-11-30T20:03:50.069Z",
+  "expires_at": null,
   "claimed_lecture_ids": [],
   "ready_bundle_refs": [
     {
@@ -170,50 +170,66 @@
       "candidate_count": 1
     }
   ],
-  "last_released_at": "2026-11-30T19:03:37.557Z",
+  "last_released_at": "2026-11-30T20:03:50.069Z",
   "last_run_checkpoint": {
-    "run_id": "A-20261130T1849Z-integrator",
-    "at": "2026-11-30T19:03:37.557Z",
-    "main_head": "2e977fc84a1a18282458fa4959e2d08a1a141912",
+    "run_id": "A-20261130T1950Z-integrator",
+    "at": "2026-11-30T20:03:50.069Z",
+    "main_head": "131fd5b23d7b2f57816300aa335ee362d93db55a",
     "integrated_lecture_ids": [
-      "MS-151",
-      "MS-166"
+      "MS-127",
+      "MS-132",
+      "MS-135"
     ],
     "completed_lecture_ids": [
-      "MS-151",
-      "MS-166"
+      "MS-127",
+      "MS-132",
+      "MS-135"
     ],
-    "published_new_pages": 2,
+    "published_new_pages": 10,
     "corrected_pages": 0,
-    "verified_published_files": 4,
-    "reused_existing_pages": 2,
-    "completed_total": 39,
-    "remaining_total": 127,
+    "verified_published_files": 20,
+    "reused_existing_pages": 5,
+    "completed_total": 42,
+    "remaining_total": 124,
     "consumed_bundle_refs": [
       {
-        "lecture_id": "MS-151",
+        "lecture_id": "MS-127",
         "worker_id": "D",
         "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
-        "bundle_commit": "c63582cc2e786091d52d83d392346dc02d4e5a9a",
-        "bundle_path": "military-service-act/parallel/results/D/MS-151/D-20261130T1746Z-seal18/bundle.json",
-        "bundle_sha256": "d9af51a24b25fed5182537c7459a329c13e1c4bae2ca867033d974af448ce3f9",
-        "publication_commit": "7c96d4494df3b063036078262aa64ba187c13621",
-        "publication_receipt": "military-service-act/production-evidence/exam80-generation-2/MS-151/002-parallel-D-publication-receipt-20261201.json",
-        "verification_commit": "f7f2ff8d5505d8ade7e4b3b8defb81f3609ee5d6",
+        "bundle_commit": "533904610e57ee4d3136b742b58ef3f4dcb58adf",
+        "bundle_path": "military-service-act/parallel/results/D/MS-127/D-20261130T1842Z-seal19/bundle.json",
+        "bundle_sha256": "2c854e4501d0d22a4437b8b7f2c932c1b5e2aff3c4638fceb43b1213b0383525",
+        "publication_commit": "2c4e27cde6a19ec5c8d9567fffbde3b7d1b1912c",
+        "publication_receipt": "military-service-act/production-evidence/exam80-generation-2/MS-127/002-parallel-D-publication-receipt-20261201.json",
+        "verification_commit": "fe6ec102835503a4eebc38a3eb4653f8d2b5059e",
         "readback_pending": false,
         "status": "integrated_in_main",
         "remaining": []
       },
       {
-        "lecture_id": "MS-166",
+        "lecture_id": "MS-132",
         "worker_id": "D",
         "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
-        "bundle_commit": "c63582cc2e786091d52d83d392346dc02d4e5a9a",
-        "bundle_path": "military-service-act/parallel/results/D/MS-166/D-20261130T1746Z-seal18/bundle.json",
-        "bundle_sha256": "59bde2ecb8d30994d8b5609848a31b28a34f01360dcac0bf6ae9f15712189fe8",
-        "publication_commit": "7c96d4494df3b063036078262aa64ba187c13621",
-        "publication_receipt": "military-service-act/production-evidence/exam80-generation-2/MS-166/002-parallel-D-publication-receipt-20261201.json",
-        "verification_commit": "f7f2ff8d5505d8ade7e4b3b8defb81f3609ee5d6",
+        "bundle_commit": "74b2cbb47d59779e31f0909486590eacf58dd5d0",
+        "bundle_path": "military-service-act/parallel/results/D/MS-132/D-20261130T1746Z-seal18/bundle.json",
+        "bundle_sha256": "b1e6a3f221640f877b4987850c7fd5f8eb40db803e83c29153dae2ccdf1f1be5",
+        "publication_commit": "2c4e27cde6a19ec5c8d9567fffbde3b7d1b1912c",
+        "publication_receipt": "military-service-act/production-evidence/exam80-generation-2/MS-132/002-parallel-D-publication-receipt-20261201.json",
+        "verification_commit": "fe6ec102835503a4eebc38a3eb4653f8d2b5059e",
+        "readback_pending": false,
+        "status": "integrated_in_main",
+        "remaining": []
+      },
+      {
+        "lecture_id": "MS-135",
+        "worker_id": "D",
+        "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+        "bundle_commit": "44af374bd0811340b5417cd5fbecd580c3ee09a6",
+        "bundle_path": "military-service-act/parallel/results/D/MS-135/D-20261130T1842Z-seal19/bundle.json",
+        "bundle_sha256": "c2d4a09ea591b56438da0ea14503c00c9025ec2edd480c0d11281b8c607f8abc",
+        "publication_commit": "2c4e27cde6a19ec5c8d9567fffbde3b7d1b1912c",
+        "publication_receipt": "military-service-act/production-evidence/exam80-generation-2/MS-135/002-parallel-D-publication-receipt-20261201.json",
+        "verification_commit": "fe6ec102835503a4eebc38a3eb4653f8d2b5059e",
         "readback_pending": false,
         "status": "integrated_in_main",
         "remaining": []
@@ -272,14 +288,19 @@
           "lecture_id": "MS-097",
           "bundle_path": "military-service-act/parallel/results/C/MS-097/C-20261130T1746Z-seal20/bundle.json",
           "bundle_commit": "2006ff0093f652978573b5c15a6d63a6faaec961"
+        },
+        {
+          "lecture_id": "MS-085",
+          "bundle_path": "military-service-act/parallel/results/C/MS-085/C-20261130T1945Z-seal22/bundle.json",
+          "bundle_commit": "451d80f1e2f7679ceb2dbc91b1be869a804b18ab"
+        },
+        {
+          "lecture_id": "MS-089",
+          "bundle_path": "military-service-act/parallel/results/C/MS-089/C-20261130T1945Z-seal22/bundle.json",
+          "bundle_commit": "b65c2e28802517a458ba9916531c91ddac26ade5"
         }
       ],
       "D": [
-        {
-          "lecture_id": "MS-132",
-          "bundle_path": "military-service-act/parallel/results/D/MS-132/D-20261130T1746Z-seal18/bundle.json",
-          "bundle_commit": "74b2cbb47d59779e31f0909486590eacf58dd5d0"
-        },
         {
           "lecture_id": "MS-152",
           "bundle_path": "military-service-act/parallel/results/D/MS-152/D-20261130T1746Z-seal18/bundle.json",
@@ -291,85 +312,92 @@
           "bundle_commit": "533904610e57ee4d3136b742b58ef3f4dcb58adf"
         },
         {
-          "lecture_id": "MS-127",
-          "bundle_path": "military-service-act/parallel/results/D/MS-127/D-20261130T1842Z-seal19/bundle.json",
-          "bundle_commit": "533904610e57ee4d3136b742b58ef3f4dcb58adf"
-        },
-        {
-          "lecture_id": "MS-135",
-          "bundle_path": "military-service-act/parallel/results/D/MS-135/D-20261130T1842Z-seal19/bundle.json",
-          "bundle_commit": "44af374bd0811340b5417cd5fbecd580c3ee09a6"
-        },
-        {
           "lecture_id": "MS-144",
           "bundle_path": "military-service-act/parallel/results/D/MS-144/D-20261130T1842Z-seal19/bundle.json",
           "bundle_commit": "44af374bd0811340b5417cd5fbecd580c3ee09a6"
+        },
+        {
+          "lecture_id": "MS-128",
+          "bundle_path": "military-service-act/parallel/results/D/MS-128/D-20261130T1946Z-seal20/bundle.json",
+          "bundle_commit": "7a9673d7a815321d37533a47cbd8447db311ef3b"
+        },
+        {
+          "lecture_id": "MS-131",
+          "bundle_path": "military-service-act/parallel/results/D/MS-131/D-20261130T1946Z-seal20/bundle.json",
+          "bundle_commit": "7a9673d7a815321d37533a47cbd8447db311ef3b"
+        },
+        {
+          "lecture_id": "MS-133",
+          "bundle_path": "military-service-act/parallel/results/D/MS-133/D-20261130T1946Z-seal20/bundle.json",
+          "bundle_commit": "7a9673d7a815321d37533a47cbd8447db311ef3b"
+        },
+        {
+          "lecture_id": "MS-139",
+          "bundle_path": "military-service-act/parallel/results/D/MS-139/D-20261130T1946Z-seal20/bundle.json",
+          "bundle_commit": "7a9673d7a815321d37533a47cbd8447db311ef3b"
         }
       ]
     },
     "worker_states": {
       "B": {
         "status": "active",
-        "head": "d13ca10a3342a9141584398bcb93d5acad77db60",
-        "expires_at": "2026-11-30T19:29:23.514Z",
-        "request": "B-20261130T1842Z-raster-batch3"
+        "head": "359c22fe58a00fe0a7ab43abee527206395eef91",
+        "expires_at": "2026-11-30T20:37:15Z",
+        "request": "B-20261130T195215Z-raster-batch3-retry"
       },
       "C": {
-        "status": "active",
-        "head": "12247f1821d22c22016df6ed9365ff0e44d22093",
-        "expires_at": "2026-11-30T19:42:54.381Z",
-        "request": "C-20261130T1850Z-preflight21-raster"
+        "status": "idle",
+        "head": "7f583c927e9368f1c6c54ed2e0bbac1789975301",
+        "expires_at": "2026-11-30T19:49:45.000Z",
+        "request": null
       },
       "D": {
         "status": "active",
-        "head": "2cee2b6d78d49b890f82bb447639be40133a5847",
-        "expires_at": "2026-11-30T19:40:04.380Z",
-        "request": "D-20261130T1842Z-next19-transport"
+        "head": "ee463cdf81f7c70a9ea4c9a55a5f7ad42f08d707",
+        "expires_at": "2026-11-30T20:40:57.791Z",
+        "request": "D-20261130T1946Z-next20-transport"
       }
     },
     "raster_dispatch_history": [
       {
-        "worker_id": "B",
-        "request_id": "B-20261130T1842Z-raster-batch3",
-        "publication_commit": "22ea37c6c59067f02a4fbfab4a5195e16a854742",
-        "workflow_run_id": 46489036697,
-        "status": "completed",
-        "conclusion": "failure",
-        "requested_webp": 12,
-        "rendered_webp": 0,
-        "error": "parallel_raster_transport.py:94 unrecognized visual evidence; normalize in owner branch"
-      },
-      {
-        "worker_id": "C",
-        "request_id": "C-20261130T1850Z-preflight21-raster",
-        "publication_commit": "d508c06dbf3853351cad69ec2d44dfd8a5ab3209",
-        "workflow_run_id": 46490691183,
+        "worker_id": "D",
+        "request_id": "D-20261130T1842Z-next19-transport",
+        "workflow_run_id": 46490914540,
         "status": "completed",
         "conclusion": "success",
-        "rendered_webp": 7,
-        "receipt_commit": "12247f1821d22c22016df6ed9365ff0e44d22093"
+        "rendered_webp": 6
+      },
+      {
+        "worker_id": "B",
+        "request_id": "B-20261130T195215Z-raster-batch3-retry",
+        "publication_commit": "bf6cfdaa447ea2c673116316f26e837150c2dcca",
+        "workflow_run_id": 46501351303,
+        "status": "completed",
+        "conclusion": "success",
+        "rendered_webp": 12,
+        "receipt_commit": "359c22fe58a00fe0a7ab43abee527206395eef91"
       },
       {
         "worker_id": "D",
-        "request_id": "D-20261130T1842Z-next19-transport",
-        "publication_commit": "2e977fc84a1a18282458fa4959e2d08a1a141912",
-        "workflow_run_id": 46490914540,
-        "status": "in_progress",
-        "conclusion": null,
-        "requested_webp": 6
+        "request_id": "D-20261130T1946Z-next20-transport",
+        "publication_commit": "131fd5b23d7b2f57816300aa335ee362d93db55a",
+        "workflow_run_id": 46501844213,
+        "status": "completed",
+        "conclusion": "success",
+        "requested_webp": 12
       }
     ],
     "approval_review": {
       "new_request_count": 0,
-      "reason": "Existing authorization reused; B failure is schema/QA, not external approval."
+      "reason": "Existing authorization reused."
     },
     "review_handoff": {
-      "B": "43/44/45/46 drafts use contact_sheet_review string, not required contact_sheet_reviewed:true. Normalize in B owner branch only with actual review evidence; 46 prior preview note requires fresh confirmation. Verify new request and token; do not retry failed old request blindly. 68/71/73/75 sealed pending integration.",
-      "C": "85/89/95/100 7 remote WebP and 4 receipts saved; owner must verify visually and seal. 91/97 sealed partial pending.",
-      "D": "151/166 completed; 132/127/135 full coverage sealed candidates, 126/144 partial, 152 contains unresolved coverage; current D transport 128/131/133/139 (6 pages). 148 blocked by ambiguous source.",
-      "A": "Continue exact bundle integration before own new production. Concurrent photo commit 0387993f preserved; no other subject or photo writes."
+      "B": "43–46 remote raster recovered; owner fresh visual review and seal required; partial ready bundles remain.",
+      "C": "85/89 sealed partial; other pending bundles retained.",
+      "D": "127/132/135 completed; 128/131/139 full coverage sealed candidates next; 133 partial, 148 blocked by ambiguous source; 129/130/134 dispatched.",
+      "A": "Prioritize unconsumed sealed bundles; concurrent photo commit preserved. No changes to other subjects, video or deployment."
     },
-    "completed_at": "2026-11-30T19:03:37.557Z",
+    "completed_at": "2026-11-30T20:03:50.069Z",
     "lease_release": true
   },
   "consumed_bundle_refs": [
@@ -594,141 +622,249 @@
       "readback_pending": false,
       "status": "integrated_in_main",
       "remaining": []
+    },
+    {
+      "lecture_id": "MS-127",
+      "worker_id": "D",
+      "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+      "bundle_commit": "533904610e57ee4d3136b742b58ef3f4dcb58adf",
+      "bundle_path": "military-service-act/parallel/results/D/MS-127/D-20261130T1842Z-seal19/bundle.json",
+      "bundle_sha256": "2c854e4501d0d22a4437b8b7f2c932c1b5e2aff3c4638fceb43b1213b0383525",
+      "publication_commit": "2c4e27cde6a19ec5c8d9567fffbde3b7d1b1912c",
+      "publication_receipt": "military-service-act/production-evidence/exam80-generation-2/MS-127/002-parallel-D-publication-receipt-20261201.json",
+      "verification_commit": "fe6ec102835503a4eebc38a3eb4653f8d2b5059e",
+      "readback_pending": false,
+      "status": "integrated_in_main",
+      "remaining": []
+    },
+    {
+      "lecture_id": "MS-132",
+      "worker_id": "D",
+      "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+      "bundle_commit": "74b2cbb47d59779e31f0909486590eacf58dd5d0",
+      "bundle_path": "military-service-act/parallel/results/D/MS-132/D-20261130T1746Z-seal18/bundle.json",
+      "bundle_sha256": "b1e6a3f221640f877b4987850c7fd5f8eb40db803e83c29153dae2ccdf1f1be5",
+      "publication_commit": "2c4e27cde6a19ec5c8d9567fffbde3b7d1b1912c",
+      "publication_receipt": "military-service-act/production-evidence/exam80-generation-2/MS-132/002-parallel-D-publication-receipt-20261201.json",
+      "verification_commit": "fe6ec102835503a4eebc38a3eb4653f8d2b5059e",
+      "readback_pending": false,
+      "status": "integrated_in_main",
+      "remaining": []
+    },
+    {
+      "lecture_id": "MS-135",
+      "worker_id": "D",
+      "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+      "bundle_commit": "44af374bd0811340b5417cd5fbecd580c3ee09a6",
+      "bundle_path": "military-service-act/parallel/results/D/MS-135/D-20261130T1842Z-seal19/bundle.json",
+      "bundle_sha256": "c2d4a09ea591b56438da0ea14503c00c9025ec2edd480c0d11281b8c607f8abc",
+      "publication_commit": "2c4e27cde6a19ec5c8d9567fffbde3b7d1b1912c",
+      "publication_receipt": "military-service-act/production-evidence/exam80-generation-2/MS-135/002-parallel-D-publication-receipt-20261201.json",
+      "verification_commit": "fe6ec102835503a4eebc38a3eb4653f8d2b5059e",
+      "readback_pending": false,
+      "status": "integrated_in_main",
+      "remaining": []
     }
   ],
   "previous_run_checkpoint": {
-    "run_id": "A-20261130T1643Z-integrator",
-    "at": "2026-11-30T16:56:05.467Z",
-    "main_head": "7c164c5f04a46958a0e2f2f6437972a9680704fa",
+    "run_id": "A-20261130T1849Z-integrator",
+    "at": "2026-11-30T19:03:37.557Z",
+    "main_head": "2e977fc84a1a18282458fa4959e2d08a1a141912",
     "integrated_lecture_ids": [
-      "MS-153",
-      "MS-159"
+      "MS-151",
+      "MS-166"
     ],
     "completed_lecture_ids": [
-      "MS-159"
+      "MS-151",
+      "MS-166"
     ],
-    "partial_lecture_ids": [
-      "MS-153"
-    ],
-    "published_new_pages": 1,
-    "corrected_pages": 2,
-    "verified_published_files": 6,
-    "completed_total": 35,
+    "published_new_pages": 2,
+    "corrected_pages": 0,
+    "verified_published_files": 4,
+    "reused_existing_pages": 2,
+    "completed_total": 39,
+    "remaining_total": 127,
     "consumed_bundle_refs": [
       {
-        "lecture_id": "MS-153",
+        "lecture_id": "MS-151",
         "worker_id": "D",
         "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
-        "bundle_commit": "da6011d04db41c7c9dfd68d853a9a096411359f8",
-        "bundle_path": "military-service-act/parallel/results/D/MS-153/D-20261130T1548Z-seal16/bundle.json",
-        "bundle_sha256": "68b4ccba6a4dd1d8700289f08b6aba7fa3b8cded7f21127fac4224c52fa0b98b",
-        "publication_commit": "b246b3e3040632a454b345a96f0e1518e3aecbd8",
-        "publication_receipt": "military-service-act/production-evidence/exam80-generation-2/MS-153/002-parallel-D-publication-receipt-20261201.json",
+        "bundle_commit": "c63582cc2e786091d52d83d392346dc02d4e5a9a",
+        "bundle_path": "military-service-act/parallel/results/D/MS-151/D-20261130T1746Z-seal18/bundle.json",
+        "bundle_sha256": "d9af51a24b25fed5182537c7459a329c13e1c4bae2ca867033d974af448ce3f9",
+        "publication_commit": "7c96d4494df3b063036078262aa64ba187c13621",
+        "publication_receipt": "military-service-act/production-evidence/exam80-generation-2/MS-151/002-parallel-D-publication-receipt-20261201.json",
+        "verification_commit": "f7f2ff8d5505d8ade7e4b3b8defb81f3609ee5d6",
         "readback_pending": false,
-        "verification_commit": "cba9c344764f09e3aa5f13410359f0af2d296265",
-        "status": "partial_integrated_in_main",
-        "remaining": [
-          "기존 D01에 제33조제2항제6호와 제7호의 대비 및 제33조의10제2항제6호의 1회 기준을 명시하는 보완 검토 필요."
-        ]
+        "status": "integrated_in_main",
+        "remaining": []
       },
       {
-        "lecture_id": "MS-159",
+        "lecture_id": "MS-166",
         "worker_id": "D",
         "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
-        "bundle_commit": "cebc2fd4c470ac7b0278a96aa2dba219d1ccf1ec",
-        "bundle_path": "military-service-act/parallel/results/D/MS-159/D-20261130T1548Z-seal16/bundle.json",
-        "bundle_sha256": "29d770f77f886a45a84ba4f58a2a72bb9966a3ec65cbd241b7b34597822f7eca",
-        "publication_commit": "b246b3e3040632a454b345a96f0e1518e3aecbd8",
-        "publication_receipt": "military-service-act/production-evidence/exam80-generation-2/MS-159/002-parallel-D-publication-receipt-20261201.json",
+        "bundle_commit": "c63582cc2e786091d52d83d392346dc02d4e5a9a",
+        "bundle_path": "military-service-act/parallel/results/D/MS-166/D-20261130T1746Z-seal18/bundle.json",
+        "bundle_sha256": "59bde2ecb8d30994d8b5609848a31b28a34f01360dcac0bf6ae9f15712189fe8",
+        "publication_commit": "7c96d4494df3b063036078262aa64ba187c13621",
+        "publication_receipt": "military-service-act/production-evidence/exam80-generation-2/MS-166/002-parallel-D-publication-receipt-20261201.json",
+        "verification_commit": "f7f2ff8d5505d8ade7e4b3b8defb81f3609ee5d6",
         "readback_pending": false,
-        "verification_commit": "cba9c344764f09e3aa5f13410359f0af2d296265",
         "status": "integrated_in_main",
         "remaining": []
       }
     ],
     "pending_integration": {
+      "B": [
+        {
+          "lecture_id": "MS-065",
+          "bundle_path": "military-service-act/parallel/results/B/MS-065/B-20261129-0948-r1/bundle.json",
+          "bundle_commit": null
+        },
+        {
+          "lecture_id": "MS-068",
+          "bundle_path": "military-service-act/parallel/results/B/MS-068/B-20261130T174238Z-seal-review/bundle.json",
+          "bundle_commit": "333fc0242fc5072a4253f973ad9c471712c03dd6"
+        },
+        {
+          "lecture_id": "MS-071",
+          "bundle_path": "military-service-act/parallel/results/B/MS-071/B-20261130T174238Z-seal-review/bundle.json",
+          "bundle_commit": "246e2f6207e0b65c5b43f52d497e7e5147f31006"
+        },
+        {
+          "lecture_id": "MS-073",
+          "bundle_path": "military-service-act/parallel/results/B/MS-073/B-20261130T174238Z-seal-review/bundle.json",
+          "bundle_commit": "5f70387e13a34c5b5d6e4bc0a8af850ec3e94f78"
+        },
+        {
+          "lecture_id": "MS-075",
+          "bundle_path": "military-service-act/parallel/results/B/MS-075/B-20261130T174238Z-seal-review/bundle.json",
+          "bundle_commit": "3b8798009863bf48a5e0cc59adb0f940d52fe9a6"
+        }
+      ],
       "C": [
-        "MS-098",
-        "MS-103",
-        "MS-104",
-        "MS-124"
+        {
+          "lecture_id": "MS-094",
+          "bundle_path": "military-service-act/parallel/results/C/MS-094/C-20261129-1841-01/bundle.json",
+          "bundle_commit": "07a766087675c20bd4f6d24513abd7c3a1ed3da0"
+        },
+        {
+          "lecture_id": "MS-098",
+          "bundle_path": "military-service-act/parallel/results/C/MS-098/C-20261130T1546Z-seal18/bundle.json",
+          "bundle_commit": "b686470406a97375d44bb5b0eebbb0e0a122f061"
+        },
+        {
+          "lecture_id": "MS-103",
+          "bundle_path": "military-service-act/parallel/results/C/MS-103/C-20261130T1546Z-seal18/bundle.json",
+          "bundle_commit": "b686470406a97375d44bb5b0eebbb0e0a122f061"
+        },
+        {
+          "lecture_id": "MS-091",
+          "bundle_path": "military-service-act/parallel/results/C/MS-091/C-20261130T1746Z-seal20/bundle.json",
+          "bundle_commit": "2c48f0bfc818a897ad1ff03f1d4650f2c756b330"
+        },
+        {
+          "lecture_id": "MS-097",
+          "bundle_path": "military-service-act/parallel/results/C/MS-097/C-20261130T1746Z-seal20/bundle.json",
+          "bundle_commit": "2006ff0093f652978573b5c15a6d63a6faaec961"
+        }
       ],
       "D": [
-        "MS-161",
-        "MS-163"
+        {
+          "lecture_id": "MS-132",
+          "bundle_path": "military-service-act/parallel/results/D/MS-132/D-20261130T1746Z-seal18/bundle.json",
+          "bundle_commit": "74b2cbb47d59779e31f0909486590eacf58dd5d0"
+        },
+        {
+          "lecture_id": "MS-152",
+          "bundle_path": "military-service-act/parallel/results/D/MS-152/D-20261130T1746Z-seal18/bundle.json",
+          "bundle_commit": "61c727f06836dd9b4649d58aec7bd772015cf504"
+        },
+        {
+          "lecture_id": "MS-126",
+          "bundle_path": "military-service-act/parallel/results/D/MS-126/D-20261130T1842Z-seal19/bundle.json",
+          "bundle_commit": "533904610e57ee4d3136b742b58ef3f4dcb58adf"
+        },
+        {
+          "lecture_id": "MS-127",
+          "bundle_path": "military-service-act/parallel/results/D/MS-127/D-20261130T1842Z-seal19/bundle.json",
+          "bundle_commit": "533904610e57ee4d3136b742b58ef3f4dcb58adf"
+        },
+        {
+          "lecture_id": "MS-135",
+          "bundle_path": "military-service-act/parallel/results/D/MS-135/D-20261130T1842Z-seal19/bundle.json",
+          "bundle_commit": "44af374bd0811340b5417cd5fbecd580c3ee09a6"
+        },
+        {
+          "lecture_id": "MS-144",
+          "bundle_path": "military-service-act/parallel/results/D/MS-144/D-20261130T1842Z-seal19/bundle.json",
+          "bundle_commit": "44af374bd0811340b5417cd5fbecd580c3ee09a6"
+        }
       ]
     },
-    "raster_dispatch": {
-      "worker_id": "C",
-      "request_id": "C-20261130T1651Z-raster-recovery19",
-      "publication_commit": "7c164c5f04a46958a0e2f2f6437972a9680704fa",
-      "workflow_run_id": 46467449982,
-      "status": "in_progress",
-      "conclusion": null,
-      "lecture_ids": [
-        "MS-091",
-        "MS-097"
-      ]
+    "worker_states": {
+      "B": {
+        "status": "active",
+        "head": "d13ca10a3342a9141584398bcb93d5acad77db60",
+        "expires_at": "2026-11-30T19:29:23.514Z",
+        "request": "B-20261130T1842Z-raster-batch3"
+      },
+      "C": {
+        "status": "active",
+        "head": "12247f1821d22c22016df6ed9365ff0e44d22093",
+        "expires_at": "2026-11-30T19:42:54.381Z",
+        "request": "C-20261130T1850Z-preflight21-raster"
+      },
+      "D": {
+        "status": "active",
+        "head": "2cee2b6d78d49b890f82bb447639be40133a5847",
+        "expires_at": "2026-11-30T19:40:04.380Z",
+        "request": "D-20261130T1842Z-next19-transport"
+      }
     },
-    "approval_review": {
-      "new_request_count": 0,
-      "reason": "Existing publication and render authorization reused."
-    },
-    "completed_at": "2026-11-30T16:56:05.467Z",
-    "remaining_total": 131,
     "raster_dispatch_history": [
       {
         "worker_id": "B",
-        "request_id": "B-20261130T164236Z-recovery-raster-batch2",
-        "publication_commit": "49692f77fef9b1fbd29599e1cd5ed6b02cea4126",
-        "workflow_run_id": 46466653533,
+        "request_id": "B-20261130T1842Z-raster-batch3",
+        "publication_commit": "22ea37c6c59067f02a4fbfab4a5195e16a854742",
+        "workflow_run_id": 46489036697,
         "status": "completed",
-        "conclusion": "success",
-        "rendered_webp": 12,
-        "receipt_count": 4,
-        "worker_result_commit": "8e7dd1e73bb6c110ff98c0a80dd856c56d594fa9"
-      },
-      {
-        "worker_id": "D",
-        "request_id": "D-20261130T1649Z-recovery17-transport",
-        "publication_commit": "02becf0384ba74c7cea662d869b1072a61e7b493",
-        "workflow_run_id": 46467247719,
-        "status": "completed",
-        "conclusion": "success",
-        "rendered_webp": 10,
-        "receipt_count": 4,
-        "worker_result_commit": "6007cf21d633c77ca0ab719c8c6a329d33221da7"
+        "conclusion": "failure",
+        "requested_webp": 12,
+        "rendered_webp": 0,
+        "error": "parallel_raster_transport.py:94 unrecognized visual evidence; normalize in owner branch"
       },
       {
         "worker_id": "C",
-        "request_id": "C-20261130T1651Z-raster-recovery19",
-        "publication_commit": "7c164c5f04a46958a0e2f2f6437972a9680704fa",
-        "workflow_run_id": 46467449982,
+        "request_id": "C-20261130T1850Z-preflight21-raster",
+        "publication_commit": "d508c06dbf3853351cad69ec2d44dfd8a5ab3209",
+        "workflow_run_id": 46490691183,
+        "status": "completed",
+        "conclusion": "success",
+        "rendered_webp": 7,
+        "receipt_commit": "12247f1821d22c22016df6ed9365ff0e44d22093"
+      },
+      {
+        "worker_id": "D",
+        "request_id": "D-20261130T1842Z-next19-transport",
+        "publication_commit": "2e977fc84a1a18282458fa4959e2d08a1a141912",
+        "workflow_run_id": 46490914540,
         "status": "in_progress",
         "conclusion": null,
-        "lecture_ids": [
-          "MS-091",
-          "MS-097"
-        ]
+        "requested_webp": 6
       }
     ],
-    "review_handoff": {
-      "C": {
-        "source_fulltext_reviewed": [
-          "MS-104",
-          "MS-124"
-        ],
-        "source_lines": 365,
-        "remaining": "104/124 partial bundles have 5 candidate pages; integrator artifact byte/hash and final publication still pending. 98-D03 and 103-D06 need owner clarification or corrected/resealed bundles; do not blindly publish.",
-        "owner_control_commit": "e0323f7235f99caf4f5bf019f9fba5d0b428e621"
-      },
-      "D": {
-        "remaining": "161/163 source review performed; artifact verification and integration pending. 153 existing D01 needs explicit comparison/one warning rule."
-      },
-      "B": {
-        "remaining": "68/71/73/75 owner final remote visual verification and sealing pending."
-      }
+    "approval_review": {
+      "new_request_count": 0,
+      "reason": "Existing authorization reused; B failure is schema/QA, not external approval."
     },
+    "review_handoff": {
+      "B": "43/44/45/46 drafts use contact_sheet_review string, not required contact_sheet_reviewed:true. Normalize in B owner branch only with actual review evidence; 46 prior preview note requires fresh confirmation. Verify new request and token; do not retry failed old request blindly. 68/71/73/75 sealed pending integration.",
+      "C": "85/89/95/100 7 remote WebP and 4 receipts saved; owner must verify visually and seal. 91/97 sealed partial pending.",
+      "D": "151/166 completed; 132/127/135 full coverage sealed candidates, 126/144 partial, 152 contains unresolved coverage; current D transport 128/131/133/139 (6 pages). 148 blocked by ambiguous source.",
+      "A": "Continue exact bundle integration before own new production. Concurrent photo commit 0387993f preserved; no other subject or photo writes."
+    },
+    "completed_at": "2026-11-30T19:03:37.557Z",
     "lease_release": true
   },
   "transport_retry_evidence": {
