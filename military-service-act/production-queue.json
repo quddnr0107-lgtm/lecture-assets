@@ -298,8 +298,8 @@
       "title": "병역법 제2조, 정의 등",
       "priority": 2,
       "generation": 2,
-      "status": "ready_to_publish",
-      "script_alignment_status": "script_alignment_pending",
+      "status": "completed",
+      "script_alignment_status": "script_alignment_verified",
       "source": {
         "path": "docs/merged-lectures/병역법/본법_2.txt",
         "script_git_blob_sha": "0fdec4ec6d063fae8891365b6bd3c8566c609f0d"
@@ -311,9 +311,10 @@
       ],
       "full_script_read": true,
       "lease": null,
-      "checkpoint": 0,
+      "checkpoint": 2,
       "evidence_refs": [
-        "military-service-act/production-evidence/exam80-generation-2/MS-002/001-parallel-A-publication-20261130.json"
+        "military-service-act/production-evidence/exam80-generation-2/MS-002/001-parallel-A-publication-20261130.json",
+        "military-service-act/production-evidence/exam80-generation-2/MS-002/002-parallel-A-publication-receipt-20261130.json"
       ],
       "outcome": "added_missing",
       "changed_diagram_ids": [],
@@ -347,8 +348,15 @@
         "bundle_commit": "ff0c5558ad0201db76ffc534327db44024f6cbc4",
         "bundle_path": "military-service-act/parallel/results/A/MS-002/A-20261130T1048Z-integrator-raster/bundle.json",
         "bundle_sha256": "9eaf8f6d3f698d6c8fbe0710e619ef342c29c32f6b38bbcd4dd35c891f41e891",
-        "publication_commit": null,
-        "readback_pending": true
+        "publication_commit": "d29276da9fa69627f5041228316a7c9118f26709",
+        "readback_pending": false,
+        "publication_receipt": "military-service-act/production-evidence/exam80-generation-2/MS-002/002-parallel-A-publication-receipt-20261130.json"
+      },
+      "partial_publication": {
+        "published_supplements": 7,
+        "review_ref": "military-service-act/production-evidence/exam80-generation-2/MS-002/002-parallel-A-publication-receipt-20261130.json",
+        "remaining": [],
+        "full_lecture_complete": true
       }
     },
     {
@@ -1468,8 +1476,8 @@
       "title": "병역법 제23조의4, 승선근무예비역의 편입취소 및 의무부과",
       "priority": 2,
       "generation": 2,
-      "status": "ready_to_publish",
-      "script_alignment_status": "script_alignment_pending",
+      "status": "completed",
+      "script_alignment_status": "script_alignment_verified",
       "source": {
         "path": "docs/merged-lectures/병역법/본법_23의4.txt",
         "script_git_blob_sha": "6aa4b5aa3c8d9e6990a35b68298273dbac618a9f"
@@ -1480,9 +1488,10 @@
       ],
       "full_script_read": true,
       "lease": null,
-      "checkpoint": 0,
+      "checkpoint": 2,
       "evidence_refs": [
-        "military-service-act/production-evidence/exam80-generation-2/MS-036/001-parallel-A-publication-20261130.json"
+        "military-service-act/production-evidence/exam80-generation-2/MS-036/001-parallel-A-publication-20261130.json",
+        "military-service-act/production-evidence/exam80-generation-2/MS-036/002-parallel-A-publication-receipt-20261130.json"
       ],
       "outcome": "added_missing",
       "changed_diagram_ids": [],
@@ -1511,8 +1520,15 @@
         "bundle_commit": "ff0c5558ad0201db76ffc534327db44024f6cbc4",
         "bundle_path": "military-service-act/parallel/results/A/MS-036/A-20261130T1048Z-integrator-raster/bundle.json",
         "bundle_sha256": "db73503e827e2de37a64481f7e65b5876296d2366d48160fa3218e9f8e904e49",
-        "publication_commit": null,
-        "readback_pending": true
+        "publication_commit": "d29276da9fa69627f5041228316a7c9118f26709",
+        "readback_pending": false,
+        "publication_receipt": "military-service-act/production-evidence/exam80-generation-2/MS-036/002-parallel-A-publication-receipt-20261130.json"
+      },
+      "partial_publication": {
+        "published_supplements": 3,
+        "review_ref": "military-service-act/production-evidence/exam80-generation-2/MS-036/002-parallel-A-publication-receipt-20261130.json",
+        "remaining": [],
+        "full_lecture_complete": true
       }
     },
     {
@@ -6170,7 +6186,7 @@
     "audit": "military-service-act/script-alignment-audit-exam80.json",
     "verified_existing_pages": 283,
     "pending_existing_pages": 0,
-    "scope": "현재 공개339장의 문구 대조 완료. 강의 원고 전체 범위 검토 완료26강·대기140강.",
+    "scope": "현재 공개339장의 문구 대조 완료. 강의 원고 전체 범위 검토 완료28강·대기138강.",
     "published_diagram_claims_verified_pages": 339,
     "latest_full_asset_audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/REPORT.md"
   },
@@ -6244,12 +6260,16 @@
     ],
     "published_new": 10,
     "published_corrections": 0,
-    "completed_lectures": [],
-    "evidence_refs": [
-      "military-service-act/production-evidence/exam80-generation-2/MS-002/001-parallel-A-publication-20261130.json",
-      "military-service-act/production-evidence/exam80-generation-2/MS-036/001-parallel-A-publication-20261130.json"
+    "completed_lectures": [
+      "MS-002",
+      "MS-036"
     ],
-    "readback_pending": true
+    "evidence_refs": [
+      "military-service-act/production-evidence/exam80-generation-2/MS-002/002-parallel-A-publication-receipt-20261130.json",
+      "military-service-act/production-evidence/exam80-generation-2/MS-036/002-parallel-A-publication-receipt-20261130.json"
+    ],
+    "readback_pending": false,
+    "publication_commit": "d29276da9fa69627f5041228316a7c9118f26709"
   },
   "last_coverage_checkpoint": {
     "date_kst": "2026-11-30",
