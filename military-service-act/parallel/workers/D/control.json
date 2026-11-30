@@ -3,11 +3,11 @@
   "worker_id": "D",
   "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
   "status": "active",
-  "owner_run_id": "D-20261130T1946Z-seal20",
-  "lease_token": "D-20261130T1946Z-seal20-lease-7407bea918bb",
-  "claimed_at": "2026-11-30T19:47:54.089Z",
-  "heartbeat_at": "2026-11-30T19:55:57.791Z",
-  "expires_at": "2026-11-30T20:40:57.791Z",
+  "owner_run_id": "D-20261130T2045Z-seal21",
+  "lease_token": "D-20261130T2045Z-seal21-lease-ee463cdf81f7",
+  "claimed_at": "2026-11-30T20:45:44.924Z",
+  "heartbeat_at": "2026-11-30T20:45:44.924Z",
+  "expires_at": "2026-11-30T21:30:44.924Z",
   "claimed_lecture_ids": [
     "MS-129",
     "MS-130",
@@ -339,27 +339,6 @@
   },
   "previous_raster_dispatch_request": {
     "schema_version": 1,
-    "request_id": "D-20261130T1842Z-next19-transport",
-    "worker_id": "D",
-    "branch": "work/ms-exam80-d-20261129",
-    "lease_token": "D-20261130T1842Z-seal19-lease-7c2a8759b594",
-    "epoch": "exam80-ms-parallel-v1-20261129",
-    "generation": 2,
-    "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
-    "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
-    "checkpoint_paths": [
-      "military-service-act/parallel/results/D/MS-128/D-20261130T1842Z-next19/draft.json",
-      "military-service-act/parallel/results/D/MS-131/D-20261130T1842Z-next19/draft.json",
-      "military-service-act/parallel/results/D/MS-133/D-20261130T1842Z-next19/draft.json",
-      "military-service-act/parallel/results/D/MS-139/D-20261130T1842Z-next19/draft.json"
-    ],
-    "status": "consumed_into_sealed_bundles",
-    "requested_at": "2026-11-30T18:55:04.380Z",
-    "approval_required": false,
-    "receipt_commit": "7407bea918bb6fc936c22f2aba2c3333cb3d2b05"
-  },
-  "raster_dispatch_request": {
-    "schema_version": 1,
     "request_id": "D-20261130T1946Z-next20-transport",
     "worker_id": "D",
     "branch": "work/ms-exam80-d-20261129",
@@ -373,9 +352,10 @@
       "military-service-act/parallel/results/D/MS-130/D-20261130T1946Z-next20/draft.json",
       "military-service-act/parallel/results/D/MS-134/D-20261130T1946Z-next20/draft.json"
     ],
-    "status": "waiting_for_A_coordinator_single_slot",
+    "status": "rendered_pending_owner_review",
     "requested_at": "2026-11-30T19:55:57.791Z",
-    "approval_required": false
+    "approval_required": false,
+    "receipt_commit": "ee463cdf81f7c70a9ea4c9a55a5f7ad42f08d707"
   },
   "latest_preflight": {
     "checked_at": "2026-11-30T19:55:57.791Z",
