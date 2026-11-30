@@ -6,14 +6,9 @@
   "owner_run_id": "C-20261130T2245Z-seal25",
   "lease_token": "C-20261130T2245Z-seal25-lease-f489aa45e0b3",
   "claimed_at": "2026-11-30T22:45:59.728Z",
-  "heartbeat_at": "2026-11-30T22:45:59.728Z",
-  "expires_at": "2026-11-30T23:30:59.728Z",
-  "claimed_lecture_ids": [
-    "MS-086",
-    "MS-087",
-    "MS-088",
-    "MS-090"
-  ],
+  "heartbeat_at": "2026-11-30T22:52:09.381Z",
+  "expires_at": "2026-11-30T23:37:09.381Z",
+  "claimed_lecture_ids": [],
   "ready_bundle_refs": [
     {
       "lecture_id": "MS-094",
@@ -104,6 +99,42 @@
       "pages": 2,
       "bundle_commit": "b65c2e28802517a458ba9916531c91ddac26ade5",
       "bundle_git_blob_sha": "5972af25434f22d06a95175ee2335b4d1161479c"
+    },
+    {
+      "lecture_id": "MS-086",
+      "path": "military-service-act/parallel/results/C/MS-086/C-20261130T2245Z-seal25/bundle.json",
+      "state": "ready_to_integrate",
+      "full_lecture_complete": false,
+      "pages": 1,
+      "bundle_commit": "7327f050630df98493ff3af4047b328177db7de0",
+      "bundle_git_blob_sha": "c37f24532ca18dfce773ce9992809754694e6aba"
+    },
+    {
+      "lecture_id": "MS-087",
+      "path": "military-service-act/parallel/results/C/MS-087/C-20261130T2245Z-seal25/bundle.json",
+      "state": "ready_to_integrate",
+      "full_lecture_complete": false,
+      "pages": 1,
+      "bundle_commit": "6783936d23b016ae2e640c90256b1cd07c0a2aed",
+      "bundle_git_blob_sha": "b124eaca98700a769046c793e20723b6ec47eb25"
+    },
+    {
+      "lecture_id": "MS-088",
+      "path": "military-service-act/parallel/results/C/MS-088/C-20261130T2245Z-seal25/bundle.json",
+      "state": "ready_to_integrate",
+      "full_lecture_complete": true,
+      "pages": 1,
+      "bundle_commit": "8c395bba3599d7785e6d55bd1fd94adb5ac35d6d",
+      "bundle_git_blob_sha": "5d5a276d954521e6131a9ac3a512c88dfbabdc59"
+    },
+    {
+      "lecture_id": "MS-090",
+      "path": "military-service-act/parallel/results/C/MS-090/C-20261130T2245Z-seal25/bundle.json",
+      "state": "ready_to_integrate",
+      "full_lecture_complete": false,
+      "pages": 1,
+      "bundle_commit": "416e3cff6a0848602ad759d08d7cf4980d2095bc",
+      "bundle_git_blob_sha": "20b22d0db0cde476897b8d7b748187eb26416f52"
     }
   ],
   "last_setup_at": "2026-11-29T09:10:05Z",
@@ -178,26 +209,34 @@
     {
       "lecture_id": "MS-086",
       "path": "military-service-act/parallel/results/C/MS-086/C-20261129-2149-04/bundle.json",
-      "state": "webp_pending",
-      "pages": 2
+      "state": "partially_sealed_correction_pending",
+      "pages": 2,
+      "sealed_bundle": "military-service-act/parallel/results/C/MS-086/C-20261130T2245Z-seal25/bundle.json",
+      "remaining_review": "D03: 제50조제4항의 재량인 '할 수 있다' 및 하단 문구가 절차 점검에만 적용됨을 명확히 교정. 기존 D02의 전 가족 이사 특례 대상은 병무청장이 정하고 재지정은 지방병무청장이 한다는 주체를 명시."
     },
     {
       "lecture_id": "MS-087",
       "path": "military-service-act/parallel/results/C/MS-087/C-20261129-2149-04/bundle.json",
-      "state": "webp_pending",
-      "pages": 1
+      "state": "partially_sealed_correction_pending",
+      "pages": 1,
+      "sealed_bundle": "military-service-act/parallel/results/C/MS-087/C-20261130T2245Z-seal25/bundle.json",
+      "remaining_review": "실제 동원과 훈련 귀가 조건·병역처분 차이(47,105–107행) 보완 필요."
     },
     {
       "lecture_id": "MS-088",
       "path": "military-service-act/parallel/results/C/MS-088/C-20261129-2149-04/bundle.json",
-      "state": "webp_pending",
-      "pages": 1
+      "state": "superseded_by_sealed_full",
+      "pages": 1,
+      "sealed_bundle": "military-service-act/parallel/results/C/MS-088/C-20261130T2245Z-seal25/bundle.json",
+      "remaining_review": null
     },
     {
       "lecture_id": "MS-090",
       "path": "military-service-act/parallel/results/C/MS-090/C-20261130-1150-05/bundle.json",
-      "state": "webp_pending",
-      "pages": 1
+      "state": "partially_sealed_correction_pending",
+      "pages": 1,
+      "sealed_bundle": "military-service-act/parallel/results/C/MS-090/C-20261130T2245Z-seal25/bundle.json",
+      "remaining_review": "기존 D01 제54조제2항의 제53조제1항제2호의2 대상 명시 및 점검 연간 2일과 입영 후 검사 2일 대비(127행) 보완 필요."
     },
     {
       "lecture_id": "MS-092",
@@ -379,41 +418,32 @@
     }
   ],
   "last_run_summary": {
-    "run_id": "C-20261130T2149Z-recover24",
+    "run_id": "C-20261130T2245Z-seal25",
     "main_completed": 3,
     "overall_main_completed": 45,
     "source_fulltext_retrieved_lines": 604,
-    "verified_svg_pages": 5,
-    "remote_raster_pending": 5,
-    "prior_local_review_reused": true,
-    "new_visual_review": false,
-    "new_sealed_pages": 0,
-    "held_previous_pages": [
+    "remote_rendered_pages": 5,
+    "new_visual_review": true,
+    "existing_visual_review_pages": 6,
+    "new_sealed_pages": 4,
+    "new_full_lecture_bundle_count": 1,
+    "new_partial_lecture_bundle_count": 3,
+    "verified_sealed_asset_pairs": 4,
+    "held_pages": [
       {
-        "id": "MS-095-D05-editorial-v1",
-        "reason": "원고 131행의 '복무기간이 6개월로 단축'을 그대로 구분하고 복귀/전환 대상 소제목을 명확히 할 필요."
-      },
-      {
-        "id": "MS-100-D02-editorial-v1",
-        "reason": "원고 51·69·71행의 재량 '단축할 수 있다'와 기속 '해제한다'의 대비가 도식에서 약화되어 단축 가능을 명시해야 함."
+        "id": "MS-086-D03-editorial-v1",
+        "reason": "제50조제4항 재량과 하단 문구 적용 범위 명시"
       }
     ],
-    "additional_prior_held_pages": [
-      "MS-095-D02",
-      "MS-095-D03",
-      "MS-095-D04"
+    "additional_remaining_review": [
+      "MS-086-D02 특례의 대상 및 재지정 주체",
+      "MS-087 실제/훈련 귀가 조건 비교",
+      "MS-090 제54조제2항의 정확한 대상 및 2일 비교"
     ],
     "handoff_to": "A",
-    "handoff_reason": "Expired lease recovered using expected branch HEAD. Previous C request was not dispatched; five unchanged SVGs, four pinned sources, current main target and existing blobs revalidated. D renderer run finished; new request ready for A; not running or sealed.",
     "approval_status": "existing approval reused",
-    "verified_main": "87548811b1cd62fd5a96fc245791b27f5b9016da",
-    "prior_request_id": "C-20261130T2050Z-preflight23-raster",
-    "previous_lease_expired_at": "2026-11-30T21:35:03Z",
-    "previous_request_not_dispatched": true,
-    "renderer_last_completed_run": 46520340859,
-    "renderer_concurrent_limit": 1,
-    "main_target_paths_revalidated": 10,
-    "existing_svg_blobs_revalidated": 6
+    "verified_main": "1dda54ca9c5e5d4ac464b31caf049993c7669698",
+    "remote_raster_commit": "f489aa45e0b32c4c5c86c28f8cdcb802c5616613"
   },
   "raster_recovery_request_refs": [
     {
@@ -518,65 +548,52 @@
       "lecture_id": "MS-086",
       "path": "military-service-act/parallel/results/C/MS-086/C-20261130T2050Z-preflight23/draft.json",
       "pages": 2,
-      "state": "dispatch_input_ready",
+      "state": "sealed_partial",
       "previous_draft_path": "military-service-act/parallel/results/C/MS-086/C-20261129-2149-04/bundle.json",
       "previous_draft_git_blob_sha": "aed4d07ed81ff3ccf5cb499d100ce220e3a0ba81",
-      "remote_svg_verified": true
+      "remote_svg_verified": true,
+      "sealed_bundle": "military-service-act/parallel/results/C/MS-086/C-20261130T2245Z-seal25/bundle.json"
     },
     {
       "lecture_id": "MS-087",
       "path": "military-service-act/parallel/results/C/MS-087/C-20261130T2050Z-preflight23/draft.json",
       "pages": 1,
-      "state": "dispatch_input_ready",
+      "state": "sealed_partial",
       "previous_draft_path": "military-service-act/parallel/results/C/MS-087/C-20261129-2149-04/bundle.json",
       "previous_draft_git_blob_sha": "af284eeaf7b5b325729961f347c00919f11690b0",
-      "remote_svg_verified": true
+      "remote_svg_verified": true,
+      "sealed_bundle": "military-service-act/parallel/results/C/MS-087/C-20261130T2245Z-seal25/bundle.json"
     },
     {
       "lecture_id": "MS-088",
       "path": "military-service-act/parallel/results/C/MS-088/C-20261130T2050Z-preflight23/draft.json",
       "pages": 1,
-      "state": "dispatch_input_ready",
+      "state": "sealed_full",
       "previous_draft_path": "military-service-act/parallel/results/C/MS-088/C-20261129-2149-04/bundle.json",
       "previous_draft_git_blob_sha": "b8962e4d47314a397c4fa06179bcf013228a2d68",
-      "remote_svg_verified": true
+      "remote_svg_verified": true,
+      "sealed_bundle": "military-service-act/parallel/results/C/MS-088/C-20261130T2245Z-seal25/bundle.json"
     },
     {
       "lecture_id": "MS-090",
       "path": "military-service-act/parallel/results/C/MS-090/C-20261130T2050Z-preflight23/draft.json",
       "pages": 1,
-      "state": "dispatch_input_ready",
+      "state": "sealed_partial",
       "previous_draft_path": "military-service-act/parallel/results/C/MS-090/C-20261130-1150-05/bundle.json",
       "previous_draft_git_blob_sha": "0adaf9ef8b75bb0f7c8b499c9df2204d8f488daa",
-      "remote_svg_verified": true
+      "remote_svg_verified": true,
+      "sealed_bundle": "military-service-act/parallel/results/C/MS-090/C-20261130T2245Z-seal25/bundle.json"
     }
   ],
   "transport_dispatch_queue": {
-    "status": "remote_raster_returned_review_in_progress",
+    "status": "returned_raster_review_completed",
     "request_limit": {
       "lectures": 4,
       "pages": 20
     },
-    "batches": [
-      {
-        "lecture_ids": [
-          "MS-086",
-          "MS-087",
-          "MS-088",
-          "MS-090"
-        ],
-        "checkpoint_paths": [
-          "military-service-act/parallel/results/C/MS-086/C-20261130T2050Z-preflight23/draft.json",
-          "military-service-act/parallel/results/C/MS-087/C-20261130T2050Z-preflight23/draft.json",
-          "military-service-act/parallel/results/C/MS-088/C-20261130T2050Z-preflight23/draft.json",
-          "military-service-act/parallel/results/C/MS-090/C-20261130T2050Z-preflight23/draft.json"
-        ],
-        "pages": 5
-      }
-    ],
-    "requires_fresh_C_lease_and_A_main_dispatch": true,
-    "ready_to_integrate": false,
-    "request_id": "C-20261130T2149Z-recover24-raster"
+    "batches": [],
+    "ready_to_integrate": true,
+    "previous_request_id": "C-20261130T2149Z-recover24-raster"
   },
   "last_raster_dispatch_request": {
     "schema_version": 1,
