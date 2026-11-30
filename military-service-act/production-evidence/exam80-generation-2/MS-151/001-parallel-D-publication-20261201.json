@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "worker_id": "D",
+  "bundle_commit": "c63582cc2e786091d52d83d392346dc02d4e5a9a",
+  "bundle_path": "military-service-act/parallel/results/D/MS-151/D-20261130T1746Z-seal18/bundle.json",
+  "bundle_sha256": "d9af51a24b25fed5182537c7459a329c13e1c4bae2ca867033d974af448ce3f9",
+  "lecture_id": "MS-151",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_89.txt",
+  "script_git_blob_sha": "c401f2c22ad1d83466e6ebff00cecd7283c8a9e8",
+  "full_script_read": true,
+  "coverage_evidence": [
+    {
+      "source_lines": [
+        [
+          17,
+          41
+        ],
+        [
+          53,
+          63
+        ]
+      ],
+      "existing_diagram_id": "MS-151-D01-editorial-v1",
+      "outcome": "reuse",
+      "reason": "대리복무 대상 3유형, 처벌대상 및 법정형 일치",
+      "existing_svg_git_blob_sha": "e429d2ed7b8489dd5a041a3ead1ac7ee4c4318d6",
+      "existing_webp_git_blob_sha": "aa4d92981407f7a5c285afbfc52e8233c06e051d"
+    },
+    {
+      "source_lines": [
+        [
+          41,
+          57
+        ],
+        [
+          69,
+          79
+        ],
+        [
+          89,
+          94
+        ]
+      ],
+      "topic": "대리자와 기피 목적의 본인, 제89조 벌금형 없음",
+      "proposed_diagram_id": "MS-151-D02-editorial-v1"
+    }
+  ],
+  "visual_qa": {
+    "status": "pass",
+    "dimensions": [
+      1600,
+      1120
+    ],
+    "webp_lossless": true,
+    "webp_pixel_equal": true,
+    "remote_file_hashes_verified": true,
+    "fresh_visual_inspection": true,
+    "inspection": "원격 WebP 개별 시각검수, 잘림·겹침·단어 중간 줄바꿈 없음. SHA256/VP8L 크기/기존 target blob 독립 확인.",
+    "per_diagram": [
+      {
+        "diagram_id": "MS-151-D02-editorial-v1",
+        "actual_remote_visual_review": "pass",
+        "same_as_previous_local_bytes": true,
+        "decoded_pixel_match_to_renderer_png": true
+      }
+    ]
+  },
+  "integrator_review": {
+    "source_fulltext_retrieved": true,
+    "source_sha256_verified": true,
+    "bundle_sha256_verified": true,
+    "seal_lease_verified": true,
+    "asset_sha256_verified": true,
+    "webp_vp8l_dimensions_verified": true,
+    "target_before_blob_verified": true,
+    "existing_diagram_retained": true,
+    "visual_evidence_basis": "sealed owner actual remote visual review; no new independent glyph measurement"
+  },
+  "file_changes": [
+    {
+      "staging_path": "military-service-act/parallel/results/D/MS-151/D-20261130T1746Z-seal18/MS-151-D02-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-151/diagrams/MS-151-D02-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "939208dc7423da17066af1ecc065f3c91af4872cbdfbae0e670be86cecf44125",
+      "after_git_blob_sha": "02402a21d8fb54d11c7a513fb596ce1076665446",
+      "bytes": 4217,
+      "diagram_id": "MS-151-D02-editorial-v1"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/D/MS-151/D-20261130T1746Z-seal18/MS-151-D02-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-151/diagrams/MS-151-D02-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "ab01a2a90a98c04bbbb2e3861fc23f254b9e1cab33ed2d63f0ec9513fd74f26d",
+      "after_git_blob_sha": "cd7f3825e9e9d5289738d6465adaa932782f7675",
+      "bytes": 45008,
+      "diagram_id": "MS-151-D02-editorial-v1"
+    }
+  ],
+  "outcome": "added_missing",
+  "reused_diagram_ids": [
+    "MS-151-D01-editorial-v1"
+  ],
+  "new_diagram_ids": [
+    "MS-151-D02-editorial-v1"
+  ],
+  "corrected_diagram_ids": [],
+  "remaining": [],
+  "full_lecture_complete": true,
+  "publication_readback_pending": true
+}

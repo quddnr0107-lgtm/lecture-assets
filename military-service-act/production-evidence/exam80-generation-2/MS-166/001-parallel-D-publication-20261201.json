@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "worker_id": "D",
+  "bundle_commit": "c63582cc2e786091d52d83d392346dc02d4e5a9a",
+  "bundle_path": "military-service-act/parallel/results/D/MS-166/D-20261130T1746Z-seal18/bundle.json",
+  "bundle_sha256": "59bde2ecb8d30994d8b5609848a31b28a34f01360dcac0bf6ae9f15712189fe8",
+  "lecture_id": "MS-166",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_97.txt",
+  "script_git_blob_sha": "5f611f7f719bd79b89bbba97bc474a9f4c0cd60e",
+  "full_script_read": true,
+  "coverage_evidence": [
+    {
+      "source_lines": [
+        [
+          17,
+          51
+        ],
+        [
+          55,
+          80
+        ]
+      ],
+      "topic": "일반 형 가중 계산·장기·절반까지 및 입영소집 특례의 숫자 비교",
+      "proposed_diagram_id": "MS-166-D02-editorial-v1"
+    },
+    {
+      "source_lines": [
+        [
+          17,
+          25
+        ],
+        [
+          55,
+          59
+        ]
+      ],
+      "topic": "D01 기존 원칙과 특례 보존",
+      "diagram_id": "MS-166-D01-editorial-v1"
+    }
+  ],
+  "visual_qa": {
+    "status": "pass",
+    "dimensions": [
+      1600,
+      1120
+    ],
+    "webp_lossless": true,
+    "webp_pixel_equal": true,
+    "remote_file_hashes_verified": true,
+    "fresh_visual_inspection": true,
+    "inspection": "원격 WebP 개별 시각검수, 잘림·겹침·단어 중간 줄바꿈 없음. SHA256/VP8L 크기/기존 target blob 독립 확인.",
+    "per_diagram": [
+      {
+        "diagram_id": "MS-166-D02-editorial-v1",
+        "actual_remote_visual_review": "pass",
+        "same_as_previous_local_bytes": true,
+        "decoded_pixel_match_to_renderer_png": true
+      }
+    ]
+  },
+  "integrator_review": {
+    "source_fulltext_retrieved": true,
+    "source_sha256_verified": true,
+    "bundle_sha256_verified": true,
+    "seal_lease_verified": true,
+    "asset_sha256_verified": true,
+    "webp_vp8l_dimensions_verified": true,
+    "target_before_blob_verified": true,
+    "existing_diagram_retained": true,
+    "visual_evidence_basis": "sealed owner actual remote visual review; no new independent glyph measurement"
+  },
+  "file_changes": [
+    {
+      "staging_path": "military-service-act/parallel/results/D/MS-166/D-20261130T1746Z-seal18/MS-166-D02-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-166/diagrams/MS-166-D02-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "5b8d53322e349c000b28a2b8284adf645c8481a045e7d2b959be8bf4375f7aaf",
+      "after_git_blob_sha": "c99a9d099343d18ab0c91cbc4c0951ddb0f79b07",
+      "bytes": 2635,
+      "diagram_id": "MS-166-D02-editorial-v1"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/D/MS-166/D-20261130T1746Z-seal18/MS-166-D02-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-166/diagrams/MS-166-D02-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "2a503276a9d20670d271a58aef01b1ecf6d38141591bfae5912691688ea71a9f",
+      "after_git_blob_sha": "0a785f63bf93c6fd19666f07636b2811cd1fae3e",
+      "bytes": 50598,
+      "diagram_id": "MS-166-D02-editorial-v1"
+    }
+  ],
+  "outcome": "added_missing",
+  "reused_diagram_ids": [
+    "MS-166-D01-editorial-v1"
+  ],
+  "new_diagram_ids": [
+    "MS-166-D02-editorial-v1"
+  ],
+  "corrected_diagram_ids": [],
+  "remaining": [],
+  "full_lecture_complete": true,
+  "publication_readback_pending": true
+}
