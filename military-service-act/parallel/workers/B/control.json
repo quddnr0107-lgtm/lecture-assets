@@ -2,13 +2,18 @@
   "schema_version": 1,
   "worker_id": "B",
   "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
-  "status": "idle",
-  "owner_run_id": "B-20261130T174238Z-seal-review",
-  "lease_token": "B-20261130T174238Z-seal-review-v1",
-  "claimed_at": "2026-11-30T17:42:38.000Z",
-  "heartbeat_at": "2026-11-30T17:53:20Z",
-  "expires_at": "2026-11-30T17:53:20Z",
-  "claimed_lecture_ids": [],
+  "status": "active",
+  "owner_run_id": "B-20261130T1842Z-preflight",
+  "lease_token": "B-20261130T1842Z-preflight-v1",
+  "claimed_at": "2026-11-30T18:42:24.900Z",
+  "heartbeat_at": "2026-11-30T18:42:24.900Z",
+  "expires_at": "2026-11-30T19:27:24.900Z",
+  "claimed_lecture_ids": [
+    "MS-043",
+    "MS-044",
+    "MS-045",
+    "MS-046"
+  ],
   "ready_bundle_refs": [
     {
       "lecture_id": "MS-065",
@@ -1057,6 +1062,5 @@
       "military-service-act/parallel/results/B/MS-073/B-20261130T1302-raster-normalize/draft.json",
       "military-service-act/parallel/results/B/MS-075/B-20261130T1302-raster-normalize/draft.json"
     ]
-  },
-  "released_at": "2026-11-30T17:53:20Z"
+  }
 }
