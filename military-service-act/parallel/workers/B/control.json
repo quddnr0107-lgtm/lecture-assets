@@ -2,18 +2,13 @@
   "schema_version": 1,
   "worker_id": "B",
   "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
-  "status": "active",
+  "status": "idle",
   "owner_run_id": "B-20261130T1248-review",
   "lease_token": "B-20261130T1248-review-v1",
   "claimed_at": "2026-11-30T12:48:30.099Z",
-  "heartbeat_at": "2026-11-30T12:59:10.377Z",
-  "expires_at": "2026-11-30T13:44:10.377Z",
-  "claimed_lecture_ids": [
-    "MS-068",
-    "MS-071",
-    "MS-073",
-    "MS-075"
-  ],
+  "heartbeat_at": "2026-11-30T13:00:04.439Z",
+  "expires_at": "2026-11-30T13:00:04.439Z",
+  "claimed_lecture_ids": [],
   "ready_bundle_refs": [
     {
       "lecture_id": "MS-065",
@@ -413,9 +408,11 @@
     "main_completed_B": 4,
     "main_completed_all": 28,
     "additional_approval_required": false,
-    "coordinator_handoff": "Four new partial checkpoints; A-only renderer remains unchanged; verify/transport 12 new local WebP plus previous 48."
+    "coordinator_handoff": "Renderer changed; review new renderer before requesting recovery.",
+    "verified_staging_commit": "c9b880bc63c4c6ceddaa49094b0d8a2959f1f05d",
+    "remote_svg_rechecked": 12
   },
-  "released_at": "2026-11-30T11:50:52.462Z",
+  "released_at": "2026-11-30T13:00:04.439Z",
   "raster_recovery_handoff": {
     "request_id": "MS-B-raster-recovery-20261130",
     "status": "waiting_coordinator_renderer_extension",
@@ -425,8 +422,8 @@
     "epoch": "exam80-ms-parallel-v1-20261129",
     "generation": 2,
     "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
-    "observed_main": "40387334426a965e3197e79528336b3a3eae46be",
-    "observed_renderer_blob": "3d8d4c6a1dc2997c06944e9a5ff344b316a85c5e",
+    "observed_main": "a30bacf1333fb9f9225d4b49f70d58b601ce78d1",
+    "observed_renderer_blob": "b78e5631c68dbdadbacbe606ec12cc0e7e83d90f",
     "observed_A_pilot_commit": "481f454fd84a0e73ebca1b221dd1d1eefdf14109",
     "observed_A_pilot_run": 46404530937,
     "reason": "Main renderer is explicitly A-only and reads a shared main request. B cannot edit either. B drafts also use after_git_blob_sha instead of git_blob_sha, and visual_qa may be an object or per-page array; do not assume A draft schema.",
@@ -682,6 +679,6 @@
       ],
       "MS069": "draft has SVG-only file_changes; normalize paired WebP metadata from draft and control before recovery; not counted as remote verified"
     },
-    "at": "2026-11-30T12:59:10.377Z"
+    "at": "2026-11-30T13:00:04.439Z"
   }
 }
