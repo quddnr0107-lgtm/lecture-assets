@@ -2,14 +2,12 @@
   "schema_version": 1,
   "generation": "dr-exam80-parallel-20261129-v1",
   "worker_key": "B",
-  "state": "claimed",
-  "owner_run_id": "dr-b-20261130-1529-10",
+  "state": "idle",
+  "owner_run_id": null,
   "claimed_at": "2026-11-30T15:29:00+09:00",
   "heartbeat_at": "2026-11-30T15:29:00+09:00",
-  "lease_expires_at": "2026-11-30T17:29:00+09:00",
-  "current_lesson_ids": [
-    "DR-061"
-  ],
+  "lease_expires_at": null,
+  "current_lesson_ids": [],
   "pending_batches": [
     {
       "batch_id": "dr-b-20261129-1828-08",
@@ -31,7 +29,17 @@
       "candidate_git_blob": "7cd893cc57636ead0d8edddb812d39b1aa23849b",
       "status": "submitted_render_pending",
       "followup_of": "dr-b-20261129-1828-08"
+    },
+    {
+      "batch_id": "dr-b-20261130-1529-10",
+      "lesson_ids": [
+        "DR-061"
+      ],
+      "commit": "7d92c71ea6bd9a9816d68a770d191e2aa47bd80d",
+      "path": "defense-directives/diagrams/parallel/workers/B/batches/dr-b-20261130-1529-10/DR-061/candidate.json",
+      "candidate_git_blob": "dce6725a901e8b0441c5aec542e1196718b9907b",
+      "status": "submitted_render_pending"
     }
   ],
-  "last_checkpoint": "DR-052 receipt completed; DR-061 source comparison"
+  "last_checkpoint": "dr-b-20261130-1529-10: DR-061 two revisions and two additions submitted, preview/final QA pending"
 }
