@@ -1,0 +1,155 @@
+{
+  "schema_version": 1,
+  "worker_id": "D",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "lecture_id": "MS-128",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_77의6.txt",
+  "script_git_blob_sha": "2512bdd27f3b0098c9c7a48a015bc9fe120daf69",
+  "script_sha256": "42187078cb6665ac5be584f0dc3427711cf73385bb00df157c76ae220a2822ab",
+  "base_main_commit": "22ea37c6c59067f02a4fbfab4a5195e16a854742",
+  "lease_token": "D-20261130T1842Z-seal19-lease-7c2a8759b594",
+  "lease_claimed_at": "2026-11-30T18:42:29.390Z",
+  "lease_expires_at_at_checkpoint": "2026-11-30T19:36:14.689Z",
+  "checkpoint_at": "2026-11-30T18:53:43.112Z",
+  "full_script_fetched": true,
+  "script_line_count": 135,
+  "coverage_evidence": [
+    {
+      "lines": [
+        19,
+        49
+      ],
+      "covered": "D01",
+      "topic": "병무청장·전년도·6월30일·작성 및 공개 의무"
+    },
+    {
+      "lines": [
+        53,
+        97
+      ],
+      "covered": "D01+D02",
+      "topic": "필수 7개 항목과 분류"
+    },
+    {
+      "lines": [
+        101,
+        119
+      ],
+      "covered": "D02",
+      "topic": "절차 결정 주체와 개인 정보·통계 비교"
+    }
+  ],
+  "existing_diagram_ids": [
+    "MS-128-D01-editorial-v1"
+  ],
+  "outcome": "supplement_draft",
+  "file_changes": [
+    {
+      "staging_path": "military-service-act/parallel/results/D/MS-128/D-20261130T1842Z-next19/MS-128-D02-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-128/diagrams/MS-128-D02-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "3f722c1aed2e4b896086fb6e603dfda79aaa7f785bb90ca0a8590dac9b41ca7c",
+      "bytes": 6736,
+      "webp_status": "local_render_only",
+      "diagram_id": "MS-128-D02-editorial-v1",
+      "after_git_blob_sha": "16108601fffd2afba52843afbb6a540e71f0af19",
+      "remote_verified": true,
+      "local_render_verified": true
+    },
+    {
+      "diagram_id": "MS-128-D02-editorial-v1",
+      "staging_path": "military-service-act/parallel/results/D/MS-128/D-20261130T1842Z-next19/MS-128-D02-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-128/diagrams/MS-128-D02-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "5e8d8794ad647a91d8a9ed29f29ea78d241f4553fa46cc8974d2c2a6bcbe4186",
+      "bytes": 53534,
+      "remote_verified": false,
+      "local_render_verified": true
+    }
+  ],
+  "editorial_fragment": [
+    {
+      "lecture_id": "MS-128",
+      "diagram_id": "MS-128-D02-editorial-v1",
+      "title": "통계 공개의 범위와 절차",
+      "subtitle": "법정 통계 항목과 작성·공개 절차의 결정 주체",
+      "layout": "compare",
+      "source_keys": [
+        "병역법|본법|77의6"
+      ],
+      "sections": [
+        {
+          "heading": "법에서 정한 범위",
+          "items": [
+            {
+              "label": "공개 의무",
+              "ref": "법 제77조의6①",
+              "text": "병무청장이 전년도 통계를 작성하여 매년 6월 30일까지 공개"
+            },
+            {
+              "label": "필수 항목 7가지",
+              "ref": "법 제77조의6②",
+              "text": "대상·수검 인원 2가지 판정·처분 인원 2가지 이행·변경·사유별 인원 3가지"
+            }
+          ]
+        },
+        {
+          "heading": "절차와 정보 구분",
+          "items": [
+            {
+              "label": "통계작성·공개 절차",
+              "ref": "법 제77조의6③",
+              "text": "병무청장이 필요한 사항을 정함 대통령령 위임이 아님"
+            },
+            {
+              "label": "공개의 대상",
+              "ref": "원고 핵심 비교",
+              "text": "개인 병적·진료 정보는 보호 전체 통계는 공개"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "visual_qa": {
+    "status": "local_raster_reviewed_remote_webp_pending",
+    "reviewed_at": "2026-11-29T10:00:37.187Z",
+    "tool": "Inkscape + Pillow lossless WebP; Noto Sans CJK KR",
+    "files": [
+      {
+        "diagram_id": "MS-128-D02-editorial-v1",
+        "svg_sha256": "3f722c1aed2e4b896086fb6e603dfda79aaa7f785bb90ca0a8590dac9b41ca7c",
+        "local_webp_sha256": "5e8d8794ad647a91d8a9ed29f29ea78d241f4553fa46cc8974d2c2a6bcbe4186",
+        "local_webp_bytes": 53534,
+        "canvas": [
+          1600,
+          1120
+        ],
+        "lossless_vp8l": true,
+        "decoded_pixels_match_render": true,
+        "font_metrics_overlap_or_overflow": 0,
+        "visual_check": "actual render reviewed; no clipping or overlap observed",
+        "remote_webp_staged": false
+      }
+    ],
+    "blocking_reason": "로컬 WebP 바이너리를 연결된 GitHub 도구에 직접 넘기는 파일 경로 인터페이스가 없고 직접 GitHub HTTP DNS 연결이 실패함. 저장소 WebP 미확인. ready_to_integrate 금지.",
+    "dimensions": [
+      1600,
+      1120
+    ],
+    "webp_lossless": true,
+    "webp_pixel_equal": true,
+    "contact_sheet_reviewed": true,
+    "review_provenance": "Normalized legacy actual rendered image review; no new local rendering or remote WebP visual claim. Current source SHA, SVG bytes and main targets rechecked. Fresh remote image review remains mandatory."
+  },
+  "ready_to_integrate": false,
+  "source_ambiguity": null,
+  "previous_draft_path": "military-service-act/parallel/results/D/MS-128/D-20261129T094228Z/revision-02/draft.json",
+  "revision_at": "2026-11-30T18:53:43.112Z",
+  "current_main_checked": "22ea37c6c59067f02a4fbfab4a5195e16a854742",
+  "full_script_read": true,
+  "state": "local_render_reviewed_remote_webp_pending"
+}

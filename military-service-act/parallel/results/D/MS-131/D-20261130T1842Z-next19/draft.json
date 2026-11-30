@@ -1,0 +1,156 @@
+{
+  "schema_version": 1,
+  "worker_id": "D",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "lecture_id": "MS-131",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_79의2.txt",
+  "script_git_blob_sha": "650e6fa429f28681568051172916ff426df27093",
+  "script_sha256": "4816c7265c6834218f9c63fd88414c6a8333d401388d744e3d053f9108f4bcba",
+  "base_main_commit": "22ea37c6c59067f02a4fbfab4a5195e16a854742",
+  "lease_token": "D-20261130T1842Z-seal19-lease-7c2a8759b594",
+  "lease_claimed_at": "2026-11-30T18:42:29.390Z",
+  "lease_expires_at_at_checkpoint": "2026-11-30T19:36:14.689Z",
+  "checkpoint_at": "2026-11-30T18:53:46.095Z",
+  "full_script_fetched": true,
+  "script_line_count": 120,
+  "coverage_evidence": [
+    {
+      "lines": [
+        17,
+        49
+      ],
+      "covered": "D01+D02",
+      "topic": "가입 대상·국가의 예산 내 재량·대통령령"
+    },
+    {
+      "lines": [
+        53,
+        77
+      ],
+      "covered": "D01",
+      "topic": "100% 및 만기 전 전역·해지 비교"
+    },
+    {
+      "lines": [
+        81,
+        103
+      ],
+      "covered": "D02",
+      "topic": "금융회사 제출 서류·대체복무 특례·6개 기관 협의"
+    }
+  ],
+  "existing_diagram_ids": [
+    "MS-131-D01-editorial-v1"
+  ],
+  "outcome": "supplement_draft",
+  "file_changes": [
+    {
+      "staging_path": "military-service-act/parallel/results/D/MS-131/D-20261130T1842Z-next19/MS-131-D02-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-131/diagrams/MS-131-D02-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "e96af27ad1a8946f543bb8e93a6ada252a6484f01082d93169133c19a4065473",
+      "bytes": 6754,
+      "webp_status": "local_render_only",
+      "diagram_id": "MS-131-D02-editorial-v1",
+      "after_git_blob_sha": "c690135852d6dc357cb71218eda78d0df88ccf8c",
+      "remote_verified": true,
+      "local_render_verified": true
+    },
+    {
+      "diagram_id": "MS-131-D02-editorial-v1",
+      "staging_path": "military-service-act/parallel/results/D/MS-131/D-20261130T1842Z-next19/MS-131-D02-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-131/diagrams/MS-131-D02-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "5ebdf1b3c0396c428b0828557c030fdeeeab7563977f4d61f49ef6679736cec1",
+      "bytes": 55294,
+      "remote_verified": false,
+      "local_render_verified": true
+    }
+  ],
+  "editorial_fragment": [
+    {
+      "lecture_id": "MS-131",
+      "diagram_id": "MS-131-D02-editorial-v1",
+      "title": "적금 재정지원의 서류와 협의",
+      "subtitle": "금융회사에 제출하는 증명과 여섯 기관의 협의",
+      "layout": "compare",
+      "source_keys": [
+        "병역법|본법|79의2",
+        "병역법|시행령|158의2"
+      ],
+      "sections": [
+        {
+          "heading": "국가 지원·신청",
+          "items": [
+            {
+              "label": "재정지원",
+              "ref": "법 제79조의2①·②",
+              "text": "국가가 예산 범위에서 지원 가능 필요 사항은 대통령령"
+            },
+            {
+              "label": "제출 창구와 서류",
+              "ref": "영 제158조의2③",
+              "text": "해당 적금 취급 금융회사 병역증·전역증 또는 병적증명서"
+            }
+          ]
+        },
+        {
+          "heading": "예외·기관 협의",
+          "items": [
+            {
+              "label": "복무 중 대체복무요원",
+              "ref": "영 제158조의2③",
+              "text": "대체복무기관장이 발급한 복무사실 확인서"
+            },
+            {
+              "label": "나머지 사항",
+              "ref": "영 제158조의2④",
+              "text": "법무부장관·국방부장관 병무청장·경찰청장·소방청장 해양경찰청장이 협의"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "visual_qa": {
+    "status": "local_raster_reviewed_remote_webp_pending",
+    "reviewed_at": "2026-11-29T10:00:37.187Z",
+    "tool": "Inkscape + Pillow lossless WebP; Noto Sans CJK KR",
+    "files": [
+      {
+        "diagram_id": "MS-131-D02-editorial-v1",
+        "svg_sha256": "e96af27ad1a8946f543bb8e93a6ada252a6484f01082d93169133c19a4065473",
+        "local_webp_sha256": "5ebdf1b3c0396c428b0828557c030fdeeeab7563977f4d61f49ef6679736cec1",
+        "local_webp_bytes": 55294,
+        "canvas": [
+          1600,
+          1120
+        ],
+        "lossless_vp8l": true,
+        "decoded_pixels_match_render": true,
+        "font_metrics_overlap_or_overflow": 0,
+        "visual_check": "actual render reviewed; no clipping or overlap observed",
+        "remote_webp_staged": false
+      }
+    ],
+    "blocking_reason": "로컬 WebP 바이너리를 연결된 GitHub 도구에 직접 넘기는 파일 경로 인터페이스가 없고 직접 GitHub HTTP DNS 연결이 실패함. 저장소 WebP 미확인. ready_to_integrate 금지.",
+    "dimensions": [
+      1600,
+      1120
+    ],
+    "webp_lossless": true,
+    "webp_pixel_equal": true,
+    "contact_sheet_reviewed": true,
+    "review_provenance": "Normalized legacy actual rendered image review; no new local rendering or remote WebP visual claim. Current source SHA, SVG bytes and main targets rechecked. Fresh remote image review remains mandatory."
+  },
+  "ready_to_integrate": false,
+  "source_ambiguity": "원고 55·63행의 만기일 전날 문언과 59·105·112행의 복무종료일까지라는 설명이 다름. 기존 D01의 문언 보존, 종료일 산입 여부는 추정하지 않음.",
+  "previous_draft_path": "military-service-act/parallel/results/D/MS-131/D-20261129T094228Z/revision-02/draft.json",
+  "revision_at": "2026-11-30T18:53:46.095Z",
+  "current_main_checked": "22ea37c6c59067f02a4fbfab4a5195e16a854742",
+  "full_script_read": true,
+  "state": "local_render_reviewed_remote_webp_pending"
+}
