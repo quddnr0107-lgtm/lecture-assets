@@ -2,16 +2,13 @@
   "schema_version": 1,
   "worker_id": "C",
   "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
-  "status": "active",
-  "owner_run_id": "C-20261130-2147-15",
-  "lease_token": "C-20261130-2147-15-6c3f0b71",
+  "status": "idle",
+  "owner_run_id": null,
+  "lease_token": null,
   "claimed_at": "2026-11-30T12:48:19.714Z",
-  "heartbeat_at": "2026-11-30T12:56:44.930Z",
-  "expires_at": "2026-11-30T13:41:44.930Z",
-  "claimed_lecture_ids": [
-    "MS-091",
-    "MS-097"
-  ],
+  "heartbeat_at": "2026-11-30T12:57:41.709Z",
+  "expires_at": null,
+  "claimed_lecture_ids": [],
   "ready_bundle_refs": [
     {
       "lecture_id": "MS-094",
@@ -214,6 +211,22 @@
       "pages": 5,
       "bundle_commit": "70ff82884b33c94f9906a6e0a900a00dc7963d17",
       "bundle_git_blob_sha": "e26394667fd58959be8da6e907404dbeb113c974"
+    },
+    {
+      "lecture_id": "MS-091",
+      "path": "military-service-act/parallel/results/C/MS-091/C-20261130-2147-15/bundle.json",
+      "state": "webp_pending",
+      "pages": 9,
+      "bundle_commit": "28f2bb4a4d71cf949b55c6f95d9b872a21ddd17b",
+      "bundle_git_blob_sha": "d580e1bd9451421d4c5267daf223c94c374e55b3"
+    },
+    {
+      "lecture_id": "MS-097",
+      "path": "military-service-act/parallel/results/C/MS-097/C-20261130-2147-15/bundle.json",
+      "state": "webp_pending",
+      "pages": 4,
+      "bundle_commit": "28f2bb4a4d71cf949b55c6f95d9b872a21ddd17b",
+      "bundle_git_blob_sha": "b9ef7fb36c6a78d445ac51ce625ca2cc13d06b8c"
     }
   ],
   "raster_receipt_refs": [
@@ -279,19 +292,25 @@
     }
   ],
   "last_run_summary": {
-    "run_id": "C-20261130-raster-preflight-14",
+    "run_id": "C-20261130-2147-15",
     "main_completed": 3,
     "overall_main_completed": 28,
-    "preflight_verified_pages": 17,
-    "preflight_lectures": 4,
-    "local_rerender_pixel_matches": 17,
-    "main_target_and_staged_webp_404_confirmed_pages": 5,
-    "remote_webp_verified": 0,
+    "new_svg_remote_verified": 13,
+    "new_local_webp_lossless": 13,
     "ready_to_integrate_new": 0,
-    "pending_webp_pages": 66,
+    "pending_webp_pages": 79,
+    "unstarted": [
+      "MS-096",
+      "MS-101",
+      "MS-102",
+      "MS-113",
+      "MS-119",
+      "MS-120",
+      "MS-122"
+    ],
     "handoff_to": "A",
-    "handoff_reason": "A-only shared renderer needs C fixed-range and draft schema support. Four guarded inputs recorded; C lease released. Fresh C lease, target guards, and remote visual verification before sealing.",
-    "approval_status": "Existing approval reused; no additional service authorization observed."
+    "handoff_reason": "Renderer status requires review before transport.",
+    "approval_status": "Existing approval reused; no additional authorization observed."
   },
   "raster_recovery_request_refs": [
     {
@@ -316,6 +335,18 @@
       "lecture_id": "MS-124",
       "path": "military-service-act/parallel/results/C/MS-124/C-20261130-raster-preflight-14/raster-recovery-request.json",
       "pages": 3,
+      "state": "verified_input_waiting_for_coordinator_transport"
+    },
+    {
+      "lecture_id": "MS-091",
+      "path": "military-service-act/parallel/results/C/MS-091/C-20261130-2147-15/raster-recovery-request.json",
+      "pages": 9,
+      "state": "verified_input_waiting_for_coordinator_transport"
+    },
+    {
+      "lecture_id": "MS-097",
+      "path": "military-service-act/parallel/results/C/MS-097/C-20261130-2147-15/raster-recovery-request.json",
+      "pages": 4,
       "state": "verified_input_waiting_for_coordinator_transport"
     }
   ]
