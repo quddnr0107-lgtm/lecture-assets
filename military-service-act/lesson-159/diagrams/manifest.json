@@ -25,19 +25,19 @@
       "files": {
         "svg": {
           "path": "military-service-act/lesson-159/diagrams/MS-159-D01-editorial-v1.svg",
-          "bytes": 6270,
-          "sha256": "fc2a6e8cefe1d7b97d92466a5a25e8d540d63022dd02d8e4ae3c1fff90dfa081"
+          "bytes": 4944,
+          "sha256": "74274ab28d6e4485eb9eba96cb9559db8543ab8dc8b5c8a8386f127c2a96002c"
         },
         "webp": {
           "path": "military-service-act/lesson-159/diagrams/MS-159-D01-editorial-v1.webp",
-          "bytes": 48720,
-          "sha256": "7c21fbb2fcbe0cde86f0f6814adddd1ab3a6ae7cff6bca135ae205d7f9f8048b"
+          "bytes": 46392,
+          "sha256": "432d236e7ca7ca536536569cd9c2b35974ab8c60f6eb18ed51f5a156c8a13dac"
         }
       },
       "content": {
         "lecture_id": "MS-159",
         "title": "편입·복무위반과 후순위 부정",
-        "subtitle": "전문연구요원·산업기능요원 관련 처벌",
+        "subtitle": "전문연구·산업기능요원 관련 처벌",
         "layout": "compare",
         "source_keys": [
           "병역법|본법|92"
@@ -47,14 +47,14 @@
             "heading": "고용주의 복무위반",
             "items": [
               {
-                "label": "위반행위",
-                "text": "대표이사 4촌 이내 혈족의 편입·전직 또는 지정업체 해당 분야 미복무",
-                "ref": "법 제92조제1항"
+                "label": "위반행위 · 제92조①",
+                "text": "대표이사 4촌 이내 혈족 편입·전직 혈족에는 인척이 포함되지 않음 또는 해당 분야에 복무시키지 않음",
+                "ref": "법 제92조"
               },
               {
                 "label": "법정형",
-                "text": "200만원 이상 2천만원 이하의 벌금",
-                "ref": "법 제92조제1항"
+                "text": "200만원 이상 2천만원 이하 벌금",
+                "ref": "법 제92조"
               }
             ]
           },
@@ -62,18 +62,29 @@
             "heading": "소집 후순위 부정",
             "items": [
               {
-                "label": "행위자·행위",
-                "text": "고용주 또는 국가기능검정·면허사무 취급자의 제67조 후순위 조정 부정행위",
-                "ref": "법 제92조제2항"
+                "label": "행위자·행위 · 제92조②",
+                "text": "고용주·국가기능검정 또는 면허사무 취급자의 제67조 병력동원소집·전시근로소집 후순위 조정 관련 부정행위",
+                "ref": "법 제92조"
               },
               {
                 "label": "법정형",
-                "text": "3년 이하의 징역",
-                "ref": "법 제92조제2항"
+                "text": "3년 이하 징역",
+                "ref": "법 제92조"
               }
             ]
           }
-        ]
+        ],
+        "script_line_spans": [
+          [
+            17,
+            29
+          ],
+          [
+            117,
+            151
+          ]
+        ],
+        "content_authority": "existing_exam80_lecture_script"
       },
       "lecture_title": "병역법 제92조, 전문연구요원 등의 편입 및 복무의무위반 등",
       "main_article": "병역법 제92조",
@@ -94,9 +105,9 @@
       },
       "script_alignment": {
         "status": "verified",
-        "scope": "published_diagram_claims_only",
-        "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-111-166.json",
-        "reviewed_date_kst": "2026-11-28",
+        "scope": "published_diagram_claims",
+        "audit": "military-service-act/production-evidence/exam80-generation-2/MS-159/001-parallel-D-publication-20261201.json",
+        "reviewed_date_kst": "2026-12-01",
         "full_script_coverage_certified_by_this_claim_review": false
       }
     },
@@ -116,19 +127,19 @@
       "files": {
         "svg": {
           "path": "military-service-act/lesson-159/diagrams/MS-159-D02-editorial-v1.svg",
-          "bytes": 6641,
-          "sha256": "bc9610b2bd7c128b8fd49f15806ec841e8da5bc81fe4ffa8c5121247aaecf4ea"
+          "bytes": 4878,
+          "sha256": "995d755557b5d44bebbf3b53ca7c780881df64b8e9c6e5ce0fedf4593594d2bb"
         },
         "webp": {
           "path": "military-service-act/lesson-159/diagrams/MS-159-D02-editorial-v1.webp",
-          "bytes": 53658,
-          "sha256": "f07887da5e24fe89a31ffd5e7224baa5c6c049f71d908e8aaf622ba17bbc2563"
+          "bytes": 50552,
+          "sha256": "2b401d748f93970511a6a3b716cbae3f55570b772b27c64f08a4c2e1d950ba35"
         }
       },
       "content": {
         "lecture_id": "MS-159",
         "title": "편입 청탁과 금품 수수의 처벌",
-        "subtitle": "특정인이 전문연구·산업기능요원으로 복무하도록 하는 청탁",
+        "subtitle": "특정인의 전문연구·산업기능요원 편입 목적",
         "layout": "compare",
         "source_keys": [
           "병역법|본법|92"
@@ -138,14 +149,14 @@
             "heading": "청탁 대가 취득",
             "items": [
               {
-                "label": "병역지정업체의 장",
-                "text": "편입 청탁을 받고 금품·재산상 이익 취득 등 부정행위: 3년 이하 징역",
-                "ref": "법 제92조제3항"
+                "label": "병역지정업체의 장 · 제92조③",
+                "text": "청탁을 받고 금품·재산상 이익 취득 등 부정행위: 3년 이하 징역",
+                "ref": "법 제92조"
               },
               {
-                "label": "업체의 장 아닌 사람",
-                "text": "같은 목적의 청탁·이익 취득 등: 3년 이하 징역 또는 3천만원 이하 벌금",
-                "ref": "법 제92조제4항"
+                "label": "업체의 장 아닌 사람 · 제92조④",
+                "text": "같은 목적의 청탁·이익 취득 등 3년 이하 징역 또는 3천만원 이하 벌금",
+                "ref": "법 제92조"
               }
             ]
           },
@@ -153,18 +164,29 @@
             "heading": "제공·몰수",
             "items": [
               {
-                "label": "금품 제공자",
-                "text": "제3항·제4항의 금품·이익 제공: 1년 이하 징역 또는 1천만원 이하 벌금",
-                "ref": "법 제92조제5항"
+                "label": "금품 제공자 · 제92조⑤",
+                "text": "제3·4항의 금품·이익 제공 1년 이하 징역 또는 1천만원 이하 벌금",
+                "ref": "법 제92조"
               },
               {
-                "label": "취득한 이익",
-                "text": "몰수. 몰수할 수 없는 경우 그 가액 추징",
-                "ref": "법 제92조제6항"
+                "label": "제3·4항 취득 금품·이익 · 제92조⑥",
+                "text": "몰수, 불가능하면 그 가액 추징 제5항 제공자는 해당하지 않음",
+                "ref": "법 제92조"
               }
             ]
           }
-        ]
+        ],
+        "script_line_spans": [
+          [
+            33,
+            95
+          ],
+          [
+            97,
+            113
+          ]
+        ],
+        "content_authority": "existing_exam80_lecture_script"
       },
       "lecture_title": "병역법 제92조, 전문연구요원 등의 편입 및 복무의무위반 등",
       "main_article": "병역법 제92조",
@@ -185,9 +207,9 @@
       },
       "script_alignment": {
         "status": "verified",
-        "scope": "published_diagram_claims_only",
-        "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-111-166.json",
-        "reviewed_date_kst": "2026-11-28",
+        "scope": "published_diagram_claims",
+        "audit": "military-service-act/production-evidence/exam80-generation-2/MS-159/001-parallel-D-publication-20261201.json",
+        "reviewed_date_kst": "2026-12-01",
         "full_script_coverage_certified_by_this_claim_review": false
       }
     }
@@ -204,6 +226,6 @@
     "published_diagram_claims_verified_pages": 2,
     "published_supplement_pages": 0,
     "full_lecture_complete": false,
-    "latest_claim_review": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-111-166.json"
+    "latest_claim_review": "military-service-act/production-evidence/exam80-generation-2/MS-159/001-parallel-D-publication-20261201.json"
   }
 }

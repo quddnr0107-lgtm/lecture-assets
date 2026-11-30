@@ -1,0 +1,116 @@
+{
+  "schema_version": 1,
+  "worker_id": "D",
+  "bundle_commit": "cebc2fd4c470ac7b0278a96aa2dba219d1ccf1ec",
+  "bundle_path": "military-service-act/parallel/results/D/MS-159/D-20261130T1548Z-seal16/bundle.json",
+  "bundle_sha256": "29d770f77f886a45a84ba4f58a2a72bb9966a3ec65cbd241b7b34597822f7eca",
+  "lecture_id": "MS-159",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_92.txt",
+  "script_git_blob_sha": "30f48840709d8eb70acb3acd46b81802c506f881",
+  "full_script_read": true,
+  "coverage_evidence": [
+    {
+      "source_lines": [
+        [
+          17,
+          29
+        ],
+        [
+          117,
+          151
+        ]
+      ],
+      "topic": "편입·복무위반과 후순위 부정",
+      "diagram_id": "MS-159-D01-editorial-v1"
+    },
+    {
+      "source_lines": [
+        [
+          33,
+          95
+        ],
+        [
+          97,
+          113
+        ]
+      ],
+      "topic": "편입 청탁과 금품 수수의 처벌",
+      "diagram_id": "MS-159-D02-editorial-v1"
+    }
+  ],
+  "visual_qa": {
+    "status": "pass",
+    "dimensions": [
+      1600,
+      1120
+    ],
+    "webp_lossless": true,
+    "webp_pixel_equal": true,
+    "remote_file_hashes_verified": true,
+    "fresh_visual_inspection": true,
+    "inspection": "원격 WebP 실제 이미지 개별 육안 검토 통과. SHA-256, VP8L 헤더, 크기, main before blob 독립 대조 완료. 원격 렌더 결과의 PNG 대비 픽셀 일치 기록 재확인. 기존 도식의 보존 부분 원고 대응 재확인.",
+    "per_diagram": [
+      {
+        "diagram_id": "MS-159-D01-editorial-v1",
+        "actual_remote_visual_review": "pass",
+        "same_as_previous_local_bytes": true,
+        "decoded_pixel_match_to_renderer_png": true
+      },
+      {
+        "diagram_id": "MS-159-D02-editorial-v1",
+        "actual_remote_visual_review": "pass",
+        "same_as_previous_local_bytes": true,
+        "decoded_pixel_match_to_renderer_png": true
+      }
+    ]
+  },
+  "file_changes": [
+    {
+      "staging_path": "military-service-act/parallel/results/D/MS-159/D-20261130T1548Z-seal16/MS-159-D01-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-159/diagrams/MS-159-D01-editorial-v1.svg",
+      "before_git_blob_sha": "6d9e79edf6040e73324e22a7cb564536e1ca5eb1",
+      "after_sha256": "74274ab28d6e4485eb9eba96cb9559db8543ab8dc8b5c8a8386f127c2a96002c",
+      "after_git_blob_sha": "d5334dd4f5ff9fee143221f324cfcf4cd158d577",
+      "bytes": 4944,
+      "diagram_id": "MS-159-D01-editorial-v1"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/D/MS-159/D-20261130T1548Z-seal16/MS-159-D01-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-159/diagrams/MS-159-D01-editorial-v1.webp",
+      "before_git_blob_sha": "9991ae2b6c951c9f2209846d84d955bcfc46b6f2",
+      "after_sha256": "432d236e7ca7ca536536569cd9c2b35974ab8c60f6eb18ed51f5a156c8a13dac",
+      "after_git_blob_sha": "38d7d0760e02435930e23921eeb22086276a087b",
+      "bytes": 46392,
+      "diagram_id": "MS-159-D01-editorial-v1"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/D/MS-159/D-20261130T1548Z-seal16/MS-159-D02-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-159/diagrams/MS-159-D02-editorial-v1.svg",
+      "before_git_blob_sha": "90943b8de7b96af4b668cd1284d71f7278a52a45",
+      "after_sha256": "995d755557b5d44bebbf3b53ca7c780881df64b8e9c6e5ce0fedf4593594d2bb",
+      "after_git_blob_sha": "e2a3875a0d9b423104877883074b8dab1c9f5d66",
+      "bytes": 4878,
+      "diagram_id": "MS-159-D02-editorial-v1"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/D/MS-159/D-20261130T1548Z-seal16/MS-159-D02-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-159/diagrams/MS-159-D02-editorial-v1.webp",
+      "before_git_blob_sha": "08dc41bcaed4cec9e83d4b999eb05769d28450cc",
+      "after_sha256": "2b401d748f93970511a6a3b716cbae3f55570b772b27c64f08a4c2e1d950ba35",
+      "after_git_blob_sha": "193a94ec9e1101dfaec39bdcb7edf190c2a377e6",
+      "bytes": 50552,
+      "diagram_id": "MS-159-D02-editorial-v1"
+    }
+  ],
+  "outcome": "corrected_existing",
+  "state": "published_readback_pending",
+  "base_main_commit": "84e4ea49b0b1371b3732617979f44f7b52d2816b",
+  "integrator_verified_source_lines": 178,
+  "integrator_verified_artifact_sha256": true,
+  "full_lecture_complete_candidate": true,
+  "remaining": []
+}

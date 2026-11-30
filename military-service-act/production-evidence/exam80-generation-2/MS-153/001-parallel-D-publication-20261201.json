@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "worker_id": "D",
+  "bundle_commit": "da6011d04db41c7c9dfd68d853a9a096411359f8",
+  "bundle_path": "military-service-act/parallel/results/D/MS-153/D-20261130T1548Z-seal16/bundle.json",
+  "bundle_sha256": "68b4ccba6a4dd1d8700289f08b6aba7fa3b8cded7f21127fac4224c52fa0b98b",
+  "lecture_id": "MS-153",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_89의3.txt",
+  "script_git_blob_sha": "355e32173269b62f3a246c44a66b2c3bacceecc9",
+  "full_script_read": true,
+  "coverage_evidence": [
+    {
+      "source_lines": [
+        [
+          21,
+          47
+        ],
+        [
+          77,
+          95
+        ],
+        [
+          97,
+          119
+        ],
+        [
+          133,
+          152
+        ]
+      ],
+      "topic": "세 복무유형·경고처분 횟수와 4회/3회 특례",
+      "proposed_diagram_id": "MS-153-D02-editorial-v1"
+    },
+    {
+      "source_lines": [
+        [
+          51,
+          75
+        ],
+        [
+          97,
+          131
+        ]
+      ],
+      "topic": "D01 기존 2회·4회·3회·8회·1회 기준 보존",
+      "diagram_id": "MS-153-D01-editorial-v1"
+    }
+  ],
+  "visual_qa": {
+    "status": "pass",
+    "dimensions": [
+      1600,
+      1120
+    ],
+    "webp_lossless": true,
+    "webp_pixel_equal": true,
+    "remote_file_hashes_verified": true,
+    "fresh_visual_inspection": true,
+    "inspection": "원격 WebP 실제 이미지 육안 검토 통과. SHA-256, VP8L 헤더, 크기, 이전 검수 WebP 바이트 일치 및 main before blob 독립 대조 완료. 기존 D01 공개 SVG 원고 대응 재확인."
+  },
+  "file_changes": [
+    {
+      "staging_path": "military-service-act/parallel/results/D/MS-153/D-20261130T1548Z-seal16/MS-153-D02-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-153/diagrams/MS-153-D02-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "673a9ba8f6124b1cc37c0e75f8e03a447dffabbe7bf221752aa7cb9e85983b68",
+      "after_git_blob_sha": "8aea4b6dcc96aa2c88fa5bc4f9121832601544e3",
+      "bytes": 2654,
+      "diagram_id": "MS-153-D02-editorial-v1"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/D/MS-153/D-20261130T1548Z-seal16/MS-153-D02-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-153/diagrams/MS-153-D02-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "130d16479eb0e15f216cbfeaa6ca9c6e44191acaf60b9eded0420c56ab8702d9",
+      "after_git_blob_sha": "d743eacd8dbcc7370f737c08d6e9fa3d4b6aa99c",
+      "bytes": 54318,
+      "diagram_id": "MS-153-D02-editorial-v1"
+    }
+  ],
+  "outcome": "added_missing",
+  "state": "published_readback_pending",
+  "base_main_commit": "84e4ea49b0b1371b3732617979f44f7b52d2816b",
+  "integrator_verified_source_lines": 157,
+  "integrator_verified_artifact_sha256": true,
+  "full_lecture_complete_candidate": false,
+  "remaining": [
+    "기존 D01에 제33조제2항제6호와 제7호의 대비 및 제33조의10제2항제6호의 1회 기준을 명시하는 보완 검토 필요."
+  ]
+}
