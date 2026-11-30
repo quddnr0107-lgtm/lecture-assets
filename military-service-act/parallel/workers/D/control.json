@@ -2,16 +2,13 @@
   "schema_version": 1,
   "worker_id": "D",
   "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
-  "status": "active",
+  "status": "idle",
   "owner_run_id": "D-20261130T0446Z-run05",
   "lease_token": "D-20261130T0446Z-run05-c91f",
   "claimed_at": "2026-11-30T04:46:02.242Z",
-  "heartbeat_at": "2026-11-30T04:51:57.222Z",
-  "expires_at": "2026-11-30T05:36:57.222Z",
-  "claimed_lecture_ids": [
-    "MS-138",
-    "MS-164"
-  ],
+  "heartbeat_at": "2026-11-30T04:53:13.867Z",
+  "expires_at": "2026-11-30T04:53:13.867Z",
+  "claimed_lecture_ids": [],
   "ready_bundle_refs": [
     {
       "lecture_id": "MS-165",
@@ -158,34 +155,30 @@
     {
       "lecture_id": "MS-138",
       "path": "military-service-act/parallel/results/D/MS-138/D-20261130T0446Z-run05/draft.json",
-      "state": "local_render_reviewed_remote_webp_pending"
+      "state": "local_render_reviewed_remote_webp_pending",
+      "commit_sha": "087f20b9b6b2747f65190ebe280e39efe7d9b90a"
     },
     {
       "lecture_id": "MS-164",
       "path": "military-service-act/parallel/results/D/MS-164/D-20261130T0446Z-run05/draft.json",
-      "state": "local_render_reviewed_remote_webp_pending"
+      "state": "local_render_reviewed_remote_webp_pending",
+      "commit_sha": "087f20b9b6b2747f65190ebe280e39efe7d9b90a"
     }
   ],
-  "last_released_at": "2026-11-30T04:00:41.433Z",
+  "last_released_at": "2026-11-30T04:53:13.867Z",
   "last_run_checkpoint": {
-    "run_id": "D-20261130T0350Z-run04",
+    "run_id": "D-20261130T0446Z-run05",
     "reviewed_lecture_ids": [
-      "MS-126",
-      "MS-135"
+      "MS-138",
+      "MS-164"
     ],
-    "new_svg_count": 8,
-    "local_render_count": 8,
-    "remote_webp_pending": 8,
+    "new_svg_count": 4,
+    "local_render_count": 4,
+    "remote_webp_pending": 4,
     "ready_count": 0,
-    "at": "2026-11-30T04:00:41.433Z",
-    "verified_remote_svg_count": 8,
-    "checkpoint_commit": "db4cd773b3b4c6df7f338a206fe9e0fd27019295",
-    "main_commit_checked": "c56daf754c8f6b2f947c5291d4da9306efa4cc5e",
-    "main_reverified_lecture_ids": [
-      "MS-149"
-    ],
-    "main_reverified_public_assets": 6,
-    "main_publication_commit_MS149": "61d2cea8f5cc0f1ccf5a4612a34f255f947c38ab",
-    "remote_webp_blocker": "direct GitHub DNS resolution failure; local WebP exact bytes are not accessible as base64 to connected GitHub writer; file image reader returned no readable content. No remote WebP or ready bundle claimed."
+    "verified_remote_svg_count": 4,
+    "checkpoint_commit": "087f20b9b6b2747f65190ebe280e39efe7d9b90a",
+    "at": "2026-11-30T04:53:13.867Z",
+    "remote_webp_blocker": "direct DNS resolution failure; native image file reader returned no pixels; generated text transfer not exposed to connector. Exact binary not uploaded; drafts not sealed."
   }
 }
