@@ -6,14 +6,13 @@
   "owner_run_id": "B-20261130T1451Z-recovery-review",
   "lease_token": "B-20261130T1451Z-recovery-review-v1",
   "claimed_at": "2026-11-30T14:51:15.438Z",
-  "heartbeat_at": "2026-11-30T14:51:15.438Z",
-  "expires_at": "2026-11-30T15:36:15.438Z",
+  "heartbeat_at": "2026-11-30T14:54:38.928Z",
+  "expires_at": "2026-11-30T15:39:38.928Z",
   "claimed_lecture_ids": [
     "MS-064",
     "MS-066",
     "MS-067",
-    "MS-069",
-    "MS-080"
+    "MS-069"
   ],
   "ready_bundle_refs": [
     {
@@ -398,6 +397,19 @@
         "3ea5614fa17b881d76b57db0a15039b469245c8e",
         "715bf32a2eb096505cef9cab55cfcf554e07f905"
       ]
+    },
+    {
+      "lecture_id": "MS-080",
+      "path": "military-service-act/parallel/results/B/MS-080/B-20261130T1451Z-recovery-review/draft.json",
+      "status": "in_progress",
+      "svg_git_blob_shas": [
+        "7be44d164bbd05ea68f6969fa0880d5286841fd2",
+        "87b69b1e4749dfa3024946bbcf9520d45ca71da3"
+      ],
+      "webp_git_blob_shas": [
+        "f49420ca3417361d83d5a6e113b3a6368cc02b3c",
+        "5a1951dc4448989e214336a5760b350ab0443258"
+      ]
     }
   ],
   "last_run_summary": {
@@ -405,29 +417,30 @@
       "MS-064",
       "MS-066",
       "MS-067",
-      "MS-069"
+      "MS-069",
+      "MS-080"
     ],
-    "new_svg_remote": 0,
-    "local_lossless_webp_count": 12,
+    "new_svg_remote": 2,
+    "local_lossless_webp_count": 2,
     "remote_webp_count": 0,
     "new_ready_bundle_count": 0,
     "main_completed_B": 4,
     "main_completed_all": 28,
     "additional_approval_required": false,
-    "coordinator_handoff": "Previous request expired before dispatch. No B workflow run found. Revalidated four source blobs and SVGs; preparing new request under fresh lease. MS-080 source and existing diagrams reviewed for missing coverage.",
+    "coordinator_handoff": "B first batch renewed after expiry; A must dispatch from current B HEAD before lease expiry. MS-080 D04/D05 new local QA and remote SVG staging completed; subsequent raster request required. No additional user approval.",
     "verified_staging_commit": "c9b880bc63c4c6ceddaa49094b0d8a2959f1f05d",
     "remote_svg_rechecked": 4,
     "normalized_lectures": 7,
     "normalized_pages": 15,
     "transport_candidate_lectures": 8,
     "transport_candidate_pages": 16,
-    "pending_webp_pages": 60,
+    "pending_webp_pages": 62,
     "verified_target_paths": 8,
     "observed_successful_A_run": 46431671514
   },
   "raster_recovery_handoff": {
     "request_id": "MS-B-raster-recovery-20261130",
-    "status": "expired_request_revalidated_preparing_next_request",
+    "status": "raster_dispatch_requested_waiting_A",
     "approval_request_id": null,
     "additional_user_approval_required": false,
     "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
@@ -439,7 +452,7 @@
     "observed_A_pilot_commit": "481f454fd84a0e73ebca1b221dd1d1eefdf14109",
     "observed_A_pilot_run": 46404530937,
     "reason": "Fixed-owner raster transport is now available for A/B/C/D. B staging inputs for eight lectures were normalized and verified. Current main request is shared and reserved for A; B cannot modify main or dispatch via its available connector.",
-    "required_coordinator_change": "A to coordinate the next B batch: B reacquires fresh lease claiming the batch IDs and supplies exact current B HEAD/token/checkpoints; A sets the shared main request and dispatches the existing approved workflow. Do not use released token. Limit four lectures and twenty pages per request. Verify remote raster bytes and visual review before B seals. No new approval required.",
+    "required_coordinator_change": "Previous B request expired without any B dispatch. New active B lease and current branch HEAD must be used for the existing four-page first batch. The shared slot was last observed idle. Do not reuse expired request. MS-080 added to later recovery queue.",
     "first_batch": [
       {
         "lecture_id": "MS-064",
@@ -673,6 +686,13 @@
         "recorded_svg_count": 4,
         "recorded_webp_count": 4,
         "script_git_blob_sha": "6aba620782a87a7ae65b4f1b7e54cc899faeb1f4"
+      },
+      {
+        "lecture_id": "MS-080",
+        "checkpoint_path": "military-service-act/parallel/results/B/MS-080/B-20261130T1451Z-recovery-review/draft.json",
+        "recorded_svg_count": 2,
+        "recorded_webp_count": 2,
+        "script_git_blob_sha": "1d028373e8b132af5f3f4594a932ad894d0a4965"
       }
     ],
     "recorded_pending_image_count": 60,
@@ -905,5 +925,21 @@
       ]
     }
   ],
-  "raster_dispatch_request": null
+  "raster_dispatch_request": {
+    "schema_version": 1,
+    "request_id": "B-20261130T1451Z-raster-retry",
+    "worker_id": "B",
+    "branch": "work/ms-exam80-b-20261129",
+    "lease_token": "B-20261130T1451Z-recovery-review-v1",
+    "epoch": "exam80-ms-parallel-v1-20261129",
+    "generation": 2,
+    "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+    "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+    "checkpoint_paths": [
+      "military-service-act/parallel/results/B/MS-064/B-20261130T1145-recovery/draft.json",
+      "military-service-act/parallel/results/B/MS-066/B-20261130T1302-raster-normalize/draft.json",
+      "military-service-act/parallel/results/B/MS-067/B-20261130T1302-raster-normalize/draft.json",
+      "military-service-act/parallel/results/B/MS-069/B-20261130T1302-raster-normalize/draft.json"
+    ]
+  }
 }
