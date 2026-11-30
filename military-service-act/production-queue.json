@@ -5810,7 +5810,8 @@
       "lease": null,
       "checkpoint": 1,
       "evidence_refs": [
-        "military-service-act/production-evidence/exam80-generation-2/MS-153/001-parallel-D-publication-20261201.json"
+        "military-service-act/production-evidence/exam80-generation-2/MS-153/001-parallel-D-publication-20261201.json",
+        "military-service-act/production-evidence/exam80-generation-2/MS-153/002-parallel-D-publication-receipt-20261201.json"
       ],
       "outcome": "added_missing",
       "changed_diagram_ids": [],
@@ -5829,21 +5830,23 @@
       },
       "partition_id": "D",
       "script_fulltext_retrieved": true,
-      "publication_readback_pending": true,
+      "publication_readback_pending": false,
       "partial_publication": {
         "published_supplements": 1,
-        "review_ref": "military-service-act/production-evidence/exam80-generation-2/MS-153/001-parallel-D-publication-20261201.json",
+        "review_ref": "military-service-act/production-evidence/exam80-generation-2/MS-153/002-parallel-D-publication-receipt-20261201.json",
         "remaining": [
           "기존 D01에 제33조제2항제6호와 제7호의 대비 및 제33조의10제2항제6호의 1회 기준을 명시하는 보완 검토 필요."
         ],
         "full_lecture_complete": false,
-        "readback_pending": true
+        "readback_pending": false
       },
       "consumed_bundle": {
         "bundle_commit": "da6011d04db41c7c9dfd68d853a9a096411359f8",
         "bundle_path": "military-service-act/parallel/results/D/MS-153/D-20261130T1548Z-seal16/bundle.json",
-        "bundle_sha256": "68b4ccba6a4dd1d8700289f08b6aba7fa3b8cded7f21127fac4224c52fa0b98b"
-      }
+        "bundle_sha256": "68b4ccba6a4dd1d8700289f08b6aba7fa3b8cded7f21127fac4224c52fa0b98b",
+        "publication_commit": "b246b3e3040632a454b345a96f0e1518e3aecbd8"
+      },
+      "publication_commit": "b246b3e3040632a454b345a96f0e1518e3aecbd8"
     },
     {
       "lecture_id": "MS-154",
@@ -6058,8 +6061,8 @@
       "title": "병역법 제92조, 전문연구요원 등의 편입 및 복무의무위반 등",
       "priority": 2,
       "generation": 2,
-      "status": "pending",
-      "script_alignment_status": "script_alignment_pending",
+      "status": "completed",
+      "script_alignment_status": "script_alignment_verified",
       "source": {
         "path": "docs/merged-lectures/병역법/본법_92.txt",
         "script_git_blob_sha": "30f48840709d8eb70acb3acd46b81802c506f881"
@@ -6072,7 +6075,8 @@
       "lease": null,
       "checkpoint": 1,
       "evidence_refs": [
-        "military-service-act/production-evidence/exam80-generation-2/MS-159/001-parallel-D-publication-20261201.json"
+        "military-service-act/production-evidence/exam80-generation-2/MS-159/001-parallel-D-publication-20261201.json",
+        "military-service-act/production-evidence/exam80-generation-2/MS-159/002-parallel-D-publication-receipt-20261201.json"
       ],
       "outcome": "corrected_existing",
       "changed_diagram_ids": [
@@ -6090,19 +6094,21 @@
       },
       "partition_id": "D",
       "script_fulltext_retrieved": true,
-      "publication_readback_pending": true,
+      "publication_readback_pending": false,
       "partial_publication": {
         "published_supplements": 0,
-        "review_ref": "military-service-act/production-evidence/exam80-generation-2/MS-159/001-parallel-D-publication-20261201.json",
+        "review_ref": "military-service-act/production-evidence/exam80-generation-2/MS-159/002-parallel-D-publication-receipt-20261201.json",
         "remaining": [],
-        "full_lecture_complete": false,
-        "readback_pending": true
+        "full_lecture_complete": true,
+        "readback_pending": false
       },
       "consumed_bundle": {
         "bundle_commit": "cebc2fd4c470ac7b0278a96aa2dba219d1ccf1ec",
         "bundle_path": "military-service-act/parallel/results/D/MS-159/D-20261130T1548Z-seal16/bundle.json",
-        "bundle_sha256": "29d770f77f886a45a84ba4f58a2a72bb9966a3ec65cbd241b7b34597822f7eca"
-      }
+        "bundle_sha256": "29d770f77f886a45a84ba4f58a2a72bb9966a3ec65cbd241b7b34597822f7eca",
+        "publication_commit": "b246b3e3040632a454b345a96f0e1518e3aecbd8"
+      },
+      "publication_commit": "b246b3e3040632a454b345a96f0e1518e3aecbd8"
     },
     {
       "lecture_id": "MS-160",
@@ -6365,7 +6371,7 @@
     "audit": "military-service-act/script-alignment-audit-exam80.json",
     "verified_existing_pages": 283,
     "pending_existing_pages": 0,
-    "scope": "현재 공개344장 문구 대조. 원고 전체 범위 34강 완료·132강 미완료.",
+    "scope": "현재 공개344장 문구 대조. 원고 전체 범위 35강 완료·131강 미완료.",
     "published_diagram_claims_verified_pages": 344,
     "latest_full_asset_audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/REPORT.md"
   },
@@ -6439,12 +6445,15 @@
     ],
     "published_new": 1,
     "published_corrections": 2,
-    "completed_lectures": [],
-    "evidence_refs": [
-      "military-service-act/production-evidence/exam80-generation-2/MS-153/001-parallel-D-publication-20261201.json",
-      "military-service-act/production-evidence/exam80-generation-2/MS-159/001-parallel-D-publication-20261201.json"
+    "completed_lectures": [
+      "MS-159"
     ],
-    "readback_pending": true
+    "evidence_refs": [
+      "military-service-act/production-evidence/exam80-generation-2/MS-153/002-parallel-D-publication-receipt-20261201.json",
+      "military-service-act/production-evidence/exam80-generation-2/MS-159/002-parallel-D-publication-receipt-20261201.json"
+    ],
+    "readback_pending": false,
+    "publication_commit": "b246b3e3040632a454b345a96f0e1518e3aecbd8"
   },
   "last_coverage_checkpoint": {
     "date_kst": "2026-11-30",
