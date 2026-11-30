@@ -3,11 +3,11 @@
   "worker_id": "D",
   "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
   "status": "active",
-  "owner_run_id": "D-20261130T1842Z-seal19",
-  "lease_token": "D-20261130T1842Z-seal19-lease-7c2a8759b594",
-  "claimed_at": "2026-11-30T18:42:29.390Z",
-  "heartbeat_at": "2026-11-30T18:55:04.380Z",
-  "expires_at": "2026-11-30T19:40:04.380Z",
+  "owner_run_id": "D-20261130T1946Z-seal20",
+  "lease_token": "D-20261130T1946Z-seal20-lease-7407bea918bb",
+  "claimed_at": "2026-11-30T19:47:54.089Z",
+  "heartbeat_at": "2026-11-30T19:47:54.089Z",
+  "expires_at": "2026-11-30T20:32:54.089Z",
   "claimed_lecture_ids": [
     "MS-128",
     "MS-131",
@@ -354,8 +354,9 @@
       "military-service-act/parallel/results/D/MS-133/D-20261130T1842Z-next19/draft.json",
       "military-service-act/parallel/results/D/MS-139/D-20261130T1842Z-next19/draft.json"
     ],
-    "status": "waiting_for_A_coordinator_single_slot",
+    "status": "remote_render_success_pending_owner_review",
     "requested_at": "2026-11-30T18:55:04.380Z",
-    "approval_required": false
+    "approval_required": false,
+    "receipt_commit": "7407bea918bb6fc936c22f2aba2c3333cb3d2b05"
   }
 }
