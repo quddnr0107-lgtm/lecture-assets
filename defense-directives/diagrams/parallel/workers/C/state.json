@@ -2,12 +2,14 @@
   "schema_version": 1,
   "generation": "dr-exam80-parallel-20261129-v1",
   "worker_key": "C",
-  "state": "idle",
-  "owner_run_id": null,
-  "claimed_at": "2026-11-29T18:28:01+09:00",
-  "heartbeat_at": "2026-11-29T18:28:01+09:00",
-  "lease_expires_at": null,
-  "current_lesson_ids": [],
+  "state": "claimed",
+  "owner_run_id": "dr-c-20261130-1424-09",
+  "claimed_at": "2026-11-30T14:24:16+09:00",
+  "heartbeat_at": "2026-11-30T14:24:16+09:00",
+  "lease_expires_at": "2026-11-30T16:24:16+09:00",
+  "current_lesson_ids": [
+    "DR-058"
+  ],
   "pending_batches": [
     {
       "batch_id": "dr-c-20261129-1828-08",
@@ -20,5 +22,5 @@
       "status": "submitted_render_pending"
     }
   ],
-  "last_checkpoint": "DR-058 five source deltas submitted; actual render and independent final QA pending"
+  "last_checkpoint": "isolated sequential C role; follow up two held items only"
 }
