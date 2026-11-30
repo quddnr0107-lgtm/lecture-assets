@@ -1,0 +1,197 @@
+{
+  "schema_version": 1,
+  "worker_id": "D",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "lecture_id": "MS-159",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_92.txt",
+  "script_git_blob_sha": "30f48840709d8eb70acb3acd46b81802c506f881",
+  "script_sha256": "5f87c782cb934c818727e94592f2d313ccb5dfc4d438830ef31c5b3b2fe49832",
+  "base_main_commit": "64bb572132088438c96765d9c126279f08b98c95",
+  "lease_token": "D-20261130T0248Z-recovery-6f43c0",
+  "lease_claimed_at": "2026-11-30T02:49:10.286Z",
+  "created_at": "2026-11-30T02:52:49.450Z",
+  "full_script_read": true,
+  "script_line_count": 178,
+  "coverage_evidence": [
+    {
+      "source_lines": [
+        17,
+        29
+      ],
+      "topic": "제2항 후순위 조정의 두 소집을 명시",
+      "diagram_id": "MS-159-D01-editorial-v1"
+    },
+    {
+      "source_lines": [
+        117,
+        151
+      ],
+      "topic": "고용주 의무와 4촌 이내 혈족·인척 구별",
+      "diagram_id": "MS-159-D01-editorial-v1"
+    },
+    {
+      "source_lines": [
+        33,
+        95
+      ],
+      "topic": "제3~5항의 청탁·제공과 각 형량 기존 보존",
+      "diagram_id": "MS-159-D02-editorial-v1"
+    },
+    {
+      "source_lines": [
+        97,
+        113
+      ],
+      "topic": "제6항 몰수·추징 대상은 제3·4항, 제5항 제외",
+      "diagram_id": "MS-159-D02-editorial-v1"
+    }
+  ],
+  "outcome": "correct_existing",
+  "file_changes": [
+    {
+      "staging_path": "military-service-act/parallel/results/D/MS-159/D-20261130T0248Z-recovery/MS-159-D01-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-159/diagrams/MS-159-D01-editorial-v1.svg",
+      "before_git_blob_sha": "6d9e79edf6040e73324e22a7cb564536e1ca5eb1",
+      "after_sha256": "06cd6d4372f9c0fc4776f005060366d15894be9c65e6405922976effeb2825ae",
+      "bytes": 6734,
+      "webp_target": "military-service-act/lesson-159/diagrams/MS-159-D01-editorial-v1.webp",
+      "webp_before_git_blob_sha": "9991ae2b6c951c9f2209846d84d955bcfc46b6f2",
+      "webp_status": "pending_render_and_upload"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/D/MS-159/D-20261130T0248Z-recovery/MS-159-D02-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-159/diagrams/MS-159-D02-editorial-v1.svg",
+      "before_git_blob_sha": "90943b8de7b96af4b668cd1284d71f7278a52a45",
+      "after_sha256": "bc84633d77eea705d7322f803badd8b3fad881eda0cf3b1fd0e84554b96cdd5c",
+      "bytes": 7003,
+      "webp_target": "military-service-act/lesson-159/diagrams/MS-159-D02-editorial-v1.webp",
+      "webp_before_git_blob_sha": "08dc41bcaed4cec9e83d4b999eb05769d28450cc",
+      "webp_status": "pending_render_and_upload"
+    }
+  ],
+  "editorial_fragment": [
+    {
+      "id": "MS-159-D01-editorial-v1",
+      "outcome": "correct_existing",
+      "content": {
+        "lecture_id": "MS-159",
+        "title": "편입·복무위반과 후순위 부정",
+        "subtitle": "전문연구요원·산업기능요원 관련 처벌",
+        "layout": "compare",
+        "source_keys": [
+          "병역법|본법|92"
+        ],
+        "sections": [
+          {
+            "heading": "고용주의 복무위반",
+            "items": [
+              {
+                "label": "위반행위",
+                "text": "대표이사 4촌 이내 혈족(인척 제외)의 편입·전직 또는 해당 분야에 복무하게 하지 아니함",
+                "ref": "법 제92조제1항"
+              },
+              {
+                "label": "법정형",
+                "text": "200만원 이상 2천만원 이하의 벌금",
+                "ref": "법 제92조제1항"
+              }
+            ]
+          },
+          {
+            "heading": "소집 후순위 부정",
+            "items": [
+              {
+                "label": "행위자·행위",
+                "text": "고용주 또는 국가기능검정·면허사무 취급자의 제67조 병력동원소집·전시근로소집 후순위 조정 관련 부정행위",
+                "ref": "법 제92조제2항"
+              },
+              {
+                "label": "법정형",
+                "text": "3년 이하의 징역",
+                "ref": "법 제92조제2항"
+              }
+            ]
+          }
+        ],
+        "script_line_spans": [
+          [
+            17,
+            29
+          ],
+          [
+            117,
+            151
+          ]
+        ]
+      }
+    },
+    {
+      "id": "MS-159-D02-editorial-v1",
+      "outcome": "correct_existing",
+      "content": {
+        "lecture_id": "MS-159",
+        "title": "편입 청탁과 금품 수수의 처벌",
+        "subtitle": "특정인이 전문연구·산업기능요원으로 복무하도록 하는 청탁",
+        "layout": "compare",
+        "source_keys": [
+          "병역법|본법|92"
+        ],
+        "sections": [
+          {
+            "heading": "청탁 대가 취득",
+            "items": [
+              {
+                "label": "병역지정업체의 장",
+                "text": "편입 청탁을 받고 금품·재산상 이익 취득 등 부정행위: 3년 이하 징역",
+                "ref": "법 제92조제3항"
+              },
+              {
+                "label": "업체의 장 아닌 사람",
+                "text": "같은 목적의 청탁·이익 취득 등: 3년 이하 징역 또는 3천만원 이하 벌금",
+                "ref": "법 제92조제4항"
+              }
+            ]
+          },
+          {
+            "heading": "제공·몰수",
+            "items": [
+              {
+                "label": "금품 제공자",
+                "text": "제3항·제4항의 금품·이익 제공: 1년 이하 징역 또는 1천만원 이하 벌금",
+                "ref": "법 제92조제5항"
+              },
+              {
+                "label": "제3항·제4항 취득 금품·이익",
+                "text": "제3항·제4항에 따라 취득한 금품 또는 재산상의 이익은 몰수. 몰수할 수 없으면 그 가액 추징(제5항 제공자는 대상 아님)",
+                "ref": "법 제92조제6항"
+              }
+            ]
+          }
+        ],
+        "script_line_spans": [
+          [
+            33,
+            95
+          ],
+          [
+            97,
+            113
+          ]
+        ]
+      }
+    }
+  ],
+  "visual_qa": {
+    "status": "pending_actual_render",
+    "canvas": [
+      1600,
+      1120
+    ],
+    "note": "기존 SVG 좌표·서체·구성 유지. 수정 텍스트 배치 및 줄 단위 설계만 수행. 실제 WebP와 시각검수는 아직 미완료."
+  },
+  "ready_to_integrate": false,
+  "state": "svg_correction_pending_render"
+}
