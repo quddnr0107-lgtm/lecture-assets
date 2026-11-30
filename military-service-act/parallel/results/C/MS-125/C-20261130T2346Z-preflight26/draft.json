@@ -1,0 +1,205 @@
+{
+  "schema_version": 1,
+  "worker_id": "C",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "lecture_id": "MS-125",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_77의3.txt",
+  "script_git_blob_sha": "6cb558ba63cf8e58cbcc01710ac149efa839182a",
+  "base_main_commit": "fe50a68d8ac639919c9553355628f7266c29da02",
+  "lease_token": "C-20261130T2346Z-preflight26-lease-8c61e5b6",
+  "lease_claimed_at": "2026-11-30T23:46:02Z",
+  "lease_expires_at_at_seal": null,
+  "sealed_at": null,
+  "full_script_read": true,
+  "coverage_evidence": {
+    "existing_reviewed": [
+      {
+        "diagram_id": "MS-125-D01-editorial-v1",
+        "git_blob_sha": "474a8df1c13cf4edf63e8c809289544034c2c5e0"
+      },
+      {
+        "diagram_id": "MS-125-D02-editorial-v1",
+        "git_blob_sha": "f20d158450d3eb133b5a4b7eea6695cd7836aa8a"
+      }
+    ],
+    "new": [
+      {
+        "diagram_id": "MS-125-D02-editorial-v1",
+        "source_line_spans": [
+          [
+            84,
+            100
+          ]
+        ],
+        "summary": "보험료 지원에서 제외되는 기간",
+        "action": "correct"
+      },
+      {
+        "diagram_id": "MS-125-D03-editorial-v1",
+        "source_line_spans": [
+          [
+            19,
+            23
+          ],
+          [
+            64,
+            82
+          ],
+          [
+            104,
+            114
+          ]
+        ],
+        "summary": "건강보험료 지원의 결정 주체",
+        "action": "add"
+      }
+    ],
+    "limitations": [
+      "WebP 바이너리 원격 저장 미완료; 정식 통합 금지",
+      "D02의 복무중단기간 표현 교정"
+    ],
+    "source_line_count": 133,
+    "previous_draft_path": "military-service-act/parallel/results/C/MS-125/C-20261130-1150-05/bundle.json",
+    "previous_draft_git_blob_sha": "c3dec315fee7b0218c63dd85bb9a7081541d399d",
+    "current_source_and_existing_svg_review": "제외기간 2/3/1, 복무중단기간, 결정 및 협의 주체, 정산 절차 확인. 기존 D01에 지급주기 및 대상·기간 있음."
+  },
+  "outcome": "unchanged_svg_revalidated_prior_render_evidence_normalized_remote_transport_pending",
+  "file_changes": [
+    {
+      "staging_path": "military-service-act/parallel/results/C/MS-125/C-20261130T2346Z-preflight26/MS-125-D02-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-125/diagrams/MS-125-D02-editorial-v1.svg",
+      "before_git_blob_sha": "f20d158450d3eb133b5a4b7eea6695cd7836aa8a",
+      "after_sha256": "cfc14e16542de339d0e3c5a1acb8505a831389d152e7059817bc2539af5a1c80",
+      "bytes": 3368,
+      "git_blob_sha": "b70e02ca6416dda3f573ad692c7360474cf1fe18",
+      "diagram_id": "MS-125-D02-editorial-v1",
+      "remote_verified": true,
+      "local_render_verified": true
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/C/MS-125/C-20261130T2346Z-preflight26/MS-125-D03-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-125/diagrams/MS-125-D03-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "46b976d8d05d57d0fb496fde2a1ad304a492a14ff298b9034665253531b5b64a",
+      "bytes": 3601,
+      "git_blob_sha": "e8ad73c4f423a8591d50650cf160b468a14fdba9",
+      "diagram_id": "MS-125-D03-editorial-v1",
+      "remote_verified": true,
+      "local_render_verified": true
+    },
+    {
+      "diagram_id": "MS-125-D02-editorial-v1",
+      "staging_path": "military-service-act/parallel/results/C/MS-125/C-20261130T2346Z-preflight26/MS-125-D02-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-125/diagrams/MS-125-D02-editorial-v1.webp",
+      "before_git_blob_sha": "6758a0ab321afa5a3de7441c39c2b9397fe45cf3",
+      "after_sha256": "77f71c879aa2b18eec71115ce6a0e47b1c9d1f9e59d8341e01f89b5fdaa06241",
+      "bytes": 40620,
+      "expected_git_blob_sha": "ca0665118dc1071aea169a80fd9f69b81106dcd1",
+      "remote_verified": false,
+      "local_render_verified": true
+    },
+    {
+      "diagram_id": "MS-125-D03-editorial-v1",
+      "staging_path": "military-service-act/parallel/results/C/MS-125/C-20261130T2346Z-preflight26/MS-125-D03-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-125/diagrams/MS-125-D03-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "507c79357dc6be22e55bb886b9cc165a73022c7a8c4b6e40d13a724789728252",
+      "bytes": 44876,
+      "expected_git_blob_sha": "5c6cba69cf208ccebee963b58d783c88d12104d3",
+      "remote_verified": false,
+      "local_render_verified": true
+    }
+  ],
+  "editorial_fragment": [
+    {
+      "diagram_id": "MS-125-D02-editorial-v1",
+      "title": "보험료 지원에서 제외되는 기간",
+      "subtitle": "시행령 제155조의3제1항 · 복무형태별 비교",
+      "columns": [
+        [
+          "상근예비역 · 2가지",
+          [
+            "법 제21조제1항: 현역 복무기간",
+            "법 제23조제6항: 복무기간 미산입"
+          ],
+          [
+            "대체복무요원 · 1가지",
+            "대체역법 제18조제2항:",
+            "복무기간에 산입하지 않는 기간"
+          ]
+        ],
+        [
+          "사회복무요원 · 3가지",
+          [
+            "법 제29조제3항: 군사교육소집 기간",
+            "법 제30조제2항: 복무기간 미산입"
+          ],
+          [
+            "법 제31조의3: 복무중단기간"
+          ]
+        ]
+      ],
+      "summary": "상근 2 · 사회 3 · 대체 1. 복무중단기간은 사회복무요원.",
+      "svg_path": "military-service-act/lesson-125/diagrams/MS-125-D02-editorial-v1.svg",
+      "webp_path": "military-service-act/lesson-125/diagrams/MS-125-D02-editorial-v1.webp",
+      "local_webp_sha256": "77f71c879aa2b18eec71115ce6a0e47b1c9d1f9e59d8341e01f89b5fdaa06241",
+      "local_webp_bytes": 40620
+    },
+    {
+      "diagram_id": "MS-125-D03-editorial-v1",
+      "title": "건강보험료 지원의 결정 주체",
+      "subtitle": "법 제77조의3 · 시행령 제155조의3",
+      "columns": [
+        [
+          "지원 금액 결정",
+          [
+            "상근예비역: 국방부장관",
+            "사회복무요원: 병무청장",
+            "대체복무요원:",
+            "대체복무기관 소관 중앙행정기관장"
+          ],
+          [
+            "각각 기획예산처장관과 협의"
+          ]
+        ],
+        [
+          "지원과 정산",
+          [
+            "지원 주체: 국가",
+            "지원 범위·필요 사항: 대통령령"
+          ],
+          [
+            "연간 예상 지원비용 정산방법:",
+            "국민건강보험 관계 법령의 절차",
+            "지원 세부: 위 세 기관장이 각각 정함"
+          ]
+        ]
+      ],
+      "summary": "지원 금액의 협의 상대는 기획예산처장관 · 정산은 건강보험 관계 법령.",
+      "svg_path": "military-service-act/lesson-125/diagrams/MS-125-D03-editorial-v1.svg",
+      "webp_path": "military-service-act/lesson-125/diagrams/MS-125-D03-editorial-v1.webp",
+      "local_webp_sha256": "507c79357dc6be22e55bb886b9cc165a73022c7a8c4b6e40d13a724789728252",
+      "local_webp_bytes": 44876
+    }
+  ],
+  "visual_qa": {
+    "status": "prior_local_render_evidence_reused_for_identical_svg_pending_new_remote_visual_review",
+    "contact_sheet_reviewed": true,
+    "dimensions": [
+      1600,
+      1120
+    ],
+    "local_lossless_webp": true,
+    "pixel_match": true,
+    "renderer": "Inkscape + Pillow",
+    "contact_sheet_review": "수정본 6장 800×560 축소 화면에서 글자·겹침·잘림·줄바꿈 대조",
+    "review_provenance": "Existing local visual evidence only for identical staged SVG blob; current source and SVG labels reviewed, not a new raster. Final remote raster visual review required.",
+    "previous_review_blob": "c3dec315fee7b0218c63dd85bb9a7081541d399d",
+    "remote_webp_verified": false
+  },
+  "ready_to_integrate": false,
+  "full_lecture_complete": false
+}

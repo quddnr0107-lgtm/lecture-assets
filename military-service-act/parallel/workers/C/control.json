@@ -423,32 +423,49 @@
     }
   ],
   "last_run_summary": {
-    "run_id": "C-20261130T2245Z-seal25",
-    "main_completed": 3,
-    "overall_main_completed": 45,
-    "source_fulltext_retrieved_lines": 604,
-    "remote_rendered_pages": 5,
-    "new_visual_review": true,
-    "existing_visual_review_pages": 6,
-    "new_sealed_pages": 4,
-    "new_full_lecture_bundle_count": 1,
-    "new_partial_lecture_bundle_count": 3,
-    "verified_sealed_asset_pairs": 4,
+    "run_id": "C-20261130T2346Z-preflight26",
+    "main_completed": 4,
+    "overall_main_completed": 50,
+    "source_fulltext_retrieved_lines": 472,
+    "prepared_pages": 6,
+    "new_visual_review": false,
+    "new_sealed_pages": 0,
     "held_pages": [
       {
-        "id": "MS-086-D03-editorial-v1",
-        "reason": "제50조제4항 재량과 하단 문구 적용 범위 명시"
+        "id": "MS-107-D03-editorial-v1",
+        "reason": "관할 구역에 거주하는 요건 명시 필요"
       }
-    ],
-    "additional_remaining_review": [
-      "MS-086-D02 특례의 대상 및 재지정 주체",
-      "MS-087 실제/훈련 귀가 조건 비교",
-      "MS-090 제54조제2항의 정확한 대상 및 2일 비교"
     ],
     "handoff_to": "A",
     "approval_status": "existing approval reused",
-    "verified_main": "1dda54ca9c5e5d4ac464b31caf049993c7669698",
-    "remote_raster_commit": "f489aa45e0b32c4c5c86c28f8cdcb802c5616613"
+    "verified_main": "fe50a68d8ac639919c9553355628f7266c29da02",
+    "request_state": "registered_not_dispatched",
+    "details": [
+      {
+        "id": "MS-092",
+        "pages": 1,
+        "source_lines": 104,
+        "review": "검사 2일, 치유 15일/7일 및 10일 사례, 처우 비교; 기존 D01 적용 대상 확인."
+      },
+      {
+        "id": "MS-107",
+        "pages": 1,
+        "source_lines": 126,
+        "review": "제69조 신고 14일·현역/대체복무 제외 및 시행령 제143조 정보화자료 매주 1회 이상 확인. D03은 관할 구역 거주 조건 명시가 필요하여 이번 요청에서 제외."
+      },
+      {
+        "id": "MS-118",
+        "pages": 2,
+        "source_lines": 109,
+        "review": "시정요구 30일 이내·국방부 제출·고발 재량·센터의 법/영 업무 구분 확인. 연간 30일과 이행 30일 비교는 최종 범위 재검토."
+      },
+      {
+        "id": "MS-125",
+        "pages": 2,
+        "source_lines": 133,
+        "review": "제외기간 2/3/1, 복무중단기간, 결정 및 협의 주체, 정산 절차 확인. 기존 D01에 지급주기 및 대상·기간 있음."
+      }
+    ]
   },
   "raster_recovery_request_refs": [
     {
@@ -588,17 +605,68 @@
       "previous_draft_git_blob_sha": "0adaf9ef8b75bb0f7c8b499c9df2204d8f488daa",
       "remote_svg_verified": true,
       "sealed_bundle": "military-service-act/parallel/results/C/MS-090/C-20261130T2245Z-seal25/bundle.json"
+    },
+    {
+      "lecture_id": "MS-092",
+      "path": "military-service-act/parallel/results/C/MS-092/C-20261130T2245Z-seal25-preflight/draft.json",
+      "pages": 1,
+      "state": "dispatch_input_ready",
+      "draft_git_blob_sha": "9df00266c3ab4d5411da07b940652d65a14b6c58",
+      "remote_svg_verified": true
+    },
+    {
+      "lecture_id": "MS-107",
+      "path": "military-service-act/parallel/results/C/MS-107/C-20261130T2346Z-preflight26/draft.json",
+      "pages": 1,
+      "state": "dispatch_input_ready",
+      "previous_draft_path": "military-service-act/parallel/results/C/MS-107/C-20261130-1248-06/bundle.json",
+      "previous_draft_git_blob_sha": "6fbbe88c3783e00505965b5171ac5b73f7bbf2dd",
+      "remote_svg_verified": true
+    },
+    {
+      "lecture_id": "MS-118",
+      "path": "military-service-act/parallel/results/C/MS-118/C-20261130T2346Z-preflight26/draft.json",
+      "pages": 2,
+      "state": "dispatch_input_ready",
+      "previous_draft_path": "military-service-act/parallel/results/C/MS-118/C-20261130-1150-05/bundle.json",
+      "previous_draft_git_blob_sha": "998a0f78669d2f8917c8205816ce7f32649ae7b0",
+      "remote_svg_verified": true
+    },
+    {
+      "lecture_id": "MS-125",
+      "path": "military-service-act/parallel/results/C/MS-125/C-20261130T2346Z-preflight26/draft.json",
+      "pages": 2,
+      "state": "dispatch_input_ready",
+      "previous_draft_path": "military-service-act/parallel/results/C/MS-125/C-20261130-1150-05/bundle.json",
+      "previous_draft_git_blob_sha": "c3dec315fee7b0218c63dd85bb9a7081541d399d",
+      "remote_svg_verified": true
     }
   ],
   "transport_dispatch_queue": {
-    "status": "returned_raster_review_completed",
+    "status": "waiting_for_A_single_renderer",
     "request_limit": {
       "lectures": 4,
       "pages": 20
     },
-    "batches": [],
-    "ready_to_integrate": true,
-    "previous_request_id": "C-20261130T2149Z-recover24-raster"
+    "batches": [
+      {
+        "request_id": "C-20261130T2346Z-preflight26-raster",
+        "lecture_ids": [
+          "MS-092",
+          "MS-107",
+          "MS-118",
+          "MS-125"
+        ],
+        "pages": 6,
+        "checkpoint_paths": [
+          "military-service-act/parallel/results/C/MS-092/C-20261130T2245Z-seal25-preflight/draft.json",
+          "military-service-act/parallel/results/C/MS-107/C-20261130T2346Z-preflight26/draft.json",
+          "military-service-act/parallel/results/C/MS-118/C-20261130T2346Z-preflight26/draft.json",
+          "military-service-act/parallel/results/C/MS-125/C-20261130T2346Z-preflight26/draft.json"
+        ]
+      }
+    ],
+    "ready_to_integrate": false
   },
   "last_raster_dispatch_request": {
     "schema_version": 1,
@@ -616,6 +684,24 @@
       "military-service-act/parallel/results/C/MS-087/C-20261130T2050Z-preflight23/draft.json",
       "military-service-act/parallel/results/C/MS-088/C-20261130T2050Z-preflight23/draft.json",
       "military-service-act/parallel/results/C/MS-090/C-20261130T2050Z-preflight23/draft.json"
+    ]
+  },
+  "raster_dispatch_request": {
+    "schema_version": 1,
+    "request_id": "C-20261130T2346Z-preflight26-raster",
+    "worker_id": "C",
+    "branch": "work/ms-exam80-c-20261129",
+    "branch_head": null,
+    "lease_token": "C-20261130T2346Z-preflight26-lease-8c61e5b6",
+    "epoch": "exam80-ms-parallel-v1-20261129",
+    "generation": 2,
+    "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+    "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+    "checkpoint_paths": [
+      "military-service-act/parallel/results/C/MS-092/C-20261130T2245Z-seal25-preflight/draft.json",
+      "military-service-act/parallel/results/C/MS-107/C-20261130T2346Z-preflight26/draft.json",
+      "military-service-act/parallel/results/C/MS-118/C-20261130T2346Z-preflight26/draft.json",
+      "military-service-act/parallel/results/C/MS-125/C-20261130T2346Z-preflight26/draft.json"
     ]
   }
 }

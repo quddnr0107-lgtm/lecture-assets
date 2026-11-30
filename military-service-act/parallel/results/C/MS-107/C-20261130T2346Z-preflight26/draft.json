@@ -1,0 +1,127 @@
+{
+  "schema_version": 1,
+  "worker_id": "C",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "lecture_id": "MS-107",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_69.txt",
+  "script_git_blob_sha": "cc576105b8927289e41edfb09cfa53b9bcd4769d",
+  "base_main_commit": "fe50a68d8ac639919c9553355628f7266c29da02",
+  "lease_token": "C-20261130T2346Z-preflight26-lease-8c61e5b6",
+  "lease_claimed_at": "2026-11-30T23:46:02Z",
+  "lease_expires_at_at_seal": null,
+  "sealed_at": null,
+  "full_script_read": true,
+  "coverage_evidence": {
+    "existing_reviewed": [
+      {
+        "diagram_id": "MS-107-D01-editorial-v1",
+        "git_blob_sha": "70eb6f53f0936a834bac8abc4d8ae5aa03b6d343",
+        "source_line_spans": [
+          [
+            19,
+            53
+          ]
+        ],
+        "action": "reuse",
+        "summary": "신고기한·제외대상·통보주체·위임 근거 일치"
+      }
+    ],
+    "new": [
+      {
+        "diagram_id": "MS-107-D02-editorial-v1",
+        "source_line_spans": [
+          [
+            55,
+            75
+          ]
+        ],
+        "summary": "신상변동 자료는 매주 통보",
+        "action": "add"
+      }
+    ],
+    "limitations": [
+      "WebP 원격 저장 미완료; 정식 통합 금지",
+      "D03 미제출: 관할 구역에 거주하는 요건 명시 필요"
+    ],
+    "source_line_count": 126,
+    "previous_draft_path": "military-service-act/parallel/results/C/MS-107/C-20261130-1248-06/bundle.json",
+    "previous_draft_git_blob_sha": "6fbbe88c3783e00505965b5171ac5b73f7bbf2dd",
+    "current_source_and_existing_svg_review": "제69조 신고 14일·현역/대체복무 제외 및 시행령 제143조 정보화자료 매주 1회 이상 확인. D03은 관할 구역 거주 조건 명시가 필요하여 이번 요청에서 제외."
+  },
+  "outcome": "unchanged_svg_revalidated_prior_render_evidence_normalized_remote_transport_pending",
+  "file_changes": [
+    {
+      "staging_path": "military-service-act/parallel/results/C/MS-107/C-20261130T2346Z-preflight26/MS-107-D02-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-107/diagrams/MS-107-D02-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "caff6bc48be6f0527a97b76736d729381a1f1d00672156ce5b160af24d4f570b",
+      "bytes": 2920,
+      "git_blob_sha": "69870ef93352ff4337e15877ed237aadf0c39b00",
+      "diagram_id": "MS-107-D02-editorial-v1",
+      "remote_verified": true,
+      "local_render_verified": true
+    },
+    {
+      "diagram_id": "MS-107-D02-editorial-v1",
+      "staging_path": "military-service-act/parallel/results/C/MS-107/C-20261130T2346Z-preflight26/MS-107-D02-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-107/diagrams/MS-107-D02-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "57a7c25c4227850b89177cf67c456dd426fc841e4326ee6b47724938c3a49627",
+      "bytes": 36126,
+      "expected_git_blob_sha": "de2d826d2081615a631ccfbe32990b1bdf7e8ead",
+      "remote_verified": false,
+      "local_render_verified": true
+    }
+  ],
+  "editorial_fragment": [
+    {
+      "diagram_id": "MS-107-D02-editorial-v1",
+      "title": "신상변동 자료는 매주 통보",
+      "subtitle": "시행령 제143조제1항 · 신고기한과 통보주기를 구분",
+      "columns": [
+        [
+          "신상변동자 범위",
+          [
+            "전입자 · 말소자 · 재등록자",
+            "재외국민",
+            "국적편입자 · 국적상실자",
+            "사망자 · 실종자"
+          ]
+        ],
+        [
+          "정정 및 신규설정",
+          [
+            "성명 · 주민등록번호 · 계급",
+            "군번 · 성별 정정자",
+            "신규설정자 등"
+          ]
+        ]
+      ],
+      "summary": "행정안전부장관 → 병무청장  |  정보화자료 매주 1회 이상",
+      "svg_path": "military-service-act/lesson-107/diagrams/MS-107-D02-editorial-v1.svg",
+      "webp_path": "military-service-act/lesson-107/diagrams/MS-107-D02-editorial-v1.webp",
+      "local_webp_sha256": "57a7c25c4227850b89177cf67c456dd426fc841e4326ee6b47724938c3a49627",
+      "local_webp_bytes": 36126
+    }
+  ],
+  "visual_qa": {
+    "status": "prior_local_render_evidence_reused_for_identical_svg_pending_new_remote_visual_review",
+    "contact_sheet_reviewed": true,
+    "dimensions": [
+      1600,
+      1120
+    ],
+    "local_lossless_webp": true,
+    "pixel_match": true,
+    "renderer": "Inkscape + Pillow",
+    "contact_sheet_review": "800×560 축소 미리보기 2장 글자·겹침·잘림 검토",
+    "review_provenance": "Existing local visual evidence only for identical staged SVG blob; current source and SVG labels reviewed, not a new raster. Final remote raster visual review required.",
+    "previous_review_blob": "6fbbe88c3783e00505965b5171ac5b73f7bbf2dd",
+    "remote_webp_verified": false
+  },
+  "ready_to_integrate": false,
+  "full_lecture_complete": false
+}
