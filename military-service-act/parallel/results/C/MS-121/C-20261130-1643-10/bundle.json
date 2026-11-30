@@ -1,0 +1,270 @@
+{
+  "schema_version": 1,
+  "worker_id": "C",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "lecture_id": "MS-121",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_75의3.txt",
+  "script_git_blob_sha": "9aab5801a48e04ec3e29ca77a2fcf10b2222dee7",
+  "base_main_commit": "a28aaa4926a148262da293543ce6c5d88aa99c81",
+  "lease_token": "C-20261130-1643-10-1796024677668",
+  "lease_claimed_at": "2026-11-30T07:44:37.668Z",
+  "lease_expires_at_at_seal": null,
+  "sealed_at": null,
+  "full_script_read": true,
+  "coverage_evidence": {
+    "existing_reviewed": [
+      {
+        "diagram_id": "MS-121-D01-editorial-v1",
+        "git_blob_sha": "96236689545181222b5683aeddcd389605ee4192",
+        "source_line_spans": [
+          [
+            13,
+            35
+          ],
+          [
+            71,
+            71
+          ]
+        ],
+        "action": "reuse",
+        "summary": "보험가입 주체 및 목적·대상 두 갈래 일치"
+      },
+      {
+        "diagram_id": "MS-121-D02-editorial-v1",
+        "git_blob_sha": "94083ee096d4bdb725d8a75945654ba8dee07e66",
+        "source_line_spans": [
+          [
+            73,
+            83
+          ],
+          [
+            87,
+            89
+          ],
+          [
+            101,
+            107
+          ]
+        ],
+        "action": "reuse",
+        "summary": "필요 시 구성, 위원장 포함 5~10명, 위원 자격 및 과반수 기준 일치"
+      }
+    ],
+    "new": [
+      {
+        "diagram_id": "MS-121-D03-editorial-v1",
+        "source_line_spans": [
+          [
+            37,
+            69
+          ]
+        ],
+        "summary": "개인정보 요청과 업무 위탁",
+        "action": "add"
+      },
+      {
+        "diagram_id": "MS-121-D04-editorial-v1",
+        "source_line_spans": [
+          [
+            75,
+            103
+          ]
+        ],
+        "summary": "장애등급 결정과 위원회",
+        "action": "add"
+      },
+      {
+        "diagram_id": "MS-121-D05-editorial-v1",
+        "source_line_spans": [
+          [
+            105,
+            123
+          ]
+        ],
+        "summary": "자료 요청·수당·운영 기준",
+        "action": "add"
+      }
+    ],
+    "limitations": [
+      "WebP 원격 저장 미완료; 정식 통합 금지"
+    ]
+  },
+  "outcome": "svg_staged_local_webp_remote_pending",
+  "file_changes": [
+    {
+      "staging_path": "military-service-act/parallel/results/C/MS-121/C-20261130-1643-10/MS-121-D03-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-121/diagrams/MS-121-D03-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "7753a9065e802a28f2f653d106da606a3958fd9beb77c38b4df7c94b5216bef6",
+      "bytes": 3846,
+      "git_blob_sha": "51476bb98e1ee0c61707230cf49bb1bae2143ef3"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/C/MS-121/C-20261130-1643-10/MS-121-D04-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-121/diagrams/MS-121-D04-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "5a764337fa7ac0e02a461e41d3d003a65495de218302c34208d0e671eddec48f",
+      "bytes": 3909,
+      "git_blob_sha": "f8340482b22215d6a1a8ab592718674ec5c032f1"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/C/MS-121/C-20261130-1643-10/MS-121-D05-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-121/diagrams/MS-121-D05-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "bdea77a2e980104fae48ed9766de2703d6b9362001f84f327457970eb5884e1f",
+      "bytes": 3866,
+      "git_blob_sha": "ce55fc25939824b7db42dba4cf0937db094e297e"
+    }
+  ],
+  "pending_raster_changes": [
+    {
+      "diagram_id": "MS-121-D03-editorial-v1",
+      "staging_path": "military-service-act/parallel/results/C/MS-121/C-20261130-1643-10/MS-121-D03-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-121/diagrams/MS-121-D03-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "ab54a9715128c69723c33323fc4c2ff2deee3b82faca24e6e554da69056d965d",
+      "bytes": 50956,
+      "expected_git_blob_sha": "85eebd6cfa0bf4d6505bedcbf5a595fc0b5d2ebd",
+      "remote_verified": false
+    },
+    {
+      "diagram_id": "MS-121-D04-editorial-v1",
+      "staging_path": "military-service-act/parallel/results/C/MS-121/C-20261130-1643-10/MS-121-D04-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-121/diagrams/MS-121-D04-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "a37639a650442167053248856dabb12959a1cd2643447ccd243d03c4aa9aba18",
+      "bytes": 56598,
+      "expected_git_blob_sha": "7d687a922400f9ce687ebce9099c1c374d27dd36",
+      "remote_verified": false
+    },
+    {
+      "diagram_id": "MS-121-D05-editorial-v1",
+      "staging_path": "military-service-act/parallel/results/C/MS-121/C-20261130-1643-10/MS-121-D05-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-121/diagrams/MS-121-D05-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "0847fc3123e629827eaf5f85d6f0f9820ad9687b433b8d4ae1b46b8919f2cf73",
+      "bytes": 54362,
+      "expected_git_blob_sha": "06f9d061dde5d4860325967b4ccb791920484912",
+      "remote_verified": false
+    }
+  ],
+  "editorial_fragment": [
+    {
+      "diagram_id": "MS-121-D03-editorial-v1",
+      "title": "개인정보 요청과 업무 위탁",
+      "subtitle": "법 제75조의3 제3항·제4항",
+      "columns": [
+        [
+          "개인정보 요청",
+          [
+            "국방부장관 → 관계 행정기관",
+            "제2항 보험가입에 필요한 경우",
+            "개인정보 보호법 제19조 예외",
+            "성명·주민등록번호·병적번호·",
+            "입영일자 등을 포함한 정보",
+            "특별한 사유 없으면 따라야 함"
+          ]
+        ],
+        [
+          "업무 위탁",
+          [
+            "국방부장관",
+            "제2항·제3항 보험가입 등 업무",
+            "일부만 위탁 가능 (전부 아님)",
+            "대통령령으로 정하는",
+            "관계 전문기관에 위탁",
+            "국방부령으로 정하는 것이 아님"
+          ]
+        ]
+      ],
+      "summary": "요청·위탁은 권한 / 특별한 사유 없는 개인정보 제공은 의무",
+      "svg_path": "military-service-act/lesson-121/diagrams/MS-121-D03-editorial-v1.svg",
+      "webp_path": "military-service-act/lesson-121/diagrams/MS-121-D03-editorial-v1.webp",
+      "local_webp_sha256": "ab54a9715128c69723c33323fc4c2ff2deee3b82faca24e6e554da69056d965d",
+      "local_webp_bytes": 50956
+    },
+    {
+      "diagram_id": "MS-121-D04-editorial-v1",
+      "title": "장애등급 결정과 위원회",
+      "subtitle": "영 제153조의5 · 장애보상금 청구 절차와 위원 구성",
+      "columns": [
+        [
+          "청구 → 결정 → 지급",
+          [
+            "청구인 → 복무기관의 장",
+            "복무기관의 장 → 지방병무청장",
+            "위원회 심의를 거쳐 등급 결정",
+            "청구인·복무기관의 장에 통보",
+            "복무기관의 장이 보상금 지급",
+            "지방병무청장에 병무지청장 포함"
+          ]
+        ],
+        [
+          "위원장·위원",
+          [
+            "위원장: 지방병무청장",
+            "필요 시 소속 공무원이 직무 대행",
+            "부위원장이라는 규정 없음",
+            "의사·치과의사·한의사 자격자",
+            "및 소속 공무원 중에서",
+            "해당 지방병무청장이 위촉·지명"
+          ]
+        ]
+      ],
+      "summary": "위원장 포함 5~10명 / 병역명문가 심사위원회는 5~7명",
+      "svg_path": "military-service-act/lesson-121/diagrams/MS-121-D04-editorial-v1.svg",
+      "webp_path": "military-service-act/lesson-121/diagrams/MS-121-D04-editorial-v1.webp",
+      "local_webp_sha256": "a37639a650442167053248856dabb12959a1cd2643447ccd243d03c4aa9aba18",
+      "local_webp_bytes": 56598
+    },
+    {
+      "diagram_id": "MS-121-D05-editorial-v1",
+      "title": "자료 요청·수당·운영 기준",
+      "subtitle": "영 제153조의5 제5항~제8항 · 주체와 의무 구별",
+      "columns": [
+        [
+          "심의 자료 요청",
+          [
+            "위원장이 필요한 자료 요청",
+            "복무기관의 장",
+            "법 제33조의2 교육실시기관의 장",
+            "청구인",
+            "특별한 사유가 없으면",
+            "요청받은 자는 협조해야 함"
+          ]
+        ],
+        [
+          "회의 및 운영",
+          [
+            "재적위원 과반수 출석으로 개의",
+            "출석위원 과반수 찬성으로 의결",
+            "재적 10명이면 6명 이상 출석",
+            "출석한 비공무원 위원에게만",
+            "예산 범위에서 수당 지급 가능",
+            "그 밖의 운영 사항: 병무청장"
+          ]
+        ]
+      ],
+      "summary": "위원장 = 지방병무청장 / 나머지 운영 사항을 정하는 자 = 병무청장",
+      "svg_path": "military-service-act/lesson-121/diagrams/MS-121-D05-editorial-v1.svg",
+      "webp_path": "military-service-act/lesson-121/diagrams/MS-121-D05-editorial-v1.webp",
+      "local_webp_sha256": "0847fc3123e629827eaf5f85d6f0f9820ad9687b433b8d4ae1b46b8919f2cf73",
+      "local_webp_bytes": 54362
+    }
+  ],
+  "visual_qa": {
+    "status": "local_render_reviewed",
+    "size": [
+      1600,
+      1120
+    ],
+    "lossless_pixel_match": true,
+    "renderer": "Inkscape + Pillow",
+    "contact_sheet_review": "800×560 축소 미리보기 3장 시각 확인, Noto CJK 글자 폭 점검, 잘림·겹침·단어 중간 줄바꿈 없음",
+    "remote_webp_verified": false
+  },
+  "ready_to_integrate": false
+}
