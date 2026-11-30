@@ -2,16 +2,13 @@
   "schema_version": 1,
   "worker_id": "C",
   "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
-  "status": "active",
-  "owner_run_id": "C-20261130T1546Z-seal18",
-  "lease_token": "C-20261130T1546Z-seal18-lease-2d8958634d9f",
-  "claimed_at": "2026-11-30T15:46:35.739Z",
-  "heartbeat_at": "2026-11-30T15:49:56.512Z",
-  "expires_at": "2026-11-30T16:31:35.739Z",
-  "claimed_lecture_ids": [
-    "MS-098",
-    "MS-103"
-  ],
+  "status": "idle",
+  "owner_run_id": null,
+  "lease_token": null,
+  "claimed_at": null,
+  "heartbeat_at": "2026-11-30T15:54:57.694Z",
+  "expires_at": null,
+  "claimed_lecture_ids": [],
   "ready_bundle_refs": [
     {
       "lecture_id": "MS-094",
@@ -48,6 +45,24 @@
       "pages": 3,
       "bundle_commit": "6685f629f5cb2ebeff91937d083f165228f706a6",
       "bundle_git_blob_sha": "bd2726fd60a945817ee8798f43f885cc4c0aec1b"
+    },
+    {
+      "lecture_id": "MS-098",
+      "path": "military-service-act/parallel/results/C/MS-098/C-20261130T1546Z-seal18/bundle.json",
+      "state": "ready_to_integrate",
+      "pages": 7,
+      "bundle_commit": "b686470406a97375d44bb5b0eebbb0e0a122f061",
+      "bundle_git_blob_sha": "9b9ac986226f44740ba0e34dd2add082005237e1",
+      "full_lecture_complete": false
+    },
+    {
+      "lecture_id": "MS-103",
+      "path": "military-service-act/parallel/results/C/MS-103/C-20261130T1546Z-seal18/bundle.json",
+      "state": "ready_to_integrate",
+      "pages": 5,
+      "bundle_commit": "b686470406a97375d44bb5b0eebbb0e0a122f061",
+      "bundle_git_blob_sha": "5859a68c836cb00a82afe8954131dc84c4471e97",
+      "full_lecture_complete": false
     }
   ],
   "last_setup_at": "2026-11-29T09:10:05Z",
@@ -222,18 +237,20 @@
     {
       "lecture_id": "MS-098",
       "path": "military-service-act/parallel/results/C/MS-098/C-20261130-1943-13/bundle.json",
-      "state": "webp_pending",
+      "state": "superseded",
       "pages": 7,
       "bundle_commit": "70ff82884b33c94f9906a6e0a900a00dc7963d17",
-      "bundle_git_blob_sha": "a6c72fe43ce8430c3c94c2337ebb24e63b9874f1"
+      "bundle_git_blob_sha": "a6c72fe43ce8430c3c94c2337ebb24e63b9874f1",
+      "superseded_by": "military-service-act/parallel/results/C/MS-098/C-20261130T1546Z-seal18/bundle.json"
     },
     {
       "lecture_id": "MS-103",
       "path": "military-service-act/parallel/results/C/MS-103/C-20261130-1943-13/bundle.json",
-      "state": "webp_pending",
+      "state": "superseded",
       "pages": 5,
       "bundle_commit": "70ff82884b33c94f9906a6e0a900a00dc7963d17",
-      "bundle_git_blob_sha": "e26394667fd58959be8da6e907404dbeb113c974"
+      "bundle_git_blob_sha": "e26394667fd58959be8da6e907404dbeb113c974",
+      "superseded_by": "military-service-act/parallel/results/C/MS-103/C-20261130T1546Z-seal18/bundle.json"
     },
     {
       "lecture_id": "MS-091",
@@ -318,14 +335,15 @@
     "run_id": "C-20261130T1546Z-seal18",
     "main_completed": 3,
     "overall_main_completed": 30,
-    "ready_to_integrate_new": 2,
-    "newly_sealed_pages": 5,
+    "ready_to_integrate_new": 4,
+    "newly_sealed_pages": 17,
     "remote_raster_recovered_pages": 17,
-    "remaining_recovered_pages_for_visual_review": 12,
+    "remaining_recovered_pages_for_visual_review": 0,
     "pending_remote_webp_pages": 62,
     "handoff_to": "A",
-    "handoff_reason": "104/124 new partial bundles sealed after actual remote visual review; do not mark full lecture complete. 104 D02 wording correction and 124 target/notification-form/neighbor contrast remain. 98/103 recovered raster receipts not yet sealed.",
-    "approval_status": "existing approval reused"
+    "handoff_reason": "098/103/104/124 partial bundles sealed, all 17 actual remote WebP visually checked, source and artifact hashes verified. Full lecture completion not claimed; remaining corrections documented in each bundle. Next transport 91/97 pending coordinator dispatch.",
+    "approval_status": "existing approval reused",
+    "released_at": "2026-11-30T15:54:57.694Z"
   },
   "raster_recovery_request_refs": [
     {
