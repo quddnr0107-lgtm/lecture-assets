@@ -1,0 +1,145 @@
+{
+  "schema_version": 1,
+  "worker_id": "C",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "bundle_commit": "8c395bba3599d7785e6d55bd1fd94adb5ac35d6d",
+  "bundle_path": "military-service-act/parallel/results/C/MS-088/C-20261130T2245Z-seal25/bundle.json",
+  "bundle_sha256": "632ab00c9d7bc99876ec581e616286fb9e8758e24277f89f4da3638d0b4ed7e8",
+  "lecture_id": "MS-088",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_52.txt",
+  "script_git_blob_sha": "593f65425a8ca7f8d58d83e510b6f1ea2960c02e",
+  "full_script_read": true,
+  "coverage_evidence": {
+    "existing_diagrams": [
+      {
+        "id": "MS-088-D01-editorial-v1",
+        "svg_git_blob_sha": "36d98be71439162bc935d96fbf6b73e2de60a63c",
+        "webp_git_blob_sha": "b0bdf1b5f57cad8f4c36cb920b466993c6ce1c3d"
+      },
+      {
+        "id": "MS-088-D02-editorial-v1",
+        "svg_git_blob_sha": "01099f1b43a767fa3eb4c217c50815f49c08f6d3",
+        "webp_git_blob_sha": "6ab69f7481714c248af198cb1873afe98746473c"
+      }
+    ],
+    "source_line_count": 147,
+    "mapping": [
+      {
+        "source_line_spans": [
+          [
+            19,
+            45
+          ]
+        ],
+        "covered": "D01·D03: 복무·급식·실비와 실제 동원 비교"
+      },
+      {
+        "source_line_spans": [
+          [
+            51,
+            69
+          ]
+        ],
+        "covered": "D02: 범죄 구속, 정당한 사유 없이 3분의 1 이상의 일수 초과, 재소집 가능"
+      },
+      {
+        "source_line_spans": [
+          [
+            73,
+            125
+          ]
+        ],
+        "covered": "D01·D03: 대통령령 위임·해제 의무 3사유와 주체"
+      }
+    ],
+    "previous_draft_path": "military-service-act/parallel/results/C/MS-088/C-20261130T2050Z-preflight23/draft.json",
+    "previous_draft_git_blob_sha": "1d2cfa3487f9cace72915fd5113fe2d53f8d29cb",
+    "remote_raster_receipt": "military-service-act/parallel/results/C/MS-088/C-20261130T2149Z-recover24-raster/raster-receipt.json",
+    "remote_raster_receipt_git_blob_sha": "5ac09fd5c0f6b04da1d97ca5278a34ab7722f5fd",
+    "remote_raster_commit": "f489aa45e0b32c4c5c86c28f8cdcb802c5616613",
+    "before_blob_verification": "current main directory and existing SVG matched; selected target before blobs matched"
+  },
+  "visual_qa": {
+    "status": "pass",
+    "method": "Actual returned WebP and existing WebPs individually viewed; independent SHA-256, byte lengths, VP8L dimensions verified for returned pair; receipt decoded pixel match confirmed.",
+    "pages": [
+      {
+        "id": "MS-088-D03-editorial-v1",
+        "artifacts": {
+          "svg": {
+            "sha256": "dfbc80688dfe15e6b1c9789661dcd08542104bc2b593a16d3513ac6a01b4dd14",
+            "git_blob_sha": "fbf6daca16e6e0693485373547ab3b0083deaa15",
+            "bytes": 4361,
+            "source_path": "military-service-act/parallel/results/C/MS-088/C-20261130T2149Z-recover24-raster/MS-088-D03-editorial-v1.svg"
+          },
+          "webp": {
+            "sha256": "725953ea21ff43b67b74bd62b79bbd14ed2cadf6c9d93195ec34e136376cb7df",
+            "git_blob_sha": "659be7798ba8c90180d19eb1d71e3fe3bce7b501",
+            "bytes": 38764,
+            "source_path": "military-service-act/parallel/results/C/MS-088/C-20261130T2149Z-recover24-raster/MS-088-D03-editorial-v1.webp"
+          }
+        },
+        "source_line_spans": [
+          [
+            19,
+            45
+          ],
+          [
+            73,
+            87
+          ],
+          [
+            89,
+            125
+          ]
+        ],
+        "rendered_visual": "pass: no clipping, overlap or broken Korean; readable layout"
+      }
+    ]
+  },
+  "integrator_review": {
+    "source_fulltext_retrieved": true,
+    "source_sha256_verified": true,
+    "bundle_sha256_verified": true,
+    "seal_lease_verified": true,
+    "asset_sha256_verified": true,
+    "webp_vp8l_dimensions_verified": true,
+    "target_before_blob_verified": true,
+    "existing_diagram_retained": true,
+    "visual_evidence_basis": "sealed owner actual remote visual review; no new independent glyph measurement",
+    "validated_main": "59a27201254c007b061e12e802c5e3fd2839206f"
+  },
+  "file_changes": [
+    {
+      "staging_path": "military-service-act/parallel/results/C/MS-088/C-20261130T2245Z-seal25/MS-088-D03-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-088/diagrams/MS-088-D03-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "dfbc80688dfe15e6b1c9789661dcd08542104bc2b593a16d3513ac6a01b4dd14",
+      "bytes": 4361,
+      "git_blob_sha": "fbf6daca16e6e0693485373547ab3b0083deaa15"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/C/MS-088/C-20261130T2245Z-seal25/MS-088-D03-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-088/diagrams/MS-088-D03-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "725953ea21ff43b67b74bd62b79bbd14ed2cadf6c9d93195ec34e136376cb7df",
+      "bytes": 38764,
+      "git_blob_sha": "659be7798ba8c90180d19eb1d71e3fe3bce7b501"
+    }
+  ],
+  "outcome": "added_missing",
+  "reused_diagram_ids": [
+    "MS-088-D01-editorial-v1",
+    "MS-088-D02-editorial-v1"
+  ],
+  "new_diagram_ids": [
+    "MS-088-D03-editorial-v1"
+  ],
+  "corrected_diagram_ids": [],
+  "remaining": [],
+  "full_lecture_complete": true,
+  "publication_readback_pending": true
+}

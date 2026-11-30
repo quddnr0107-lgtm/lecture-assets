@@ -19761,6 +19761,114 @@
       }
     },
     {
+      "id": "MS-088-D03-editorial-v1",
+      "lecture_id": "MS-088",
+      "lesson_number": 88,
+      "diagram_number": 3,
+      "title": "실제 동원과 훈련 복무 비교",
+      "layout": "compare",
+      "source_keys": [
+        "병역법|본법|52"
+      ],
+      "part": 1,
+      "parts": 1,
+      "content_index": 357,
+      "files": {
+        "svg": {
+          "path": "military-service-act/lesson-088/diagrams/MS-088-D03-editorial-v1.svg",
+          "bytes": 4361,
+          "sha256": "dfbc80688dfe15e6b1c9789661dcd08542104bc2b593a16d3513ac6a01b4dd14"
+        },
+        "webp": {
+          "path": "military-service-act/lesson-088/diagrams/MS-088-D03-editorial-v1.webp",
+          "bytes": 38764,
+          "sha256": "725953ea21ff43b67b74bd62b79bbd14ed2cadf6c9d93195ec34e136376cb7df"
+        }
+      },
+      "content": {
+        "lecture_id": "MS-088",
+        "title": "실제 동원과 훈련 복무 비교",
+        "subtitle": "법 제48조 · 제52조 제1항·제3항",
+        "layout": "compare",
+        "source_keys": [
+          "병역법|본법|52"
+        ],
+        "sections": [
+          {
+            "heading": "병력동원소집",
+            "items": [
+              {
+                "label": "복무와 처우",
+                "text": "현역과 같이 한다.",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "급식·실비",
+                "text": "제48조에는 별도 규정 없음",
+                "ref": "제80회 강의 원고"
+              }
+            ]
+          },
+          {
+            "heading": "병력동원훈련소집",
+            "items": [
+              {
+                "label": "복무와 지원",
+                "text": "현역에 준하여 복무\n예산 범위에서 급식 또는 실비 지급 등 가능",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "해제의 위임",
+                "text": "해제에 필요한 사항은 대통령령\n실제 해제 주체: 소속 군부대의 장",
+                "ref": "제80회 강의 원고"
+              }
+            ]
+          }
+        ],
+        "takeaway": "현역과 같이 / 현역에 준하여 · 위임은 대통령령.",
+        "script_line_spans": [
+          [
+            19,
+            45
+          ],
+          [
+            73,
+            87
+          ],
+          [
+            89,
+            125
+          ]
+        ],
+        "content_authority": "existing_exam80_lecture_script",
+        "diagram_id": "MS-088-D03-editorial-v1"
+      },
+      "lecture_title": "병역법 제52조, 병력동원훈련소집된 사람의 복무",
+      "main_article": "병역법 제52조",
+      "source_articles": [
+        {
+          "key": "병역법|본법|52",
+          "url": "https://www.law.go.kr/LSW/lsSideInfoP.do?docCls=jo&joBrNo=00&joNo=0052&lsiSeq=286755&urlMode=lsScJoRltInfoR",
+          "effective_date": "2026-12-10",
+          "promulgation": "법률 제21769호"
+        }
+      ],
+      "script_source": {
+        "index": "military-service-act/script-sources-exam80.json",
+        "lecture_id": "MS-088",
+        "path": "docs/merged-lectures/병역법/본법_52.txt",
+        "git_blob_sha": "593f65425a8ca7f8d58d83e510b6f1ea2960c02e",
+        "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f"
+      },
+      "script_alignment": {
+        "status": "verified",
+        "scope": "published_diagram_claims",
+        "audit": "military-service-act/production-evidence/exam80-generation-2/MS-088/001-parallel-C-publication-20261201.json",
+        "reviewed_date_kst": "2026-12-01",
+        "full_script_coverage_certified_by_this_claim_review": false
+      }
+    },
+    {
       "id": "MS-089-D01-editorial-v1",
       "lecture_id": "MS-089",
       "lesson_number": 89,
@@ -37903,13 +38011,13 @@
     }
   ],
   "lesson_count": 166,
-  "diagram_count": 380,
+  "diagram_count": 381,
   "created_date_kst": "2026-11-27",
   "review_status": "published_diagram_claims_verified_full_script_coverage_in_progress",
   "lecture_count": 166,
   "period": "27년 전반기",
   "requested_study_cutoff": "2027-02-02",
-  "source_basis_note": "제80회 고정 원고166편 해시 확인. 현재 공개380장(기존283장+보완97장)의 문구 대조·검수. 전체 범위 검토 48강 완료, 118강 대기.",
+  "source_basis_note": "제80회 고정 원고166편 해시 확인. 공개381장(기존283장+보완98장), 신규 1장 원격 재조회 대기. 전체 범위 검토 48강 완료, 118강 대기.",
   "law_sources": [
     {
       "kind": "본법",
@@ -37951,10 +38059,10 @@
   ],
   "raster_encoding": "lossless WebP",
   "content_source": "military-service-act/editorial-content.json",
-  "content_source_sha256": "92cbae04e9bf7f965eabdf2530692e521cdbb9f979c33478e197104d49b9782b",
+  "content_source_sha256": "c3c91da1611e0e1bab34c91e52e2b41edd49797a92c426f9a44ea0860dd53ca7",
   "playback_timing": "not_assigned",
   "scope": "military_service_act_all_166_lectures_core_diagrams",
-  "concept_diagram_count": 357,
+  "concept_diagram_count": 358,
   "previous_review_status": "content_and_layout_checked",
   "content_authority": "existing_exam80_lecture_scripts",
   "script_source_index": "military-service-act/script-sources-exam80.json",
@@ -37966,12 +38074,12 @@
     "complete_script_coverage_verified_lectures": 48,
     "audit": "military-service-act/script-alignment-audit-exam80.json",
     "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
-    "published_supplement_pages": 97,
-    "total_published_pages": 380,
+    "published_supplement_pages": 98,
+    "total_published_pages": 381,
     "published_diagram_claims_verified_pages": 380,
     "full_script_coverage_pending_lectures": 118,
     "latest_full_asset_audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/REPORT.md",
-    "review_scope": "all_published_diagram_claims; not whole_script_coverage"
+    "review_scope": "new publication pending readback"
   },
   "updated_date_kst": "2026-12-01"
 }
