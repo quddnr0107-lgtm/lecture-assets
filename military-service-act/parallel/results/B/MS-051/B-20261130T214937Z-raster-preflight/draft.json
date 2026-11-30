@@ -1,0 +1,342 @@
+{
+  "schema_version": 1,
+  "worker_id": "B",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "lecture_id": "MS-051",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_32.txt",
+  "script_git_blob_sha": "50264e2ee57c0237ebe4fb5921ed14ed8d57fb51",
+  "base_main_commit": "03f8137aaa1744432c6134891c0493fdc6544915",
+  "lease_token": "B-20261130T214937Z-raster-preflight-v1",
+  "lease_claimed_at": "2026-11-30T21:49:37.918Z",
+  "checkpoint_at": "2026-11-30T21:53:57.432Z",
+  "full_script_read": true,
+  "script_line_count": 190,
+  "coverage_evidence": {
+    "retained": [
+      "MS-051-D01-editorial-v1",
+      "MS-051-D02-editorial-v1",
+      "MS-051-D03-editorial-v1"
+    ],
+    "existing_support": [
+      {
+        "id": "MS-051-D01-editorial-v1",
+        "svg_manifest_sha256": "467f75ff4dc497dc4d8dd8d9c24a9e74ea987a43ba96cbf088e4d44ea883aca5",
+        "webp_manifest_sha256": "73eeda42fc3e50c34b6ee6b290c584a7255d1854284963c4998ae1e12091f593",
+        "spans": [
+          [
+            19,
+            52
+          ]
+        ]
+      },
+      {
+        "id": "MS-051-D02-editorial-v1",
+        "svg_manifest_sha256": "5ce5cebee124f0c6d8f945da16d93726ae02719682d96558543326549ff7d9fe",
+        "webp_manifest_sha256": "2ce579c34e8f810f22b0cdf89312ed5a26149b9953f5ba68abe120ac4a7977ba",
+        "spans": [
+          [
+            54,
+            116
+          ]
+        ]
+      },
+      {
+        "id": "MS-051-D03-editorial-v1",
+        "svg_manifest_sha256": "90ce49d05177e665e1c9b7ea300d138a82bca873fadcb8bedc11f0b632664f86",
+        "webp_manifest_sha256": "31cc4198be110eda5fe00eccf505b58adc55c895ddff3bf6b5a2b777247500fc",
+        "spans": [
+          [
+            118,
+            128
+          ]
+        ]
+      }
+    ],
+    "supplements": [
+      {
+        "diagram_id": "MS-051-D04-editorial-v1",
+        "source_line_spans": [
+          [
+            118,
+            136
+          ]
+        ]
+      },
+      {
+        "diagram_id": "MS-051-D05-editorial-v1",
+        "source_line_spans": [
+          [
+            138,
+            140
+          ],
+          [
+            170,
+            170
+          ]
+        ]
+      },
+      {
+        "diagram_id": "MS-051-D06-editorial-v1",
+        "source_line_spans": [
+          [
+            146,
+            150
+          ]
+        ]
+      }
+    ],
+    "remaining_review": "D07 wording correction held; remote visual review pending for three retained supplements."
+  },
+  "outcome": "added_missing",
+  "file_changes": [
+    {
+      "staging_path": "military-service-act/parallel/results/B/MS-051/B-20261130T214937Z-raster-preflight/MS-051-D04-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-051/diagrams/MS-051-D04-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "bytes": 3821,
+      "after_sha256": "6b5e07cd5bb9db9e8289d23eba42ac6f2c027539f071aa4c5d0b15d7ce162174",
+      "after_git_blob_sha": "22fc309bba94fb024028d239776dbb5bd2905a11",
+      "remote_verified": true,
+      "storage_status": "remote_svg_reverified"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/B/MS-051/B-20261130T214937Z-raster-preflight/MS-051-D04-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-051/diagrams/MS-051-D04-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "bytes": 55954,
+      "after_sha256": "8dbf09bc2f046fc45d76a688d7e69952070565e3d92807c989e7ea3e6d008726",
+      "after_git_blob_sha": "a4ac4bebb7686a5e9ad2febfb7a756857242c887",
+      "remote_verified": false,
+      "storage_status": "pending_remote_raster"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/B/MS-051/B-20261130T214937Z-raster-preflight/MS-051-D05-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-051/diagrams/MS-051-D05-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "bytes": 3486,
+      "after_sha256": "96a20d9cc63e7519868f0e62f1842b15e71a1327e71d7dca6495b9bed0f3884c",
+      "after_git_blob_sha": "ffc55911491c69833149654d949b33e91102d812",
+      "remote_verified": true,
+      "storage_status": "remote_svg_reverified"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/B/MS-051/B-20261130T214937Z-raster-preflight/MS-051-D05-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-051/diagrams/MS-051-D05-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "bytes": 49910,
+      "after_sha256": "87a73d94b695145a8aa584d605c5aed529d73bd6bcddbd219c21b923b8844676",
+      "after_git_blob_sha": "9ec550b5b315c0e3ef67d4cbeb40bb8e4ccc4f64",
+      "remote_verified": false,
+      "storage_status": "pending_remote_raster"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/B/MS-051/B-20261130T214937Z-raster-preflight/MS-051-D06-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-051/diagrams/MS-051-D06-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "bytes": 3802,
+      "after_sha256": "1598cf7f105631b0473d4b60b58d240b65f6e17efa801f040756e43b012601ee",
+      "after_git_blob_sha": "0515bff3e2f1cdebb4c7e0aeb45be554cc04bc88",
+      "remote_verified": true,
+      "storage_status": "remote_svg_reverified"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/B/MS-051/B-20261130T214937Z-raster-preflight/MS-051-D06-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-051/diagrams/MS-051-D06-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "bytes": 59044,
+      "after_sha256": "ff7c72a15fe6071d99d8682faa9e1a88f19b53566ea880fa8322ea66c1ac0066",
+      "after_git_blob_sha": "914c966fd92b6dcf26a862981407e7b6487548d4",
+      "remote_verified": false,
+      "storage_status": "pending_remote_raster"
+    }
+  ],
+  "editorial_fragment": [
+    {
+      "diagram_id": "MS-051-D04-editorial-v1",
+      "title": "복무기관 재지정의 두 경로",
+      "subtitle": "병역법 제32조 · 시행령 제65조의3제6항·제7항",
+      "groups": [
+        [
+          "제3호·제6호",
+          [
+            "동거가족 이동 또는 질병·심신장애",
+            "본인이 재지정원서를 제출할 수 있음",
+            "제출처: 기존 복무기관의 장"
+          ]
+        ],
+        [
+          "제4호·제5호",
+          [
+            "기관 폐쇄·이동 또는 형 선고",
+            "지방병무청장이 새 기관 지정",
+            "통지·도착·기록 이관 절차 동일"
+          ]
+        ],
+        [
+          "제5호에만 있는 예외",
+          [
+            "출퇴근 가능지역 범위·기관 특수성",
+            "배정인원 등을 고려",
+            "재지정 불가 사유 인정 시 계속 복무 가능"
+          ]
+        ],
+        [
+          "숫자 비교",
+          [
+            "기관의 통보: 14일 이내",
+            "본인 통지: 근무 시작 7일 전까지",
+            "도착 소요 2일: 복무기간 산입"
+          ]
+        ]
+      ],
+      "takeaway": "제3·6호는 본인 신청 가능, 제4·5호는 직권 재지정, 제5호에 예외.",
+      "source_line_spans": [
+        [
+          118,
+          136
+        ]
+      ]
+    },
+    {
+      "diagram_id": "MS-051-D05-editorial-v1",
+      "title": "신상변동·재지정 서식의 구별",
+      "subtitle": "병역법 시행규칙 제42조·제42조의2·제43조",
+      "groups": [
+        [
+          "통보 서식",
+          [
+            "별지 제44호: 신상변동 통보",
+            "별지 제45호: 복무기간 만료자 명단"
+          ]
+        ],
+        [
+          "재지정 신청",
+          [
+            "별지 제46호: 복무기관 등 재지정원서",
+            "제6호 사유: 의료기관 진단서 첨부"
+          ]
+        ],
+        [
+          "주소 확인",
+          [
+            "복무기관의 장이 행정정보 공동이용으로",
+            "주민등록표 등본 내용을 확인",
+            "본인 미동의 시 해당 서류 직접 제출"
+          ]
+        ],
+        [
+          "통지 서식",
+          [
+            "별지 제47호: 재지정 통지서",
+            "별지 제48호: 남은 복무기간 복무 통지"
+          ]
+        ]
+      ],
+      "takeaway": "44호 통보, 45호 만료 명단, 46호 신청, 47호 재지정, 48호 잔여 복무.",
+      "source_line_spans": [
+        [
+          138,
+          140
+        ],
+        [
+          170,
+          170
+        ]
+      ]
+    },
+    {
+      "diagram_id": "MS-051-D06-editorial-v1",
+      "title": "재지정 이의신청과 위원회",
+      "subtitle": "병역법 시행규칙 제42조의3·제42조의4",
+      "groups": [
+        [
+          "이의신청",
+          [
+            "재지정원서 처리 결과에 이의가 있는 경우",
+            "별지 제47호의2 이의신청서",
+            "확인 서류를 붙여 지방병무청장에게 제출",
+            "병무지청장 포함"
+          ]
+        ],
+        [
+          "사실조사",
+          [
+            "지방병무청장이 사실조사 실시",
+            "사실조사서에 기록",
+            "필요 시 기관장에게 신상명세서·관찰 및",
+            "면담기록서 등 자료 제출 요구 가능"
+          ]
+        ],
+        [
+          "위원회",
+          [
+            "지방병무청 및 병무지청에 설치",
+            "위원장 1명 포함 5명 이상 9명 이하",
+            "구성·운영 세부는 병무청장이 정함"
+          ]
+        ],
+        [
+          "결과 통보",
+          [
+            "심사결과 통보서를 신청인에게 송부"
+          ]
+        ]
+      ],
+      "takeaway": "위원장 1명은 전체 5~9명에 포함. 이의신청은 지방병무청장에게.",
+      "source_line_spans": [
+        [
+          146,
+          150
+        ]
+      ]
+    }
+  ],
+  "visual_qa": {
+    "dimensions": [
+      1600,
+      1120
+    ],
+    "local_lossless_webp": true,
+    "pixel_match": true,
+    "contact_sheet_review": "pass",
+    "text_width_check": "Noto Sans CJK KR font metrics: zero overflow",
+    "text_overlap_and_clipping": "none observed",
+    "remote_webp": false,
+    "renderer": "Inkscape 1.4; Pillow 12.3.0 RGB lossless method 6",
+    "contact_sheet_reviewed": true,
+    "final_visual_review_pending": true,
+    "normalization_basis": "Prior local contact-sheet evidence; exact remote SVG blob and bytes rechecked earlier in current lease; not new visual review."
+  },
+  "status": "in_progress",
+  "ready_to_integrate": false,
+  "approval": {
+    "request_id": null,
+    "additional_approval_required": false,
+    "reason": "Existing B production authorization; binary transport issue."
+  },
+  "prior_checkpoint": "military-service-act/parallel/results/B/MS-051/B-20261130T1043-recovery/draft.json",
+  "full_lecture_complete": false,
+  "transport_preflight": {
+    "main": "03f8137aaa1744432c6134891c0493fdc6544915",
+    "source_blob_reverified": "50264e2ee57c0237ebe4fb5921ed14ed8d57fb51",
+    "fulltext_retrieved": true,
+    "target_paths_checked": 6,
+    "remote_webp_absent": 3,
+    "held": [
+      {
+        "diagram_id": "MS-051-D07-editorial-v1",
+        "reason": "원고 162행 특별자치도지사 명칭을 도지사로 축약하여 적용 주체 오해 가능. 정확한 명칭으로 교정하고 새 렌더 검수 필요.",
+        "source_line_spans": [
+          [
+            162,
+            162
+          ]
+        ],
+        "prior_checkpoint": "military-service-act/parallel/results/B/MS-051/B-20261130T1043-recovery/draft.json"
+      }
+    ]
+  }
+}
