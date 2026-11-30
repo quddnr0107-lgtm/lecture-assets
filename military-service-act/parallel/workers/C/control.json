@@ -6,13 +6,11 @@
   "owner_run_id": "C-20261130T1546Z-seal18",
   "lease_token": "C-20261130T1546Z-seal18-lease-2d8958634d9f",
   "claimed_at": "2026-11-30T15:46:35.739Z",
-  "heartbeat_at": "2026-11-30T15:46:35.739Z",
+  "heartbeat_at": "2026-11-30T15:49:56.512Z",
   "expires_at": "2026-11-30T16:31:35.739Z",
   "claimed_lecture_ids": [
     "MS-098",
-    "MS-103",
-    "MS-104",
-    "MS-124"
+    "MS-103"
   ],
   "ready_bundle_refs": [
     {
@@ -32,6 +30,24 @@
       "pages": 0,
       "bundle_commit": "ded82888e546338ebeb3b5356e8151413a68808d",
       "bundle_git_blob_sha": "18e68a7d1349f0946a160bd930c8c398995c366f"
+    },
+    {
+      "lecture_id": "MS-104",
+      "path": "military-service-act/parallel/results/C/MS-104/C-20261130T1546Z-seal18/bundle.json",
+      "state": "ready_to_integrate",
+      "full_lecture_complete": false,
+      "pages": 2,
+      "bundle_commit": "6685f629f5cb2ebeff91937d083f165228f706a6",
+      "bundle_git_blob_sha": "fc8b095ac231257bcf292766121c49294cf29d6b"
+    },
+    {
+      "lecture_id": "MS-124",
+      "path": "military-service-act/parallel/results/C/MS-124/C-20261130T1546Z-seal18/bundle.json",
+      "state": "ready_to_integrate",
+      "full_lecture_complete": false,
+      "pages": 3,
+      "bundle_commit": "6685f629f5cb2ebeff91937d083f165228f706a6",
+      "bundle_git_blob_sha": "bd2726fd60a945817ee8798f43f885cc4c0aec1b"
     }
   ],
   "last_setup_at": "2026-11-29T09:10:05Z",
@@ -188,18 +204,20 @@
     {
       "lecture_id": "MS-104",
       "path": "military-service-act/parallel/results/C/MS-104/C-20261130-1848-12/bundle.json",
-      "state": "webp_pending",
+      "state": "superseded_by_sealed_partial",
       "pages": 2,
       "bundle_commit": "edeeb7436367d3565164ee1d4a5f954c4d9a0873",
-      "bundle_git_blob_sha": "79712c297c1f3e4ded4af73b4e03bc2eb59a5250"
+      "bundle_git_blob_sha": "79712c297c1f3e4ded4af73b4e03bc2eb59a5250",
+      "sealed_bundle": "military-service-act/parallel/results/C/MS-104/C-20261130T1546Z-seal18/bundle.json"
     },
     {
       "lecture_id": "MS-124",
       "path": "military-service-act/parallel/results/C/MS-124/C-20261130-1848-12/bundle.json",
-      "state": "webp_pending",
+      "state": "superseded_by_sealed_partial",
       "pages": 3,
       "bundle_commit": "edeeb7436367d3565164ee1d4a5f954c4d9a0873",
-      "bundle_git_blob_sha": "a75a87547fa3f241fa6ea7609ddcba68d18a74a3"
+      "bundle_git_blob_sha": "a75a87547fa3f241fa6ea7609ddcba68d18a74a3",
+      "sealed_bundle": "military-service-act/parallel/results/C/MS-124/C-20261130T1546Z-seal18/bundle.json"
     },
     {
       "lecture_id": "MS-098",
@@ -297,39 +315,17 @@
     }
   ],
   "last_run_summary": {
-    "run_id": "C-20261130T1451Z-transport17",
+    "run_id": "C-20261130T1546Z-seal18",
     "main_completed": 3,
-    "overall_main_completed": 28,
-    "new_svg_remote_verified": 0,
-    "new_local_webp_lossless": 0,
-    "ready_to_integrate_new": 0,
-    "pending_webp_pages": 79,
-    "unstarted": [
-      "MS-096",
-      "MS-101",
-      "MS-102",
-      "MS-113",
-      "MS-119",
-      "MS-120",
-      "MS-122"
-    ],
+    "overall_main_completed": 30,
+    "ready_to_integrate_new": 2,
+    "newly_sealed_pages": 5,
+    "remote_raster_recovered_pages": 17,
+    "remaining_recovered_pages_for_visual_review": 12,
+    "pending_remote_webp_pages": 62,
     "handoff_to": "A",
-    "handoff_reason": "Previous C request C-20261130T1349Z-transport16 expired without dispatch; latest Actions run 46431671514 succeeded for A, no C receipt in all four checkpoint directories. 885 source lines, 17 SVG blob identities, 34 target paths checked against pinned heads; no conflicts. A should dispatch this fresh request while lease valid, serializing with B/D; if timing mismatch persists, A should coordinate an earlier dispatch within the existing 45-minute lease rather than repeatedly expiring C requests.",
-    "approval_status": "Existing approval reused; no additional authorization observed.",
-    "renderer_git_blob_sha": "b78e5631c68dbdadbacbe606ec12cc0e7e83d90f",
-    "renderer_fixed_owner_extension_confirmed": true,
-    "new_dispatch_inputs": 4,
-    "new_dispatch_pages": 17,
-    "previous_dispatch_inputs": 4,
-    "previous_dispatch_pages": 17,
-    "active_shared_request": "A-20261130T1344Z-raster-retry",
-    "actual_C_remote_raster_started": false,
-    "pinned_source_revalidated": true,
-    "observed_previous_request_expired": true,
-    "verified_svg_count": 17,
-    "verified_target_path_count": 34,
-    "source_lines": 885,
-    "verified_main_head": "682048e83745dfbf0b51446b5f48fba9dfad20c6"
+    "handoff_reason": "104/124 new partial bundles sealed after actual remote visual review; do not mark full lecture complete. 104 D02 wording correction and 124 target/notification-form/neighbor contrast remain. 98/103 recovered raster receipts not yet sealed.",
+    "approval_status": "existing approval reused"
   },
   "raster_recovery_request_refs": [
     {
