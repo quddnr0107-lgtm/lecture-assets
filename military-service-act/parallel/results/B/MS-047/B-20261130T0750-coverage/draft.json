@@ -1,0 +1,248 @@
+{
+  "schema_version": 1,
+  "worker_id": "B",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "lecture_id": "MS-047",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_31의3.txt",
+  "script_git_blob_sha": "ee27f99f20afb04faa7a1c59bc47a163197ce9ea",
+  "base_main_commit": "a28aaa4926a148262da293543ce6c5d88aa99c81",
+  "lease_token": "B-20261130T0750-coverage-v1",
+  "lease_claimed_at": "2026-11-30T07:50:40.305Z",
+  "checkpoint_at": "2026-11-30T07:54:48.110Z",
+  "full_script_read": true,
+  "script_line_count": 193,
+  "coverage_evidence": {
+    "existing_diagram_ids": [
+      "MS-047-D01-editorial-v1",
+      "MS-047-D02-editorial-v1",
+      "MS-047-D03-editorial-v1"
+    ],
+    "retained": [
+      "MS-047-D01-editorial-v1",
+      "MS-047-D02-editorial-v1",
+      "MS-047-D03-editorial-v1"
+    ],
+    "existing_support": [
+      {
+        "id": "MS-047-D01-editorial-v1",
+        "spans": [
+          [
+            19,
+            27
+          ],
+          [
+            45,
+            95
+          ]
+        ]
+      },
+      {
+        "id": "MS-047-D02-editorial-v1",
+        "spans": [
+          [
+            109,
+            123
+          ],
+          [
+            155,
+            169
+          ]
+        ]
+      },
+      {
+        "id": "MS-047-D03-editorial-v1",
+        "spans": [
+          [
+            139,
+            153
+          ]
+        ]
+      }
+    ],
+    "supplements": [
+      {
+        "diagram_id": "MS-047-D04-editorial-v1",
+        "source_line_spans": [
+          [
+            19,
+            107
+          ]
+        ]
+      },
+      {
+        "diagram_id": "MS-047-D05-editorial-v1",
+        "source_line_spans": [
+          [
+            125,
+            135
+          ],
+          [
+            155,
+            171
+          ]
+        ]
+      }
+    ],
+    "remaining_review": "Final target before-blob/manifest verification and remote lossless WebP delivery before sealing."
+  },
+  "outcome": "added_missing",
+  "file_changes": [
+    {
+      "staging_path": "military-service-act/parallel/results/B/MS-047/B-20261130T0750-coverage/MS-047-D04-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-047/diagrams/MS-047-D04-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "5633e9c39f6aac2d36a945d4d7684374287b556688fd35abf55c20ca33866966",
+      "after_git_blob_sha": "acaea74451ba65d75d54701f794d0beaca1e0a24",
+      "bytes": 3699,
+      "remote_verified": false,
+      "storage_status": "blob_created"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/B/MS-047/B-20261130T0750-coverage/MS-047-D04-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-047/diagrams/MS-047-D04-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "1ee0bbe3828d3400041abd964fd8fe897d9c3136cd2be77ee7d7da3fc96cbf3e",
+      "after_git_blob_sha": "d872d0788f956f448025ee77f139e4ef6c8d4a0a",
+      "bytes": 42996,
+      "remote_verified": false,
+      "storage_status": "local_only"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/B/MS-047/B-20261130T0750-coverage/MS-047-D05-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-047/diagrams/MS-047-D05-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "ace82cb8487d67544e1454cd0095b94fdee54a7196aeebce5e3758f0eee33701",
+      "after_git_blob_sha": "3d7168a85e80e44900db1a3c31b51e9db50e2821",
+      "bytes": 3759,
+      "remote_verified": false,
+      "storage_status": "blob_created"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/B/MS-047/B-20261130T0750-coverage/MS-047-D05-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-047/diagrams/MS-047-D05-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "2684753dc2c109efdba34f8c643d549e91c7aafff316a4f0e74b7102f5894e16",
+      "after_git_blob_sha": "c6e81e19b8825b3ca693e0c97cc41190d7af7f39",
+      "bytes": 43156,
+      "remote_verified": false,
+      "storage_status": "local_only"
+    }
+  ],
+  "editorial_fragment": [
+    {
+      "diagram_id": "MS-047-D04-editorial-v1",
+      "title": "분할복무 사유의 세부 기준",
+      "subtitle": "법 제31조의3 / 시행령 제65조제1항",
+      "groups": [
+        [
+          "본인 질병치료",
+          [
+            "1개월 이상 치료 필요",
+            "중단기간은 통틀어 2년이 원칙"
+          ]
+        ],
+        [
+          "가족 간병",
+          [
+            "본인 외 생계를 같이하는 가족이 없거나",
+            "가족의 심신장애 등으로",
+            "사실상 병간호가 어려운 경우"
+          ]
+        ],
+        [
+          "재난·가사사정",
+          [
+            "풍수해로 가옥·농경지 유실, 복구 필요",
+            "생계책임자의 사망·실직 등 생계 지원",
+            "그 밖에 지방병무청장이 인정한 경우"
+          ]
+        ],
+        [
+          "한도와 기준의 구별",
+          [
+            "가족 간병·재난·가사사정 합계 6개월",
+            "기간 상한은 본법 제2항",
+            "구체적 기준·절차는 대통령령"
+          ]
+        ]
+      ],
+      "takeaway": "시행령 제65조의 지방병무청장에는 병무지청장이 포함된다.",
+      "source_line_spans": [
+        [
+          19,
+          107
+        ]
+      ]
+    },
+    {
+      "diagram_id": "MS-047-D05-editorial-v1",
+      "title": "분할복무 서류와 중단 취소",
+      "subtitle": "시행규칙 제41조의2 / 시행령 제65조제5항·제6항",
+      "groups": [
+        [
+          "신청·통지 서식",
+          [
+            "신청서: 별지 제42호서식",
+            "통지서: 별지 제43호서식"
+          ]
+        ],
+        [
+          "첨부서류 1부",
+          [
+            "1개월 이상 본인 질병치료:",
+            "병무용진단서(별지 제106호서식)",
+            "그 밖의 사유: 증명서류"
+          ]
+        ],
+        [
+          "주민등록표 등본",
+          [
+            "복무기관의 장이 행정정보 공동이용으로",
+            "등본 내용을 확인해야 함",
+            "동의하지 않으면 등본을 첨부하게 함"
+          ]
+        ],
+        [
+          "산업기능요원 편입 신청",
+          [
+            "법 제36조제5항제3호에 따른 편입원서",
+            "지방병무청장이 편입이 타당하다고 인정",
+            "복무중단 취소 후 복무기관의 장에게 통보"
+          ]
+        ]
+      ],
+      "takeaway": "만료 전 재복무 희망 시 기관장은 즉시 알리고 지방병무청장이 취소·통보한다.",
+      "source_line_spans": [
+        [
+          125,
+          135
+        ],
+        [
+          155,
+          171
+        ]
+      ]
+    }
+  ],
+  "visual_qa": {
+    "dimensions": [
+      1600,
+      1120
+    ],
+    "local_lossless_webp": true,
+    "pixel_match": true,
+    "text_width_check": "pass",
+    "contact_sheet_review": "pass at 800x560 each",
+    "remote_webp": false
+  },
+  "status": "in_progress",
+  "ready_to_integrate": false,
+  "approval": {
+    "request_id": null,
+    "additional_approval_required": false,
+    "reason": "User-approved B scope; binary delivery limitation is technical, not a request for authorization."
+  }
+}
