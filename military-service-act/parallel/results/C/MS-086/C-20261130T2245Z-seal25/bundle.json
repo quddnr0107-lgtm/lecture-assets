@@ -1,0 +1,154 @@
+{
+  "schema_version": 1,
+  "worker_id": "C",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "lecture_id": "MS-086",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_50.txt",
+  "script_git_blob_sha": "c82b9c3e4132fee9a1dcdf65def36dc6c07f636c",
+  "script_sha256": "1a7829ca2a12d014a2549a6cc592bf5cb7bf0ba89fe4dff6cf89219d34f4a19a",
+  "base_main_commit": "1d6387dc844049b30866f2df6b0c395d24795dd0",
+  "lease_token": "C-20261130T2245Z-seal25-lease-f489aa45e0b3",
+  "lease_claimed_at": "2026-11-30T22:45:59.728Z",
+  "lease_expires_at_at_seal": "2026-11-30T23:30:59.728Z",
+  "sealed_at": "2026-11-30T22:49:52.960Z",
+  "full_script_read": true,
+  "full_lecture_complete": false,
+  "coverage_evidence": {
+    "existing_diagrams": [
+      {
+        "id": "MS-086-D01-editorial-v1",
+        "svg_git_blob_sha": "6dd197132ebd3f864745ac601d86b76d37ddf0b6",
+        "webp_git_blob_sha": "176b472e4a09937a98919bf319324bc73d3e6aee"
+      },
+      {
+        "id": "MS-086-D02-editorial-v1",
+        "svg_git_blob_sha": "e7ed6c79c7056114b0853e958ec35745d83e694a",
+        "webp_git_blob_sha": "337f8abb45115834b771959fbd1c1810766e1d2f"
+      }
+    ],
+    "source_line_count": 187,
+    "mapping": [
+      {
+        "source_line_spans": [
+          [
+            159,
+            159
+          ]
+        ],
+        "covered": "D04: 입영사무소 설치 및 인계 주체"
+      }
+    ],
+    "remaining_review": "D03: 제50조제4항의 재량인 '할 수 있다' 및 하단 문구가 절차 점검에만 적용됨을 명확히 교정. 기존 D02의 전 가족 이사 특례 대상은 병무청장이 정하고 재지정은 지방병무청장이 한다는 주체를 명시.",
+    "previous_draft_path": "military-service-act/parallel/results/C/MS-086/C-20261130T2050Z-preflight23/draft.json",
+    "previous_draft_git_blob_sha": "5cdcace923c59b7460297d42d92e7eb76d93b8fc",
+    "remote_raster_receipt": "military-service-act/parallel/results/C/MS-086/C-20261130T2149Z-recover24-raster/raster-receipt.json",
+    "remote_raster_receipt_git_blob_sha": "0d9ccb6cd16d2f23f0b7d6d648c64f3bedc85968",
+    "remote_raster_commit": "f489aa45e0b32c4c5c86c28f8cdcb802c5616613",
+    "before_blob_verification": "current main directory and existing SVG matched; selected target before blobs matched"
+  },
+  "outcome": "partial_publication_ready_recovered_rasters",
+  "file_changes": [
+    {
+      "staging_path": "military-service-act/parallel/results/C/MS-086/C-20261130T2245Z-seal25/MS-086-D04-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-086/diagrams/MS-086-D04-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "fa44da0e9fc87a9fdd930aacf91cda96a719f2ed9c2bd1d803bc76be5b9c18a7",
+      "bytes": 4685,
+      "git_blob_sha": "30b17f7a6405f760720b921fcb03c2a9a808176d"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/C/MS-086/C-20261130T2245Z-seal25/MS-086-D04-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-086/diagrams/MS-086-D04-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "1ef1fa4f99dedf703ab63a61518dbac11defa243d316f8243b568ca1a89cf2c3",
+      "bytes": 43386,
+      "git_blob_sha": "b5644d38e8b3a33ce7cda7cb917487ecfe092828"
+    }
+  ],
+  "editorial_fragment": [
+    {
+      "id": "MS-086-D04-editorial-v1",
+      "lecture_id": "MS-086",
+      "title": "입영사무소 설치와 인계",
+      "subtitle": "시행령 제102조 · 제97조 준용",
+      "layout": "compare",
+      "source_keys": [
+        "병역법|본법|50"
+      ],
+      "sections": [
+        {
+          "heading": "인계 장소와 설치 주체",
+          "items": [
+            {
+              "label": "입영부대에서 인계",
+              "text": "입영부대의 장이 지방병무청장과 협의하여 인계 장소를 정하고 입영사무소 설치",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "부대 밖에서 인계",
+              "text": "해당 지방병무청장이 입영사무소 설치",
+              "ref": "제80회 강의 원고"
+            }
+          ]
+        },
+        {
+          "heading": "인계 시간과 절차",
+          "items": [
+            {
+              "label": "결정 주체",
+              "text": "병무청장",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "협의 상대",
+              "text": "각 군 참모총장",
+              "ref": "제80회 강의 원고"
+            }
+          ]
+        }
+      ],
+      "takeaway": "훈련소집 입영사무에는 병력동원소집의 규정을 준용한다.",
+      "script_line_spans": [
+        [
+          159,
+          159
+        ]
+      ],
+      "content_authority": "existing_exam80_lecture_script"
+    }
+  ],
+  "visual_qa": {
+    "status": "pass",
+    "method": "Actual returned WebP and existing WebPs individually viewed; independent SHA-256, byte lengths, VP8L dimensions verified for returned pair; receipt decoded pixel match confirmed.",
+    "pages": [
+      {
+        "id": "MS-086-D04-editorial-v1",
+        "artifacts": {
+          "svg": {
+            "sha256": "fa44da0e9fc87a9fdd930aacf91cda96a719f2ed9c2bd1d803bc76be5b9c18a7",
+            "git_blob_sha": "30b17f7a6405f760720b921fcb03c2a9a808176d",
+            "bytes": 4685,
+            "source_path": "military-service-act/parallel/results/C/MS-086/C-20261130T2149Z-recover24-raster/MS-086-D04-editorial-v1.svg"
+          },
+          "webp": {
+            "sha256": "1ef1fa4f99dedf703ab63a61518dbac11defa243d316f8243b568ca1a89cf2c3",
+            "git_blob_sha": "b5644d38e8b3a33ce7cda7cb917487ecfe092828",
+            "bytes": 43386,
+            "source_path": "military-service-act/parallel/results/C/MS-086/C-20261130T2149Z-recover24-raster/MS-086-D04-editorial-v1.webp"
+          }
+        },
+        "source_line_spans": [
+          [
+            159,
+            159
+          ]
+        ],
+        "rendered_visual": "pass: no clipping, overlap or broken Korean; readable layout"
+      }
+    ]
+  },
+  "ready_to_integrate": true
+}
