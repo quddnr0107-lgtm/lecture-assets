@@ -1,0 +1,117 @@
+{
+  "schema_version": 1,
+  "worker_id": "D",
+  "bundle_commit": "cebc2fd4c470ac7b0278a96aa2dba219d1ccf1ec",
+  "bundle_path": "military-service-act/parallel/results/D/MS-161/D-20261130T1548Z-seal16/bundle.json",
+  "bundle_sha256": "5ee51fba53bc05d6f0a01f925b880e1da00954c598187b0188a7873f045b6e15",
+  "lecture_id": "MS-161",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_93.txt",
+  "script_git_blob_sha": "9f8b8ea18ae6082642f17674e6b16f46d2a3dbf8",
+  "full_script_read": true,
+  "coverage_evidence": [
+    {
+      "source_lines": [
+        [
+          19,
+          43
+        ],
+        [
+          53,
+          67
+        ]
+      ],
+      "topic": "고용금지와 복학·복직의 연결",
+      "diagram_id": "MS-161-D02-editorial-v1"
+    },
+    {
+      "source_lines": [
+        [
+          73,
+          89
+        ],
+        [
+          93,
+          119
+        ]
+      ],
+      "topic": "점검 불참과 불리한 처우",
+      "diagram_id": "MS-161-D03-editorial-v1"
+    }
+  ],
+  "visual_qa": {
+    "status": "pass",
+    "dimensions": [
+      1600,
+      1120
+    ],
+    "webp_lossless": true,
+    "webp_pixel_equal": true,
+    "remote_file_hashes_verified": true,
+    "fresh_visual_inspection": true,
+    "inspection": "원격 WebP 실제 이미지 개별 육안 검토 통과. SHA-256, VP8L 헤더, 크기, main before blob 독립 대조 완료. 원격 렌더 결과의 PNG 대비 픽셀 일치 기록 재확인. 기존 도식의 보존 부분 원고 대응 재확인.",
+    "per_diagram": [
+      {
+        "diagram_id": "MS-161-D02-editorial-v1",
+        "actual_remote_visual_review": "pass",
+        "same_as_previous_local_bytes": true,
+        "decoded_pixel_match_to_renderer_png": true
+      },
+      {
+        "diagram_id": "MS-161-D03-editorial-v1",
+        "actual_remote_visual_review": "pass",
+        "same_as_previous_local_bytes": true,
+        "decoded_pixel_match_to_renderer_png": true
+      }
+    ]
+  },
+  "file_changes": [
+    {
+      "staging_path": "military-service-act/parallel/results/D/MS-161/D-20261130T1548Z-seal16/MS-161-D02-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-161/diagrams/MS-161-D02-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "218766580544baf580a315cb71982b38956a91193c66bee057dd69338a6b2af8",
+      "after_git_blob_sha": "d484a57541505ae62392f1b7ac3bfe5f1c7fae12",
+      "bytes": 4572,
+      "diagram_id": "MS-161-D02-editorial-v1"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/D/MS-161/D-20261130T1548Z-seal16/MS-161-D02-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-161/diagrams/MS-161-D02-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "23134c857a2f0b6fe74e30c4fb11d224234062960889eab6855bdd005d615a4a",
+      "after_git_blob_sha": "020bd7a9cac8c83a1bb0919477de08b188aef9a1",
+      "bytes": 41144,
+      "diagram_id": "MS-161-D02-editorial-v1"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/D/MS-161/D-20261130T1548Z-seal16/MS-161-D03-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-161/diagrams/MS-161-D03-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "779575c6e48a24a8f475824af22eee747d03bdaedfe45e81087a84e7e426941f",
+      "after_git_blob_sha": "79bac5f7a0a37b286c3f9b470a5c358e5f78c6b6",
+      "bytes": 4746,
+      "diagram_id": "MS-161-D03-editorial-v1"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/D/MS-161/D-20261130T1548Z-seal16/MS-161-D03-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-161/diagrams/MS-161-D03-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "950469ca6dc644127aacbb06d5f71cdfa788b54d1f0cebd0e205cbfa7e4c8b2a",
+      "after_git_blob_sha": "3752748c1d17c99e30fae98d440b8bbb8147d4ba",
+      "bytes": 44518,
+      "diagram_id": "MS-161-D03-editorial-v1"
+    }
+  ],
+  "outcome": "added_missing",
+  "state": "published_readback_pending",
+  "base_main_commit": "e7a9485238314f47e775a7dfb1213d7b2c717620",
+  "integrator_verified_source_lines": 143,
+  "integrator_verified_artifact_sha256": true,
+  "full_lecture_complete_candidate": true,
+  "integrator_coverage_conclusion": "기존 D01의 각 항 벌칙과 신규 D02·D03의 의무 인용조문·점검 단서·불리한 처우 한정 범위가 원고의 주요 비교·수치·조건을 보완.",
+  "remaining": []
+}
