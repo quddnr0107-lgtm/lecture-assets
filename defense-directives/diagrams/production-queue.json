@@ -66,20 +66,7 @@
     ]
   },
   "state": {
-    "active_run": {
-      "id": "dr-20261130-1529-bc-render",
-      "status": "running",
-      "started_at": "2026-11-30T15:29:00+09:00",
-      "lease_expires_at": "2026-11-30T17:29:00+09:00",
-      "lesson_ids": [
-        "DR-058"
-      ],
-      "diagram_ids": [
-        "DR-058-D05",
-        "DR-058-D07"
-      ],
-      "worker_slots_used": 0
-    },
+    "active_run": null,
     "last_successful_run": {
       "id": "dr-20261130-1424-bc-finalqa",
       "status": "visual_checkpoint_completed_with_followup",
@@ -104,7 +91,7 @@
     "coverage_reviews_queued": 5,
     "coverage_reviews_completed": 73,
     "confirmed_production_jobs": 271,
-    "diagrams_added_after_baseline": 100,
+    "diagrams_added_after_baseline": 101,
     "diagrams_revised_after_baseline": 163,
     "script_bindings_verified": 78,
     "last_correction": {
@@ -119,7 +106,7 @@
       "visual_review": "3 rendered PNGs visually checked: no clipping or overlap"
     },
     "production_jobs_queued": 0,
-    "production_jobs_qa": 1,
+    "production_jobs_qa": 3,
     "production_jobs_completed": 271,
     "production_jobs_running": 2,
     "full_audit": {
@@ -2747,14 +2734,15 @@
       "title": "예비군 교육훈련 훈령 제14조, 지역예비군훈련",
       "priority": 48,
       "status": "queued",
-      "existing_diagram_count": 6,
+      "existing_diagram_count": 7,
       "existing_diagram_ids": [
         "DR-058-D01",
         "DR-058-D02",
         "DR-058-D03",
         "DR-058-D04",
         "DR-058-D05",
-        "DR-058-D06"
+        "DR-058-D06",
+        "DR-058-D07"
       ],
       "article_keys": [
         "2-14"
@@ -20078,10 +20066,30 @@
           ]
         }
       ],
-      "status": "running",
-      "claimed_by": "dr-20261130-1529-bc-render",
-      "claimed_at": "2026-11-30T15:29:00+09:00",
-      "lease_expires_at": "2026-11-30T17:29:00+09:00"
+      "status": "qa",
+      "claimed_by": null,
+      "claimed_at": null,
+      "lease_expires_at": null,
+      "outputs": [
+        {
+          "path": "defense-directives/lesson-058/diagrams/DR-058-D05-editorial-v1.svg",
+          "bytes": 6146,
+          "sha256": "69f22ed7484ac07cf2b0be232cdd26b39fbbf73614f9e8e0406f93c500faa903"
+        },
+        {
+          "path": "defense-directives/lesson-058/diagrams/DR-058-D05-editorial-v1.png",
+          "bytes": 156381,
+          "sha256": "318945f3333032e2795fc884b5ecdaf930f46e370fdf64b2931d1efcead0f1b9"
+        },
+        {
+          "path": "defense-directives/lesson-058/diagrams/DR-058-D05-editorial-v1.webp",
+          "bytes": 48838,
+          "sha256": "ddb6e1e9002f75ae5c8568610be00031cb2b2c57b93467aa482902d9a63bf9d0"
+        }
+      ],
+      "layout_errors": [],
+      "png_webp_pixel_equal": true,
+      "visual_review": "pending"
     },
     {
       "id": "DR-058-D07-parallel-1529-c",
@@ -20106,10 +20114,30 @@
           ]
         }
       ],
-      "status": "running",
-      "claimed_by": "dr-20261130-1529-bc-render",
-      "claimed_at": "2026-11-30T15:29:00+09:00",
-      "lease_expires_at": "2026-11-30T17:29:00+09:00"
+      "status": "qa",
+      "claimed_by": null,
+      "claimed_at": null,
+      "lease_expires_at": null,
+      "outputs": [
+        {
+          "path": "defense-directives/lesson-058/diagrams/DR-058-D07-editorial-v1.svg",
+          "bytes": 6294,
+          "sha256": "ca66f894b0735ba1bf6169985aac19a2b038e4fbf6e26981bef2798367c81f48"
+        },
+        {
+          "path": "defense-directives/lesson-058/diagrams/DR-058-D07-editorial-v1.png",
+          "bytes": 167086,
+          "sha256": "bc17ec4480b5cb9c2664dd78c47f1b467814101f3e9363535aa9217011198b05"
+        },
+        {
+          "path": "defense-directives/lesson-058/diagrams/DR-058-D07-editorial-v1.webp",
+          "bytes": 50456,
+          "sha256": "f9df6272af0525411e0d30c4640c83cef4711db9e3ff8ebd03de4500f932e6bd"
+        }
+      ],
+      "layout_errors": [],
+      "png_webp_pixel_equal": true,
+      "visual_review": "pending"
     }
   ],
   "runs": [
@@ -22099,6 +22127,17 @@
       "remaining_reviews": 5,
       "review_record": "defense-directives/diagrams/reviews/dr-20261130-1424-bc-finalqa.json",
       "worker_slots_used": 0
+    },
+    {
+      "id": "dr-20261130-1529-bc-render",
+      "status": "rendered_pending_visual_qa",
+      "new_diagrams": 1,
+      "revised_diagrams": 1,
+      "completed_reviews": 0,
+      "diagram_ids": [
+        "DR-058-D05",
+        "DR-058-D07"
+      ]
     }
   ],
   "exam": {

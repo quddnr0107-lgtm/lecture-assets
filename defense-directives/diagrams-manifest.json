@@ -17,7 +17,7 @@
   "coverage": {
     "expected_lessons": 78,
     "included_lessons": 78,
-    "diagrams": 290,
+    "diagrams": 291,
     "missing_lessons": []
   },
   "law_versions": [
@@ -767,14 +767,15 @@
     {
       "id": "DR-058",
       "title": "예비군 교육훈련 훈령 제14조, 지역예비군훈련",
-      "diagram_count": 6,
+      "diagram_count": 7,
       "diagram_ids": [
         "DR-058-D01",
         "DR-058-D02",
         "DR-058-D03",
         "DR-058-D04",
         "DR-058-D05",
-        "DR-058-D06"
+        "DR-058-D06",
+        "DR-058-D07"
       ],
       "path": "defense-directives/lesson-058/diagrams/",
       "script_ref": "DR-058"
@@ -10583,25 +10584,25 @@
       "source_url": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000286712#J14-0:0",
       "source_version": "국방부훈령 제3216호",
       "effective_date": "2026-10-14",
-      "note": "",
+      "note": "불시훈련 실시 자체는 재량 사항이다.",
       "width": 1600,
       "height": 1120,
       "body_font_size": 36,
       "files": {
         "svg": {
           "path": "defense-directives/lesson-058/diagrams/DR-058-D05-editorial-v1.svg",
-          "bytes": 5757,
-          "sha256": "3e9ac08391f3ebdd154ddff786c0a0f25096cbb359cec7dd2abe7136903a6e7e"
+          "bytes": 6146,
+          "sha256": "69f22ed7484ac07cf2b0be232cdd26b39fbbf73614f9e8e0406f93c500faa903"
         },
         "png": {
           "path": "defense-directives/lesson-058/diagrams/DR-058-D05-editorial-v1.png",
-          "bytes": 144862,
-          "sha256": "6f71862920110a183ee7abf61a11b5857b57bccdccbcdbeac094566defc5c181"
+          "bytes": 156381,
+          "sha256": "318945f3333032e2795fc884b5ecdaf930f46e370fdf64b2931d1efcead0f1b9"
         },
         "webp": {
           "path": "defense-directives/lesson-058/diagrams/DR-058-D05-editorial-v1.webp",
-          "bytes": 43746,
-          "sha256": "302388234dbc13c75538e721c21e3f637837d515c620ea89233469186f3e15eb"
+          "bytes": 48838,
+          "sha256": "ddb6e1e9002f75ae5c8568610be00031cb2b2c57b93467aa482902d9a63bf9d0"
         }
       },
       "script_ref": "DR-058",
@@ -10666,6 +10667,51 @@
           181,
           186,
           187
+        ]
+      }
+    },
+    {
+      "id": "DR-058-D07",
+      "lecture_id": "DR-058",
+      "lesson_number": 58,
+      "title": "작전통제부대장 통제훈련",
+      "article": "교육훈련 훈령 제14조",
+      "article_key": "2-14",
+      "source_clauses": [
+        "제2호다목"
+      ],
+      "source_url": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000286712#J14-0:0",
+      "source_version": "국방부훈령 제3216호",
+      "effective_date": "2026-10-14",
+      "note": "일반 작계훈련의 장소 원칙과 구분한다.",
+      "width": 1600,
+      "height": 1120,
+      "body_font_size": 33,
+      "files": {
+        "svg": {
+          "path": "defense-directives/lesson-058/diagrams/DR-058-D07-editorial-v1.svg",
+          "bytes": 6294,
+          "sha256": "ca66f894b0735ba1bf6169985aac19a2b038e4fbf6e26981bef2798367c81f48"
+        },
+        "png": {
+          "path": "defense-directives/lesson-058/diagrams/DR-058-D07-editorial-v1.png",
+          "bytes": 167086,
+          "sha256": "bc17ec4480b5cb9c2664dd78c47f1b467814101f3e9363535aa9217011198b05"
+        },
+        "webp": {
+          "path": "defense-directives/lesson-058/diagrams/DR-058-D07-editorial-v1.webp",
+          "bytes": 50456,
+          "sha256": "f9df6272af0525411e0d30c4640c83cef4711db9e3ff8ebd03de4500f932e6bd"
+        }
+      },
+      "script_ref": "DR-058",
+      "script_evidence": {
+        "source_git_blob": "ed736f79b3265ee998f543622d310d467876b545",
+        "source_sha256": "182a21b7ac545d1ae91da0c880653391950036b8677ec8d6793278a7bf6a21c9",
+        "lines": [
+          91,
+          93,
+          95
         ]
       }
     },
