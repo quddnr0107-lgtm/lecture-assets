@@ -3,11 +3,11 @@
   "worker_id": "C",
   "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
   "status": "active",
-  "owner_run_id": "C-20261130T1349Z-transport16",
-  "lease_token": "C-20261130T1349Z-transport16-lease-5f6c2d91",
-  "claimed_at": "2026-11-30T13:51:52.565Z",
-  "heartbeat_at": "2026-11-30T13:51:52.565Z",
-  "expires_at": "2026-11-30T14:36:52.565Z",
+  "owner_run_id": "C-20261130T1451Z-transport17",
+  "lease_token": "C-20261130T1451Z-transport17-lease-o7wxufl5pq9",
+  "claimed_at": "2026-11-30T14:51:39.367Z",
+  "heartbeat_at": "2026-11-30T14:51:39.367Z",
+  "expires_at": "2026-11-30T15:36:39.367Z",
   "claimed_lecture_ids": [
     "MS-098",
     "MS-103",
@@ -297,7 +297,7 @@
     }
   ],
   "last_run_summary": {
-    "run_id": "C-20261130T1349Z-transport16",
+    "run_id": "C-20261130T1451Z-transport17",
     "main_completed": 3,
     "overall_main_completed": 28,
     "new_svg_remote_verified": 0,
@@ -314,7 +314,7 @@
       "MS-122"
     ],
     "handoff_to": "A",
-    "handoff_reason": "A retry workflow 46431671514 succeeded; C official dispatch registered against live lease; A must fill branch_head with current C HEAD and serialize with D request. Preserve C branch while transport runs; no completion before receipt and seal.",
+    "handoff_reason": "Previous C request C-20261130T1349Z-transport16 expired without dispatch; latest Actions run 46431671514 succeeded for A, no C receipt in all four checkpoint directories. 885 source lines, 17 SVG blob identities, 34 target paths checked against pinned heads; no conflicts. A should dispatch this fresh request while lease valid, serializing with B/D; if timing mismatch persists, A should coordinate an earlier dispatch within the existing 45-minute lease rather than repeatedly expiring C requests.",
     "approval_status": "Existing approval reused; no additional authorization observed.",
     "renderer_git_blob_sha": "b78e5631c68dbdadbacbe606ec12cc0e7e83d90f",
     "renderer_fixed_owner_extension_confirmed": true,
@@ -322,9 +322,14 @@
     "new_dispatch_pages": 17,
     "previous_dispatch_inputs": 4,
     "previous_dispatch_pages": 17,
-    "active_shared_request": "A-20261130T1245Z-owner-transport",
+    "active_shared_request": "A-20261130T1344Z-raster-retry",
     "actual_C_remote_raster_started": false,
-    "pinned_source_revalidated": true
+    "pinned_source_revalidated": true,
+    "observed_previous_request_expired": true,
+    "verified_svg_count": 17,
+    "verified_target_path_count": 34,
+    "source_lines": 885,
+    "verified_main_head": "682048e83745dfbf0b51446b5f48fba9dfad20c6"
   },
   "raster_recovery_request_refs": [
     {
@@ -423,16 +428,16 @@
         "pages": 13
       }
     ],
-    "observed_shared_request": "A-20261130T1245Z-owner-transport",
+    "observed_shared_request": "A-20261130T1344Z-raster-retry",
     "requires_fresh_C_lease_and_A_main_dispatch": true,
     "ready_to_integrate": false
   },
   "raster_dispatch_request": {
     "schema_version": 1,
-    "request_id": "C-20261130T1349Z-transport16",
+    "request_id": "C-20261130T1451Z-transport17",
     "worker_id": "C",
     "branch": "work/ms-exam80-c-20261129",
-    "lease_token": "C-20261130T1349Z-transport16-lease-5f6c2d91",
+    "lease_token": "C-20261130T1451Z-transport17-lease-o7wxufl5pq9",
     "epoch": "exam80-ms-parallel-v1-20261129",
     "generation": 2,
     "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
