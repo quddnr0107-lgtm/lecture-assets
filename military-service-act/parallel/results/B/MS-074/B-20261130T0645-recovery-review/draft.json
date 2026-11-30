@@ -1,0 +1,323 @@
+{
+  "schema_version": 1,
+  "worker_id": "B",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "lecture_id": "MS-074",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_38의2.txt",
+  "script_git_blob_sha": "e187923b26cdc05658b78401420201ec92ff3c9b",
+  "base_main_commit": "eadbc94fb89489affb5bb08a285dfffb6bf9cb52",
+  "lease_token": "B-20261130T0645-recovery-review-mx2wnfyv",
+  "lease_claimed_at": "2026-11-30T06:46:41.047Z",
+  "checkpoint_at": "2026-11-30T06:55:01.472Z",
+  "full_script_read": true,
+  "coverage_evidence": {
+    "script_line_count": 113,
+    "existing_assets_reused": [
+      "MS-074-D01-editorial-v1"
+    ],
+    "existing_svg_git_blob_sha": "8a4cf3a4b21e03464411e49fdfc12baad42fe429",
+    "existing_webp_git_blob_sha": "c1ef702b6aec110011c2cf2eb99a9f00ddd4eab0",
+    "existing_source_line_spans": [
+      [
+        17,
+        35
+      ],
+      [
+        43,
+        53
+      ]
+    ],
+    "new_source_line_spans": [
+      [
+        43,
+        69
+      ],
+      [
+        73,
+        87
+      ],
+      [
+        91,
+        95
+      ]
+    ],
+    "remaining": "제82조 제3항 복무기록표 세부 기재 항목과 농어업 분야 점검 항목의 추가 정밀 대조 필요.",
+    "full_lecture_complete": false
+  },
+  "outcome": "in_progress",
+  "ready_to_integrate": false,
+  "full_lecture_complete": false,
+  "file_changes": [
+    {
+      "staging_path": "military-service-act/parallel/results/B/MS-074/B-20261130T0645-recovery-review/MS-074-D02-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-074/diagrams/MS-074-D02-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "b6d479babc83d875d0c74bfa32a44b804f658d502b31f57c83e9a16f5bd6371a",
+      "bytes": 2649,
+      "git_blob_sha": "4a2f2c91807900da99f39ea32d8b49a377d3275e"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/B/MS-074/B-20261130T0645-recovery-review/MS-074-D03-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-074/diagrams/MS-074-D03-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "e710ea8b3bb68509e8ed942a4b53767b9c0b4ad47939036c1e5c2994c60245c5",
+      "bytes": 2838,
+      "git_blob_sha": "c82a5746890a6e2e6d2e3ec9e2746de8fe082751"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/B/MS-074/B-20261130T0645-recovery-review/MS-074-D04-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-074/diagrams/MS-074-D04-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "1b30f81de8be59ad81b9359c09e2dfa3b43dce1a1c7871ee83936c5843214f4b",
+      "bytes": 2813,
+      "git_blob_sha": "3fb03656a551482d42f96b1f64773516d0a30f08"
+    }
+  ],
+  "pending_binaries": [
+    {
+      "target_path": "military-service-act/lesson-074/diagrams/MS-074-D02-editorial-v1.webp",
+      "staging_path": "military-service-act/parallel/results/B/MS-074/B-20261130T0645-recovery-review/MS-074-D02-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "expected_sha256": "f962cb31ab37d4813869de7f423b126d6987cc2cca435bdf14b5244a5ec1055a",
+      "expected_git_blob_sha": "9a3222f5548d89288b76ce30489ebc9d01670c37",
+      "bytes": 33306,
+      "local_render_exists": true,
+      "remote_uploaded": false
+    },
+    {
+      "target_path": "military-service-act/lesson-074/diagrams/MS-074-D03-editorial-v1.webp",
+      "staging_path": "military-service-act/parallel/results/B/MS-074/B-20261130T0645-recovery-review/MS-074-D03-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "expected_sha256": "f821c4471c9813718f1c4e71ff879586d5f7acf3b762c750f75e89a912f33818",
+      "expected_git_blob_sha": "03eccf6bf5c7879736f9b2077b3ef0684a70b4d3",
+      "bytes": 31716,
+      "local_render_exists": true,
+      "remote_uploaded": false
+    },
+    {
+      "target_path": "military-service-act/lesson-074/diagrams/MS-074-D04-editorial-v1.webp",
+      "staging_path": "military-service-act/parallel/results/B/MS-074/B-20261130T0645-recovery-review/MS-074-D04-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "expected_sha256": "5adb0dd44057f24d6b53d694d8c4ba685776f5ec8c689606478157b84739ffcc",
+      "expected_git_blob_sha": "e3b21b36b18154345e718603a9e034f79abbed5e",
+      "bytes": 30274,
+      "local_render_exists": true,
+      "remote_uploaded": false
+    }
+  ],
+  "editorial_fragment": [
+    {
+      "diagram_id": "MS-074-D02-editorial-v1",
+      "operation": "insert",
+      "content": {
+        "lecture_id": "MS-074",
+        "title": "편입·전직 제한 확인 절차",
+        "subtitle": "시행령 제81조의2",
+        "layout": "compare",
+        "sections": [
+          {
+            "heading": "업체의 1차 확인",
+            "items": [
+              {
+                "label": "",
+                "text": "편입원서·전직 신청 접수/업체장이 4촌 이내 혈족 확인",
+                "ref": "시행령 제81조의2"
+              },
+              {
+                "label": "",
+                "text": "제한대상자가 아닌 사람만/관할 지방병무청장에게 신청",
+                "ref": "시행령 제81조의2"
+              }
+            ]
+          },
+          {
+            "heading": "지방병무청장의 2차 확인",
+            "items": [
+              {
+                "label": "",
+                "text": "필요 시 가족관계 증명서 등/서류·의견진술 요구 가능/업체장은 요구에 따라야 함",
+                "ref": "시행령 제81조의2"
+              },
+              {
+                "label": "",
+                "text": "법인 등기사항증명서는/행정정보 공동이용으로 확인",
+                "ref": "시행령 제81조의2"
+              }
+            ]
+          }
+        ],
+        "takeaway": "서류 제출·관리, 의견진술 시기·방법: 병무청장이 정하여 고시",
+        "source_keys": [],
+        "content_authority": "existing_exam80_lecture_script",
+        "script_line_spans": [
+          [
+            43,
+            69
+          ]
+        ]
+      }
+    },
+    {
+      "diagram_id": "MS-074-D03-editorial-v1",
+      "operation": "insert",
+      "content": {
+        "lecture_id": "MS-074",
+        "title": "자원관리와 농어업 점검",
+        "subtitle": "시행령 제82조",
+        "layout": "compare",
+        "sections": [
+          {
+            "heading": "병적과 복무의 관리",
+            "items": [
+              {
+                "label": "",
+                "text": "관할 지방병무청장/명부·병적기록표 관리",
+                "ref": "시행령 제82조"
+              },
+              {
+                "label": "",
+                "text": "업체장 또는 관할 시·도지사/후계농어업경영인은 시·도지사/명부·복무기록표 관리/수산·해운은 항만 지사 단위 가능",
+                "ref": "시행령 제82조"
+              }
+            ]
+          },
+          {
+            "heading": "농어업 분야 점검",
+            "items": [
+              {
+                "label": "",
+                "text": "관할 지방자치단체의 장/매월 1회 이상 점검",
+                "ref": "시행령 제82조"
+              },
+              {
+                "label": "",
+                "text": "후계농어업경영인: 분야·자격·장소/농기계 운전·수리: 재직·분야·자격/조업·명칭·소재지·관리 여부",
+                "ref": "시행령 제82조"
+              }
+            ]
+          }
+        ],
+        "takeaway": "분기 말일 기준 → 다음 달 15일까지 관할 지방병무청장 통보",
+        "source_keys": [],
+        "content_authority": "existing_exam80_lecture_script",
+        "script_line_spans": [
+          [
+            73,
+            87
+          ]
+        ]
+      }
+    },
+    {
+      "diagram_id": "MS-074-D04-editorial-v1",
+      "operation": "insert",
+      "content": {
+        "lecture_id": "MS-074",
+        "title": "산업기능요원 의무복무 예외",
+        "subtitle": "시행령 제86조",
+        "layout": "compare",
+        "sections": [
+          {
+            "heading": "기능특기자",
+            "items": [
+              {
+                "label": "",
+                "text": "병역지정업체를 옮겨 복무 가능/편입 당시 기능 분야 개별복무 가능/비지정업체에서의 복무도 포함",
+                "ref": "시행령 제86조"
+              },
+              {
+                "label": "",
+                "text": "개별복무 중 신상변동 발생 시/본인이 14일 이내 신고/편입 당시 관할 지방병무청장",
+                "ref": "시행령 제86조"
+              }
+            ]
+          },
+          {
+            "heading": "농한기 복무 특례",
+            "items": [
+              {
+                "label": "",
+                "text": "후계농어업경영인/농외 소득사업에 복무 가능",
+                "ref": "시행령 제86조"
+              },
+              {
+                "label": "",
+                "text": "농업회사법인 농기계운전요원/법인의 설립목적 범위 내/다른 사업에 복무 가능",
+                "ref": "시행령 제86조"
+              }
+            ]
+          }
+        ],
+        "takeaway": "농한기에 한정하며 해당 분야 복무로 인정",
+        "source_keys": [],
+        "content_authority": "existing_exam80_lecture_script",
+        "script_line_spans": [
+          [
+            91,
+            95
+          ]
+        ]
+      }
+    }
+  ],
+  "visual_qa": [
+    {
+      "diagram_id": "MS-074-D02-editorial-v1",
+      "visual_review": "pass_local",
+      "dimensions": [
+        1600,
+        1120
+      ],
+      "lossless": true,
+      "pixel_match_svg_raster": true,
+      "text_clipping": false,
+      "overlap": false,
+      "korean_word_split": false,
+      "review_preview_size": [
+        640,
+        448
+      ],
+      "remote_webp_verified": false
+    },
+    {
+      "diagram_id": "MS-074-D03-editorial-v1",
+      "visual_review": "pass_local",
+      "dimensions": [
+        1600,
+        1120
+      ],
+      "lossless": true,
+      "pixel_match_svg_raster": true,
+      "text_clipping": false,
+      "overlap": false,
+      "korean_word_split": false,
+      "review_preview_size": [
+        640,
+        448
+      ],
+      "remote_webp_verified": false
+    },
+    {
+      "diagram_id": "MS-074-D04-editorial-v1",
+      "visual_review": "pass_local",
+      "dimensions": [
+        1600,
+        1120
+      ],
+      "lossless": true,
+      "pixel_match_svg_raster": true,
+      "text_clipping": false,
+      "overlap": false,
+      "korean_word_split": false,
+      "review_preview_size": [
+        640,
+        448
+      ],
+      "remote_webp_verified": false
+    }
+  ],
+  "notes": "원고 전문 및 고정 blob 대조. 로컬 렌더 및 픽셀 일치 확인. WebP 전송 및 추가 정밀 검수 전 미봉인."
+}

@@ -1,0 +1,414 @@
+{
+  "schema_version": 1,
+  "worker_id": "B",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "lecture_id": "MS-076",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_40.txt",
+  "script_git_blob_sha": "73c49441f9de7965f2b5438982ca097e8eea4b73",
+  "base_main_commit": "eadbc94fb89489affb5bb08a285dfffb6bf9cb52",
+  "lease_token": "B-20261130T0645-recovery-review-mx2wnfyv",
+  "lease_claimed_at": "2026-11-30T06:46:41.047Z",
+  "checkpoint_at": "2026-11-30T06:55:01.472Z",
+  "full_script_read": true,
+  "coverage_evidence": {
+    "script_line_count": 171,
+    "existing_assets_reused": [
+      "MS-076-D01-editorial-v1"
+    ],
+    "existing_svg_git_blob_sha": "d8e3a2a8230d2f2a15503702732f0c1ff2fd28e4",
+    "existing_webp_git_blob_sha": "42281d6569a8c22b4b9a0a8944cc293988ccd4dc",
+    "existing_source_line_spans": [
+      [
+        17,
+        35
+      ],
+      [
+        39,
+        69
+      ]
+    ],
+    "new_source_line_spans": [
+      [
+        17,
+        55
+      ],
+      [
+        75,
+        111
+      ],
+      [
+        75,
+        125
+      ],
+      [
+        129,
+        149
+      ]
+    ],
+    "remaining": "시행령 제91조 제1항 통보 주체 중 통합특별시장 표기와 제6호의 공업 분야 제조업체 조건 등 정밀 대조 필요.",
+    "full_lecture_complete": false
+  },
+  "outcome": "in_progress",
+  "ready_to_integrate": false,
+  "full_lecture_complete": false,
+  "file_changes": [
+    {
+      "staging_path": "military-service-act/parallel/results/B/MS-076/B-20261130T0645-recovery-review/MS-076-D02-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-076/diagrams/MS-076-D02-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "cc6158fba7e033c27e4e72b2f300eb145fcbc30b40857c537c0bbb22705e65dd",
+      "bytes": 2603,
+      "git_blob_sha": "f905dd72a2f0c7bd2842e99ddafd5e63ca83675d"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/B/MS-076/B-20261130T0645-recovery-review/MS-076-D03-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-076/diagrams/MS-076-D03-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "601d49699f49eedebd7e4b71ca551ea3812907d608a3363f11a296b0bb264bca",
+      "bytes": 3099,
+      "git_blob_sha": "f783afbb01c85a5254ac4a157e6e3b4e66a148b3"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/B/MS-076/B-20261130T0645-recovery-review/MS-076-D04-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-076/diagrams/MS-076-D04-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "be835de009f1292b7dbd718a8a6a8755b6ee4ea73619b22cf41dabeee823616c",
+      "bytes": 2969,
+      "git_blob_sha": "806695eee1cf7759472ad6251b9a77db03186adb"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/B/MS-076/B-20261130T0645-recovery-review/MS-076-D05-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-076/diagrams/MS-076-D05-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "31d5ff89043d2542679162e079b706f9211d1b72fd497facae0077f73e575d7a",
+      "bytes": 2974,
+      "git_blob_sha": "ec013e3e3f4b72a07f1c5c78f8321cb9f44520ea"
+    }
+  ],
+  "pending_binaries": [
+    {
+      "target_path": "military-service-act/lesson-076/diagrams/MS-076-D02-editorial-v1.webp",
+      "staging_path": "military-service-act/parallel/results/B/MS-076/B-20261130T0645-recovery-review/MS-076-D02-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "expected_sha256": "314199291926104cc19f9fc3b8986484b795e2157b9d47a79afe3ba8ec415041",
+      "expected_git_blob_sha": "27ce13604f08a24aa31b24e12bff6f1dfb1c65fe",
+      "bytes": 28462,
+      "local_render_exists": true,
+      "remote_uploaded": false
+    },
+    {
+      "target_path": "military-service-act/lesson-076/diagrams/MS-076-D03-editorial-v1.webp",
+      "staging_path": "military-service-act/parallel/results/B/MS-076/B-20261130T0645-recovery-review/MS-076-D03-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "expected_sha256": "2cd4f781be7db04eca1fb8997e0a5f7186071f595bf55aecb4d810f5a92ac61a",
+      "expected_git_blob_sha": "5c34d649f4113660a4d0440fa8dafbcb3a1b80d4",
+      "bytes": 38420,
+      "local_render_exists": true,
+      "remote_uploaded": false
+    },
+    {
+      "target_path": "military-service-act/lesson-076/diagrams/MS-076-D04-editorial-v1.webp",
+      "staging_path": "military-service-act/parallel/results/B/MS-076/B-20261130T0645-recovery-review/MS-076-D04-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "expected_sha256": "31cdc594bf954fa05eef38fe6fa95ba7678dbedbf3aa9920820e2645b2171613",
+      "expected_git_blob_sha": "f69983be8586011e3f08d2ff51d8f3fdac7cf8b4",
+      "bytes": 33594,
+      "local_render_exists": true,
+      "remote_uploaded": false
+    },
+    {
+      "target_path": "military-service-act/lesson-076/diagrams/MS-076-D05-editorial-v1.webp",
+      "staging_path": "military-service-act/parallel/results/B/MS-076/B-20261130T0645-recovery-review/MS-076-D05-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "expected_sha256": "2956fe031f7da7db155a1fe59009f0b85a8e9e707c8c8142ef339f959796c3fd",
+      "expected_git_blob_sha": "1a638b878cb7b5247e2199ba8ec4dbbc7e998a4d",
+      "bytes": 35866,
+      "local_render_exists": true,
+      "remote_uploaded": false
+    }
+  ],
+  "editorial_fragment": [
+    {
+      "diagram_id": "MS-076-D02-editorial-v1",
+      "operation": "insert",
+      "content": {
+        "lecture_id": "MS-076",
+        "title": "신상변동 통보의 주체와 기준",
+        "subtitle": "법 제40조",
+        "layout": "compare",
+        "sections": [
+          {
+            "heading": "누가 통보하나",
+            "items": [
+              {
+                "label": "",
+                "text": "병역지정업체의 장/인사관리 담당자 포함",
+                "ref": "법 제40조"
+              },
+              {
+                "label": "",
+                "text": "후계농어업경영인에 한하여/특별시장·광역시장·특별자치시장/도지사·특별자치도지사",
+                "ref": "법 제40조"
+              }
+            ]
+          },
+          {
+            "heading": "어떤 기준을 적용하나",
+            "items": [
+              {
+                "label": "",
+                "text": "법정 전직을 한 경우/옮긴 후 업체의 해당 분야 기준",
+                "ref": "법 제40조"
+              },
+              {
+                "label": "",
+                "text": "기술자격·면허 취소 또는 정지/후계농어업경영인 자격 상실",
+                "ref": "법 제40조"
+              }
+            ]
+          }
+        ],
+        "takeaway": "14일 이내 관할 지방병무청장에게 통보",
+        "source_keys": [],
+        "content_authority": "existing_exam80_lecture_script",
+        "script_line_spans": [
+          [
+            17,
+            55
+          ]
+        ]
+      }
+    },
+    {
+      "diagram_id": "MS-076-D03-editorial-v1",
+      "operation": "insert",
+      "content": {
+        "lecture_id": "MS-076",
+        "title": "시행령이 추가한 통보 사유",
+        "subtitle": "시행령 제91조 제1항",
+        "layout": "compare",
+        "sections": [
+          {
+            "heading": "복무자 관련",
+            "items": [
+              {
+                "label": "",
+                "text": "① 후계농어업 사업장소 변경/② 질병으로 인한 휴가·휴직·결근/통틀어 30일 초과/③ 관련 국내교육·파견 3개월 미만/④ 해당 대학원 박사학위 취득",
+                "ref": "시행령 제91조 제1항"
+              },
+              {
+                "label": "",
+                "text": "⑧ 동일 법인 내 전직/⑨ 무단결근/⑩ 지정업체 간 파견/⑪ 제88조에 따른 박사과정 수학",
+                "ref": "시행령 제91조 제1항"
+              }
+            ]
+          },
+          {
+            "heading": "업체 관련",
+            "items": [
+              {
+                "label": "",
+                "text": "⑤ 부도로 조업 중단/⑥ 선정기준 미달·공장등록 취소",
+                "ref": "시행령 제91조 제1항"
+              },
+              {
+                "label": "",
+                "text": "⑦ 명칭·업종·규모·연구분야 변경/소재지 이전·농기계 사후관리업체/인정 취소",
+                "ref": "시행령 제91조 제1항"
+              }
+            ]
+          }
+        ],
+        "takeaway": "법: 무단결근 통틀어 8일 이상 / 영: 무단결근 자체도 통보",
+        "source_keys": [],
+        "content_authority": "existing_exam80_lecture_script",
+        "script_line_spans": [
+          [
+            75,
+            111
+          ]
+        ]
+      }
+    },
+    {
+      "diagram_id": "MS-076-D04-editorial-v1",
+      "operation": "insert",
+      "content": {
+        "lecture_id": "MS-076",
+        "title": "14일·7일 통보와 보고",
+        "subtitle": "시행령 제91조 제1~3항",
+        "layout": "compare",
+        "sections": [
+          {
+            "heading": "14일 이내 통보",
+            "items": [
+              {
+                "label": "",
+                "text": "업체장 등 → 관할 지방병무청장/농기계 운전·수리 고용 업체는/시장·군수·구청장 등을 경유",
+                "ref": "시행령 제91조 제1~3항"
+              },
+              {
+                "label": "",
+                "text": "법 제40조 제6호 및 영 제1항 제5~7호/병역지정업체선정추천권자에게도/통보해야 함",
+                "ref": "시행령 제91조 제1~3항"
+              }
+            ]
+          },
+          {
+            "heading": "7일 이내 보고·예외",
+            "items": [
+              {
+                "label": "",
+                "text": "지방병무청장 → 병무청장/휴업·영업정지·직장폐쇄·폐업/영 제1항 제5~7호 변경사항 통보 시",
+                "ref": "시행령 제91조 제1~3항"
+              },
+              {
+                "label": "",
+                "text": "국내교육훈련 또는 파견 7일 이내/복무기록표 기재·정리로 갈음/영 제1항 제3호·제10호의 예외",
+                "ref": "시행령 제91조 제1~3항"
+              }
+            ]
+          }
+        ],
+        "takeaway": "14일은 통보 / 7일은 보고 또는 단기 교육·파견의 갈음 기준",
+        "source_keys": [],
+        "content_authority": "existing_exam80_lecture_script",
+        "script_line_spans": [
+          [
+            75,
+            125
+          ]
+        ]
+      }
+    },
+    {
+      "diagram_id": "MS-076-D05-editorial-v1",
+      "operation": "insert",
+      "content": {
+        "lecture_id": "MS-076",
+        "title": "복무 중 수학의 원칙과 예외",
+        "subtitle": "시행령 제88조",
+        "layout": "compare",
+        "sections": [
+          {
+            "heading": "수학 금지와 두 예외",
+            "items": [
+              {
+                "label": "",
+                "text": "원칙: 의무복무 중 학점 취득을 위한/교육기관 수학 금지",
+                "ref": "시행령 제88조"
+              },
+              {
+                "label": "",
+                "text": "예외 1: 야간·방송통신 수업/예외 2: 전문연구요원 국내 박사과정/35세까지 복무를 마칠 수 있는 사람/수학기간 3년 6개월 이내",
+                "ref": "시행령 제88조"
+              }
+            ]
+          },
+          {
+            "heading": "신청·통보·위반 효과",
+            "items": [
+              {
+                "label": "",
+                "text": "전문연구요원 → 업체장 신청/업체장이 수학기간 결정 후/관할 지방병무청장에 신상변동 통보",
+                "ref": "시행령 제88조"
+              },
+              {
+                "label": "",
+                "text": "전문연구요원: 제1·2항 위반/산업기능요원: 제1항 위반/해당 분야에 복무하지 않은 것으로 봄",
+                "ref": "시행령 제88조"
+              }
+            ]
+          }
+        ],
+        "takeaway": "수학 위반 → 법 제40조 제2호에 따른 미복무",
+        "source_keys": [],
+        "content_authority": "existing_exam80_lecture_script",
+        "script_line_spans": [
+          [
+            129,
+            149
+          ]
+        ]
+      }
+    }
+  ],
+  "visual_qa": [
+    {
+      "diagram_id": "MS-076-D02-editorial-v1",
+      "visual_review": "pass_local",
+      "dimensions": [
+        1600,
+        1120
+      ],
+      "lossless": true,
+      "pixel_match_svg_raster": true,
+      "text_clipping": false,
+      "overlap": false,
+      "korean_word_split": false,
+      "review_preview_size": [
+        640,
+        448
+      ],
+      "remote_webp_verified": false
+    },
+    {
+      "diagram_id": "MS-076-D03-editorial-v1",
+      "visual_review": "pass_local",
+      "dimensions": [
+        1600,
+        1120
+      ],
+      "lossless": true,
+      "pixel_match_svg_raster": true,
+      "text_clipping": false,
+      "overlap": false,
+      "korean_word_split": false,
+      "review_preview_size": [
+        640,
+        448
+      ],
+      "remote_webp_verified": false
+    },
+    {
+      "diagram_id": "MS-076-D04-editorial-v1",
+      "visual_review": "pass_local",
+      "dimensions": [
+        1600,
+        1120
+      ],
+      "lossless": true,
+      "pixel_match_svg_raster": true,
+      "text_clipping": false,
+      "overlap": false,
+      "korean_word_split": false,
+      "review_preview_size": [
+        640,
+        448
+      ],
+      "remote_webp_verified": false
+    },
+    {
+      "diagram_id": "MS-076-D05-editorial-v1",
+      "visual_review": "pass_local",
+      "dimensions": [
+        1600,
+        1120
+      ],
+      "lossless": true,
+      "pixel_match_svg_raster": true,
+      "text_clipping": false,
+      "overlap": false,
+      "korean_word_split": false,
+      "review_preview_size": [
+        640,
+        448
+      ],
+      "remote_webp_verified": false
+    }
+  ],
+  "notes": "원고 전문 및 고정 blob 대조. 로컬 렌더 및 픽셀 일치 확인. WebP 전송 및 추가 정밀 검수 전 미봉인."
+}
