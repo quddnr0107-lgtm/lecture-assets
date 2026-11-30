@@ -1,0 +1,169 @@
+{
+  "schema_version": 1,
+  "worker_id": "D",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "lecture_id": "MS-164",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_95.txt",
+  "script_git_blob_sha": "be400424b3ebc61aa203d50f7ee477efada9217c",
+  "base_main_commit": "9f4ef201bf4c645b225704a1510e195d2a36ecfd",
+  "lease_token": "D-20261130T2045Z-seal21-lease-ee463cdf81f7",
+  "lease_claimed_at": "2026-11-30T20:45:44.924Z",
+  "full_script_read": true,
+  "source_line_count": 142,
+  "existing_diagram_ids": [
+    "MS-164-D01-editorial-v1",
+    "MS-164-D02-editorial-v1",
+    "MS-164-D03-editorial-v1"
+  ],
+  "outcome": "added_missing",
+  "status": "in_progress",
+  "state": "verified_input_waiting_for_coordinator_transport",
+  "ready_to_integrate": false,
+  "coverage_evidence": [
+    {
+      "existing": "MS-164-D01-editorial-v1",
+      "source_line_spans": [
+        [
+          17,
+          65
+        ]
+      ],
+      "finding": "상한 및 주체 보존. 편입 근거 및 미·거짓 통보, 500만원 조문 보완."
+    },
+    {
+      "existing": "MS-164-D02-editorial-v1",
+      "source_line_spans": [
+        [
+          69,
+          83
+        ]
+      ],
+      "finding": "100만원 상한·지체 보존. 세대주등 범위 보완."
+    },
+    {
+      "existing": "MS-164-D03-editorial-v1",
+      "source_line_spans": [
+        [
+          91,
+          119
+        ]
+      ],
+      "finding": "부과·징수 주체 및 위탁절차 보존. 두 조건 동시 충족 및 제154호 서식 보완."
+    }
+  ],
+  "file_changes": [
+    {
+      "staging_path": "military-service-act/parallel/results/D/MS-164/D-20261130T2045Z-next21/MS-164-D04-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-164/diagrams/MS-164-D04-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "a46a1f56771aa8a4164539b10bf8af15cf61743f8ae6c1c90773511066b686b9",
+      "after_git_blob_sha": "f37652c3a358ced1137def066020b0856b432bcc",
+      "bytes": 4739,
+      "remote_blob_created": true,
+      "git_blob_sha": "f37652c3a358ced1137def066020b0856b432bcc",
+      "remote_verified": true,
+      "local_render_verified": true
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/D/MS-164/D-20261130T2045Z-next21/MS-164-D04-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-164/diagrams/MS-164-D04-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "04f46292a2b0c9e23e5b9997ce49f9cab3febe0bed1d89498f8ba00ca3adab85",
+      "after_git_blob_sha": "14714b5b71de9dce7a131dea4f67fbb164099854",
+      "bytes": 57158,
+      "remote_blob_created": false,
+      "remote_verified": false,
+      "local_render_verified": true
+    }
+  ],
+  "editorial_fragment": [
+    {
+      "diagram_id": "MS-164-D04-editorial-v1",
+      "content": {
+        "lecture_id": "MS-164",
+        "title": "과태료에서 놓치기 쉬운 조건",
+        "subtitle": "법 제95조제1·3·5·7항 · 시행규칙 제123조",
+        "layout": "numbers",
+        "sections": [
+          {
+            "heading": "핵심 보완",
+            "items": [
+              {
+                "label": "2천만원 이하",
+                "text": "제37조제1항제2·3호 편입자 관리 업체장(고용주 제외) / 해당 분야 미복무 또는 정당한 사유 없는 미·거짓 통보",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "500만원 이하 (1)",
+                "text": "제31조의6 제2·5·6·7·9항 위반 / 조사·보호·조치·징계·비밀유지 관련",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "500만원 이하 (2)",
+                "text": "제77조의4 제2·3항 위반: 정당한 사유 없는 자료 거부 / 또는 기한까지 변동사항 미통보",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "100만원 이하",
+                "text": "세대주 등: 세대주·성년 가족·고용주·본인 지정자 / 정당한 사유 없는 통지서 미전달 또는 지체",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "위탁·기록",
+                "text": "이의 미제기와 미납이 모두 충족 → 관할 세무서장 / 부과 또는 징수 시 별지 제154호서식 대장에 정리",
+                "ref": "제80회 강의 원고"
+              }
+            ]
+          }
+        ],
+        "source_keys": [],
+        "content_authority": "existing_exam80_lecture_script",
+        "script_line_spans": [
+          [
+            17,
+            31
+          ],
+          [
+            45,
+            57
+          ],
+          [
+            69,
+            73
+          ],
+          [
+            91,
+            119
+          ]
+        ]
+      }
+    }
+  ],
+  "visual_qa": {
+    "canvas": [
+      1600,
+      1120
+    ],
+    "local_renderer": "Inkscape",
+    "local_webp_format": "VP8L lossless",
+    "decoded_pixels_match_render": true,
+    "measured_text_bounds": true,
+    "contact_sheet_reviewed": true,
+    "manual_review": "흑백 편집형, 제목·여백·선화 유지, 텍스트 겹침 및 잘림 없음. 640×448 축소본 확인.",
+    "remote_webp_verified": false,
+    "dimensions": [
+      1600,
+      1120
+    ],
+    "local_lossless_webp": true,
+    "pixel_match": true,
+    "provenance": "Normalized explicit prior actual raster evidence; pinned source re-fetched this run, SVG blob/bytes and main target rechecked. No fresh WebP or publication claimed."
+  },
+  "blocker": "직접 GitHub DNS 실패. 로컬 바이너리의 정확한 base64 전달 불가로 원격 WebP 미저장. 봉인하지 않음.",
+  "script_sha256": "42f4946e941dac2f06b54e7dcf1096cebb2a27c3713aa6ee44002906e967c95e",
+  "previous_draft_path": "military-service-act/parallel/results/D/MS-164/D-20261130T0446Z-run05/draft.json",
+  "checkpoint_at": "2026-11-30T20:55:05.606Z"
+}
