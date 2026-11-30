@@ -1,0 +1,145 @@
+{
+  "schema_version": 1,
+  "worker_id": "B",
+  "bundle_commit": "da9979e7d9fc1b910df78a9124feba8b6895a52d",
+  "bundle_path": "military-service-act/parallel/results/B/MS-064/B-20261130T1544Z-seal-review/bundle.json",
+  "bundle_sha256": "3447cffd8dfc23691dff1286b38003476cb8a68c7091604176d623f73e4a0330",
+  "lecture_id": "MS-064",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_34의4.txt",
+  "script_git_blob_sha": "ff87307c2e70789b0bc6e02752a491f9e5db7b92",
+  "full_script_read": true,
+  "coverage_evidence": {
+    "existing_diagram_ids": [
+      "MS-064-D01-editorial-v1",
+      "MS-064-D02-editorial-v1"
+    ],
+    "retained": [
+      "MS-064-D01-editorial-v1",
+      "MS-064-D02-editorial-v1"
+    ],
+    "existing_support": [
+      {
+        "id": "MS-064-D01-editorial-v1",
+        "spans": [
+          [
+            19,
+            73
+          ]
+        ]
+      },
+      {
+        "id": "MS-064-D02-editorial-v1",
+        "spans": [
+          [
+            75,
+            111
+          ]
+        ]
+      }
+    ],
+    "supplements": [
+      {
+        "diagram_id": "MS-064-D03-editorial-v1",
+        "source_line_spans": [
+          [
+            99,
+            121
+          ],
+          [
+            125,
+            139
+          ],
+          [
+            150,
+            152
+          ]
+        ]
+      }
+    ],
+    "remaining_review": "No outstanding substantive source coverage issues after current full-script and existing/new diagram review.",
+    "script_line_count": 157,
+    "full_lecture_complete": true,
+    "current_review": "D01: 타업무 금지·5배·1개월·제4호 예외, D02: 의무위반 선택지·감액 상한·5개 호 및 중복연장 제외, D03: 시행령 통지·7/8일 경계. 원고 법정 조건과 비교 포함.",
+    "retained_asset_git_blobs": [
+      {
+        "path": "military-service-act/lesson-064/diagrams/MS-064-D01-editorial-v1.svg",
+        "git_blob_sha": "a394cb6bb8dc1056f43c2c7ab216869e001d3dd3"
+      },
+      {
+        "path": "military-service-act/lesson-064/diagrams/MS-064-D01-editorial-v1.webp",
+        "git_blob_sha": "9fbdfa5f560b359cf4ad2072c054cca316a8e900"
+      },
+      {
+        "path": "military-service-act/lesson-064/diagrams/MS-064-D02-editorial-v1.svg",
+        "git_blob_sha": "a0a946c8a315fbdb3ab62091aa7d70dd0f6af32d"
+      },
+      {
+        "path": "military-service-act/lesson-064/diagrams/MS-064-D02-editorial-v1.webp",
+        "git_blob_sha": "559c54ac2efd101c8c6dc96c2af87e23ed78b736"
+      }
+    ]
+  },
+  "visual_qa": [
+    {
+      "diagram_id": "MS-064-D03-editorial-v1",
+      "visual_review": "pass",
+      "actual_webp_displayed_in_current_run": true,
+      "dimensions": [
+        1600,
+        1120
+      ],
+      "lossless": true,
+      "decoded_pixel_match": true,
+      "text_clipping": false,
+      "overlap": false,
+      "korean_word_split": false,
+      "review_preview_size": [
+        1462,
+        1024
+      ],
+      "remote_webp_sha256": "52dda31a77b62083e74c53425fe6cf2ae912262bd48272c8c77f4ccc8a9d9736",
+      "source_line_spans": [
+        [
+          99,
+          121
+        ],
+        [
+          125,
+          139
+        ],
+        [
+          150,
+          152
+        ]
+      ],
+      "notes": "실제 원격 WebP 화면 재검수. 기존 도식도 실제 원격 이미지와 원고 대조. 원격 파일 SHA-256 재계산 일치."
+    }
+  ],
+  "file_changes": [
+    {
+      "staging_path": "military-service-act/parallel/results/B/MS-064/B-20261130T1544Z-seal-review/MS-064-D03-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-064/diagrams/MS-064-D03-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "06a5820dc0b91aeebeaec67761a2bd75b428eef8b1125a90e6dceceece312ed1",
+      "bytes": 2907,
+      "git_blob_sha": "dd78ce65350f5140ef85cdaeffdb09432761f3e9"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/B/MS-064/B-20261130T1544Z-seal-review/MS-064-D03-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-064/diagrams/MS-064-D03-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "52dda31a77b62083e74c53425fe6cf2ae912262bd48272c8c77f4ccc8a9d9736",
+      "bytes": 59286,
+      "git_blob_sha": "aaffb6873d35f8555992d9873e4a30c7a7a8cb00"
+    }
+  ],
+  "outcome": "added_missing",
+  "state": "published_readback_pending",
+  "base_main_commit": "afb5e0edea0b49b115f7d0d9523711bab31f4978",
+  "integrator_verified_source_lines": 157,
+  "integrator_verified_artifact_sha256": true
+}
