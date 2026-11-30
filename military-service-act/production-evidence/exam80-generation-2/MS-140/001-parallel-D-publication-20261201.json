@@ -1,0 +1,133 @@
+{
+  "schema_version": 1,
+  "worker_id": "D",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "bundle_commit": "7593f147772d4c79ef8ca4d44e1585a5ea240ae2",
+  "bundle_path": "military-service-act/parallel/results/D/MS-140/D-20261130T2250Z-seal23/bundle.json",
+  "bundle_sha256": "3ce010e0e4961a70d0453afd49ff90d05d588905dd56a53f0a0d787f12784f20",
+  "lecture_id": "MS-140",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_82의5.txt",
+  "script_git_blob_sha": "38521e28b2e58779577e0afb486d972cfa84b976",
+  "full_script_read": true,
+  "coverage_evidence": {
+    "source_checkpoint_coverage": [
+      {
+        "lines": [
+          21,
+          61
+        ],
+        "covered": "D01",
+        "topic": "지원 대상·주체 및 지방청장 시설 설치 운영"
+      },
+      {
+        "lines": [
+          63,
+          69
+        ],
+        "covered": "D02",
+        "topic": "대통령령 위임"
+      },
+      {
+        "lines": [
+          73,
+          99
+        ],
+        "covered": "D01+D02",
+        "topic": "네 종류 지원시설 업무 및 기타 업무 인정 주체"
+      },
+      {
+        "lines": [
+          101,
+          119
+        ],
+        "covered": "D02",
+        "topic": "병무청장 설치기준·운영절차 고시"
+      }
+    ],
+    "existing_review": "기존 지원 대상·전공 적성 업무 및 신규 시설 설치·운영 주체, 대통령령 위임과 고시 기준 보완.",
+    "existing_svg_blobs": [
+      {
+        "id": "MS-140-D01-editorial-v1",
+        "svg_git_blob_sha": "b0fc5654b01526233f084e1e43d97575efbd653c",
+        "webp_git_blob_sha": "b16a4db44e3300c1dea3ef0d6d87ff63c99bfc46"
+      }
+    ],
+    "accepted_diagram_ids": [
+      "MS-140-D02-editorial-v1"
+    ]
+  },
+  "visual_qa": {
+    "status": "pass",
+    "dimensions": [
+      1600,
+      1120
+    ],
+    "webp_lossless": true,
+    "webp_pixel_equal": true,
+    "remote_file_hashes_verified": true,
+    "fresh_visual_inspection": true,
+    "inspection": "신규 및 기존 원격 이미지 각 1장 시각검수. 신규 SHA-256·VP8L 헤더 재계산 및 영수증 픽셀 일치 확인. 잘림·겹침·단어 중간 줄바꿈 없음. 이전 축소 검수 근거 재사용.",
+    "per_diagram": [
+      {
+        "diagram_id": "MS-140-D02-editorial-v1",
+        "actual_remote_visual_review": "pass",
+        "content_review": "pass",
+        "sha256_recomputed": true,
+        "dimensions": [
+          1600,
+          1120
+        ],
+        "webp_lossless": true,
+        "decoded_pixel_match_to_renderer_png": true
+      }
+    ]
+  },
+  "integrator_review": {
+    "source_fulltext_retrieved": true,
+    "source_sha256_verified": true,
+    "bundle_sha256_verified": true,
+    "seal_lease_verified": true,
+    "asset_sha256_verified": true,
+    "webp_vp8l_dimensions_verified": true,
+    "target_before_blob_verified": true,
+    "existing_diagram_retained": true,
+    "visual_evidence_basis": "sealed owner actual remote visual review; no new independent glyph measurement",
+    "validated_main": "9af2222ccc32a68076b0c2d10be1ed17738ff72a"
+  },
+  "file_changes": [
+    {
+      "staging_path": "military-service-act/parallel/results/D/MS-140/D-20261130T2250Z-seal23/MS-140-D02-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-140/diagrams/MS-140-D02-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "e25ea2d528beea3519218d8d0ffe1b06c046888903a127cb8deb2f5cef1cbb5d",
+      "after_git_blob_sha": "50577444ed4b273be5c4d909dbfc008dbcaf3843",
+      "bytes": 6362,
+      "diagram_id": "MS-140-D02-editorial-v1",
+      "git_blob_sha": "50577444ed4b273be5c4d909dbfc008dbcaf3843"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/D/MS-140/D-20261130T2250Z-seal23/MS-140-D02-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-140/diagrams/MS-140-D02-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "8156347a1bf4356a85a17c168e0233d179f5d7a58f812196b032e066098d822a",
+      "after_git_blob_sha": "8c60dc4a576cfb7e4b35ad1527de6b64b4137b45",
+      "bytes": 47656,
+      "diagram_id": "MS-140-D02-editorial-v1",
+      "git_blob_sha": "8c60dc4a576cfb7e4b35ad1527de6b64b4137b45"
+    }
+  ],
+  "outcome": "added_missing",
+  "reused_diagram_ids": [
+    "MS-140-D01-editorial-v1"
+  ],
+  "new_diagram_ids": [
+    "MS-140-D02-editorial-v1"
+  ],
+  "corrected_diagram_ids": [],
+  "remaining": [],
+  "full_lecture_complete": true,
+  "publication_readback_pending": true
+}

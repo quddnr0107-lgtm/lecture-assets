@@ -3,7 +3,7 @@
   "subject": "military-service-act",
   "lecture_id": "MS-140",
   "lecture_title": "병역법 제82조의5, 병역의무 이행 준비 등의 지원",
-  "diagram_count": 1,
+  "diagram_count": 2,
   "canvas": [
     1600,
     1120
@@ -107,6 +107,116 @@
         "reviewed_date_kst": "2026-11-28",
         "full_script_coverage_certified_by_this_claim_review": false
       }
+    },
+    {
+      "id": "MS-140-D02-editorial-v1",
+      "lecture_id": "MS-140",
+      "lesson_number": 140,
+      "diagram_number": 2,
+      "title": "지원시설 설치와 기준 고시",
+      "layout": "compare",
+      "source_keys": [
+        "병역법|본법|82의5",
+        "병역법|시행령|163의5"
+      ],
+      "part": 1,
+      "parts": 1,
+      "content_index": 358,
+      "files": {
+        "svg": {
+          "path": "military-service-act/lesson-140/diagrams/MS-140-D02-editorial-v1.svg",
+          "bytes": 6362,
+          "sha256": "e25ea2d528beea3519218d8d0ffe1b06c046888903a127cb8deb2f5cef1cbb5d"
+        },
+        "webp": {
+          "path": "military-service-act/lesson-140/diagrams/MS-140-D02-editorial-v1.webp",
+          "bytes": 47656,
+          "sha256": "8156347a1bf4356a85a17c168e0233d179f5d7a58f812196b032e066098d822a"
+        }
+      },
+      "content": {
+        "lecture_id": "MS-140",
+        "diagram_id": "MS-140-D02-editorial-v1",
+        "title": "지원시설 설치와 기준 고시",
+        "subtitle": "설치·운영하는 사람과 기준을 정하는 사람의 구별",
+        "layout": "compare",
+        "source_keys": [
+          "병역법|본법|82의5",
+          "병역법|시행령|163의5"
+        ],
+        "sections": [
+          {
+            "heading": "지방병무청장의 역할",
+            "items": [
+              {
+                "label": "설치·운영",
+                "ref": "법 제82조의5②",
+                "text": "지방병무청장(병무지청장 포함) 지원시설 설치·운영 가능"
+              },
+              {
+                "label": "그 밖의 지원 업무",
+                "ref": "영 제163조의5①4호",
+                "text": "병역의무 이행 준비에 필요하다고 지방병무청장이 인정하는 업무"
+              }
+            ]
+          },
+          {
+            "heading": "기준·절차의 위임",
+            "items": [
+              {
+                "label": "설치·운영 필요 사항",
+                "ref": "법 제82조의5③",
+                "text": "대통령령으로 정함"
+              },
+              {
+                "label": "설치기준·운영절차",
+                "ref": "영 제163조의5②",
+                "text": "병무청장이 정하여 고시 지방병무청장이 아님"
+              }
+            ]
+          }
+        ],
+        "script_line_spans": [
+          [
+            39,
+            65
+          ],
+          [
+            91,
+            119
+          ]
+        ]
+      },
+      "lecture_title": "병역법 제82조의5, 병역의무 이행 준비 등의 지원",
+      "main_article": "병역법 제82조의5",
+      "source_articles": [
+        {
+          "key": "병역법|본법|82의5",
+          "url": "https://www.law.go.kr/LSW/lsSideInfoP.do?docCls=jo&joBrNo=05&joNo=0082&lsiSeq=286755&urlMode=lsScJoRltInfoR",
+          "effective_date": "2026-12-10",
+          "promulgation": "법률 제21769호"
+        },
+        {
+          "key": "병역법|시행령|163의5",
+          "url": "https://www.law.go.kr/LSW/lsSideInfoP.do?docCls=jo&joBrNo=05&joNo=0163&lsiSeq=290421&urlMode=lsScJoRltInfoR",
+          "effective_date": "2026-10-02",
+          "promulgation": "대통령령 제36728호"
+        }
+      ],
+      "script_source": {
+        "index": "military-service-act/script-sources-exam80.json",
+        "lecture_id": "MS-140",
+        "path": "docs/merged-lectures/병역법/본법_82의5.txt",
+        "git_blob_sha": "38521e28b2e58779577e0afb486d972cfa84b976",
+        "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f"
+      },
+      "script_alignment": {
+        "status": "verified",
+        "scope": "published_diagram_claims",
+        "audit": "military-service-act/production-evidence/exam80-generation-2/MS-140/001-parallel-D-publication-20261201.json",
+        "reviewed_date_kst": "2026-12-01",
+        "full_script_coverage_certified_by_this_claim_review": false
+      }
     }
   ],
   "content_authority": "existing_exam80_lecture_script",
@@ -117,10 +227,10 @@
   "script_alignment": {
     "verified_existing_pages": 1,
     "pending_existing_pages": 0,
-    "complete_script_coverage": "pending",
+    "complete_script_coverage": "pending_publication_readback",
     "published_diagram_claims_verified_pages": 1,
-    "published_supplement_pages": 0,
+    "published_supplement_pages": 1,
     "full_lecture_complete": false,
-    "latest_claim_review": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-111-166.json"
+    "latest_claim_review": "military-service-act/production-evidence/exam80-generation-2/MS-140/001-parallel-D-publication-20261201.json"
   }
 }
