@@ -4079,14 +4079,22 @@
         "MS-104-D01-editorial-v1",
         "MS-104-D02-editorial-v1"
       ],
-      "full_script_read": false,
+      "full_script_read": true,
       "lease": null,
-      "checkpoint": 0,
-      "evidence_refs": [],
-      "outcome": null,
+      "checkpoint": 1,
+      "evidence_refs": [
+        "military-service-act/production-evidence/exam80-generation-2/MS-104/001-parallel-C-publication-20261201.json"
+      ],
+      "outcome": "partial_publication_ready_recovered_rasters",
       "changed_diagram_ids": [],
-      "new_diagram_ids": [],
-      "previously_verified_existing_diagram_ids": [],
+      "new_diagram_ids": [
+        "MS-104-D03-editorial-v1",
+        "MS-104-D04-editorial-v1"
+      ],
+      "previously_verified_existing_diagram_ids": [
+        "MS-104-D01-editorial-v1",
+        "MS-104-D02-editorial-v1"
+      ],
       "published_diagram_claim_review": {
         "status": "verified",
         "reviewed_date_kst": "2026-11-28",
@@ -4094,7 +4102,24 @@
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-056-110.json",
         "full_script_coverage_completed_by_this_review": false
       },
-      "partition_id": "C"
+      "partition_id": "C",
+      "script_fulltext_retrieved": true,
+      "publication_readback_pending": true,
+      "partial_publication": {
+        "published_supplements": 2,
+        "review_ref": "military-service-act/production-evidence/exam80-generation-2/MS-104/001-parallel-C-publication-20261201.json",
+        "remaining": [
+          "기존 D02 본문의 취소일 수식어가 계급 취소로 읽힐 수 있어 다음 교정 필요. D03·D04 신규 보완은 독립적으로 검수됨."
+        ],
+        "full_lecture_complete": false,
+        "readback_pending": true
+      },
+      "consumed_bundle": {
+        "bundle_commit": "6685f629f5cb2ebeff91937d083f165228f706a6",
+        "bundle_path": "military-service-act/parallel/results/C/MS-104/C-20261130T1546Z-seal18/bundle.json",
+        "bundle_sha256": "21db412827a0e55217f4ea3a28fd4afb5870e1baf28e0289f8a1764030978920",
+        "publication_commit": null
+      }
     },
     {
       "lecture_id": "MS-105",
@@ -4810,14 +4835,23 @@
         "MS-124-D01-editorial-v1",
         "MS-124-D02-editorial-v1"
       ],
-      "full_script_read": false,
+      "full_script_read": true,
       "lease": null,
-      "checkpoint": 0,
-      "evidence_refs": [],
-      "outcome": null,
+      "checkpoint": 1,
+      "evidence_refs": [
+        "military-service-act/production-evidence/exam80-generation-2/MS-124/001-parallel-C-publication-20261201.json"
+      ],
+      "outcome": "partial_publication_ready_recovered_rasters",
       "changed_diagram_ids": [],
-      "new_diagram_ids": [],
-      "previously_verified_existing_diagram_ids": [],
+      "new_diagram_ids": [
+        "MS-124-D03-editorial-v1",
+        "MS-124-D04-editorial-v1",
+        "MS-124-D05-editorial-v1"
+      ],
+      "previously_verified_existing_diagram_ids": [
+        "MS-124-D01-editorial-v1",
+        "MS-124-D02-editorial-v1"
+      ],
       "published_diagram_claim_review": {
         "status": "verified",
         "reviewed_date_kst": "2026-11-28",
@@ -4825,7 +4859,24 @@
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-111-166.json",
         "full_script_coverage_completed_by_this_review": false
       },
-      "partition_id": "C"
+      "partition_id": "C",
+      "script_fulltext_retrieved": true,
+      "publication_readback_pending": true,
+      "partial_publication": {
+        "published_supplements": 3,
+        "review_ref": "military-service-act/production-evidence/exam80-generation-2/MS-124/001-parallel-C-publication-20261201.json",
+        "remaining": [
+          "대상 제2호의 세부 인용조문 및 통지서 양식 국방부령, 인접 조문과 중지·취소·변경 비교는 추가 보완 필요"
+        ],
+        "full_lecture_complete": false,
+        "readback_pending": true
+      },
+      "consumed_bundle": {
+        "bundle_commit": "6685f629f5cb2ebeff91937d083f165228f706a6",
+        "bundle_path": "military-service-act/parallel/results/C/MS-124/C-20261130T1546Z-seal18/bundle.json",
+        "bundle_sha256": "5efba5e4b3849368f6669bab3a1b54918d71b3b0434a4f12f0313e66fd6d25a8",
+        "publication_commit": null
+      }
     },
     {
       "lecture_id": "MS-125",
@@ -6440,20 +6491,17 @@
   "last_publication_checkpoint": {
     "date_kst": "2026-12-01",
     "lecture_ids": [
-      "MS-153",
-      "MS-159"
+      "MS-104",
+      "MS-124"
     ],
-    "published_new": 1,
-    "published_corrections": 2,
-    "completed_lectures": [
-      "MS-159"
-    ],
+    "published_new": 5,
+    "published_corrections": 0,
+    "completed_lectures": [],
     "evidence_refs": [
-      "military-service-act/production-evidence/exam80-generation-2/MS-153/002-parallel-D-publication-receipt-20261201.json",
-      "military-service-act/production-evidence/exam80-generation-2/MS-159/002-parallel-D-publication-receipt-20261201.json"
+      "military-service-act/production-evidence/exam80-generation-2/MS-104/001-parallel-C-publication-20261201.json",
+      "military-service-act/production-evidence/exam80-generation-2/MS-124/001-parallel-C-publication-20261201.json"
     ],
-    "readback_pending": false,
-    "publication_commit": "b246b3e3040632a454b345a96f0e1518e3aecbd8"
+    "readback_pending": true
   },
   "last_coverage_checkpoint": {
     "date_kst": "2026-11-30",

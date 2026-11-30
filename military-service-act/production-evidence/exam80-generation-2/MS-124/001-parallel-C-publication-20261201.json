@@ -1,0 +1,260 @@
+{
+  "schema_version": 1,
+  "worker_id": "C",
+  "bundle_commit": "6685f629f5cb2ebeff91937d083f165228f706a6",
+  "bundle_path": "military-service-act/parallel/results/C/MS-124/C-20261130T1546Z-seal18/bundle.json",
+  "bundle_sha256": "5efba5e4b3849368f6669bab3a1b54918d71b3b0434a4f12f0313e66fd6d25a8",
+  "lecture_id": "MS-124",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_77의2.txt",
+  "script_git_blob_sha": "709c5d8e6c011f92afb803e553687009b75ea369",
+  "full_script_read": true,
+  "coverage_evidence": {
+    "line_count": 160,
+    "existing_reviewed": [
+      {
+        "diagram_id": "MS-124-D01-editorial-v1",
+        "git_blob_sha": "fdd0c0d3097131dab07219dc487862ab58895634",
+        "source_line_spans": [
+          [
+            19,
+            37
+          ],
+          [
+            79,
+            81
+          ],
+          [
+            95,
+            115
+          ]
+        ],
+        "action": "reuse",
+        "summary": "검사 대상·조사·당시 기준·소명/고발 유지",
+        "webp_git_blob_sha": "804747c2fa2b2b11a65a18d0dc09cb152ff34c21"
+      },
+      {
+        "diagram_id": "MS-124-D02-editorial-v1",
+        "git_blob_sha": "96632688a7e8d23d3978b5dac342e2a68fd923ec",
+        "source_line_spans": [
+          [
+            69,
+            73
+          ],
+          [
+            85,
+            89
+          ],
+          [
+            125,
+            129
+          ]
+        ],
+        "action": "reuse",
+        "summary": "30일/7일 통지·정보 제한·처분 변경 유지",
+        "webp_git_blob_sha": "0e82c0ae2b8e3cbdd324d000e36dfd4294bf5aab"
+      }
+    ],
+    "verified_existing_diagram_ids": [
+      "MS-124-D01-editorial-v1",
+      "MS-124-D02-editorial-v1"
+    ],
+    "new": [
+      {
+        "diagram_id": "MS-124-D03-editorial-v1",
+        "source_line_spans": [
+          [
+            19,
+            57
+          ],
+          [
+            77,
+            81
+          ]
+        ],
+        "summary": "지청장 포함·시행령상 사유 4가지",
+        "action": "add"
+      },
+      {
+        "diagram_id": "MS-124-D04-editorial-v1",
+        "source_line_spans": [
+          [
+            61,
+            75
+          ],
+          [
+            131,
+            135
+          ]
+        ],
+        "summary": "요구 기관·자료·응답 의무·목적 제한 및 위임",
+        "action": "add"
+      },
+      {
+        "diagram_id": "MS-124-D05-editorial-v1",
+        "source_line_spans": [
+          [
+            103,
+            129
+          ]
+        ],
+        "summary": "소명 후 고발·위법 확정 이후 신분 변경 또는 재검사",
+        "action": "add"
+      }
+    ],
+    "remaining": [
+      "대상 제2호의 세부 인용조문 및 통지서 양식 국방부령, 인접 조문과 중지·취소·변경 비교는 추가 보완 필요"
+    ],
+    "prior_review": "military-service-act/parallel/results/C/MS-124/C-20261130-1848-12/bundle.json",
+    "remote_raster_receipt": "military-service-act/parallel/results/C/MS-124/C-20261130T1451Z-transport17/raster-receipt.json",
+    "remote_raster_commit": "2d8958634d9faa544a7d6575b94b74d220a7729c"
+  },
+  "visual_qa": {
+    "status": "pass",
+    "method": "원격 WebP 실제 화면 직접 확인; SVG/WebP 바이트 SHA-256 재계산, VP8L 1600×1120 검사; 원고 문구·주체·조건·예외 대조. 원격 렌더 decoded pixel match 기록 확인.",
+    "pages": [
+      {
+        "id": "MS-124-D03-editorial-v1",
+        "source_line_spans": [
+          [
+            19,
+            57
+          ],
+          [
+            77,
+            81
+          ]
+        ],
+        "artifacts": {
+          "svg": {
+            "sha256": "bb390b5d7fa1a71fcab8db7a8a1b23fccfd0de4152a68e3ecfb9740a3623f2c5",
+            "git_blob_sha": "2519f13bb89dacdd8be382dfe960c3506e55d7d4",
+            "bytes": 3648,
+            "source_path": "military-service-act/parallel/results/C/MS-124/C-20261130T1451Z-transport17/MS-124-D03-editorial-v1.svg"
+          },
+          "webp": {
+            "sha256": "f574c3b036395064467dec477900183d1769233ef904e8e3c26b158414d44823",
+            "git_blob_sha": "f404f6535072dd7eeae61f2badebcfd4f775772f",
+            "bytes": 54690,
+            "source_path": "military-service-act/parallel/results/C/MS-124/C-20261130T1451Z-transport17/MS-124-D03-editorial-v1.webp"
+          }
+        },
+        "rendered_visual": "pass: actual remote WebP inspected; no clipping, overlap, broken Korean or mid-word wrap; columns readable"
+      },
+      {
+        "id": "MS-124-D04-editorial-v1",
+        "source_line_spans": [
+          [
+            61,
+            75
+          ],
+          [
+            131,
+            135
+          ]
+        ],
+        "artifacts": {
+          "svg": {
+            "sha256": "3ebca1d807a2b358b32450c4d3f63bdc40b2b04603c92f30879ed6a986d55adc",
+            "git_blob_sha": "c76cb49c7831d155ffbc98b3125be646f5d061db",
+            "bytes": 3596,
+            "source_path": "military-service-act/parallel/results/C/MS-124/C-20261130T1451Z-transport17/MS-124-D04-editorial-v1.svg"
+          },
+          "webp": {
+            "sha256": "dee56f89e78d55a1dd7bd6923db181676eda4f3dd36d3fc488334bc3b3d790ae",
+            "git_blob_sha": "6143cfbe994ae3a1041027493637ecaef48a4363",
+            "bytes": 51536,
+            "source_path": "military-service-act/parallel/results/C/MS-124/C-20261130T1451Z-transport17/MS-124-D04-editorial-v1.webp"
+          }
+        },
+        "rendered_visual": "pass: actual remote WebP inspected; no clipping, overlap, broken Korean or mid-word wrap; columns readable"
+      },
+      {
+        "id": "MS-124-D05-editorial-v1",
+        "source_line_spans": [
+          [
+            103,
+            129
+          ]
+        ],
+        "artifacts": {
+          "svg": {
+            "sha256": "e0e1355149b7220beea4d7074bd9fe80adbf80cd2ee46120db91d3131bed9384",
+            "git_blob_sha": "cdafeffea39e11b3711bd1f95261a7559b5a5305",
+            "bytes": 3664,
+            "source_path": "military-service-act/parallel/results/C/MS-124/C-20261130T1451Z-transport17/MS-124-D05-editorial-v1.svg"
+          },
+          "webp": {
+            "sha256": "dd9f44809e58aeeaf8b97cc3f3ac8e5a3dbc2f92af4edd015eb56979a55ecd50",
+            "git_blob_sha": "db36570a1dae205a63d5eb94c7780cf7b7ec0475",
+            "bytes": 54078,
+            "source_path": "military-service-act/parallel/results/C/MS-124/C-20261130T1451Z-transport17/MS-124-D05-editorial-v1.webp"
+          }
+        },
+        "rendered_visual": "pass: actual remote WebP inspected; no clipping, overlap, broken Korean or mid-word wrap; columns readable"
+      }
+    ]
+  },
+  "file_changes": [
+    {
+      "staging_path": "military-service-act/parallel/results/C/MS-124/C-20261130T1546Z-seal18/MS-124-D03-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-124/diagrams/MS-124-D03-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "bb390b5d7fa1a71fcab8db7a8a1b23fccfd0de4152a68e3ecfb9740a3623f2c5",
+      "bytes": 3648,
+      "git_blob_sha": "2519f13bb89dacdd8be382dfe960c3506e55d7d4"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/C/MS-124/C-20261130T1546Z-seal18/MS-124-D03-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-124/diagrams/MS-124-D03-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "f574c3b036395064467dec477900183d1769233ef904e8e3c26b158414d44823",
+      "bytes": 54690,
+      "git_blob_sha": "f404f6535072dd7eeae61f2badebcfd4f775772f"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/C/MS-124/C-20261130T1546Z-seal18/MS-124-D04-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-124/diagrams/MS-124-D04-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "3ebca1d807a2b358b32450c4d3f63bdc40b2b04603c92f30879ed6a986d55adc",
+      "bytes": 3596,
+      "git_blob_sha": "c76cb49c7831d155ffbc98b3125be646f5d061db"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/C/MS-124/C-20261130T1546Z-seal18/MS-124-D04-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-124/diagrams/MS-124-D04-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "dee56f89e78d55a1dd7bd6923db181676eda4f3dd36d3fc488334bc3b3d790ae",
+      "bytes": 51536,
+      "git_blob_sha": "6143cfbe994ae3a1041027493637ecaef48a4363"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/C/MS-124/C-20261130T1546Z-seal18/MS-124-D05-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-124/diagrams/MS-124-D05-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "e0e1355149b7220beea4d7074bd9fe80adbf80cd2ee46120db91d3131bed9384",
+      "bytes": 3664,
+      "git_blob_sha": "cdafeffea39e11b3711bd1f95261a7559b5a5305"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/C/MS-124/C-20261130T1546Z-seal18/MS-124-D05-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-124/diagrams/MS-124-D05-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "dd9f44809e58aeeaf8b97cc3f3ac8e5a3dbc2f92af4edd015eb56979a55ecd50",
+      "bytes": 54078,
+      "git_blob_sha": "db36570a1dae205a63d5eb94c7780cf7b7ec0475"
+    }
+  ],
+  "outcome": "partial_publication_ready_recovered_rasters",
+  "state": "published_readback_pending",
+  "base_main_commit": "a66321333ec18c84bb71f9fc733254335fcbc555",
+  "integrator_verified_source_lines": 160,
+  "integrator_verified_artifact_sha256": true,
+  "full_lecture_complete_candidate": false,
+  "remaining": [
+    "대상 제2호의 세부 인용조문 및 통지서 양식 국방부령, 인접 조문과 중지·취소·변경 비교는 추가 보완 필요"
+  ]
+}
