@@ -1,0 +1,185 @@
+{
+  "schema_version": 1,
+  "worker_id": "D",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "lecture_id": "MS-140",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_82의5.txt",
+  "script_git_blob_sha": "38521e28b2e58779577e0afb486d972cfa84b976",
+  "script_sha256": "1044065c6b3dbbb378cc75cac3cfd1eec38fe0fb1bf91880edcd8ca8b2c766c1",
+  "base_main_commit": "59a27201254c007b061e12e802c5e3fd2839206f",
+  "lease_token": "D-20261130T2250Z-seal23-lease-a9c709524c4b",
+  "lease_claimed_at": "2026-11-30T22:51:01.323Z",
+  "lease_expires_at_at_seal": "2026-11-30T23:36:01.323Z",
+  "sealed_at": "2026-11-30T22:56:08.364Z",
+  "full_script_read": true,
+  "script_line_count": 136,
+  "coverage_evidence": {
+    "source_checkpoint_coverage": [
+      {
+        "lines": [
+          21,
+          61
+        ],
+        "covered": "D01",
+        "topic": "지원 대상·주체 및 지방청장 시설 설치 운영"
+      },
+      {
+        "lines": [
+          63,
+          69
+        ],
+        "covered": "D02",
+        "topic": "대통령령 위임"
+      },
+      {
+        "lines": [
+          73,
+          99
+        ],
+        "covered": "D01+D02",
+        "topic": "네 종류 지원시설 업무 및 기타 업무 인정 주체"
+      },
+      {
+        "lines": [
+          101,
+          119
+        ],
+        "covered": "D02",
+        "topic": "병무청장 설치기준·운영절차 고시"
+      }
+    ],
+    "existing_review": "기존 지원 대상·전공 적성 업무 및 신규 시설 설치·운영 주체, 대통령령 위임과 고시 기준 보완.",
+    "existing_svg_blobs": [
+      {
+        "id": "MS-140-D01-editorial-v1",
+        "svg_git_blob_sha": "b0fc5654b01526233f084e1e43d97575efbd653c",
+        "webp_git_blob_sha": "b16a4db44e3300c1dea3ef0d6d87ff63c99bfc46"
+      }
+    ],
+    "accepted_diagram_ids": [
+      "MS-140-D02-editorial-v1"
+    ]
+  },
+  "outcome": "added_missing",
+  "reused_diagram_ids": [
+    "MS-140-D01-editorial-v1"
+  ],
+  "new_diagram_ids": [
+    "MS-140-D02-editorial-v1"
+  ],
+  "changed_diagram_ids": [],
+  "file_changes": [
+    {
+      "staging_path": "military-service-act/parallel/results/D/MS-140/D-20261130T2250Z-seal23/MS-140-D02-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-140/diagrams/MS-140-D02-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "e25ea2d528beea3519218d8d0ffe1b06c046888903a127cb8deb2f5cef1cbb5d",
+      "after_git_blob_sha": "50577444ed4b273be5c4d909dbfc008dbcaf3843",
+      "bytes": 6362,
+      "diagram_id": "MS-140-D02-editorial-v1"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/D/MS-140/D-20261130T2250Z-seal23/MS-140-D02-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-140/diagrams/MS-140-D02-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "8156347a1bf4356a85a17c168e0233d179f5d7a58f812196b032e066098d822a",
+      "after_git_blob_sha": "8c60dc4a576cfb7e4b35ad1527de6b64b4137b45",
+      "bytes": 47656,
+      "diagram_id": "MS-140-D02-editorial-v1"
+    }
+  ],
+  "editorial_fragment": [
+    {
+      "id": "MS-140-D02-editorial-v1",
+      "outcome": "add_missing",
+      "content": {
+        "lecture_id": "MS-140",
+        "diagram_id": "MS-140-D02-editorial-v1",
+        "title": "지원시설 설치와 기준 고시",
+        "subtitle": "설치·운영하는 사람과 기준을 정하는 사람의 구별",
+        "layout": "compare",
+        "source_keys": [
+          "병역법|본법|82의5",
+          "병역법|시행령|163의5"
+        ],
+        "sections": [
+          {
+            "heading": "지방병무청장의 역할",
+            "items": [
+              {
+                "label": "설치·운영",
+                "ref": "법 제82조의5②",
+                "text": "지방병무청장(병무지청장 포함) 지원시설 설치·운영 가능"
+              },
+              {
+                "label": "그 밖의 지원 업무",
+                "ref": "영 제163조의5①4호",
+                "text": "병역의무 이행 준비에 필요하다고 지방병무청장이 인정하는 업무"
+              }
+            ]
+          },
+          {
+            "heading": "기준·절차의 위임",
+            "items": [
+              {
+                "label": "설치·운영 필요 사항",
+                "ref": "법 제82조의5③",
+                "text": "대통령령으로 정함"
+              },
+              {
+                "label": "설치기준·운영절차",
+                "ref": "영 제163조의5②",
+                "text": "병무청장이 정하여 고시 지방병무청장이 아님"
+              }
+            ]
+          }
+        ],
+        "script_line_spans": [
+          [
+            39,
+            65
+          ],
+          [
+            91,
+            119
+          ]
+        ]
+      }
+    }
+  ],
+  "visual_qa": {
+    "status": "pass",
+    "dimensions": [
+      1600,
+      1120
+    ],
+    "webp_lossless": true,
+    "webp_pixel_equal": true,
+    "remote_file_hashes_verified": true,
+    "fresh_visual_inspection": true,
+    "inspection": "신규 및 기존 원격 이미지 각 1장 시각검수. 신규 SHA-256·VP8L 헤더 재계산 및 영수증 픽셀 일치 확인. 잘림·겹침·단어 중간 줄바꿈 없음. 이전 축소 검수 근거 재사용.",
+    "per_diagram": [
+      {
+        "diagram_id": "MS-140-D02-editorial-v1",
+        "actual_remote_visual_review": "pass",
+        "content_review": "pass",
+        "sha256_recomputed": true,
+        "dimensions": [
+          1600,
+          1120
+        ],
+        "webp_lossless": true,
+        "decoded_pixel_match_to_renderer_png": true
+      }
+    ]
+  },
+  "previous_draft": "military-service-act/parallel/results/D/MS-140/D-20261130T2045Z-next21/draft.json",
+  "raster_receipt_path": "military-service-act/parallel/results/D/MS-140/D-20261130T2143Z-recover22-transport/raster-receipt.json",
+  "raster_receipt_commit": "a9c709524c4bf9f1ca978f22d91ced78956215b5",
+  "remaining": [],
+  "full_lecture_complete": true,
+  "ready_to_integrate": true
+}
