@@ -1,0 +1,154 @@
+{
+  "schema_version": 1,
+  "worker_id": "B",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "lecture_id": "MS-064",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_34의4.txt",
+  "script_git_blob_sha": "ff87307c2e70789b0bc6e02752a491f9e5db7b92",
+  "base_main_commit": "40387334426a965e3197e79528336b3a3eae46be",
+  "lease_token": "B-20261130T1145-recovery-v1",
+  "lease_claimed_at": "2026-11-30T11:46:33.836Z",
+  "checkpoint_at": "2026-11-30T11:49:35.699Z",
+  "full_script_read": true,
+  "script_line_count": 157,
+  "coverage_evidence": {
+    "existing_diagram_ids": [
+      "MS-064-D01-editorial-v1",
+      "MS-064-D02-editorial-v1"
+    ],
+    "retained": [
+      "MS-064-D01-editorial-v1",
+      "MS-064-D02-editorial-v1"
+    ],
+    "existing_support": [
+      {
+        "id": "MS-064-D01-editorial-v1",
+        "spans": [
+          [
+            19,
+            73
+          ]
+        ]
+      },
+      {
+        "id": "MS-064-D02-editorial-v1",
+        "spans": [
+          [
+            75,
+            111
+          ]
+        ]
+      }
+    ],
+    "supplements": [
+      {
+        "diagram_id": "MS-064-D03-editorial-v1",
+        "source_line_spans": [
+          [
+            99,
+            121
+          ],
+          [
+            125,
+            139
+          ],
+          [
+            150,
+            152
+          ]
+        ]
+      }
+    ],
+    "remaining_review": "Remote WebP transport and final asset/manifest verification required. Not sealed."
+  },
+  "outcome": "added_missing",
+  "file_changes": [
+    {
+      "diagram_id": "MS-064-D03-editorial-v1",
+      "staging_path": "military-service-act/parallel/results/B/MS-064/B-20261130T1145-recovery/MS-064-D03-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-064/diagrams/MS-064-D03-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "06a5820dc0b91aeebeaec67761a2bd75b428eef8b1125a90e6dceceece312ed1",
+      "after_git_blob_sha": "dd78ce65350f5140ef85cdaeffdb09432761f3e9",
+      "git_blob_sha": "dd78ce65350f5140ef85cdaeffdb09432761f3e9",
+      "bytes": 2907,
+      "remote_verified": true,
+      "local_render_verified": true
+    },
+    {
+      "diagram_id": "MS-064-D03-editorial-v1",
+      "staging_path": "military-service-act/parallel/results/B/MS-064/B-20261130T1145-recovery/MS-064-D03-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-064/diagrams/MS-064-D03-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "52dda31a77b62083e74c53425fe6cf2ae912262bd48272c8c77f4ccc8a9d9736",
+      "after_git_blob_sha": "aaffb6873d35f8555992d9873e4a30c7a7a8cb00",
+      "bytes": 59286,
+      "remote_verified": false,
+      "local_render_verified": true
+    }
+  ],
+  "editorial_fragment": [
+    {
+      "diagram_id": "MS-064-D03-editorial-v1",
+      "title": "복무기간 연장 후 통지",
+      "subtitle": "시행령 제69조의5 · 이탈 기준과 함께 기억하기",
+      "groups": [
+        [
+          "연장 후 명령서",
+          [
+            "법 제34조의4 또는 제35조제2항",
+            "병무청장이 복무기간을 연장",
+            "연장기간·사유 명시",
+            "본인에게 연장명령서 송부",
+            "해당 지방병무청장에게 통보",
+            "지체 없이"
+          ]
+        ],
+        [
+          "이탈 일수의 경계",
+          [
+            "정당한 사유 없는 이탈·미복무",
+            "통틀어 7일 이내: 제35조제2항에 따른 연장근무",
+            "이미 연장근무하게 된 경우 제34조의4제4항 조치 제외",
+            "통틀어 8일 이상: 제34조의3에 따른 신분 박탈"
+          ]
+        ]
+      ],
+      "takeaway": "본인에게 송부 · 지방병무청장에게 통보 · 지체 없이",
+      "source_line_spans": [
+        [
+          99,
+          121
+        ],
+        [
+          125,
+          139
+        ],
+        [
+          150,
+          152
+        ]
+      ]
+    }
+  ],
+  "visual_qa": {
+    "dimensions": [
+      1600,
+      1120
+    ],
+    "local_lossless_webp": true,
+    "pixel_match": true,
+    "contact_sheet_reviewed": true,
+    "contact_sheet_review": "pass after underline spacing correction",
+    "remote_webp": false
+  },
+  "status": "in_progress",
+  "ready_to_integrate": false,
+  "approval": {
+    "request_id": null,
+    "additional_approval_required": false
+  }
+}
