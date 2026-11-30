@@ -1,0 +1,265 @@
+{
+  "schema_version": 1,
+  "worker_id": "B",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "lecture_id": "MS-067",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_34의7.txt",
+  "script_git_blob_sha": "3120ab96a2711aff69c7b23097bf864f3052e677",
+  "base_main_commit": "8f47b960c86e97c6f3ba6c4bc4e497197501bdbe",
+  "lease_token": "B-20261130T1544Z-seal-review-v1",
+  "lease_claimed_at": "2026-11-30T15:44:59.077Z",
+  "lease_expires_at_at_seal": "2026-11-30T16:29:59.077Z",
+  "sealed_at": "2026-11-30T15:48:59.479Z",
+  "full_script_read": true,
+  "coverage_evidence": {
+    "existing_diagram_ids": [
+      "MS-067-D01-editorial-v1"
+    ],
+    "retained": [
+      "MS-067-D01-editorial-v1"
+    ],
+    "existing_support": [
+      {
+        "id": "MS-067-D01-editorial-v1",
+        "spans": [
+          [
+            19,
+            39
+          ],
+          [
+            45,
+            77
+          ],
+          [
+            83,
+            123
+          ]
+        ]
+      }
+    ],
+    "supplements": [
+      {
+        "diagram_id": "MS-067-D02-editorial-v1",
+        "source_line_spans": [
+          [
+            19,
+            77
+          ],
+          [
+            101,
+            135
+          ]
+        ]
+      }
+    ],
+    "remaining_review": "No outstanding substantive source coverage issues after current full-script and existing/new diagram review.",
+    "script_line_count": 164,
+    "full_lecture_complete": true,
+    "current_review": "D01: 공통 수의사 자격·희망·보충역 전환·3년·사회복무 완료·불산입, D02: 제58조 각 항 제4호·3개 대상·병무청장 교육·승선근무예비역 비교·대통령령. 원고 시험 함정 대응.",
+    "retained_asset_git_blobs": [
+      {
+        "path": "military-service-act/lesson-067/diagrams/MS-067-D01-editorial-v1.svg",
+        "git_blob_sha": "aece2d937131df7d0d758cb980e2e9104fbbd9a4"
+      },
+      {
+        "path": "military-service-act/lesson-067/diagrams/MS-067-D01-editorial-v1.webp",
+        "git_blob_sha": "e68c66007b81afcdc1210c20258c70d9f7a03891"
+      }
+    ]
+  },
+  "outcome": "added_missing",
+  "file_changes": [
+    {
+      "staging_path": "military-service-act/parallel/results/B/MS-067/B-20261130T1544Z-seal-review/MS-067-D02-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-067/diagrams/MS-067-D02-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "2fce1d5e94bc7316d1b11431a2d67f77a819fc3b66f41b9403d121f0ed461c90",
+      "bytes": 4212,
+      "git_blob_sha": "05047b38f457838ac3f86b8ec86030b3fb53acf6"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/B/MS-067/B-20261130T1544Z-seal-review/MS-067-D02-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-067/diagrams/MS-067-D02-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "41d53ec08f19392886b61efdaaac9553c4b10d44c55ae8bf6fbdb0cbcef83169",
+      "bytes": 57782,
+      "git_blob_sha": "50ea40fb777f949a9dd61c95af2870b9d0272d47"
+    }
+  ],
+  "editorial_fragment": [
+    {
+      "diagram_id": "MS-067-D02-editorial-v1",
+      "operation": "insert",
+      "content": {
+        "lecture_id": "MS-067",
+        "title": "공중방역수의사 편입 대상 세 가지",
+        "subtitle": "병역법 제34조의7 · 제58조·제55조 비교",
+        "layout": "compare",
+        "sections": [
+          {
+            "heading": "제1호 · 현역장교 지원",
+            "items": [
+              {
+                "label": "",
+                "text": "현역병입영 대상자",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "",
+                "text": "제58조제1항제4호",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "",
+                "text": "수의 분야 현역장교 편입 지원",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "",
+                "text": "편입되지 않은 사람",
+                "ref": "제80회 강의 원고"
+              }
+            ]
+          },
+          {
+            "heading": "제2호 · 수의사관후보생",
+            "items": [
+              {
+                "label": "",
+                "text": "제58조제2항제4호",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "",
+                "text": "수의사관후보생 병적에 편입",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "",
+                "text": "수의 분야 현역장교 병적에",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "",
+                "text": "편입되지 않은 사람",
+                "ref": "제80회 강의 원고"
+              }
+            ]
+          },
+          {
+            "heading": "제3호 · 보충역",
+            "items": [
+              {
+                "label": "",
+                "text": "수의사 자격이 있는 사람",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "",
+                "text": "사회복무요원 소집 대상 보충역",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "",
+                "text": "세 대상 모두 본인 희망 필요",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "",
+                "text": "병무청장이 편입할 수 있음",
+                "ref": "제80회 강의 원고"
+              }
+            ]
+          },
+          {
+            "heading": "교육 주체와 위임",
+            "items": [
+              {
+                "label": "",
+                "text": "병무청장이 제55조 군사교육소집",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "",
+                "text": "복무기간에 산입하지 않음",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "",
+                "text": "승선근무예비역은 교육기간 산입",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "",
+                "text": "편입·복무 등에 필요한 사항: 대통령령",
+                "ref": "제80회 강의 원고"
+              }
+            ]
+          }
+        ],
+        "takeaway": "수의 분야는 제58조제1항·제2항 모두 제4호이다.",
+        "source_keys": [],
+        "content_authority": "existing_exam80_lecture_script",
+        "script_line_spans": [
+          [
+            19,
+            77
+          ],
+          [
+            101,
+            135
+          ]
+        ]
+      }
+    }
+  ],
+  "visual_qa": [
+    {
+      "diagram_id": "MS-067-D02-editorial-v1",
+      "visual_review": "pass",
+      "actual_webp_displayed_in_current_run": true,
+      "dimensions": [
+        1600,
+        1120
+      ],
+      "lossless": true,
+      "decoded_pixel_match": true,
+      "text_clipping": false,
+      "overlap": false,
+      "korean_word_split": false,
+      "review_preview_size": [
+        1462,
+        1024
+      ],
+      "remote_webp_sha256": "41d53ec08f19392886b61efdaaac9553c4b10d44c55ae8bf6fbdb0cbcef83169",
+      "source_line_spans": [
+        [
+          19,
+          77
+        ],
+        [
+          101,
+          135
+        ]
+      ],
+      "notes": "실제 원격 WebP 화면 재검수. 기존 도식도 실제 원격 이미지와 원고 대조. 원격 파일 SHA-256 재계산 일치."
+    }
+  ],
+  "raster_receipt": {
+    "path": "military-service-act/parallel/results/B/MS-067/B-20261130T1451Z-raster-retry/raster-receipt.json",
+    "sha256": "529a039cd8eb3713f0a9dd008b5dcae1020c80dc6c71c387d6d9730934c2afe6",
+    "git_blob_sha": "36d95dfe1fc00475a2b2b8586dee87e5c596378d",
+    "commit": "c4b553de8a803691da85b6543983367151c80ab1",
+    "workflow_run_id": 46444829415
+  },
+  "prior_checkpoint": {
+    "path": "military-service-act/parallel/results/B/MS-067/B-20261130T1302-raster-normalize/draft.json",
+    "git_blob_sha": "d3f7a27654684c13985979aaae9e97f30308faf6"
+  },
+  "status": "ready_to_integrate",
+  "ready_to_integrate": true,
+  "full_lecture_complete": true
+}

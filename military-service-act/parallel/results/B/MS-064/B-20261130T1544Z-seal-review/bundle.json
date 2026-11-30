@@ -1,0 +1,248 @@
+{
+  "schema_version": 1,
+  "worker_id": "B",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "lecture_id": "MS-064",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_34의4.txt",
+  "script_git_blob_sha": "ff87307c2e70789b0bc6e02752a491f9e5db7b92",
+  "base_main_commit": "8f47b960c86e97c6f3ba6c4bc4e497197501bdbe",
+  "lease_token": "B-20261130T1544Z-seal-review-v1",
+  "lease_claimed_at": "2026-11-30T15:44:59.077Z",
+  "lease_expires_at_at_seal": "2026-11-30T16:29:59.077Z",
+  "sealed_at": "2026-11-30T15:48:58.050Z",
+  "full_script_read": true,
+  "coverage_evidence": {
+    "existing_diagram_ids": [
+      "MS-064-D01-editorial-v1",
+      "MS-064-D02-editorial-v1"
+    ],
+    "retained": [
+      "MS-064-D01-editorial-v1",
+      "MS-064-D02-editorial-v1"
+    ],
+    "existing_support": [
+      {
+        "id": "MS-064-D01-editorial-v1",
+        "spans": [
+          [
+            19,
+            73
+          ]
+        ]
+      },
+      {
+        "id": "MS-064-D02-editorial-v1",
+        "spans": [
+          [
+            75,
+            111
+          ]
+        ]
+      }
+    ],
+    "supplements": [
+      {
+        "diagram_id": "MS-064-D03-editorial-v1",
+        "source_line_spans": [
+          [
+            99,
+            121
+          ],
+          [
+            125,
+            139
+          ],
+          [
+            150,
+            152
+          ]
+        ]
+      }
+    ],
+    "remaining_review": "No outstanding substantive source coverage issues after current full-script and existing/new diagram review.",
+    "script_line_count": 157,
+    "full_lecture_complete": true,
+    "current_review": "D01: 타업무 금지·5배·1개월·제4호 예외, D02: 의무위반 선택지·감액 상한·5개 호 및 중복연장 제외, D03: 시행령 통지·7/8일 경계. 원고 법정 조건과 비교 포함.",
+    "retained_asset_git_blobs": [
+      {
+        "path": "military-service-act/lesson-064/diagrams/MS-064-D01-editorial-v1.svg",
+        "git_blob_sha": "a394cb6bb8dc1056f43c2c7ab216869e001d3dd3"
+      },
+      {
+        "path": "military-service-act/lesson-064/diagrams/MS-064-D01-editorial-v1.webp",
+        "git_blob_sha": "9fbdfa5f560b359cf4ad2072c054cca316a8e900"
+      },
+      {
+        "path": "military-service-act/lesson-064/diagrams/MS-064-D02-editorial-v1.svg",
+        "git_blob_sha": "a0a946c8a315fbdb3ab62091aa7d70dd0f6af32d"
+      },
+      {
+        "path": "military-service-act/lesson-064/diagrams/MS-064-D02-editorial-v1.webp",
+        "git_blob_sha": "559c54ac2efd101c8c6dc96c2af87e23ed78b736"
+      }
+    ]
+  },
+  "outcome": "added_missing",
+  "file_changes": [
+    {
+      "staging_path": "military-service-act/parallel/results/B/MS-064/B-20261130T1544Z-seal-review/MS-064-D03-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-064/diagrams/MS-064-D03-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "06a5820dc0b91aeebeaec67761a2bd75b428eef8b1125a90e6dceceece312ed1",
+      "bytes": 2907,
+      "git_blob_sha": "dd78ce65350f5140ef85cdaeffdb09432761f3e9"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/B/MS-064/B-20261130T1544Z-seal-review/MS-064-D03-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-064/diagrams/MS-064-D03-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "52dda31a77b62083e74c53425fe6cf2ae912262bd48272c8c77f4ccc8a9d9736",
+      "bytes": 59286,
+      "git_blob_sha": "aaffb6873d35f8555992d9873e4a30c7a7a8cb00"
+    }
+  ],
+  "editorial_fragment": [
+    {
+      "diagram_id": "MS-064-D03-editorial-v1",
+      "operation": "insert",
+      "content": {
+        "lecture_id": "MS-064",
+        "title": "복무기간 연장 후 통지",
+        "subtitle": "시행령 제69조의5 · 이탈 기준과 함께 기억하기",
+        "layout": "compare",
+        "sections": [
+          {
+            "heading": "연장 후 명령서",
+            "items": [
+              {
+                "label": "",
+                "text": "법 제34조의4 또는 제35조제2항",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "",
+                "text": "병무청장이 복무기간을 연장",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "",
+                "text": "연장기간·사유 명시",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "",
+                "text": "본인에게 연장명령서 송부",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "",
+                "text": "해당 지방병무청장에게 통보",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "",
+                "text": "지체 없이",
+                "ref": "제80회 강의 원고"
+              }
+            ]
+          },
+          {
+            "heading": "이탈 일수의 경계",
+            "items": [
+              {
+                "label": "",
+                "text": "정당한 사유 없는 이탈·미복무",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "",
+                "text": "통틀어 7일 이내: 제35조제2항에 따른 연장근무",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "",
+                "text": "이미 연장근무하게 된 경우 제34조의4제4항 조치 제외",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "",
+                "text": "통틀어 8일 이상: 제34조의3에 따른 신분 박탈",
+                "ref": "제80회 강의 원고"
+              }
+            ]
+          }
+        ],
+        "takeaway": "본인에게 송부 · 지방병무청장에게 통보 · 지체 없이",
+        "source_keys": [],
+        "content_authority": "existing_exam80_lecture_script",
+        "script_line_spans": [
+          [
+            99,
+            121
+          ],
+          [
+            125,
+            139
+          ],
+          [
+            150,
+            152
+          ]
+        ]
+      }
+    }
+  ],
+  "visual_qa": [
+    {
+      "diagram_id": "MS-064-D03-editorial-v1",
+      "visual_review": "pass",
+      "actual_webp_displayed_in_current_run": true,
+      "dimensions": [
+        1600,
+        1120
+      ],
+      "lossless": true,
+      "decoded_pixel_match": true,
+      "text_clipping": false,
+      "overlap": false,
+      "korean_word_split": false,
+      "review_preview_size": [
+        1462,
+        1024
+      ],
+      "remote_webp_sha256": "52dda31a77b62083e74c53425fe6cf2ae912262bd48272c8c77f4ccc8a9d9736",
+      "source_line_spans": [
+        [
+          99,
+          121
+        ],
+        [
+          125,
+          139
+        ],
+        [
+          150,
+          152
+        ]
+      ],
+      "notes": "실제 원격 WebP 화면 재검수. 기존 도식도 실제 원격 이미지와 원고 대조. 원격 파일 SHA-256 재계산 일치."
+    }
+  ],
+  "raster_receipt": {
+    "path": "military-service-act/parallel/results/B/MS-064/B-20261130T1451Z-raster-retry/raster-receipt.json",
+    "sha256": "e0ec4abcb23f0e72774853cdde5a130234a569e5a059a8a76914a7e95fac46db",
+    "git_blob_sha": "ea7e7212d7e4e900568588488f6836c6a8733c18",
+    "commit": "c4b553de8a803691da85b6543983367151c80ab1",
+    "workflow_run_id": 46444829415
+  },
+  "prior_checkpoint": {
+    "path": "military-service-act/parallel/results/B/MS-064/B-20261130T1145-recovery/draft.json",
+    "git_blob_sha": "6bdaf127abec67db851fd490ad219f41fa0be4a2"
+  },
+  "status": "ready_to_integrate",
+  "ready_to_integrate": true,
+  "full_lecture_complete": true
+}

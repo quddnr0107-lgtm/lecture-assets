@@ -1,0 +1,265 @@
+{
+  "schema_version": 1,
+  "worker_id": "B",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "lecture_id": "MS-066",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_34의6.txt",
+  "script_git_blob_sha": "20c2878425ec7aa0fe718b5b717384d6e954b463",
+  "base_main_commit": "8f47b960c86e97c6f3ba6c4bc4e497197501bdbe",
+  "lease_token": "B-20261130T1544Z-seal-review-v1",
+  "lease_claimed_at": "2026-11-30T15:44:59.077Z",
+  "lease_expires_at_at_seal": "2026-11-30T16:29:59.077Z",
+  "sealed_at": "2026-11-30T15:48:58.756Z",
+  "full_script_read": true,
+  "coverage_evidence": {
+    "existing_diagram_ids": [
+      "MS-066-D01-editorial-v1"
+    ],
+    "retained": [
+      "MS-066-D01-editorial-v1"
+    ],
+    "existing_support": [
+      {
+        "id": "MS-066-D01-editorial-v1",
+        "spans": [
+          [
+            19,
+            29
+          ],
+          [
+            33,
+            69
+          ],
+          [
+            75,
+            105
+          ]
+        ]
+      }
+    ],
+    "supplements": [
+      {
+        "diagram_id": "MS-066-D02-editorial-v1",
+        "source_line_spans": [
+          [
+            19,
+            69
+          ],
+          [
+            93,
+            113
+          ]
+        ]
+      }
+    ],
+    "remaining_review": "No outstanding substantive source coverage issues after current full-script and existing/new diagram review.",
+    "script_line_count": 141,
+    "full_lecture_complete": true,
+    "current_review": "D01: 공통 변호사 자격·희망·보충역 전환·3년·사회복무 완료·불산입, D02: 3개 대상과 제58조 각 항 제2호·제55조 60일·전문연구요원 비교·대통령령. 원고 시험 함정 대응.",
+    "retained_asset_git_blobs": [
+      {
+        "path": "military-service-act/lesson-066/diagrams/MS-066-D01-editorial-v1.svg",
+        "git_blob_sha": "519512dfbf91137c7ea9289cb767bafcfcb512df"
+      },
+      {
+        "path": "military-service-act/lesson-066/diagrams/MS-066-D01-editorial-v1.webp",
+        "git_blob_sha": "76234bdb20099265346546dd96ef9fcc161e1520"
+      }
+    ]
+  },
+  "outcome": "added_missing",
+  "file_changes": [
+    {
+      "staging_path": "military-service-act/parallel/results/B/MS-066/B-20261130T1544Z-seal-review/MS-066-D02-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-066/diagrams/MS-066-D02-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "b7910c5771619ec13e21a7b341d6a141929108892223847aaefa67051c9ca64a",
+      "bytes": 4194,
+      "git_blob_sha": "ff68ea1226372d1a0475b49f193495ede7fa9d25"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/B/MS-066/B-20261130T1544Z-seal-review/MS-066-D02-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-066/diagrams/MS-066-D02-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "216d8728ef480ed0d63b48fb83b1572a4233db20a01e7ad39f685f30d52bf9da",
+      "bytes": 63260,
+      "git_blob_sha": "1fb3c28f1d478c44a6a569047a4433764b7dfd88"
+    }
+  ],
+  "editorial_fragment": [
+    {
+      "diagram_id": "MS-066-D02-editorial-v1",
+      "operation": "insert",
+      "content": {
+        "lecture_id": "MS-066",
+        "title": "공익법무관 편입 대상 세 가지",
+        "subtitle": "병역법 제34조의6 · 제58조·제55조 비교",
+        "layout": "compare",
+        "sections": [
+          {
+            "heading": "제1호 · 현역장교 지원",
+            "items": [
+              {
+                "label": "",
+                "text": "현역병입영 대상자",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "",
+                "text": "제58조제1항제2호",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "",
+                "text": "법무 분야 현역장교 편입 지원",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "",
+                "text": "편입되지 않은 사람",
+                "ref": "제80회 강의 원고"
+              }
+            ]
+          },
+          {
+            "heading": "제2호 · 법무사관후보생",
+            "items": [
+              {
+                "label": "",
+                "text": "제58조제2항제2호",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "",
+                "text": "법무사관후보생 병적에 편입",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "",
+                "text": "법무 분야 현역장교 병적에",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "",
+                "text": "편입되지 않은 사람",
+                "ref": "제80회 강의 원고"
+              }
+            ]
+          },
+          {
+            "heading": "제3호 · 보충역",
+            "items": [
+              {
+                "label": "",
+                "text": "변호사 자격이 있는 사람",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "",
+                "text": "사회복무요원 소집 대상 보충역",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "",
+                "text": "세 대상 모두 본인 희망 필요",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "",
+                "text": "병무청장이 편입할 수 있음",
+                "ref": "제80회 강의 원고"
+              }
+            ]
+          },
+          {
+            "heading": "교육 근거와 위임",
+            "items": [
+              {
+                "label": "",
+                "text": "군사교육소집: 제55조 (60일 이내)",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "",
+                "text": "복무기간에 산입하지 않음",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "",
+                "text": "전문연구요원은 교육기간 산입",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "",
+                "text": "편입 등에 필요한 사항: 대통령령",
+                "ref": "제80회 강의 원고"
+              }
+            ]
+          }
+        ],
+        "takeaway": "제58조는 편입 대상, 제55조는 군사교육소집의 근거.",
+        "source_keys": [],
+        "content_authority": "existing_exam80_lecture_script",
+        "script_line_spans": [
+          [
+            19,
+            69
+          ],
+          [
+            93,
+            113
+          ]
+        ]
+      }
+    }
+  ],
+  "visual_qa": [
+    {
+      "diagram_id": "MS-066-D02-editorial-v1",
+      "visual_review": "pass",
+      "actual_webp_displayed_in_current_run": true,
+      "dimensions": [
+        1600,
+        1120
+      ],
+      "lossless": true,
+      "decoded_pixel_match": true,
+      "text_clipping": false,
+      "overlap": false,
+      "korean_word_split": false,
+      "review_preview_size": [
+        1462,
+        1024
+      ],
+      "remote_webp_sha256": "216d8728ef480ed0d63b48fb83b1572a4233db20a01e7ad39f685f30d52bf9da",
+      "source_line_spans": [
+        [
+          19,
+          69
+        ],
+        [
+          93,
+          113
+        ]
+      ],
+      "notes": "실제 원격 WebP 화면 재검수. 기존 도식도 실제 원격 이미지와 원고 대조. 원격 파일 SHA-256 재계산 일치."
+    }
+  ],
+  "raster_receipt": {
+    "path": "military-service-act/parallel/results/B/MS-066/B-20261130T1451Z-raster-retry/raster-receipt.json",
+    "sha256": "d346122421f11a00c9a6101e5f33d4b1d6c2a6c31517c740dd47356bc24bee8c",
+    "git_blob_sha": "3190c2d5278b09fdc4d99c478a00d68996987e07",
+    "commit": "c4b553de8a803691da85b6543983367151c80ab1",
+    "workflow_run_id": 46444829415
+  },
+  "prior_checkpoint": {
+    "path": "military-service-act/parallel/results/B/MS-066/B-20261130T1302-raster-normalize/draft.json",
+    "git_blob_sha": "9029653c55006ccc3dd25160efd6b8f0e8e5de1e"
+  },
+  "status": "ready_to_integrate",
+  "ready_to_integrate": true,
+  "full_lecture_complete": true
+}

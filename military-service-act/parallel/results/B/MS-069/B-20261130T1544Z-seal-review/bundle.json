@@ -1,0 +1,185 @@
+{
+  "schema_version": 1,
+  "worker_id": "B",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "lecture_id": "MS-069",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_35의2.txt",
+  "script_git_blob_sha": "88c087d883835050bd1c96d123dd70f5fe72331c",
+  "base_main_commit": "8f47b960c86e97c6f3ba6c4bc4e497197501bdbe",
+  "lease_token": "B-20261130T1544Z-seal-review-v1",
+  "lease_claimed_at": "2026-11-30T15:44:59.077Z",
+  "lease_expires_at_at_seal": "2026-11-30T16:29:59.077Z",
+  "sealed_at": "2026-11-30T15:49:00.186Z",
+  "full_script_read": true,
+  "coverage_evidence": {
+    "script_line_count": 123,
+    "existing_assets_reused": [
+      "MS-069-D01-editorial-v1"
+    ],
+    "existing_svg_git_blob_sha": "db0ec87460d2b04f814b4edf93b6ade69b9a0299",
+    "existing_webp_git_blob_sha": "d1493eff201d184cfcf8159fbdf72fb58a18b974",
+    "existing_source_line_spans": [
+      [
+        19,
+        38
+      ],
+      [
+        42,
+        62
+      ],
+      [
+        68,
+        104
+      ]
+    ],
+    "new_source_line_spans": [
+      [
+        37,
+        62
+      ],
+      [
+        68,
+        104
+      ]
+    ],
+    "review": "기존 D01의 14일 통보·취소/5배 연장·종전신분 복귀 보존. 8일 경계와 신분 박탈·상실 조건, 5일 예시, 결격사유 법조문 및 대통령령 기준 보완.",
+    "full_lecture_complete": true,
+    "remaining_review": "No outstanding substantive source coverage issues after current full-script and existing/new diagram review.",
+    "current_review": "D01: 법무부장관 14일·병무청장 처리·제1~3·5호 및 제4호·종전 신분과 현역/사회복무, D02: 7/8일 누계·신분 박탈/상실 조건·5일→25일·결격사유와 대통령령. 원고 3개 항의 법정 조건 및 수치 충족.",
+    "retained_asset_git_blobs": [
+      {
+        "path": "military-service-act/lesson-069/diagrams/MS-069-D01-editorial-v1.svg",
+        "git_blob_sha": "db0ec87460d2b04f814b4edf93b6ade69b9a0299"
+      },
+      {
+        "path": "military-service-act/lesson-069/diagrams/MS-069-D01-editorial-v1.webp",
+        "git_blob_sha": "d1493eff201d184cfcf8159fbdf72fb58a18b974"
+      }
+    ]
+  },
+  "outcome": "added_missing",
+  "file_changes": [
+    {
+      "staging_path": "military-service-act/parallel/results/B/MS-069/B-20261130T1544Z-seal-review/MS-069-D02-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-069/diagrams/MS-069-D02-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "3426660663b7a679ca39790c39f4b273c8d94f1eb06a61faf14f2692de3a7688",
+      "bytes": 3234,
+      "git_blob_sha": "25dcfbc740c6263307b20fa61f34a4cf25d8835e"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/B/MS-069/B-20261130T1544Z-seal-review/MS-069-D02-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-069/diagrams/MS-069-D02-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "1dd5a12e30adaf40095a1e1841d81385b052d6d059652c71f685c23a96533ab5",
+      "bytes": 52356,
+      "git_blob_sha": "7a55eff7abd68b15ee7fa3ac9733bce5a1a09f05"
+    }
+  ],
+  "editorial_fragment": [
+    {
+      "diagram_id": "MS-069-D02-editorial-v1",
+      "operation": "insert",
+      "content": {
+        "lecture_id": "MS-069",
+        "title": "7일과 8일, 처분의 경계",
+        "subtitle": "법 제35조의2 제1~3항 · 통틀어 계산",
+        "layout": "compare",
+        "sections": [
+          {
+            "heading": "7일 이내",
+            "items": [
+              {
+                "label": "조건",
+                "text": "정당한 사유 없는 직장 이탈 또는 해당 업무 미복무",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "처리",
+                "text": "제1항 제4호: 병무청장, 해당 일수의 5배 연장. 예: 5일 → 25일",
+                "ref": "제80회 강의 원고"
+              }
+            ]
+          },
+          {
+            "heading": "8일 이상",
+            "items": [
+              {
+                "label": "조건",
+                "text": "정당한 사유 없는 직장 이탈 또는 해당 업무 미복무 등의 사유로 신분을 박탈당하거나 상실한 경우",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "처리",
+                "text": "제1항 제3호: 편입취소. 종전 신분으로 복귀해 남은 기간 복무",
+                "ref": "제80회 강의 원고"
+              }
+            ]
+          }
+        ],
+        "takeaway": "통보는 법무부장관 → 병무청장, 14일 이내 / 취소 후 남은 기간 기준은 대통령령 / 그 밖의 취소: 제1·2·5호, 제5호는 국가공무원법 제33조 각 호 해당",
+        "source_keys": [],
+        "content_authority": "existing_exam80_lecture_script",
+        "script_line_spans": [
+          [
+            37,
+            62
+          ],
+          [
+            68,
+            104
+          ]
+        ]
+      }
+    }
+  ],
+  "visual_qa": [
+    {
+      "diagram_id": "MS-069-D02-editorial-v1",
+      "visual_review": "pass",
+      "actual_webp_displayed_in_current_run": true,
+      "dimensions": [
+        1600,
+        1120
+      ],
+      "lossless": true,
+      "decoded_pixel_match": true,
+      "text_clipping": false,
+      "overlap": false,
+      "korean_word_split": false,
+      "review_preview_size": [
+        1462,
+        1024
+      ],
+      "remote_webp_sha256": "1dd5a12e30adaf40095a1e1841d81385b052d6d059652c71f685c23a96533ab5",
+      "source_line_spans": [
+        [
+          37,
+          62
+        ],
+        [
+          68,
+          104
+        ]
+      ],
+      "notes": "실제 원격 WebP 화면 재검수. 기존 도식도 실제 원격 이미지와 원고 대조. 원격 파일 SHA-256 재계산 일치."
+    }
+  ],
+  "raster_receipt": {
+    "path": "military-service-act/parallel/results/B/MS-069/B-20261130T1451Z-raster-retry/raster-receipt.json",
+    "sha256": "eb0e9201c48e11daa6c88431502c14967fad4ac5ee7b5f0ca60225f4f1f68fe8",
+    "git_blob_sha": "b4534d0351233400a8f14f1e8173c68d90bc348b",
+    "commit": "c4b553de8a803691da85b6543983367151c80ab1",
+    "workflow_run_id": 46444829415
+  },
+  "prior_checkpoint": {
+    "path": "military-service-act/parallel/results/B/MS-069/B-20261130T1302-raster-normalize/draft.json",
+    "git_blob_sha": "1d152504fea0a6cc0851df16157514e335a30d79"
+  },
+  "status": "ready_to_integrate",
+  "ready_to_integrate": true,
+  "full_lecture_complete": true
+}
