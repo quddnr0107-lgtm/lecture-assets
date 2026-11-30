@@ -29,6 +29,10 @@ def validate():
         seen.add(p)
     return req
 def main():
+    transport=load(REQUEST).get("parallel_transport")
+    if transport is not None:
+        from parallel_raster_transport import run
+        return run(transport, validate_only="--validate-only" in sys.argv)
     req=validate()
     if "--validate-only" in sys.argv: return
     outputs=[]
