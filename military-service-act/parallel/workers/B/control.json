@@ -6,8 +6,8 @@
   "owner_run_id": "B-20261130T225129Z-raster-recovery",
   "lease_token": "B-20261130T225129Z-raster-recovery-v1",
   "claimed_at": "2026-11-30T22:51:45.953Z",
-  "heartbeat_at": "2026-11-30T22:51:45.953Z",
-  "expires_at": "2026-11-30T23:36:45.953Z",
+  "heartbeat_at": "2026-11-30T22:53:23.180Z",
+  "expires_at": "2026-11-30T23:38:23.180Z",
   "claimed_lecture_ids": [
     "MS-047",
     "MS-050",
@@ -588,6 +588,18 @@
       "main_completed_B": 8,
       "main_completed_all": 45,
       "coordinator_handoff": "A: integrate 9 verified pages in four bundles (43 full candidate, 44/45/46 partial); do not rerender them. Held 44 D03/D04 and 45 D05 need wording corrections; 46 existing D01 needs user-of-system clarification. Next independent unsealed draft candidate MS-047, subject to fresh preflight. No active B renderer request."
+    },
+    "latest_raster_recovery": {
+      "at": "2026-11-30T22:53:23.180Z",
+      "request_id": "B-20261130T225129Z-raster-batch4",
+      "source_lines": 743,
+      "source_files": 4,
+      "svg_reused": 7,
+      "new_sealed_bundles": 0,
+      "main_completed_B": 8,
+      "main_completed_all": 45,
+      "coordinator_handoff": "A: dispatch 7 reverified SVGs from 47/50/51/53 only using current B HEAD and lease. Do not rerender sealed pages. MS-051-D07 held for exact subject wording. Remote raster and final visual QA pending.",
+      "additional_approval_required": false
     }
   },
   "raster_recovery_handoff": {
@@ -1240,17 +1252,20 @@
     ]
   },
   "latest_preflight": {
-    "at": "2026-11-30T19:52:15Z",
-    "main": "a0b23f9a45dd134e1ace0a51fd66041f94aab202",
+    "at": "2026-11-30T22:53:23.180Z",
+    "main": "8810d8109e5d1508652314ac8f146a0c70647acd",
     "source_files": 4,
-    "source_lines": 699,
-    "svg_verified": 12,
-    "target_paths_checked": 24,
+    "source_lines": 743,
+    "svg_verified": 7,
+    "target_paths_checked": 14,
     "conflicts": 0,
     "state": "waiting_for_coordinator_dispatch",
     "not_completed": true,
-    "repair": "visual_qa.contact_sheet_reviewed normalized from previous local evidence; no new remote visual review",
-    "failed_run_id": 46489036697
+    "held_diagram_ids": [
+      "MS-051-D07-editorial-v1"
+    ],
+    "prior_checkpoint_reused": true,
+    "remote_visual_qa_pending": true
   },
   "normalized_draft_refs": [
     {
@@ -1297,5 +1312,22 @@
         "9441af20610d3339ffdea68a7a6b6a320429f684"
       ]
     }
-  ]
+  ],
+  "raster_dispatch_request": {
+    "schema_version": 1,
+    "request_id": "B-20261130T225129Z-raster-batch4",
+    "worker_id": "B",
+    "branch": "work/ms-exam80-b-20261129",
+    "lease_token": "B-20261130T225129Z-raster-recovery-v1",
+    "epoch": "exam80-ms-parallel-v1-20261129",
+    "generation": 2,
+    "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+    "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+    "checkpoint_paths": [
+      "military-service-act/parallel/results/B/MS-047/B-20261130T214937Z-raster-preflight/draft.json",
+      "military-service-act/parallel/results/B/MS-050/B-20261130T214937Z-raster-preflight/draft.json",
+      "military-service-act/parallel/results/B/MS-051/B-20261130T214937Z-raster-preflight/draft.json",
+      "military-service-act/parallel/results/B/MS-053/B-20261130T214937Z-raster-preflight/draft.json"
+    ]
+  }
 }
