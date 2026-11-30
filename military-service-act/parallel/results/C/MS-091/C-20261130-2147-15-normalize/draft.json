@@ -1,0 +1,704 @@
+{
+  "schema_version": 1,
+  "worker_id": "C",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "lecture_id": "MS-091",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_55.txt",
+  "script_git_blob_sha": "f1c66934bde36004befb0712caedaa3d32e39cb7",
+  "base_main_commit": "a30bacf1333fb9f9225d4b49f70d58b601ce78d1",
+  "lease_token": "C-20261130-2147-15-normalize-531dc1",
+  "lease_claimed_at": "2026-11-30T12:58:35.531Z",
+  "lease_expires_at_at_seal": null,
+  "sealed_at": null,
+  "full_script_read": true,
+  "coverage_evidence": {
+    "source_lines": 400,
+    "existing_reviewed": [
+      {
+        "diagram_id": "MS-091-D01-editorial-v1",
+        "git_blob_sha": "1a370a7a5c0d5dd58f999f919cecc7e17fbd3bc4",
+        "source_line_spans": [
+          [
+            17,
+            87
+          ]
+        ],
+        "action": "reuse",
+        "summary": "기본/간부 교육 기간과 대상 유지; 기준 주체 D04 보완"
+      },
+      {
+        "diagram_id": "MS-091-D02-editorial-v1",
+        "git_blob_sha": "24efa1118890da972abbcbddd528b9c9f85fb60b",
+        "source_line_spans": [
+          [
+            137,
+            159
+          ]
+        ],
+        "action": "reuse",
+        "summary": "보충역 유형별 시기 유지; 국외왕래 선원·협의 주체 D04 보완"
+      }
+    ],
+    "new": [
+      {
+        "diagram_id": "MS-091-D03-editorial-v1",
+        "source_line_spans": [
+          [
+            89,
+            119
+          ]
+        ],
+        "summary": "군사교육소집 연간 계획",
+        "action": "add"
+      },
+      {
+        "diagram_id": "MS-091-D04-editorial-v1",
+        "source_line_spans": [
+          [
+            73,
+            85
+          ],
+          [
+            123,
+            159
+          ],
+          [
+            163,
+            167
+          ]
+        ],
+        "summary": "소집 기간과 대상별 보완",
+        "action": "add"
+      },
+      {
+        "diagram_id": "MS-091-D05-editorial-v1",
+        "source_line_spans": [
+          [
+            169,
+            191
+          ],
+          [
+            243,
+            247
+          ]
+        ],
+        "summary": "군사교육소집 통지 기한",
+        "action": "add"
+      },
+      {
+        "diagram_id": "MS-091-D06-editorial-v1",
+        "source_line_spans": [
+          [
+            193,
+            223
+          ]
+        ],
+        "summary": "퇴영과 재소집의 기준",
+        "action": "add"
+      },
+      {
+        "diagram_id": "MS-091-D07-editorial-v1",
+        "source_line_spans": [
+          [
+            225,
+            255
+          ]
+        ],
+        "summary": "해제·승선근무·전시근로역",
+        "action": "add"
+      },
+      {
+        "diagram_id": "MS-091-D08-editorial-v1",
+        "source_line_spans": [
+          [
+            257,
+            301
+          ]
+        ],
+        "summary": "진급 교육과 최저 복무기간",
+        "action": "add"
+      },
+      {
+        "diagram_id": "MS-091-D09-editorial-v1",
+        "source_line_spans": [
+          [
+            303,
+            335
+          ]
+        ],
+        "summary": "예비역 임용과 발령 권한",
+        "action": "add"
+      },
+      {
+        "diagram_id": "MS-091-D10-editorial-v1",
+        "source_line_spans": [
+          [
+            337,
+            353
+          ]
+        ],
+        "summary": "선발 공고와 지원서류",
+        "action": "add"
+      },
+      {
+        "diagram_id": "MS-091-D11-editorial-v1",
+        "source_line_spans": [
+          [
+            355,
+            373
+          ]
+        ],
+        "summary": "교육 중 해제와 발령 통보",
+        "action": "add"
+      }
+    ],
+    "limitations": [
+      "원격 WebP 미저장. 원격 검증 후 새 불변 bundle로 봉인 필요."
+    ]
+  },
+  "outcome": "svg_staged_local_webp_remote_pending",
+  "file_changes": [
+    {
+      "diagram_id": "MS-091-D03-editorial-v1",
+      "staging_path": "military-service-act/parallel/results/C/MS-091/C-20261130-2147-15-normalize/MS-091-D03-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-091/diagrams/MS-091-D03-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "2f5ef2ed23377edec2f2af82ec85d11c9ce364f9d4592dd03c0e1ba8c5ab1a9e",
+      "bytes": 3597,
+      "git_blob_sha": "7f5531961dcb609ad9b4105c751984624f4c3aac",
+      "remote_verified": true,
+      "local_render_verified": true
+    },
+    {
+      "diagram_id": "MS-091-D03-editorial-v1",
+      "staging_path": "military-service-act/parallel/results/C/MS-091/C-20261130-2147-15-normalize/MS-091-D03-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-091/diagrams/MS-091-D03-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "c15c3f4f1885a30b79672c8b31f0026f252db4b8b2fc415fa1fb4240f480e6c1",
+      "bytes": 55020,
+      "expected_git_blob_sha": "c7c414b99b677b68a423d295bbd904a9a3056247",
+      "remote_verified": false,
+      "local_render_verified": true
+    },
+    {
+      "diagram_id": "MS-091-D04-editorial-v1",
+      "staging_path": "military-service-act/parallel/results/C/MS-091/C-20261130-2147-15-normalize/MS-091-D04-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-091/diagrams/MS-091-D04-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "53606f02bbeea66fd19070e7d5a40c15c746631a8125828c9edb21ced089faef",
+      "bytes": 3578,
+      "git_blob_sha": "4d63ee19432d7d02f50a02ab895a00e85ffbbfcb",
+      "remote_verified": true,
+      "local_render_verified": true
+    },
+    {
+      "diagram_id": "MS-091-D04-editorial-v1",
+      "staging_path": "military-service-act/parallel/results/C/MS-091/C-20261130-2147-15-normalize/MS-091-D04-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-091/diagrams/MS-091-D04-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "cf47de71185b515d6eec35eef2a71f54f96662af59643f91250def5e13972ad5",
+      "bytes": 52734,
+      "expected_git_blob_sha": "6c5a9fe6cebefdd0fa068fc0f067cb4887054017",
+      "remote_verified": false,
+      "local_render_verified": true
+    },
+    {
+      "diagram_id": "MS-091-D05-editorial-v1",
+      "staging_path": "military-service-act/parallel/results/C/MS-091/C-20261130-2147-15-normalize/MS-091-D05-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-091/diagrams/MS-091-D05-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "6d80dd4badaf95d956e93f568379b118e1cc993361419ef39156f241317b44e8",
+      "bytes": 3624,
+      "git_blob_sha": "40992ed0f42b08f856404a817efc61c23eebe30f",
+      "remote_verified": true,
+      "local_render_verified": true
+    },
+    {
+      "diagram_id": "MS-091-D05-editorial-v1",
+      "staging_path": "military-service-act/parallel/results/C/MS-091/C-20261130-2147-15-normalize/MS-091-D05-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-091/diagrams/MS-091-D05-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "d230e9941dd3fdb5dc4723c655fc911f1c5bd28d82f8e8fa8abd01267612c249",
+      "bytes": 55020,
+      "expected_git_blob_sha": "5f83097f7b5ac51fde0d239e98788b01d681b037",
+      "remote_verified": false,
+      "local_render_verified": true
+    },
+    {
+      "diagram_id": "MS-091-D06-editorial-v1",
+      "staging_path": "military-service-act/parallel/results/C/MS-091/C-20261130-2147-15-normalize/MS-091-D06-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-091/diagrams/MS-091-D06-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "b02519816231994b674b281080d558b6399e39e4eca2cb8002a901082d1ef3e0",
+      "bytes": 3777,
+      "git_blob_sha": "c61dbb58b5d1f63cb8ebf46bbe6dd658624ba48d",
+      "remote_verified": true,
+      "local_render_verified": true
+    },
+    {
+      "diagram_id": "MS-091-D06-editorial-v1",
+      "staging_path": "military-service-act/parallel/results/C/MS-091/C-20261130-2147-15-normalize/MS-091-D06-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-091/diagrams/MS-091-D06-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "b6e0afdb57652d1a4db1afe1140a0e387b9ab777eeaa31dbafdbb347610d4caf",
+      "bytes": 56468,
+      "expected_git_blob_sha": "aba874df2b540da5ee7712411231615197b2356b",
+      "remote_verified": false,
+      "local_render_verified": true
+    },
+    {
+      "diagram_id": "MS-091-D07-editorial-v1",
+      "staging_path": "military-service-act/parallel/results/C/MS-091/C-20261130-2147-15-normalize/MS-091-D07-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-091/diagrams/MS-091-D07-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "e9c121bd13094e0b1d8271e32a94629c1c1b0ecf96c4348f9d3a2e5b5e385a56",
+      "bytes": 3803,
+      "git_blob_sha": "a61fa01f6c63eb6bc666b01ba6cc0f4b741f4055",
+      "remote_verified": true,
+      "local_render_verified": true
+    },
+    {
+      "diagram_id": "MS-091-D07-editorial-v1",
+      "staging_path": "military-service-act/parallel/results/C/MS-091/C-20261130-2147-15-normalize/MS-091-D07-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-091/diagrams/MS-091-D07-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "939cd6cbfd19f5d4ea53074450bfee400de49de0bdc20905a2cf5ce8e10b7a43",
+      "bytes": 59068,
+      "expected_git_blob_sha": "f496cbfce289964393c402093973853e7428b54f",
+      "remote_verified": false,
+      "local_render_verified": true
+    },
+    {
+      "diagram_id": "MS-091-D08-editorial-v1",
+      "staging_path": "military-service-act/parallel/results/C/MS-091/C-20261130-2147-15-normalize/MS-091-D08-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-091/diagrams/MS-091-D08-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "584fa39f8f007b14adad1a742a813fe807742f325468f5abe2cb1d99d4001fc4",
+      "bytes": 3521,
+      "git_blob_sha": "d650a46305df18b4974b5973968c995587796dce",
+      "remote_verified": true,
+      "local_render_verified": true
+    },
+    {
+      "diagram_id": "MS-091-D08-editorial-v1",
+      "staging_path": "military-service-act/parallel/results/C/MS-091/C-20261130-2147-15-normalize/MS-091-D08-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-091/diagrams/MS-091-D08-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "8fcf46a731fe8ce8e3e50bcbc8419a9367316683f59ab12aa7659c3aa4265e68",
+      "bytes": 43130,
+      "expected_git_blob_sha": "03e74d51cce942a401a83f7de90021c02b91ca7c",
+      "remote_verified": false,
+      "local_render_verified": true
+    },
+    {
+      "diagram_id": "MS-091-D09-editorial-v1",
+      "staging_path": "military-service-act/parallel/results/C/MS-091/C-20261130-2147-15-normalize/MS-091-D09-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-091/diagrams/MS-091-D09-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "fb4844e47600c99808cbc0a7c69e1b2ba9f8f57aa8d7a67b3c570a710db4d2cd",
+      "bytes": 3625,
+      "git_blob_sha": "cb3a83c57c0b3154d78b05feb33a01e38aa97e4e",
+      "remote_verified": true,
+      "local_render_verified": true
+    },
+    {
+      "diagram_id": "MS-091-D09-editorial-v1",
+      "staging_path": "military-service-act/parallel/results/C/MS-091/C-20261130-2147-15-normalize/MS-091-D09-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-091/diagrams/MS-091-D09-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "cfcbdc0df8f7f71087e040a1dbe5dc5e06a32286e1091c84f22f380e7928ac69",
+      "bytes": 52204,
+      "expected_git_blob_sha": "fa06c8d90c63f77214eeba64868d6d24270bf26a",
+      "remote_verified": false,
+      "local_render_verified": true
+    },
+    {
+      "diagram_id": "MS-091-D10-editorial-v1",
+      "staging_path": "military-service-act/parallel/results/C/MS-091/C-20261130-2147-15-normalize/MS-091-D10-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-091/diagrams/MS-091-D10-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "a20fcc50e027a2367bb1a7b7a9f36c1a1b7c0bfbb154152581f5fc255aaa1f66",
+      "bytes": 3599,
+      "git_blob_sha": "bce39f87092af3451ef4eb66441025fa4d1af909",
+      "remote_verified": true,
+      "local_render_verified": true
+    },
+    {
+      "diagram_id": "MS-091-D10-editorial-v1",
+      "staging_path": "military-service-act/parallel/results/C/MS-091/C-20261130-2147-15-normalize/MS-091-D10-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-091/diagrams/MS-091-D10-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "4560fb70edf5c5e3b3d4285896403ce036524bafe7e9609b128d86fbfb02aee8",
+      "bytes": 53476,
+      "expected_git_blob_sha": "6fbd2b2ecee880483645e9046008280173d486c8",
+      "remote_verified": false,
+      "local_render_verified": true
+    },
+    {
+      "diagram_id": "MS-091-D11-editorial-v1",
+      "staging_path": "military-service-act/parallel/results/C/MS-091/C-20261130-2147-15-normalize/MS-091-D11-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-091/diagrams/MS-091-D11-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "aaaca8fd93f3ea2121f32250c953b342b9d93507da3225804c7e07478f5bacc3",
+      "bytes": 3577,
+      "git_blob_sha": "fb6365b0f0a16d14e3bfe520c75502389a44f59a",
+      "remote_verified": true,
+      "local_render_verified": true
+    },
+    {
+      "diagram_id": "MS-091-D11-editorial-v1",
+      "staging_path": "military-service-act/parallel/results/C/MS-091/C-20261130-2147-15-normalize/MS-091-D11-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-091/diagrams/MS-091-D11-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "fed75ce233f01d6e2e4c61177b5bbb8df7e98195ca5434fb044520739d2b4ed5",
+      "bytes": 51130,
+      "expected_git_blob_sha": "f0692987087dab34ff204ea107331cb1fe119223",
+      "remote_verified": false,
+      "local_render_verified": true
+    }
+  ],
+  "editorial_fragment": [
+    {
+      "diagram_id": "MS-091-D03-editorial-v1",
+      "title": "군사교육소집 연간 계획",
+      "subtitle": "영 제106조 · 규칙 제75조",
+      "columns": [
+        [
+          "상향 보고·승인",
+          [
+            "7월 31일까지: 지방병무청장 보고",
+            "다음 해 보충역 소집 대상 인원",
+            "병무청장 → 각 군 참모총장 통보",
+            "9월 30일까지: 장관 승인",
+            "각 군 참모총장 운영계획서 작성",
+            "입영부대별·입영일별 필요인원"
+          ]
+        ],
+        [
+          "하향 송부·집행",
+          [
+            "10월 15일까지: 장관 승인계획 송부",
+            "병무청장 → 지방병무청장 입영계획",
+            "참모총장 → 입영부대장 운영계획",
+            "두 경로 모두 지체 없이 송부",
+            "11월 30일까지: 부대장 → 지방청장",
+            "입영일별 계획인원 통보"
+          ]
+        ]
+      ],
+      "summary": "지방병무청장 집행계획 → 병무청장 보고·입영부대장 송부",
+      "svg_path": "military-service-act/lesson-091/diagrams/MS-091-D03-editorial-v1.svg",
+      "webp_path": "military-service-act/lesson-091/diagrams/MS-091-D03-editorial-v1.webp",
+      "local_webp_sha256": "c15c3f4f1885a30b79672c8b31f0026f252db4b8b2fc415fa1fb4240f480e6c1",
+      "local_webp_bytes": 55020
+    },
+    {
+      "diagram_id": "MS-091-D04-editorial-v1",
+      "title": "소집 기간과 대상별 보완",
+      "subtitle": "법 제55조 · 영 제107조~제108조 · 규칙 제75조",
+      "columns": [
+        [
+          "기준과 기간",
+          [
+            "보충역 미실시 기준: 병무청장",
+            "자질 고려: 신체등급·학력·연령 등",
+            "법정 기본교육 60일 이내",
+            "영: 보충역 30일 이내",
+            "국방부장관 필요 인정 시 연장",
+            "연장 범위: 30일"
+          ]
+        ],
+        [
+          "대상·서식",
+          [
+            "국외왕래 선원: 사회복무 소집",
+            "3년 이상 연기 → 사유 소멸 시",
+            "의사·법무관·수의사 배치 후 예외",
+            "장관과 관계 중앙행정기관장 협의",
+            "대상자 명부: 별지 제90호",
+            "소집통지서: 별지 제18호의2"
+          ]
+        ]
+      ],
+      "summary": "예술·체육요원 현황: 월말 기준 별지 제90호의2 → 다음 달 10일까지 보고",
+      "svg_path": "military-service-act/lesson-091/diagrams/MS-091-D04-editorial-v1.svg",
+      "webp_path": "military-service-act/lesson-091/diagrams/MS-091-D04-editorial-v1.webp",
+      "local_webp_sha256": "cf47de71185b515d6eec35eef2a71f54f96662af59643f91250def5e13972ad5",
+      "local_webp_bytes": 52734
+    },
+    {
+      "diagram_id": "MS-091-D05-editorial-v1",
+      "title": "군사교육소집 통지 기한",
+      "subtitle": "영 제109조~제110조 · 제113조의2",
+      "columns": [
+        [
+          "원칙과 7일 예외",
+          [
+            "지방병무청장: 입영일 30일 전까지",
+            "7일 전까지 송달하는 대상 4종",
+            "① 사회복무와 동시 소집 아닌 사람",
+            "② 예술·체육요원",
+            "③ 공중보건·병역판정전담의사",
+            "    공익법무관·공중방역수의사"
+          ]
+        ],
+        [
+          "나머지 예외·준용",
+          [
+            "④ 전문연구·산업기능요원 중",
+            "남은 의무복무기간 6개월 미만",
+            "사회복무 동시 소집: 기존 통지로 갈음",
+            "승선근무예비역: 관할 지방병무청장",
+            "소집 30일 전까지 본인에게 송달",
+            "입영·집결지 검사·지연 신고 규정 준용"
+          ]
+        ]
+      ],
+      "summary": "30일 원칙 / 7일 예외 / 사회복무 동시 소집은 별도 통지 생략",
+      "svg_path": "military-service-act/lesson-091/diagrams/MS-091-D05-editorial-v1.svg",
+      "webp_path": "military-service-act/lesson-091/diagrams/MS-091-D05-editorial-v1.webp",
+      "local_webp_sha256": "d230e9941dd3fdb5dc4723c655fc911f1c5bd28d82f8e8fa8abd01267612c249",
+      "local_webp_bytes": 55020
+    },
+    {
+      "diagram_id": "MS-091-D06-editorial-v1",
+      "title": "퇴영과 재소집의 기준",
+      "subtitle": "영 제111조 · 규칙 제76조",
+      "columns": [
+        [
+          "퇴영 가능 시점",
+          [
+            "질병 등으로 교육 완료 곤란",
+            "입영부대의 장이 퇴영 가능",
+            "입영판정검사: 입영일 지난 때",
+            "입영신체검사: 입영 후 7일 지난 때",
+            "토요일·공휴일 포함",
+            "사유 소멸 후 지방병무청장 재소집",
+            "군병원 정밀검사 질병: 병역처분 절차"
+          ]
+        ],
+        [
+          "복무 산입과 서류",
+          [
+            "사회복무 동시 소집: 입영~퇴영 산입",
+            "공상자 희망: 퇴영 없이 치료 후 재소집",
+            "최초 입영~재개 전날까지 산입",
+            "군사교육소집부대의 장: 치유기간 명시",
+            "병적기록표·인사명령 관계 서류",
+            "소집 실시 지방병무청장에게 송부"
+          ]
+        ]
+      ],
+      "summary": "영의 주체는 입영부대의 장 / 규칙 제76조는 군사교육소집부대의 장",
+      "svg_path": "military-service-act/lesson-091/diagrams/MS-091-D06-editorial-v1.svg",
+      "webp_path": "military-service-act/lesson-091/diagrams/MS-091-D06-editorial-v1.webp",
+      "local_webp_sha256": "b6e0afdb57652d1a4db1afe1140a0e387b9ab777eeaa31dbafdbb347610d4caf",
+      "local_webp_bytes": 56468
+    },
+    {
+      "diagram_id": "MS-091-D07-editorial-v1",
+      "title": "해제·승선근무·전시근로역",
+      "subtitle": "영 제112조~제114조 · 규칙 제77조~제77조의2",
+      "columns": [
+        [
+          "해제와 보고",
+          [
+            "입영부대장: 기간 만료 시 해제",
+            "국방부장관 불필요 인정 시 해제",
+            "해제명부(인사명령서 갈음 가능)",
+            "병적기록표 → 지방병무청장",
+            "보충역: 군번·계급·군사특기 부여",
+            "해제현황 → 참모총장·지방청장",
+            "지방청장 → 병무청장 지체 없이 보고"
+          ]
+        ],
+        [
+          "승선·전시근로역",
+          [
+            "승선: 편입 후 첫 승선 전 교육",
+            "이미 승선 중이면 하선 시 교육",
+            "관할 지방청장: 월말 현황 작성",
+            "다음 달 10일까지 병무청장 보고",
+            "전시근로역: 영106·107 본문 준용",
+            "영108~113 준용, 107 각 호 제외"
+          ]
+        ]
+      ],
+      "summary": "복무기간 산입: 예술·체육 및 승선근무 / 공중보건·병역판정전담의사는 제외",
+      "svg_path": "military-service-act/lesson-091/diagrams/MS-091-D07-editorial-v1.svg",
+      "webp_path": "military-service-act/lesson-091/diagrams/MS-091-D07-editorial-v1.webp",
+      "local_webp_sha256": "939cd6cbfd19f5d4ea53074450bfee400de49de0bdc20905a2cf5ce8e10b7a43",
+      "local_webp_bytes": 59068
+    },
+    {
+      "diagram_id": "MS-091-D08-editorial-v1",
+      "title": "진급 교육과 최저 복무기간",
+      "subtitle": "영 제115조~제115조의2",
+      "columns": [
+        [
+          "진급·임용 계획",
+          [
+            "각 군 참모총장 운영계획서 작성",
+            "입영일 60일 전까지 장관 승인",
+            "입영일 40일 전까지 장관 송부",
+            "참모총장 → 소집부대장 지체 없이",
+            "선발·통지·훈련·자격: 장관 기준",
+            "최저기간 경과·교육 수료·본인 희망"
+          ]
+        ],
+        [
+          "예비역 장교 진급",
+          [
+            "중령 → 대령: 7년",
+            "소령 → 중령: 7년",
+            "대위 → 소령: 7년",
+            "중위 → 대위: 6년",
+            "소위 → 중위: 2년",
+            "부사관·병 최저기간: 국방부장관"
+          ]
+        ]
+      ],
+      "summary": "최저 복무기간에는 전역 당시 계급의 현역 복무기간도 포함",
+      "svg_path": "military-service-act/lesson-091/diagrams/MS-091-D08-editorial-v1.svg",
+      "webp_path": "military-service-act/lesson-091/diagrams/MS-091-D08-editorial-v1.webp",
+      "local_webp_sha256": "8fcf46a731fe8ce8e3e50bcbc8419a9367316683f59ab12aa7659c3aa4265e68",
+      "local_webp_bytes": 43130
+    },
+    {
+      "diagram_id": "MS-091-D09-editorial-v1",
+      "title": "예비역 임용과 발령 권한",
+      "subtitle": "영 제115조의3~제115조의4 · 규칙 제77조의7~8",
+      "columns": [
+        [
+          "임용 조건",
+          [
+            "장교: 예비역 부사관 또는 병",
+            "부사관: 예비역 병",
+            "현역 또는 소집 군복무 18개월 이상",
+            "고졸 이상 또는 동등 학력",
+            "군사교육 수료·검정 합격·본인 희망",
+            "검정: 국방부령, 필요 시 이론·실기"
+          ]
+        ],
+        [
+          "결정과 발령 보류",
+          [
+            "장교 진급·임용: 참모총장 추천",
+            "국방부장관이 행함",
+            "부사관·병 진급 및 부사관 임용",
+            "각 군 참모총장(일부 위임 가능)",
+            "발령 전 기소·공무원 감봉 이상 보류",
+            "무죄 확정·징계 취소 또는 견책 이하"
+          ]
+        ]
+      ],
+      "summary": "보류 해소 시 해당 월의 다음 달 1일 발령 / 위임: 장성급 장교 지휘 부대장",
+      "svg_path": "military-service-act/lesson-091/diagrams/MS-091-D09-editorial-v1.svg",
+      "webp_path": "military-service-act/lesson-091/diagrams/MS-091-D09-editorial-v1.webp",
+      "local_webp_sha256": "cfcbdc0df8f7f71087e040a1dbe5dc5e06a32286e1091c84f22f380e7928ac69",
+      "local_webp_bytes": 52204
+    },
+    {
+      "diagram_id": "MS-091-D10-editorial-v1",
+      "title": "선발 공고와 지원서류",
+      "subtitle": "규칙 제77조의3~제77조의4",
+      "columns": [
+        [
+          "선발 평가·공고",
+          [
+            "경력·복무성과·기타 자질 종합평가",
+            "선발예정일 1개월 전 공고",
+            "① 선발인원 ② 대상자격·기준",
+            "③ 제출서류 ④ 지원서 교부·접수",
+            "장소 및 접수기간 ⑤ 선발예정일",
+            "기밀보호 시 선발인원 공고 생략 가능"
+          ]
+        ],
+        [
+          "지원과 통지",
+          [
+            "진급: 지원서·군경력증명서",
+            "해당 시 병과·특기 자격증",
+            "임용: 최종학력증명서 추가",
+            "주민등록표 등본 공동이용 확인",
+            "미동의 시 등본 제출",
+            "참모총장 → 병무청장·입영부대장"
+          ]
+        ]
+      ],
+      "summary": "병무청장 → 지방병무청장 → 대상자 통지 / 공고 생략 가능 항목은 선발인원",
+      "svg_path": "military-service-act/lesson-091/diagrams/MS-091-D10-editorial-v1.svg",
+      "webp_path": "military-service-act/lesson-091/diagrams/MS-091-D10-editorial-v1.webp",
+      "local_webp_sha256": "4560fb70edf5c5e3b3d4285896403ce036524bafe7e9609b128d86fbfb02aee8",
+      "local_webp_bytes": 53476
+    },
+    {
+      "diagram_id": "MS-091-D11-editorial-v1",
+      "title": "교육 중 해제와 발령 통보",
+      "subtitle": "규칙 제77조의5~제77조의6",
+      "columns": [
+        [
+          "기간 전 해제 사유",
+          [
+            "각 군 참모총장이 해제 가능",
+            "① 군사학과목별 성적 60% 미달",
+            "전체 평균이 아닌 과목별 성적",
+            "② 신체적 결함으로 교육 완료 곤란",
+            "③ 품행 극히 불량 또는",
+            "간부 부적합 특별사유 인정"
+          ]
+        ],
+        [
+          "발령 명부 송부",
+          [
+            "장교 진급: 국방부장관 →",
+            "병무청장·각 군 참모총장",
+            "부사관·병 진급: 참모총장 → 병무청장",
+            "장교 임용: 장관이 송부",
+            "부사관 임용: 참모총장이 송부",
+            "위임 부대장 → 참모총장 → 병무청장"
+          ]
+        ]
+      ],
+      "summary": "교육 중 해제는 각 군 참모총장의 권한 / 100분의 60 미달 기준",
+      "svg_path": "military-service-act/lesson-091/diagrams/MS-091-D11-editorial-v1.svg",
+      "webp_path": "military-service-act/lesson-091/diagrams/MS-091-D11-editorial-v1.webp",
+      "local_webp_sha256": "fed75ce233f01d6e2e4c61177b5bbb8df7e98195ca5434fb044520739d2b4ed5",
+      "local_webp_bytes": 51130
+    }
+  ],
+  "visual_qa": {
+    "status": "local_render_reviewed",
+    "size": [
+      1600,
+      1120
+    ],
+    "lossless_pixel_match": true,
+    "renderer": "Inkscape + Pillow",
+    "contact_sheet_review": "800×560 축소본 및 교정본 시각검수, 글자 폭·픽셀 검사.",
+    "remote_webp_verified": false,
+    "contact_sheet_reviewed": true,
+    "dimensions": [
+      1600,
+      1120
+    ],
+    "local_lossless_webp": true,
+    "pixel_match": true
+  },
+  "ready_to_integrate": false,
+  "previous_checkpoint": {
+    "path": "military-service-act/parallel/results/C/MS-091/C-20261130-2147-15/bundle.json",
+    "commit": "28f2bb4a4d71cf949b55c6f95d9b872a21ddd17b",
+    "git_blob_sha": "d580e1bd9451421d4c5267daf223c94c374e55b3"
+  },
+  "transport": {
+    "status": "validated_schema_ready_for_coordinator_dispatch",
+    "renderer_git_blob_sha": "b78e5631c68dbdadbacbe606ec12cc0e7e83d90f",
+    "remote_svg_verified_against_local_git_hash": true,
+    "requires_current_C_lease": true,
+    "requires_main_request_from_A": true
+  }
+}

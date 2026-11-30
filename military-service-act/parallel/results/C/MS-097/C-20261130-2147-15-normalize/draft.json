@@ -1,0 +1,351 @@
+{
+  "schema_version": 1,
+  "worker_id": "C",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "lecture_id": "MS-097",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_61.txt",
+  "script_git_blob_sha": "52b9a3695038b296fb4f61ba63de6b2f3470112c",
+  "base_main_commit": "a30bacf1333fb9f9225d4b49f70d58b601ce78d1",
+  "lease_token": "C-20261130-2147-15-normalize-531dc1",
+  "lease_claimed_at": "2026-11-30T12:58:35.531Z",
+  "lease_expires_at_at_seal": null,
+  "sealed_at": null,
+  "full_script_read": true,
+  "coverage_evidence": {
+    "source_lines": 152,
+    "existing_reviewed": [
+      {
+        "diagram_id": "MS-097-D01-editorial-v1",
+        "git_blob_sha": "5b805dac1c162de36eced8e81de71b50aed6e30b",
+        "source_line_spans": [
+          [
+            17,
+            39
+          ],
+          [
+            110,
+            126
+          ]
+        ],
+        "action": "reuse",
+        "summary": "본인 희망·직권 연기 및 30세·수사 요청 1년 유지"
+      }
+    ],
+    "new": [
+      {
+        "diagram_id": "MS-097-D02-editorial-v1",
+        "source_line_spans": [
+          [
+            19,
+            25
+          ],
+          [
+            41,
+            70
+          ]
+        ],
+        "summary": "의무이행일 연기 사유 8가지",
+        "action": "add"
+      },
+      {
+        "diagram_id": "MS-097-D03-editorial-v1",
+        "source_line_spans": [
+          [
+            72,
+            84
+          ]
+        ],
+        "summary": "연기 기간과 원서 제출",
+        "action": "add"
+      },
+      {
+        "diagram_id": "MS-097-D04-editorial-v1",
+        "source_line_spans": [
+          [
+            88,
+            108
+          ]
+        ],
+        "summary": "연기 이후 병역처분 변경",
+        "action": "add"
+      },
+      {
+        "diagram_id": "MS-097-D05-editorial-v1",
+        "source_line_spans": [
+          [
+            110,
+            126
+          ]
+        ],
+        "summary": "직권 연기의 세 가지 사유",
+        "action": "add"
+      }
+    ],
+    "limitations": [
+      "원격 WebP 미저장. 원격 검증 후 새 불변 bundle로 봉인 필요."
+    ]
+  },
+  "outcome": "svg_staged_local_webp_remote_pending",
+  "file_changes": [
+    {
+      "diagram_id": "MS-097-D02-editorial-v1",
+      "staging_path": "military-service-act/parallel/results/C/MS-097/C-20261130-2147-15-normalize/MS-097-D02-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-097/diagrams/MS-097-D02-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "f47e1de07d867feb11ab48d6980398bba37e41efbc9af672d81bf0d93f4f07f9",
+      "bytes": 3634,
+      "git_blob_sha": "7a7d6604127089c3cb4f22ee6bd2e8b6851d14d6",
+      "remote_verified": true,
+      "local_render_verified": true
+    },
+    {
+      "diagram_id": "MS-097-D02-editorial-v1",
+      "staging_path": "military-service-act/parallel/results/C/MS-097/C-20261130-2147-15-normalize/MS-097-D02-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-097/diagrams/MS-097-D02-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "691e290ec413ce8dd3adb497425be3b5f028b0658aa782c76a376f24b38e6a0e",
+      "bytes": 55192,
+      "expected_git_blob_sha": "2ca410259a246997e11d88120419ff2e6154af42",
+      "remote_verified": false,
+      "local_render_verified": true
+    },
+    {
+      "diagram_id": "MS-097-D03-editorial-v1",
+      "staging_path": "military-service-act/parallel/results/C/MS-097/C-20261130-2147-15-normalize/MS-097-D03-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-097/diagrams/MS-097-D03-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "8bcc31329ae8b632be566d822e8e937c805c3e27127bcae319494a75012f5628",
+      "bytes": 3592,
+      "git_blob_sha": "39e0bafa1de137ad6922a952a62bba859b52dd9d",
+      "remote_verified": true,
+      "local_render_verified": true
+    },
+    {
+      "diagram_id": "MS-097-D03-editorial-v1",
+      "staging_path": "military-service-act/parallel/results/C/MS-097/C-20261130-2147-15-normalize/MS-097-D03-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-097/diagrams/MS-097-D03-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "feb85c0099479240e7d934a805ddc41fb4be5986db3fb386d8eb7c82494c029a",
+      "bytes": 53474,
+      "expected_git_blob_sha": "2665d043bacdbe8f932bf8995753055bfa24cbde",
+      "remote_verified": false,
+      "local_render_verified": true
+    },
+    {
+      "diagram_id": "MS-097-D04-editorial-v1",
+      "staging_path": "military-service-act/parallel/results/C/MS-097/C-20261130-2147-15-normalize/MS-097-D04-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-097/diagrams/MS-097-D04-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "73ba418724c8883ccbb034721a3448ca451c7ad7beae0487128e95a707366f53",
+      "bytes": 3688,
+      "git_blob_sha": "90e490ee114deb7b77279ecfd5f8614fd89034d6",
+      "remote_verified": true,
+      "local_render_verified": true
+    },
+    {
+      "diagram_id": "MS-097-D04-editorial-v1",
+      "staging_path": "military-service-act/parallel/results/C/MS-097/C-20261130-2147-15-normalize/MS-097-D04-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-097/diagrams/MS-097-D04-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "a8ac3137b207920d05512fe1c6e776dbbd9bb3babbae68b8ba40f94b46af4edc",
+      "bytes": 58480,
+      "expected_git_blob_sha": "a0889aa53ea1bc52c0d8329f52563da85b8a9e9e",
+      "remote_verified": false,
+      "local_render_verified": true
+    },
+    {
+      "diagram_id": "MS-097-D05-editorial-v1",
+      "staging_path": "military-service-act/parallel/results/C/MS-097/C-20261130-2147-15-normalize/MS-097-D05-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-097/diagrams/MS-097-D05-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "a8ae64c3981884c6b014d0aeea0653983c22cec40096687f9c0dd41fa36833e4",
+      "bytes": 3607,
+      "git_blob_sha": "fd904cd716aea38ab7ccc3a00369ec6b59420b96",
+      "remote_verified": true,
+      "local_render_verified": true
+    },
+    {
+      "diagram_id": "MS-097-D05-editorial-v1",
+      "staging_path": "military-service-act/parallel/results/C/MS-097/C-20261130-2147-15-normalize/MS-097-D05-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-097/diagrams/MS-097-D05-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "c83a7c9b4ab6762120aab874ff1abe7e0145609bd2d47fc83eabd0fd729ddfe2",
+      "bytes": 53862,
+      "expected_git_blob_sha": "14ff4c6aa244731e183b14401514690520973989",
+      "remote_verified": false,
+      "local_render_verified": true
+    }
+  ],
+  "editorial_fragment": [
+    {
+      "diagram_id": "MS-097-D02-editorial-v1",
+      "title": "의무이행일 연기 사유 8가지",
+      "subtitle": "법 제61조① · 영 제129조①",
+      "columns": [
+        [
+          "제1호~제4호",
+          [
+            "① 질병·심신장애로 의무 이행 곤란",
+            "② 직계존속·비속·배우자·형제자매",
+            "또는 세대를 같이하는 가족 위독·사망",
+            "본인 아니면 간호·장례 등 곤란",
+            "③ 재난: 본인 아니면 처리 곤란",
+            "④ 행방을 알 수 없음"
+          ]
+        ],
+        [
+          "제5호~제8호",
+          [
+            "⑤ 각 군 모집·전환복무 결과 대기",
+            "현역 입영일 확정: 30일 전까지 지원",
+            "⑥ 국외여행·연장허가자 또는 25세 미만",
+            "출국 대기 또는 국외 체재",
+            "⑦ 각급 학교 입학시험 응시 예정",
+            "⑧ 그 밖의 부득이한 의무이행 곤란"
+          ]
+        ]
+      ],
+      "summary": "연기 사유는 대통령령 / 제2·3호는 본인이 아니면 처리 곤란 조건",
+      "svg_path": "military-service-act/lesson-097/diagrams/MS-097-D02-editorial-v1.svg",
+      "webp_path": "military-service-act/lesson-097/diagrams/MS-097-D02-editorial-v1.webp",
+      "local_webp_sha256": "691e290ec413ce8dd3adb497425be3b5f028b0658aa782c76a376f24b38e6a0e",
+      "local_webp_bytes": 55192
+    },
+    {
+      "diagram_id": "MS-097-D03-editorial-v1",
+      "title": "연기 기간과 원서 제출",
+      "subtitle": "영 제129조②·④ · 제129조의2",
+      "columns": [
+        [
+          "기간·나이",
+          [
+            "일반 연기: 통틀어 2년 범위",
+            "법 제61조① 대상 5종: 30세 한도",
+            "취업자: 24세까지, 2년에 불산입",
+            "국가·지자체·공공기관·산업체 등",
+            "병무청장 고시 업종 제외",
+            "선출직 재임 중: 30세까지, 불산입"
+          ]
+        ],
+        [
+          "신청·결정",
+          [
+            "의무이행일 5일 전까지 연기원서",
+            "전자문서 가능, 지방병무청장 제출",
+            "긴급 시 전신 또는 전화로 먼저 신고",
+            "신고 후 3일 이내 원서 제출",
+            "지방병무청장이 연기 여부 결정",
+            "사유별 기간·횟수·나이: 병무청장"
+          ]
+        ]
+      ],
+      "summary": "일반 연기 2년 / 취업 24세·선출직 30세 특례는 2년 산정 제외",
+      "svg_path": "military-service-act/lesson-097/diagrams/MS-097-D03-editorial-v1.svg",
+      "webp_path": "military-service-act/lesson-097/diagrams/MS-097-D03-editorial-v1.webp",
+      "local_webp_sha256": "feb85c0099479240e7d934a805ddc41fb4be5986db3fb386d8eb7c82494c029a",
+      "local_webp_bytes": 53474
+    },
+    {
+      "diagram_id": "MS-097-D04-editorial-v1",
+      "title": "연기 이후 병역처분 변경",
+      "subtitle": "법 제61조② · 영 제128조의2·제129조⑥·제134조",
+      "columns": [
+        [
+          "일반·신체검사",
+          [
+            "연기 후 다시 날짜 정해 통지서 송달",
+            "징집·소집 통지 수령자 또는 예정자",
+            "질병·심신장애로 병역 감당 불가 인정",
+            "신체검사 후 병역처분 변경 가능",
+            "병역판정검사장 또는 군병원 검사",
+            "변경 대상은 날짜가 아닌 병역처분"
+          ]
+        ],
+        [
+          "검사 예외와 귀국",
+          [
+            "영 제134조①에 해당하는 사람",
+            "전신기형·질병·심신장애 등",
+            "사회복무 소집 연기자: 정신질환으로",
+            "1년 이상 입원·수용 이력 시",
+            "검사 없이 전시근로역 편입 가능",
+            "국외 연기 후 귀국·희망 시 신청"
+          ]
+        ]
+      ],
+      "summary": "귀국자: 지방병무청장에게 원서 제출 → 해당 연도 또는 다음 해 우선 입영 가능",
+      "svg_path": "military-service-act/lesson-097/diagrams/MS-097-D04-editorial-v1.svg",
+      "webp_path": "military-service-act/lesson-097/diagrams/MS-097-D04-editorial-v1.webp",
+      "local_webp_sha256": "a8ac3137b207920d05512fe1c6e776dbbd9bb3babbae68b8ba40f94b46af4edc",
+      "local_webp_bytes": 58480
+    },
+    {
+      "diagram_id": "MS-097-D05-editorial-v1",
+      "title": "직권 연기의 세 가지 사유",
+      "subtitle": "법 제61조③ · 영 제129조③",
+      "columns": [
+        [
+          "직권 연기 사유",
+          [
+            "지방병무청장이 사유 해소 시까지",
+            "① 행방을 알 수 없는 경우",
+            "② 재난 등으로 연기원서 제출 곤란",
+            "감염병 / 특별재난지역 거주",
+            "주민등록 말소 또는 거주불명 등록",
+            "③ 수사 중인 사람에 대한 연기 요청"
+          ]
+        ],
+        [
+          "수사 요청 조건",
+          [
+            "금고 이상 형으로 처벌될 범죄행위",
+            "관할 공소청 또는 수사기관장 요청",
+            "공소청: 사건 송치 이후",
+            "공소제기 여부 결정 전까지",
+            "제3호 연기기간: 1년 초과 불가",
+            "제1·2호는 사유 해소 시까지"
+          ]
+        ]
+      ],
+      "summary": "직권 연기의 1년 상한은 수사기관 등의 요청에 따른 제3호에만 적용",
+      "svg_path": "military-service-act/lesson-097/diagrams/MS-097-D05-editorial-v1.svg",
+      "webp_path": "military-service-act/lesson-097/diagrams/MS-097-D05-editorial-v1.webp",
+      "local_webp_sha256": "c83a7c9b4ab6762120aab874ff1abe7e0145609bd2d47fc83eabd0fd729ddfe2",
+      "local_webp_bytes": 53862
+    }
+  ],
+  "visual_qa": {
+    "status": "local_render_reviewed",
+    "size": [
+      1600,
+      1120
+    ],
+    "lossless_pixel_match": true,
+    "renderer": "Inkscape + Pillow",
+    "contact_sheet_review": "800×560 축소본 및 교정본 시각검수, 글자 폭·픽셀 검사.",
+    "remote_webp_verified": false,
+    "contact_sheet_reviewed": true,
+    "dimensions": [
+      1600,
+      1120
+    ],
+    "local_lossless_webp": true,
+    "pixel_match": true
+  },
+  "ready_to_integrate": false,
+  "previous_checkpoint": {
+    "path": "military-service-act/parallel/results/C/MS-097/C-20261130-2147-15/bundle.json",
+    "commit": "28f2bb4a4d71cf949b55c6f95d9b872a21ddd17b",
+    "git_blob_sha": "b9ef7fb36c6a78d445ac51ce625ca2cc13d06b8c"
+  },
+  "transport": {
+    "status": "validated_schema_ready_for_coordinator_dispatch",
+    "renderer_git_blob_sha": "b78e5631c68dbdadbacbe606ec12cc0e7e83d90f",
+    "remote_svg_verified_against_local_git_hash": true,
+    "requires_current_C_lease": true,
+    "requires_main_request_from_A": true
+  }
+}

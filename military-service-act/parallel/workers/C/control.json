@@ -6,8 +6,8 @@
   "owner_run_id": "C-20261130-2147-15-normalize",
   "lease_token": "C-20261130-2147-15-normalize-531dc1",
   "claimed_at": "2026-11-30T12:58:35.531Z",
-  "heartbeat_at": "2026-11-30T12:58:35.531Z",
-  "expires_at": "2026-11-30T13:43:35.531Z",
+  "heartbeat_at": "2026-11-30T12:59:24.350Z",
+  "expires_at": "2026-11-30T13:44:24.350Z",
   "claimed_lecture_ids": [
     "MS-091",
     "MS-097"
@@ -351,6 +351,24 @@
       "path": "military-service-act/parallel/results/C/MS-097/C-20261130-2147-15/raster-recovery-request.json",
       "pages": 4,
       "state": "verified_input_waiting_for_coordinator_transport"
+    }
+  ],
+  "transport_ready_refs": [
+    {
+      "lecture_id": "MS-091",
+      "path": "military-service-act/parallel/results/C/MS-091/C-20261130-2147-15-normalize/draft.json",
+      "pages": 9,
+      "state": "dispatch_input_ready",
+      "source_draft_commit": "28f2bb4a4d71cf949b55c6f95d9b872a21ddd17b",
+      "renderer_git_blob_sha": "b78e5631c68dbdadbacbe606ec12cc0e7e83d90f"
+    },
+    {
+      "lecture_id": "MS-097",
+      "path": "military-service-act/parallel/results/C/MS-097/C-20261130-2147-15-normalize/draft.json",
+      "pages": 4,
+      "state": "dispatch_input_ready",
+      "source_draft_commit": "28f2bb4a4d71cf949b55c6f95d9b872a21ddd17b",
+      "renderer_git_blob_sha": "b78e5631c68dbdadbacbe606ec12cc0e7e83d90f"
     }
   ]
 }
