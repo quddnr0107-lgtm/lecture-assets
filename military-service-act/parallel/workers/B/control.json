@@ -6,8 +6,8 @@
   "owner_run_id": "B-20261130T1302-raster-normalize",
   "lease_token": "B-20261130T1302-raster-normalize-v1",
   "claimed_at": "2026-11-30T13:01:09.028Z",
-  "heartbeat_at": "2026-11-30T13:01:09.028Z",
-  "expires_at": "2026-11-30T13:46:09.028Z",
+  "heartbeat_at": "2026-11-30T13:01:54.741Z",
+  "expires_at": "2026-11-30T13:46:54.741Z",
   "claimed_lecture_ids": [
     "MS-064",
     "MS-066",
@@ -689,5 +689,43 @@
       "MS069": "draft has SVG-only file_changes; normalize paired WebP metadata from draft and control before recovery; not counted as remote verified"
     },
     "at": "2026-11-30T13:00:04.439Z"
-  }
+  },
+  "normalized_raster_refs": [
+    {
+      "lecture_id": "MS-066",
+      "path": "military-service-act/parallel/results/B/MS-066/B-20261130T1302-raster-normalize/draft.json",
+      "prior": "military-service-act/parallel/results/B/MS-066/B-20261130T0850-coverage/draft.json",
+      "status": "in_progress",
+      "svg_git_blob_shas": [
+        "ff68ea1226372d1a0475b49f193495ede7fa9d25"
+      ],
+      "webp_git_blob_shas": [
+        "87bb725d2866c1d523f91fa3f54a4769b8d0651f"
+      ]
+    },
+    {
+      "lecture_id": "MS-067",
+      "path": "military-service-act/parallel/results/B/MS-067/B-20261130T1302-raster-normalize/draft.json",
+      "prior": "military-service-act/parallel/results/B/MS-067/B-20261130T0850-coverage/draft.json",
+      "status": "in_progress",
+      "svg_git_blob_shas": [
+        "05047b38f457838ac3f86b8ec86030b3fb53acf6"
+      ],
+      "webp_git_blob_shas": [
+        "14262fe5031bbc52fc8640e4b0a6cca1496642ca"
+      ]
+    },
+    {
+      "lecture_id": "MS-069",
+      "path": "military-service-act/parallel/results/B/MS-069/B-20261130T1302-raster-normalize/draft.json",
+      "prior": "military-service-act/parallel/results/B/MS-069/B-20261130T0244-recovery/draft.json",
+      "status": "in_progress",
+      "svg_git_blob_shas": [
+        "25dcfbc740c6263307b20fa61f34a4cf25d8835e"
+      ],
+      "webp_git_blob_shas": [
+        "e527af75727b339791c70e0cd187b09fcb98b800"
+      ]
+    }
+  ]
 }

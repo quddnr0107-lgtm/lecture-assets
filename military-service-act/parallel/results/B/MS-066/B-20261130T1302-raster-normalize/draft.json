@@ -1,0 +1,174 @@
+{
+  "schema_version": 1,
+  "worker_id": "B",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "lecture_id": "MS-066",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_34의6.txt",
+  "script_git_blob_sha": "20c2878425ec7aa0fe718b5b717384d6e954b463",
+  "base_main_commit": "a30bacf1333fb9f9225d4b49f70d58b601ce78d1",
+  "lease_token": "B-20261130T1302-raster-normalize-v1",
+  "lease_claimed_at": "2026-11-30T13:01:09.028Z",
+  "checkpoint_at": "2026-11-30T13:01:52.056Z",
+  "full_script_read": true,
+  "script_line_count": 141,
+  "coverage_evidence": {
+    "existing_diagram_ids": [
+      "MS-066-D01-editorial-v1"
+    ],
+    "retained": [
+      "MS-066-D01-editorial-v1"
+    ],
+    "existing_support": [
+      {
+        "id": "MS-066-D01-editorial-v1",
+        "spans": [
+          [
+            19,
+            29
+          ],
+          [
+            33,
+            69
+          ],
+          [
+            75,
+            105
+          ]
+        ]
+      }
+    ],
+    "supplements": [
+      {
+        "diagram_id": "MS-066-D02-editorial-v1",
+        "source_line_spans": [
+          [
+            19,
+            69
+          ],
+          [
+            93,
+            113
+          ]
+        ]
+      }
+    ],
+    "remaining_review": "Remote WebP delivery and final manifest verification required. Not sealed."
+  },
+  "outcome": "added_missing",
+  "file_changes": [
+    {
+      "staging_path": "military-service-act/parallel/results/B/MS-066/B-20261130T1302-raster-normalize/MS-066-D02-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-066/diagrams/MS-066-D02-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "b7910c5771619ec13e21a7b341d6a141929108892223847aaefa67051c9ca64a",
+      "after_git_blob_sha": "ff68ea1226372d1a0475b49f193495ede7fa9d25",
+      "bytes": 4194,
+      "remote_verified": true,
+      "storage_status": "blob_created",
+      "local_render_verified": true
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/B/MS-066/B-20261130T1302-raster-normalize/MS-066-D02-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-066/diagrams/MS-066-D02-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "d2a82c9d924c1e1878a4e52a76dc0728323f0617bcb54b7dff0adc5f5e61dca1",
+      "after_git_blob_sha": "87bb725d2866c1d523f91fa3f54a4769b8d0651f",
+      "bytes": 60390,
+      "remote_verified": false,
+      "storage_status": "local_only",
+      "local_render_verified": true
+    }
+  ],
+  "editorial_fragment": [
+    {
+      "diagram_id": "MS-066-D02-editorial-v1",
+      "title": "공익법무관 편입 대상 세 가지",
+      "subtitle": "병역법 제34조의6 · 제58조·제55조 비교",
+      "groups": [
+        [
+          "제1호 · 현역장교 지원",
+          [
+            "현역병입영 대상자",
+            "제58조제1항제2호",
+            "법무 분야 현역장교 편입 지원",
+            "편입되지 않은 사람"
+          ]
+        ],
+        [
+          "제2호 · 법무사관후보생",
+          [
+            "제58조제2항제2호",
+            "법무사관후보생 병적에 편입",
+            "법무 분야 현역장교 병적에",
+            "편입되지 않은 사람"
+          ]
+        ],
+        [
+          "제3호 · 보충역",
+          [
+            "변호사 자격이 있는 사람",
+            "사회복무요원 소집 대상 보충역",
+            "세 대상 모두 본인 희망 필요",
+            "병무청장이 편입할 수 있음"
+          ]
+        ],
+        [
+          "교육 근거와 위임",
+          [
+            "군사교육소집: 제55조 (60일 이내)",
+            "복무기간에 산입하지 않음",
+            "전문연구요원은 교육기간 산입",
+            "편입 등에 필요한 사항: 대통령령"
+          ]
+        ]
+      ],
+      "takeaway": "제58조는 편입 대상, 제55조는 군사교육소집의 근거.",
+      "source_line_spans": [
+        [
+          19,
+          69
+        ],
+        [
+          93,
+          113
+        ]
+      ]
+    }
+  ],
+  "visual_qa": {
+    "dimensions": [
+      1600,
+      1120
+    ],
+    "contact_sheet_reviewed": true,
+    "local_lossless_webp": true,
+    "pixel_match": true,
+    "prior_review": {
+      "dimensions": [
+        1600,
+        1120
+      ],
+      "local_lossless_webp": true,
+      "pixel_match": true,
+      "text_width_check": "pass",
+      "contact_sheet_review": "pass",
+      "remote_webp": false
+    },
+    "review_basis": "Existing local contact-sheet/raster evidence normalized; remote raster visual review remains pending."
+  },
+  "status": "in_progress",
+  "ready_to_integrate": false,
+  "approval": {
+    "request_id": null,
+    "additional_approval_required": false,
+    "reason": "Already authorized B scope; binary transfer is technical."
+  },
+  "prior_checkpoint": {
+    "path": "military-service-act/parallel/results/B/MS-066/B-20261130T0850-coverage/draft.json",
+    "git_blob_sha": "afef87f78796a295c9f4b5e3d452fc27a8be9510",
+    "commit": "6f8e129ae377bd518b9c28694c6787730a3f0753"
+  }
+}
