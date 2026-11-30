@@ -1,0 +1,490 @@
+{
+  "schema_version": 1,
+  "worker_id": "B",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "lecture_id": "MS-075",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_39.txt",
+  "script_git_blob_sha": "6aba620782a87a7ae65b4f1b7e54cc899faeb1f4",
+  "base_main_commit": "61d49fb361d4b7ef31e40a4101ef2f62d5119678",
+  "lease_token": "B-20261130T174238Z-seal-review-v1",
+  "lease_claimed_at": "2026-11-30T17:42:38.000Z",
+  "lease_expires_at_at_seal": "2026-11-30T18:27:38.000Z",
+  "sealed_at": "2026-11-30T17:52:00Z",
+  "full_script_read": true,
+  "coverage_evidence": {
+    "existing_diagram_ids": [
+      "MS-075-D01-editorial-v1",
+      "MS-075-D02-editorial-v1"
+    ],
+    "supplements": [
+      {
+        "diagram_id": "MS-075-D04-editorial-v1",
+        "source_line_spans": [
+          [
+            169,
+            193
+          ]
+        ]
+      },
+      {
+        "diagram_id": "MS-075-D05-editorial-v1",
+        "source_line_spans": [
+          [
+            195,
+            217
+          ]
+        ]
+      },
+      {
+        "diagram_id": "MS-075-D06-editorial-v1",
+        "source_line_spans": [
+          [
+            43,
+            57
+          ],
+          [
+            219,
+            231
+          ]
+        ]
+      }
+    ],
+    "remaining_review": "D03: 임금체불에만 3개월 이상 요건이 적용됨을 명시하고 조업중단과 구분. 전직 금지 대상 및 허용 사유 전체, 파견 승인 세부 절차 보완.",
+    "script_line_count": 270,
+    "full_lecture_complete": false,
+    "held_diagram_ids": [
+      "MS-075-D03-editorial-v1"
+    ]
+  },
+  "outcome": "added_missing",
+  "file_changes": [
+    {
+      "staging_path": "military-service-act/parallel/results/B/MS-075/B-20261130T174238Z-seal-review/MS-075-D04-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-075/diagrams/MS-075-D04-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "e83b83be7162897bd0e08c4f93ba2d3eaed53211e31a3c7be6e19bded9d5780e",
+      "bytes": 3314,
+      "git_blob_sha": "6a472659f8a9873e4c16c8e8314e8defaee9977f"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/B/MS-075/B-20261130T174238Z-seal-review/MS-075-D04-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-075/diagrams/MS-075-D04-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "9aa49f44843f1be14592379dedbd696ef1c05921b5b84fab6a57f8ecbc9fd409",
+      "bytes": 55926,
+      "git_blob_sha": "773e55495769227aa374cf29243d77e3a608a04e"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/B/MS-075/B-20261130T174238Z-seal-review/MS-075-D05-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-075/diagrams/MS-075-D05-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "2c54d09d6c7d925e6528b0f8aedad8a1525bfc7116887a1df856413a29ee5e25",
+      "bytes": 3281,
+      "git_blob_sha": "cde8e9ffe09681ff7f2e122cc60c44acdcb9e839"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/B/MS-075/B-20261130T174238Z-seal-review/MS-075-D05-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-075/diagrams/MS-075-D05-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "4333cb179ae13f05fd55db8d49c4a84620b38c324a71d08add13b7bc845ca3cb",
+      "bytes": 52970,
+      "git_blob_sha": "3ea5614fa17b881d76b57db0a15039b469245c8e"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/B/MS-075/B-20261130T174238Z-seal-review/MS-075-D06-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-075/diagrams/MS-075-D06-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "958d43918c7083d074c3ac2fe6e6e94be463b3485fb73a3846cad6a14729a7ab",
+      "bytes": 3256,
+      "git_blob_sha": "5bb962c1a07c8cf008bccbddffce95ddd0e328ed"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/B/MS-075/B-20261130T174238Z-seal-review/MS-075-D06-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-075/diagrams/MS-075-D06-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "fff1bdc5d85f5ddbe783414aa9863b259fe521ff77f6762dfa56ef697bf6abed",
+      "bytes": 50598,
+      "git_blob_sha": "715bf32a2eb096505cef9cab55cfcf554e07f905"
+    }
+  ],
+  "editorial_fragment": [
+    {
+      "diagram_id": "MS-075-D04-editorial-v1",
+      "operation": "insert",
+      "content": {
+        "lecture_id": "MS-075",
+        "title": "전직 허용과 변경 기한",
+        "subtitle": "시행령 제85조 · 기간·횟수·예외",
+        "layout": "compare",
+        "sections": [
+          {
+            "heading": "승인을 받아 옮기는 경우",
+            "items": [
+              {
+                "label": "",
+                "text": "전문연구: 편입·전직 후 1년 6개월",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "",
+                "text": "산업기능: 편입·전직 후 6개월",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "",
+                "text": "산업기능 위 사유 전직 통틀어 2회",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "",
+                "text": "박사과정 전문연구: 위 기간사유 제외",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "",
+                "text": "부당해고·임금체불·재해 등 별도 사유",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "",
+                "text": "같은 법인 내 지정업체: 신상변동 통보",
+                "ref": "제80회 강의 원고"
+              }
+            ]
+          },
+          {
+            "heading": "옮기는 기한",
+            "items": [
+              {
+                "label": "",
+                "text": "사유 발생·승인일(승선자는 하선일)",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "",
+                "text": "원칙: 3개월 이내",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "",
+                "text": "제3항 제1·2·7호: 14일 이내",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "",
+                "text": "대기기간은 복무기간으로 인정",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "",
+                "text": "부득이한 경우 관할 지방병무청장",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "",
+                "text": "3개월 범위에서 대기기간 연장 가능",
+                "ref": "제80회 강의 원고"
+              }
+            ]
+          }
+        ],
+        "takeaway": "",
+        "source_keys": [],
+        "content_authority": "existing_exam80_lecture_script",
+        "script_line_spans": [
+          [
+            169,
+            193
+          ]
+        ]
+      }
+    },
+    {
+      "diagram_id": "MS-075-D05-editorial-v1",
+      "operation": "insert",
+      "content": {
+        "lecture_id": "MS-075",
+        "title": "국내교육훈련·파견과 국외여행",
+        "subtitle": "시행령 제87조 · 의무복무기간 중 통산",
+        "layout": "compare",
+        "sections": [
+          {
+            "heading": "국내 교육 및 파견",
+            "items": [
+              {
+                "label": "",
+                "text": "관할 지방병무청장 승인 원칙",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "",
+                "text": "3개월 미만 교육·파견 또는 업체 간 파견",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "",
+                "text": "신상변동 통보로 승인 대체",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "",
+                "text": "교육훈련: 통틀어 6개월",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "",
+                "text": "파견: 통틀어 2년",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "",
+                "text": "산업기능요원 파견: 통틀어 1년",
+                "ref": "제80회 강의 원고"
+              }
+            ]
+          },
+          {
+            "heading": "국외여행",
+            "items": [
+              {
+                "label": "",
+                "text": "해당 분야 국외연수·출장 등",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "",
+                "text": "병무청장 국외여행(연장) 허가",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "",
+                "text": "통틀어 1년 이내",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "",
+                "text": "그중 통틀어 3개월 이내 복무 인정",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "",
+                "text": "전문연구요원의 공동연구·기술연수 등",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "",
+                "text": "병무청장 지정 사유 허가 시 전부 인정",
+                "ref": "제80회 강의 원고"
+              }
+            ]
+          }
+        ],
+        "takeaway": "",
+        "source_keys": [],
+        "content_authority": "existing_exam80_lecture_script",
+        "script_line_spans": [
+          [
+            195,
+            217
+          ]
+        ]
+      }
+    },
+    {
+      "diagram_id": "MS-075-D06-editorial-v1",
+      "operation": "insert",
+      "content": {
+        "lecture_id": "MS-075",
+        "title": "군 필요인원과 편입 복무 계산",
+        "subtitle": "시행령 제10조 · 제83조 제3항",
+        "layout": "compare",
+        "sections": [
+          {
+            "heading": "군 필요인원 통보",
+            "items": [
+              {
+                "label": "",
+                "text": "각 군 참모총장 → 병무청장",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "",
+                "text": "다음다음 해 적성별 필요인원",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "",
+                "text": "매년 10월 31일까지 통보",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "",
+                "text": "병무청장: 다음 해 병역처분 기준 결정",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "",
+                "text": "각 군 참모총장에게 기준 통보",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "",
+                "text": "매년 12월 31일까지",
+                "ref": "제80회 강의 원고"
+              }
+            ]
+          },
+          {
+            "heading": "남은 의무복무기간",
+            "items": [
+              {
+                "label": "",
+                "text": "사회복무 중 산업기능 편입 시",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "",
+                "text": "종전 의무기간에서 복무일수 차감",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "",
+                "text": "종전 의무기간으로 나눈 비율",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "",
+                "text": "× 산업기능 의무복무기간",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "",
+                "text": "소수점 이하 제외",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "",
+                "text": "군사교육소집: 법 제55조, 기간 산입",
+                "ref": "제80회 강의 원고"
+              }
+            ]
+          }
+        ],
+        "takeaway": "",
+        "source_keys": [],
+        "content_authority": "existing_exam80_lecture_script",
+        "script_line_spans": [
+          [
+            43,
+            57
+          ],
+          [
+            219,
+            231
+          ]
+        ]
+      }
+    }
+  ],
+  "visual_qa": [
+    {
+      "diagram_id": "MS-075-D04-editorial-v1",
+      "visual_review": "pass",
+      "actual_webp_displayed_in_current_run": true,
+      "dimensions": [
+        1600,
+        1120
+      ],
+      "lossless": true,
+      "decoded_pixel_match": true,
+      "text_clipping": false,
+      "overlap": false,
+      "korean_word_split": false,
+      "review_preview_size": [
+        1462,
+        1024
+      ],
+      "remote_webp_sha256": "9aa49f44843f1be14592379dedbd696ef1c05921b5b84fab6a57f8ecbc9fd409",
+      "source_line_spans": [
+        [
+          169,
+          193
+        ]
+      ],
+      "notes": "원격 이미지 육안 검수 및 원격 파일 SHA-256 재계산 일치. 부분 보완."
+    },
+    {
+      "diagram_id": "MS-075-D05-editorial-v1",
+      "visual_review": "pass",
+      "actual_webp_displayed_in_current_run": true,
+      "dimensions": [
+        1600,
+        1120
+      ],
+      "lossless": true,
+      "decoded_pixel_match": true,
+      "text_clipping": false,
+      "overlap": false,
+      "korean_word_split": false,
+      "review_preview_size": [
+        1462,
+        1024
+      ],
+      "remote_webp_sha256": "4333cb179ae13f05fd55db8d49c4a84620b38c324a71d08add13b7bc845ca3cb",
+      "source_line_spans": [
+        [
+          195,
+          217
+        ]
+      ],
+      "notes": "원격 이미지 육안 검수 및 원격 파일 SHA-256 재계산 일치. 부분 보완."
+    },
+    {
+      "diagram_id": "MS-075-D06-editorial-v1",
+      "visual_review": "pass",
+      "actual_webp_displayed_in_current_run": true,
+      "dimensions": [
+        1600,
+        1120
+      ],
+      "lossless": true,
+      "decoded_pixel_match": true,
+      "text_clipping": false,
+      "overlap": false,
+      "korean_word_split": false,
+      "review_preview_size": [
+        1462,
+        1024
+      ],
+      "remote_webp_sha256": "fff1bdc5d85f5ddbe783414aa9863b259fe521ff77f6762dfa56ef697bf6abed",
+      "source_line_spans": [
+        [
+          43,
+          57
+        ],
+        [
+          219,
+          231
+        ]
+      ],
+      "notes": "원격 이미지 육안 검수 및 원격 파일 SHA-256 재계산 일치. 부분 보완."
+    }
+  ],
+  "raster_receipt": {
+    "path": "military-service-act/parallel/results/B/MS-075/B-20261130T164236Z-recovery-raster-batch2/raster-receipt.json",
+    "sha256": "022b4cba1f82b6b646698ed8f0f0ef4896a6df167ff0180a9b111c09959d9d94",
+    "git_blob_sha": "480c4677d7b82c6692441fe210a44880377a4e25",
+    "commit": "8e7dd1e73bb6c110ff98c0a80dd856c56d594fa9",
+    "workflow_run_id": 46466653533
+  },
+  "prior_checkpoint": {
+    "path": "military-service-act/parallel/results/B/MS-075/B-20261130T1302-raster-normalize/draft.json",
+    "git_blob_sha": "9231aeebc5738969d012dcec8374a5da3536e918"
+  },
+  "status": "ready_to_integrate",
+  "ready_to_integrate": true,
+  "full_lecture_complete": false
+}
