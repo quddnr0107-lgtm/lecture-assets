@@ -1,0 +1,730 @@
+{
+  "schema_version": 1,
+  "worker_id": "D",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "lecture_id": "MS-134",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_81.txt",
+  "script_git_blob_sha": "232e6fedf3747d9c174bed3304f218f6ba58a054",
+  "base_main_commit": "a0b23f9a45dd134e1ace0a51fd66041f94aab202",
+  "lease_token": "D-20261130T1946Z-seal20-lease-7407bea918bb",
+  "lease_claimed_at": "2026-11-29T12:51:16.185Z",
+  "lease_expires_at_at_checkpoint": "2026-11-29T13:36:16.185Z",
+  "checkpoint_at": "2026-11-29T13:03:31.196Z",
+  "full_script_read": true,
+  "coverage_evidence": {
+    "script_lines": 144,
+    "reused_existing_diagram_ids": [
+      "MS-134-D01-editorial-v1",
+      "MS-134-D02-editorial-v1"
+    ],
+    "existing_svg_blobs": [
+      "298e209a196795330ce17f4d808f2f51be1d13e7",
+      "f8326c6d3c8229a2d94a96ad60ab1b1f836e6d46"
+    ],
+    "added_coverage": [
+      {
+        "id": "MS-134-D03-editorial-v1",
+        "script_line_span": [
+          57,
+          71
+        ],
+        "topic": "병무사범조사반과 자료 범위"
+      },
+      {
+        "id": "MS-134-D04-editorial-v1",
+        "script_line_span": [
+          77,
+          89
+        ],
+        "topic": "행방불명 처리 서류와 보고"
+      },
+      {
+        "id": "MS-134-D05-editorial-v1",
+        "script_line_span": [
+          95,
+          103
+        ],
+        "topic": "기피자 고발 주체와 예외"
+      },
+      {
+        "id": "MS-134-D06-editorial-v1",
+        "script_line_span": [
+          105,
+          115
+        ],
+        "topic": "복무이탈·경고와 고발"
+      },
+      {
+        "id": "MS-134-D07-editorial-v1",
+        "script_line_span": [
+          119,
+          123
+        ],
+        "topic": "고발 결과와 서식 번호"
+      },
+      {
+        "id": "MS-134-D08-editorial-v1",
+        "script_line_span": [
+          17,
+          53
+        ],
+        "topic": "기관 요청과 고용주 요구"
+      }
+    ],
+    "scope": "existing script only; full coverage not certified until integration review"
+  },
+  "outcome": "added_missing",
+  "file_changes": [
+    {
+      "staging_path": "military-service-act/parallel/results/D/MS-134/D-20261130T1946Z-next20/MS-134-D03-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-134/diagrams/MS-134-D03-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "0b123e9bfa348185c1fcc8216da9469364c3b90677d47d80bd4d5430ae313c02",
+      "git_blob_sha": "258303c27d4c66d2b45350f0bda8fedf9ce54737",
+      "bytes": 5029,
+      "diagram_id": "MS-134-D03-editorial-v1",
+      "remote_verified": true,
+      "local_render_verified": true
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/D/MS-134/D-20261130T1946Z-next20/MS-134-D03-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-134/diagrams/MS-134-D03-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "51f12e6d30c823d5e4aebd3ddc8d3db24ca452970f5593ff273e68ad67328919",
+      "bytes": 42834,
+      "remote_verified": false,
+      "local_lossless_pixel_exact": true,
+      "diagram_id": "MS-134-D03-editorial-v1",
+      "local_render_verified": true
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/D/MS-134/D-20261130T1946Z-next20/MS-134-D04-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-134/diagrams/MS-134-D04-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "afaa3be2e3c40f60b5baca735e6df6a1ad285b950298d89dd323e063ab30a733",
+      "git_blob_sha": "7fc7cb3301d7fc52c7a2935334d38d529c1b47f6",
+      "bytes": 5085,
+      "diagram_id": "MS-134-D04-editorial-v1",
+      "remote_verified": true,
+      "local_render_verified": true
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/D/MS-134/D-20261130T1946Z-next20/MS-134-D04-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-134/diagrams/MS-134-D04-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "fee855ffc28377de41b66b9575f97ff7af35b20b3f597c9a629d3715f81bd4dc",
+      "bytes": 44944,
+      "remote_verified": false,
+      "local_lossless_pixel_exact": true,
+      "diagram_id": "MS-134-D04-editorial-v1",
+      "local_render_verified": true
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/D/MS-134/D-20261130T1946Z-next20/MS-134-D05-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-134/diagrams/MS-134-D05-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "ee55e71ecd80899071e92d9adde1acbdb9621fc6b0096e3057ed99cc816ddf39",
+      "git_blob_sha": "0f6cc088c18c0b7f8334a9a94e2ff6395415c9b4",
+      "bytes": 4568,
+      "diagram_id": "MS-134-D05-editorial-v1",
+      "remote_verified": true,
+      "local_render_verified": true
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/D/MS-134/D-20261130T1946Z-next20/MS-134-D05-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-134/diagrams/MS-134-D05-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "00fda7da39c6831e26c9a93199fb772ee8110101518a3c4a3b152d44469ed2b7",
+      "bytes": 44626,
+      "remote_verified": false,
+      "local_lossless_pixel_exact": true,
+      "diagram_id": "MS-134-D05-editorial-v1",
+      "local_render_verified": true
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/D/MS-134/D-20261130T1946Z-next20/MS-134-D06-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-134/diagrams/MS-134-D06-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "56c1c768de276ff8312423040b4c472168e1f09b9c95d2c7badc983d8ca71971",
+      "git_blob_sha": "a83a93726916262aaaf4f33786e4c57b2df3966f",
+      "bytes": 5148,
+      "diagram_id": "MS-134-D06-editorial-v1",
+      "remote_verified": true,
+      "local_render_verified": true
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/D/MS-134/D-20261130T1946Z-next20/MS-134-D06-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-134/diagrams/MS-134-D06-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "592d8d3cd695f720dbe09d16a8f9cf433c3d2d73be15de5b88545b6c60e63c6e",
+      "bytes": 50390,
+      "remote_verified": false,
+      "local_lossless_pixel_exact": true,
+      "diagram_id": "MS-134-D06-editorial-v1",
+      "local_render_verified": true
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/D/MS-134/D-20261130T1946Z-next20/MS-134-D07-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-134/diagrams/MS-134-D07-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "160a11090ec8321bb8cf9cf40cf375ca29fb4d389d4e97e9fa8ac1323083ad85",
+      "git_blob_sha": "a5294047048810067dc3d2e7fc7e32287597b7c6",
+      "bytes": 4905,
+      "diagram_id": "MS-134-D07-editorial-v1",
+      "remote_verified": true,
+      "local_render_verified": true
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/D/MS-134/D-20261130T1946Z-next20/MS-134-D07-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-134/diagrams/MS-134-D07-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "2f545315edca7ea287b79b5d3347b44815567fd258959d2768b32a672f90a6c0",
+      "bytes": 43280,
+      "remote_verified": false,
+      "local_lossless_pixel_exact": true,
+      "diagram_id": "MS-134-D07-editorial-v1",
+      "local_render_verified": true
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/D/MS-134/D-20261130T1946Z-next20/MS-134-D08-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-134/diagrams/MS-134-D08-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "c9ceb0f38cdf4be8454832f6e2af820cb2f1c59e84d008a2e919c8fd84e970cf",
+      "git_blob_sha": "707389f45a80776260146ae299d01e8727801ed7",
+      "bytes": 4733,
+      "diagram_id": "MS-134-D08-editorial-v1",
+      "remote_verified": true,
+      "local_render_verified": true
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/D/MS-134/D-20261130T1946Z-next20/MS-134-D08-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-134/diagrams/MS-134-D08-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "537da8cc8553d2b406e99ae68bb3ef3a065a7801b23edd5a2d93522690806da6",
+      "bytes": 43978,
+      "remote_verified": false,
+      "local_lossless_pixel_exact": true,
+      "diagram_id": "MS-134-D08-editorial-v1",
+      "local_render_verified": true
+    }
+  ],
+  "editorial_fragment": [
+    {
+      "id": "MS-134-D03-editorial-v1",
+      "lecture_id": "MS-134",
+      "diagram_number": 3,
+      "title": "병무사범조사반과 자료 범위",
+      "subtitle": "예방·단속을 위한 조사 조직",
+      "source_keys": [
+        "병역법|시행령|159"
+      ],
+      "script_line_span": [
+        57,
+        71
+      ],
+      "layout": "compare",
+      "sections": [
+        {
+          "heading": "조사 조직",
+          "items": [
+            {
+              "text": "병무청·지방병무청(지청 포함)",
+              "ref": "영 제159조"
+            },
+            {
+              "text": "설치 가능: 병무청장",
+              "ref": "영 제159조"
+            },
+            {
+              "text": "구성·운영: 병무청장",
+              "ref": "영 제159조"
+            }
+          ]
+        },
+        {
+          "heading": "자료 1~2",
+          "items": [
+            {
+              "text": "법 제73·74·76조 이행 확인",
+              "ref": "영 제159조"
+            },
+            {
+              "text": "사회복무·예술체육·전문연구·산업기능",
+              "ref": "영 제159조"
+            },
+            {
+              "text": "복무 및 관리 실태",
+              "ref": "영 제159조"
+            }
+          ]
+        },
+        {
+          "heading": "자료 3~4",
+          "items": [
+            {
+              "text": "병역처분변경 관련",
+              "ref": "영 제159조"
+            },
+            {
+              "text": "질병·심신장애 사실 확인",
+              "ref": "영 제159조"
+            },
+            {
+              "text": "영리활동 여부 확인",
+              "ref": "영 제159조"
+            }
+          ]
+        },
+        {
+          "heading": "자료 5~6",
+          "items": [
+            {
+              "text": "비치·관리하는 병역관계 자료",
+              "ref": "영 제159조"
+            },
+            {
+              "text": "그 밖의 병역의무 이행 여부",
+              "ref": "영 제159조"
+            },
+            {
+              "text": "확인·점검 자료",
+              "ref": "영 제159조"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "MS-134-D04-editorial-v1",
+      "lecture_id": "MS-134",
+      "diagram_number": 4,
+      "title": "행방불명 처리 서류와 보고",
+      "subtitle": "소재조사 후 행방불명 처리",
+      "source_keys": [
+        "병역법|시행령|164",
+        "병역법|시행규칙|116"
+      ],
+      "script_line_span": [
+        77,
+        89
+      ],
+      "layout": "compare",
+      "sections": [
+        {
+          "heading": "소재 조사",
+          "items": [
+            {
+              "text": "지방병무청장 조사 의무",
+              "ref": "영 제164조·규칙 제116조"
+            },
+            {
+              "text": "필요 시 관할 경찰관서장 의뢰",
+              "ref": "영 제164조·규칙 제116조"
+            },
+            {
+              "text": "경찰: 30일 이내 결과 통보",
+              "ref": "영 제164조·규칙 제116조"
+            }
+          ]
+        },
+        {
+          "heading": "행방불명 처리 서류",
+          "items": [
+            {
+              "text": "거주불명 정리 등·초본 또는",
+              "ref": "영 제164조·규칙 제116조"
+            },
+            {
+              "text": "반송 통지서와 거주불명 통보 공문 사본",
+              "ref": "영 제164조·규칙 제116조"
+            },
+            {
+              "text": "행방불명 처리 경위서",
+              "ref": "영 제164조·규칙 제116조"
+            }
+          ]
+        },
+        {
+          "heading": "서식과 기한",
+          "items": [
+            {
+              "text": "소재조사 의뢰서: 143호",
+              "ref": "영 제164조·규칙 제116조"
+            },
+            {
+              "text": "처리부: 144호",
+              "ref": "영 제164조·규칙 제116조"
+            },
+            {
+              "text": "분기 다음 달 10일까지 보고",
+              "ref": "영 제164조·규칙 제116조"
+            }
+          ]
+        },
+        {
+          "heading": "별도 관리 가능",
+          "items": [
+            {
+              "text": "특별한 사정의 행방불명자",
+              "ref": "영 제164조·규칙 제116조"
+            },
+            {
+              "text": "주민등록번호 미부여자",
+              "ref": "영 제164조·규칙 제116조"
+            },
+            {
+              "text": "직권거주불명 등록자",
+              "ref": "영 제164조·규칙 제116조"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "MS-134-D05-editorial-v1",
+      "lecture_id": "MS-134",
+      "diagram_number": 5,
+      "title": "기피자 고발 주체와 예외",
+      "subtitle": "고발은 지체 없이 관할 수사기관장에게",
+      "source_keys": [
+        "병역법|시행령|165"
+      ],
+      "script_line_span": [
+        95,
+        103
+      ],
+      "layout": "compare",
+      "sections": [
+        {
+          "heading": "원칙: 지방병무청장",
+          "items": [
+            {
+              "text": "정당한 사유 없이 검사·징집·소집",
+              "ref": "영 제165조제1항"
+            },
+            {
+              "text": "(점검 포함)을 기피한 사람",
+              "ref": "영 제165조제1항"
+            },
+            {
+              "text": "허가 없이 국외여행한 사람",
+              "ref": "영 제165조제1항"
+            }
+          ]
+        },
+        {
+          "heading": "검사 네 종류",
+          "items": [
+            {
+              "text": "병역판정·재병역판정검사",
+              "ref": "영 제165조제1항"
+            },
+            {
+              "text": "입영판정·확인신체검사",
+              "ref": "영 제165조제1항"
+            }
+          ]
+        },
+        {
+          "heading": "현역선발 통지 후 입영기피",
+          "items": [
+            {
+              "text": "각 군 참모총장이 선발했다면",
+              "ref": "영 제165조제1항"
+            },
+            {
+              "text": "해당 참모총장이 고발",
+              "ref": "영 제165조제1항"
+            }
+          ]
+        },
+        {
+          "heading": "병무청장이 선발했다면",
+          "items": [
+            {
+              "text": "지방병무청장이 고발",
+              "ref": "영 제165조제1항"
+            },
+            {
+              "text": "지원 선발 예외를 구분",
+              "ref": "영 제165조제1항"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "MS-134-D06-editorial-v1",
+      "lecture_id": "MS-134",
+      "diagram_number": 6,
+      "title": "복무이탈·경고와 고발",
+      "subtitle": "정당한 사유 없는 통틀어 8일 이상",
+      "source_keys": [
+        "병역법|시행령|165",
+        "병역법|시행규칙|117"
+      ],
+      "script_line_span": [
+        105,
+        115
+      ],
+      "layout": "compare",
+      "sections": [
+        {
+          "heading": "복무기관의 장",
+          "items": [
+            {
+              "text": "통틀어 8일 이상 이탈·해당 분야 미복무",
+              "ref": "영 제165조제2~5항"
+            },
+            {
+              "text": "지체 없이 고발",
+              "ref": "영 제165조제2~5항"
+            },
+            {
+              "text": "고발하지 않으면 병무청장",
+              "ref": "영 제165조제2~5항"
+            }
+          ]
+        },
+        {
+          "heading": "기관장 구분",
+          "items": [
+            {
+              "text": "사회복무: 복무기관장",
+              "ref": "영 제165조제2~5항"
+            },
+            {
+              "text": "예술·체육: 문화체육관광부장관",
+              "ref": "영 제165조제2~5항"
+            },
+            {
+              "text": "공중보건: 보건복지부장관",
+              "ref": "영 제165조제2~5항"
+            }
+          ]
+        },
+        {
+          "heading": "병역판정전담의사 등",
+          "items": [
+            {
+              "text": "영: 병무청장 / 규칙: 지방병무청장",
+              "ref": "영 제165조제2~5항"
+            },
+            {
+              "text": "공익법무: 법무부장관",
+              "ref": "영 제165조제2~5항"
+            },
+            {
+              "text": "공중방역수의: 농림축산식품부장관",
+              "ref": "영 제165조제2~5항"
+            }
+          ]
+        },
+        {
+          "heading": "경고·대체복무",
+          "items": [
+            {
+              "text": "사회복무·예술체육: 경고 또는 고발",
+              "ref": "영 제165조제2~5항"
+            },
+            {
+              "text": "대체복무기관장: 8일·경고·고발",
+              "ref": "영 제165조제2~5항"
+            },
+            {
+              "text": "기관장이 하지 않으면 병무청장",
+              "ref": "영 제165조제2~5항"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "MS-134-D07-editorial-v1",
+      "lecture_id": "MS-134",
+      "diagram_number": 7,
+      "title": "고발 결과와 서식 번호",
+      "subtitle": "지체 없는 통보와 분기별 보고",
+      "source_keys": [
+        "병역법|시행령|165",
+        "병역법|시행규칙|117"
+      ],
+      "script_line_span": [
+        119,
+        123
+      ],
+      "layout": "compare",
+      "sections": [
+        {
+          "heading": "수사기관의 장",
+          "items": [
+            {
+              "text": "처리결과를 고발기관장에게",
+              "ref": "영 제165조제6~8항·규칙 제117조"
+            },
+            {
+              "text": "지체 없이 통보",
+              "ref": "영 제165조제6~8항·규칙 제117조"
+            }
+          ]
+        },
+        {
+          "heading": "고발 기관의 장",
+          "items": [
+            {
+              "text": "고발 및 결과를 지방병무청장에게",
+              "ref": "영 제165조제6~8항·규칙 제117조"
+            },
+            {
+              "text": "지체 없이 보고 또는 통보",
+              "ref": "영 제165조제6~8항·규칙 제117조"
+            },
+            {
+              "text": "지방청장 직접 처리 시 복무기관장 통보",
+              "ref": "영 제165조제6~8항·규칙 제117조"
+            }
+          ]
+        },
+        {
+          "heading": "서식 번호",
+          "items": [
+            {
+              "text": "고발장: 147호 / 처리부: 144호",
+              "ref": "영 제165조제6~8항·규칙 제117조"
+            },
+            {
+              "text": "고발 처리 결과 통보서: 148호",
+              "ref": "영 제165조제6~8항·규칙 제117조"
+            },
+            {
+              "text": "복무이탈자 현황: 148호의2",
+              "ref": "영 제165조제6~8항·규칙 제117조"
+            }
+          ]
+        },
+        {
+          "heading": "보고 기한",
+          "items": [
+            {
+              "text": "지방병무청장이 종합",
+              "ref": "영 제165조제6~8항·규칙 제117조"
+            },
+            {
+              "text": "매 분기 다음 달 10일까지",
+              "ref": "영 제165조제6~8항·규칙 제117조"
+            },
+            {
+              "text": "병무청장에게 보고",
+              "ref": "영 제165조제6~8항·규칙 제117조"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "MS-134-D08-editorial-v1",
+      "lecture_id": "MS-134",
+      "diagram_number": 8,
+      "title": "기관 요청과 고용주 요구",
+      "subtitle": "제81조제2항과 제3항의 시험 구별",
+      "source_keys": [
+        "병역법|본법|81"
+      ],
+      "script_line_span": [
+        17,
+        53
+      ],
+      "layout": "compare",
+      "sections": [
+        {
+          "heading": "공통 주체",
+          "items": [
+            {
+              "text": "병무청장",
+              "ref": "법 제81조제1~4항"
+            },
+            {
+              "text": "지방병무청장이 아님",
+              "ref": "법 제81조제1~4항"
+            }
+          ]
+        },
+        {
+          "heading": "기관: 자료 제공 요청",
+          "items": [
+            {
+              "text": "국가기관·지방자치단체·공공기관",
+              "ref": "법 제81조제1~4항"
+            },
+            {
+              "text": "병역이행사항 확인·점검",
+              "ref": "법 제81조제1~4항"
+            },
+            {
+              "text": "특별한 사유 없으면 협조 의무",
+              "ref": "법 제81조제1~4항"
+            }
+          ]
+        },
+        {
+          "heading": "고용주: 자료 제출 요구",
+          "items": [
+            {
+              "text": "병역의무자를 고용한 고용주",
+              "ref": "법 제81조제1~4항"
+            },
+            {
+              "text": "병역법령 위반사실 확인",
+              "ref": "법 제81조제1~4항"
+            },
+            {
+              "text": "자료 제출 요구 또는 사실 질문",
+              "ref": "법 제81조제1~4항"
+            }
+          ]
+        },
+        {
+          "heading": "취득 자료의 제한",
+          "items": [
+            {
+              "text": "병무사범 예방·단속 외 사용 금지",
+              "ref": "법 제81조제1~4항"
+            },
+            {
+              "text": "다른 기관에 제공 금지",
+              "ref": "법 제81조제1~4항"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "visual_qa": {
+    "canvas": [
+      1600,
+      1120
+    ],
+    "local_svg_rendered": true,
+    "local_webp_lossless": true,
+    "local_contact_sheet_reviewed": true,
+    "remote_webp_verified": false,
+    "layout": "four-quadrant monochrome editorial",
+    "note": "SVG Git blob matches local rendered source; WebP local only.",
+    "contact_sheet_reviewed": true,
+    "dimensions": [
+      1600,
+      1120
+    ],
+    "local_lossless_webp": true,
+    "pixel_match": true,
+    "provenance": "Normalized existing local-render/contact-sheet and per-image pixel-exact evidence. Current source blob, remote SVG bytes and absent main targets rechecked; fresh remote visual review required before sealing."
+  },
+  "ready_to_integrate": false,
+  "state": "local_render_reviewed_remote_webp_pending",
+  "status": "awaiting_remote_raster",
+  "normalized_from": "military-service-act/parallel/results/D/MS-134/D-20261129T1250Z-run04/draft.json",
+  "normalized_at": "2026-11-30T19:55:57.790Z"
+}

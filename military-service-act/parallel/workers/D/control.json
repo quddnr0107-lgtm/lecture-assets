@@ -6,13 +6,12 @@
   "owner_run_id": "D-20261130T1946Z-seal20",
   "lease_token": "D-20261130T1946Z-seal20-lease-7407bea918bb",
   "claimed_at": "2026-11-30T19:47:54.089Z",
-  "heartbeat_at": "2026-11-30T19:52:59.557Z",
-  "expires_at": "2026-11-30T20:37:59.557Z",
+  "heartbeat_at": "2026-11-30T19:55:57.791Z",
+  "expires_at": "2026-11-30T20:40:57.791Z",
   "claimed_lecture_ids": [
     "MS-129",
     "MS-130",
-    "MS-134",
-    "MS-136"
+    "MS-134"
   ],
   "ready_bundle_refs": [
     {
@@ -358,5 +357,41 @@
     "requested_at": "2026-11-30T18:55:04.380Z",
     "approval_required": false,
     "receipt_commit": "7407bea918bb6fc936c22f2aba2c3333cb3d2b05"
+  },
+  "raster_dispatch_request": {
+    "schema_version": 1,
+    "request_id": "D-20261130T1946Z-next20-transport",
+    "worker_id": "D",
+    "branch": "work/ms-exam80-d-20261129",
+    "lease_token": "D-20261130T1946Z-seal20-lease-7407bea918bb",
+    "epoch": "exam80-ms-parallel-v1-20261129",
+    "generation": 2,
+    "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+    "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+    "checkpoint_paths": [
+      "military-service-act/parallel/results/D/MS-129/D-20261130T1946Z-next20/draft.json",
+      "military-service-act/parallel/results/D/MS-130/D-20261130T1946Z-next20/draft.json",
+      "military-service-act/parallel/results/D/MS-134/D-20261130T1946Z-next20/draft.json"
+    ],
+    "status": "waiting_for_A_coordinator_single_slot",
+    "requested_at": "2026-11-30T19:55:57.791Z",
+    "approval_required": false
+  },
+  "latest_preflight": {
+    "checked_at": "2026-11-30T19:55:57.791Z",
+    "lecture_ids": [
+      "MS-129",
+      "MS-130",
+      "MS-134"
+    ],
+    "images": 12,
+    "source_lines": 438,
+    "status": "waiting_for_A_coordinator_single_slot",
+    "deferred": [
+      {
+        "lecture_id": "MS-136",
+        "reason": "Legacy visual QA has no explicit pixel equality evidence; obtain or rerender before dispatch."
+      }
+    ]
   }
 }
