@@ -2,15 +2,13 @@
   "schema_version": 1,
   "worker_id": "D",
   "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
-  "status": "active",
+  "status": "idle",
   "owner_run_id": "D-20261130T0548Z-run06",
   "lease_token": "D-20261130T0548Z-run06-71ba",
   "claimed_at": "2026-11-30T05:48:56.349Z",
-  "heartbeat_at": "2026-11-30T05:54:31.157Z",
-  "expires_at": "2026-11-30T06:39:31.157Z",
-  "claimed_lecture_ids": [
-    "MS-141"
-  ],
+  "heartbeat_at": "2026-11-30T05:55:09.934Z",
+  "expires_at": "2026-11-30T05:55:09.934Z",
+  "claimed_lecture_ids": [],
   "ready_bundle_refs": [
     {
       "lecture_id": "MS-165",
@@ -169,23 +167,23 @@
     {
       "lecture_id": "MS-141",
       "path": "military-service-act/parallel/results/D/MS-141/D-20261130T0548Z-run06/draft.json",
-      "state": "local_render_reviewed_remote_webp_pending"
+      "state": "local_render_reviewed_remote_webp_pending",
+      "commit_sha": "ac0ce7f4fef7232c51d1537aa74533046d3e185c"
     }
   ],
-  "last_released_at": "2026-11-30T04:53:13.867Z",
+  "last_released_at": "2026-11-30T05:55:09.934Z",
   "last_run_checkpoint": {
-    "run_id": "D-20261130T0446Z-run05",
+    "run_id": "D-20261130T0548Z-run06",
     "reviewed_lecture_ids": [
-      "MS-138",
-      "MS-164"
+      "MS-141"
     ],
-    "new_svg_count": 4,
-    "local_render_count": 4,
-    "remote_webp_pending": 4,
+    "new_svg_count": 7,
+    "local_render_count": 7,
+    "remote_webp_pending": 7,
     "ready_count": 0,
-    "verified_remote_svg_count": 4,
-    "checkpoint_commit": "087f20b9b6b2747f65190ebe280e39efe7d9b90a",
-    "at": "2026-11-30T04:53:13.867Z",
-    "remote_webp_blocker": "direct DNS resolution failure; native image file reader returned no pixels; generated text transfer not exposed to connector. Exact binary not uploaded; drafts not sealed."
+    "verified_remote_svg_count": 7,
+    "checkpoint_commit": "ac0ce7f4fef7232c51d1537aa74533046d3e185c",
+    "at": "2026-11-30T05:55:09.934Z",
+    "remote_webp_blocker": "Container cannot resolve github.com; native image file reader returned no pixels; exact WebP bytes not transferred. Not sealed."
   }
 }
