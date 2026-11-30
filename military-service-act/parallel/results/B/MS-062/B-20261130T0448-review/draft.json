@@ -1,0 +1,358 @@
+{
+  "schema_version": 1,
+  "worker_id": "B",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "lecture_id": "MS-062",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_34의2.txt",
+  "script_git_blob_sha": "6c7df7e2292625dbe32b0b75cc2da9b61139bdab",
+  "base_main_commit": "4feb70a4c95fbb29b2b50cc83dce5f9e2cc678d4",
+  "lease_token": "B-20261130T0448-review-6ad2f801",
+  "lease_claimed_at": "2026-11-30T04:48:53.115Z",
+  "checkpoint_at": "2026-11-30T04:58:23.900Z",
+  "full_script_read": true,
+  "coverage_evidence": {
+    "script_line_count": 246,
+    "existing_assets_reused": [
+      {
+        "id": "MS-062-D01-editorial-v1",
+        "svg_git_blob_sha": "6a07d3cf38dc5bd091807002de49729d6186270c",
+        "webp_git_blob_sha": "3e07cf6d62a1fb280bcf83f2671be9d6af568413"
+      }
+    ],
+    "new_source_line_spans": [
+      [
+        111,
+        157
+      ],
+      [
+        159,
+        197
+      ],
+      [
+        33,
+        39
+      ],
+      [
+        91,
+        107
+      ],
+      [
+        199,
+        221
+      ]
+    ],
+    "remaining": "기존 도식 및 보완 초안의 최종 원고 대응 재확인과 실제 WebP 원격 전송·검증 필요",
+    "full_lecture_complete": false
+  },
+  "outcome": "in_progress",
+  "ready_to_integrate": false,
+  "full_lecture_complete": false,
+  "file_changes": [
+    {
+      "staging_path": "military-service-act/parallel/results/B/MS-062/B-20261130T0448-review/MS-062-D02-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-062/diagrams/MS-062-D02-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "074caa84fe01ef54b67ae134ae6b125a2bfbedfd0cd7ca448ed5d74dfc751869",
+      "bytes": 6138,
+      "git_blob_sha": "a35f9a695d4da0a4fcae44b6ce9e7ad2cbb87114"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/B/MS-062/B-20261130T0448-review/MS-062-D03-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-062/diagrams/MS-062-D03-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "a24f75db325b527ccc0fe5614f24307a1c729c81e46a6da97eec7954ca1b6cea",
+      "bytes": 6289,
+      "git_blob_sha": "09d3a83c62dea760557329dda424c60fd0888668"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/B/MS-062/B-20261130T0448-review/MS-062-D04-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-062/diagrams/MS-062-D04-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "b03f2061475c3092d15fcdeb4a8b0158f597a212d72613a4f8adb0aa72134e28",
+      "bytes": 6385,
+      "git_blob_sha": "550be3a9015c320527f8adffc818d9b4a88c11a0"
+    }
+  ],
+  "pending_binaries": [
+    {
+      "target_path": "military-service-act/lesson-062/diagrams/MS-062-D02-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "expected_sha256": "378d33e70209b54c5beb6e87d7d1910d902cd2af67566be40cd6ae652495b14e",
+      "expected_git_blob_sha": "7f8ee190f8bd4ff0bfb2340627c7c6ace567e2cb",
+      "bytes": 41614,
+      "local_render_exists": true,
+      "remote_uploaded": false
+    },
+    {
+      "target_path": "military-service-act/lesson-062/diagrams/MS-062-D03-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "expected_sha256": "0e6795683cfa658c80501c168181a782fe6cdb6d7d9cf9219f55e83dfc370b1a",
+      "expected_git_blob_sha": "73222d3ce861b07e319283a0f3bed34758ece165",
+      "bytes": 43724,
+      "local_render_exists": true,
+      "remote_uploaded": false
+    },
+    {
+      "target_path": "military-service-act/lesson-062/diagrams/MS-062-D04-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "expected_sha256": "981fd703a2ff705ecfd7b74a4894fe6e9a2b5fdd3ae7badb6691a77f2e742796",
+      "expected_git_blob_sha": "23e9c22f798e9b360cc22ccb9202e1c5ea5969b6",
+      "bytes": 49060,
+      "local_render_exists": true,
+      "remote_uploaded": false
+    }
+  ],
+  "editorial_fragment": [
+    {
+      "diagram_id": "MS-062-D02-editorial-v1",
+      "operation": "insert",
+      "content": {
+        "lecture_id": "MS-062",
+        "title": "의무복무명령과 근무 평가",
+        "subtitle": "시행령 제69조의2 · 발령·기록·보고",
+        "layout": "compare",
+        "sections": [
+          {
+            "heading": "병무청장",
+            "items": [
+              {
+                "label": "의무복무명령서 | 52호의4",
+                "text": "근무지·분야 지정 후 복무 명령 직무에 필요한 교육 실시",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "채용·임용",
+                "text": "명령서 기재일에 채용 간주 복무명령 = 임기제 임용발령",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "발령 통보",
+                "text": "복무 개시일 전에 본인에게 도달 해당 지방병무청장에게 통보",
+                "ref": "제80회 강의 원고"
+              }
+            ]
+          },
+          {
+            "heading": "지방병무청장",
+            "items": [
+              {
+                "label": "인사관리부 | 52호의5",
+                "text": "비치 후 신상변동·근무상황 등 관리 사항 기록",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "평가서 | 52호의6",
+                "text": "근무 상황 평가 후 병무청장 보고",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "보고 기한",
+                "text": "매 반기 종료 후 15일 이내 매 분기가 아님",
+                "ref": "제80회 강의 원고"
+              }
+            ]
+          }
+        ],
+        "takeaway": "명령서는 병무청장 · 기록과 평가는 지방병무청장",
+        "source_keys": [],
+        "content_authority": "existing_exam80_lecture_script",
+        "script_line_spans": [
+          [
+            111,
+            157
+          ]
+        ]
+      }
+    },
+    {
+      "diagram_id": "MS-062-D03-editorial-v1",
+      "operation": "insert",
+      "content": {
+        "lecture_id": "MS-062",
+        "title": "직무교육과 수련 절차",
+        "subtitle": "시행령 제69조의3 · 통지·감독·비용",
+        "layout": "compare",
+        "sections": [
+          {
+            "heading": "직무교육",
+            "items": [
+              {
+                "label": "소집일 3일 전까지",
+                "text": "인적사항·일시·장소 등 기재 문서가 당사자에게 도달",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "교육 범위",
+                "text": "1개월 범위에서 병역처분 기준 또는 신체검사 국방부령 적용",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "기간과 과정",
+                "text": "직무교육·수련 기간과 과정은 병무청장이 정함",
+                "ref": "제80회 강의 원고"
+              }
+            ]
+          },
+          {
+            "heading": "수련",
+            "items": [
+              {
+                "label": "군병원 등의 장",
+                "text": "수련에 필요한 편의 제공 군의관 근무기준으로 복무감독",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "수련 종료 후",
+                "text": "군병원 등의 장이 결과를 병무청장에게 통보",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "교육·수련 기간 여비",
+                "text": "병무청장은 예산 범위에서 여비를 지급할 수 있음",
+                "ref": "제80회 강의 원고"
+              }
+            ]
+          }
+        ],
+        "takeaway": "직무교육 소집 문서는 3일 전까지 발송이 아니라 도달",
+        "source_keys": [],
+        "content_authority": "existing_exam80_lecture_script",
+        "script_line_spans": [
+          [
+            159,
+            197
+          ]
+        ]
+      }
+    },
+    {
+      "diagram_id": "MS-062-D04-editorial-v1",
+      "operation": "insert",
+      "content": {
+        "lecture_id": "MS-062",
+        "title": "신분·보수와 이탈 보고",
+        "subtitle": "법 제34조의2 · 시행령 제69조의2·4",
+        "layout": "compare",
+        "sections": [
+          {
+            "heading": "신분 및 보수",
+            "items": [
+              {
+                "label": "보수 기준",
+                "text": "군인보수 범위 안에서 공중보건의사 보수에 준함",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "임용 결격·당연상실",
+                "text": "국가공무원법 제33조: 임용 불가 제69조제1호: 신분 당연 상실",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "복무의 준거",
+                "text": "병역법에 없는 사항은 국가공무원법 적용",
+                "ref": "제80회 강의 원고"
+              }
+            ]
+          },
+          {
+            "heading": "지방병무청장의 보고",
+            "items": [
+              {
+                "label": "근무지 이탈 등",
+                "text": "제34조의2제4항 위반 이탈 또는 병역판정검사 외 업무 종사",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "직무 외 사유로 1개월 이상",
+                "text": "장기입원·요양 등으로 미근무 시 사유를 명시하여 병무청장 보고",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "8일 이상 이탈과 구별",
+                "text": "정당한 사유 없이 통틀어 8일 이상 직장 이탈·해당 분야 미복무: 박탈 사유",
+                "ref": "제80회 강의 원고"
+              }
+            ]
+          }
+        ],
+        "takeaway": "이탈·다른 업무 종사도 병무청장에게 보고해야 한다",
+        "source_keys": [],
+        "content_authority": "existing_exam80_lecture_script",
+        "script_line_spans": [
+          [
+            33,
+            39
+          ],
+          [
+            91,
+            107
+          ],
+          [
+            199,
+            221
+          ]
+        ]
+      }
+    }
+  ],
+  "visual_qa": [
+    {
+      "diagram_id": "MS-062-D02-editorial-v1",
+      "visual_review": "pass_local",
+      "dimensions": [
+        1600,
+        1120
+      ],
+      "lossless": true,
+      "pixel_match_svg_raster": true,
+      "text_clipping": false,
+      "overlap": false,
+      "korean_word_split": false,
+      "review_preview_size": [
+        800,
+        560
+      ],
+      "remote_webp_verified": false
+    },
+    {
+      "diagram_id": "MS-062-D03-editorial-v1",
+      "visual_review": "pass_local",
+      "dimensions": [
+        1600,
+        1120
+      ],
+      "lossless": true,
+      "pixel_match_svg_raster": true,
+      "text_clipping": false,
+      "overlap": false,
+      "korean_word_split": false,
+      "review_preview_size": [
+        800,
+        560
+      ],
+      "remote_webp_verified": false
+    },
+    {
+      "diagram_id": "MS-062-D04-editorial-v1",
+      "visual_review": "pass_local",
+      "dimensions": [
+        1600,
+        1120
+      ],
+      "lossless": true,
+      "pixel_match_svg_raster": true,
+      "text_clipping": false,
+      "overlap": false,
+      "korean_word_split": false,
+      "review_preview_size": [
+        800,
+        560
+      ],
+      "remote_webp_verified": false
+    }
+  ],
+  "notes": "SVG 렌더와 무손실 WebP 로컬 생성 및 합본 시각 검수. 원격 WebP가 없으므로 봉인 및 완료 금지."
+}

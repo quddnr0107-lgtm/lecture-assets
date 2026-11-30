@@ -6,8 +6,8 @@
   "owner_run_id": "B-20261130T0448-review",
   "lease_token": "B-20261130T0448-review-6ad2f801",
   "claimed_at": "2026-11-30T04:48:53.115Z",
-  "heartbeat_at": "2026-11-30T04:48:53.115Z",
-  "expires_at": "2026-11-30T05:33:53.115Z",
+  "heartbeat_at": "2026-11-30T04:58:23.900Z",
+  "expires_at": "2026-11-30T05:43:23.900Z",
   "claimed_lecture_ids": [
     "MS-062",
     "MS-060",
@@ -94,19 +94,58 @@
       "webp_git_blob_shas": [
         "19507412a2081c3a2f6dd78193cdbc49436ae48f"
       ]
+    },
+    {
+      "lecture_id": "MS-060",
+      "path": "military-service-act/parallel/results/B/MS-060/B-20261130T0448-review/draft.json",
+      "status": "in_progress",
+      "svg_git_blob_shas": [
+        "fd4545fdc242c74e7c494b074856ff34fa7e4fa9",
+        "ef22bc1243e24110948dfd83b5c8dd783300650e"
+      ],
+      "webp_git_blob_shas": [
+        "8616d1066a56712f56740f2d31ba451b6087ba52",
+        "db536e62886feb67438a73503b53df73866bbf1e"
+      ]
+    },
+    {
+      "lecture_id": "MS-062",
+      "path": "military-service-act/parallel/results/B/MS-062/B-20261130T0448-review/draft.json",
+      "status": "in_progress",
+      "svg_git_blob_shas": [
+        "a35f9a695d4da0a4fcae44b6ce9e7ad2cbb87114",
+        "09d3a83c62dea760557329dda424c60fd0888668",
+        "550be3a9015c320527f8adffc818d9b4a88c11a0"
+      ],
+      "webp_git_blob_shas": [
+        "7f8ee190f8bd4ff0bfb2340627c7c6ace567e2cb",
+        "73222d3ce861b07e319283a0f3bed34758ece165",
+        "23e9c22f798e9b360cc22ccb9202e1c5ea5969b6"
+      ]
+    },
+    {
+      "lecture_id": "MS-065",
+      "path": "military-service-act/parallel/results/B/MS-065/B-20261130T0448-review/draft.json",
+      "status": "in_progress",
+      "svg_git_blob_shas": [
+        "6e7c011379f5a66bff9a4aee7e153923703a6f7f"
+      ],
+      "webp_git_blob_shas": [
+        "56c526512b588299ab6a617d6178c7706effad0b"
+      ]
     }
   ],
   "released_at": "2026-11-30T03:54:09.410Z",
   "last_run_summary": {
     "source_reviewed": [
-      "MS-079",
-      "MS-084"
+      "MS-060",
+      "MS-062",
+      "MS-065"
     ],
-    "staged_svg_count": 2,
+    "staged_svg_count": 6,
     "remote_webp_count": 0,
     "new_ready_bundle_count": 0,
     "main_completed_B": 4,
-    "remaining_B": 38,
-    "blocker": "Direct GitHub DNS unavailable; previous WebP blob lookup returned 404. Local WebP render and pixel match verified; remote binary not uploaded. Two drafts not sealed."
+    "blocker": "Eight previous WebP blobs returned 404. Direct DNS connection unavailable. New local WebP files not transferred."
   }
 }

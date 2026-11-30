@@ -1,0 +1,240 @@
+{
+  "schema_version": 1,
+  "worker_id": "B",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "lecture_id": "MS-060",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_33의11.txt",
+  "script_git_blob_sha": "a1f2551a024e8cde875532d5e31ad904abcbf9ac",
+  "base_main_commit": "4feb70a4c95fbb29b2b50cc83dce5f9e2cc678d4",
+  "lease_token": "B-20261130T0448-review-6ad2f801",
+  "lease_claimed_at": "2026-11-30T04:48:53.115Z",
+  "checkpoint_at": "2026-11-30T04:58:23.900Z",
+  "full_script_read": true,
+  "coverage_evidence": {
+    "script_line_count": 154,
+    "existing_assets_reused": [
+      {
+        "id": "MS-060-D01-editorial-v1",
+        "svg_git_blob_sha": "1ba2a378b09708419b0569345e84b2954c227d02",
+        "webp_git_blob_sha": "21627c0ec81e07094874fb393ef6ab60d4add844"
+      }
+    ],
+    "new_source_line_spans": [
+      [
+        79,
+        110
+      ],
+      [
+        114,
+        134
+      ],
+      [
+        114,
+        122
+      ]
+    ],
+    "remaining": "기존 도식 및 보완 초안의 최종 원고 대응 재확인과 실제 WebP 원격 전송·검증 필요",
+    "full_lecture_complete": false
+  },
+  "outcome": "in_progress",
+  "ready_to_integrate": false,
+  "full_lecture_complete": false,
+  "file_changes": [
+    {
+      "staging_path": "military-service-act/parallel/results/B/MS-060/B-20261130T0448-review/MS-060-D02-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-060/diagrams/MS-060-D02-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "de5a7a6bf9817bf9d78880a58eadafdee8e60e2e964962f1feb04013a0cee820",
+      "bytes": 5968,
+      "git_blob_sha": "fd4545fdc242c74e7c494b074856ff34fa7e4fa9"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/B/MS-060/B-20261130T0448-review/MS-060-D03-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-060/diagrams/MS-060-D03-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "15cae32462e1b748361ade2ac3db6f4e8c62ac02f5c97ce3d38aa7cbd745c622",
+      "bytes": 4526,
+      "git_blob_sha": "ef22bc1243e24110948dfd83b5c8dd783300650e"
+    }
+  ],
+  "pending_binaries": [
+    {
+      "target_path": "military-service-act/lesson-060/diagrams/MS-060-D02-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "expected_sha256": "8e8933077131c1b06faeb0d3d475fa2da764bf9a6d3d9c37d13ca6aca394ef9c",
+      "expected_git_blob_sha": "8616d1066a56712f56740f2d31ba451b6087ba52",
+      "bytes": 44446,
+      "local_render_exists": true,
+      "remote_uploaded": false
+    },
+    {
+      "target_path": "military-service-act/lesson-060/diagrams/MS-060-D03-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "expected_sha256": "696012ce6893fe9851d1e76985a8ab210674a6b96345166b756ca7a2bb47f320",
+      "expected_git_blob_sha": "db536e62886feb67438a73503b53df73866bbf1e",
+      "bytes": 36168,
+      "local_render_exists": true,
+      "remote_uploaded": false
+    }
+  ],
+  "editorial_fragment": [
+    {
+      "diagram_id": "MS-060-D02-editorial-v1",
+      "operation": "insert",
+      "content": {
+        "lecture_id": "MS-060",
+        "title": "교육 통지와 연기",
+        "subtitle": "시행령 제68조의20 · 통지 방법·연기·여비",
+        "layout": "compare",
+        "sections": [
+          {
+            "heading": "통지 방법",
+            "items": [
+              {
+                "label": "교육일 14일 전까지 발송",
+                "text": "직접 교부 또는 우편송달 전자송달은 미리 동의한 경우만",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "통지 주체",
+                "text": "병무청장 · 문화체육관광부장관",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "교육 여비",
+                "text": "예산 범위에서 실비 지급 의무",
+                "ref": "제80회 강의 원고"
+              }
+            ]
+          },
+          {
+            "heading": "연기와 이후 교육",
+            "items": [
+              {
+                "label": "신청에 따라 연기 가능",
+                "text": "제68조제2항 각 호의 사유가 없어질 때까지 연기",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "신청 서류",
+                "text": "연기신청서 + 사유 증명서류 두 교육 실시 주체에게 제출",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "최초 교육 기한",
+                "text": "연기자는 두 주체가 별도로 정하는 기간 적용",
+                "ref": "제80회 강의 원고"
+              }
+            ]
+          }
+        ],
+        "takeaway": "복무기본교육 세부는 병무청장 · 직무교육 세부는 문화체육관광부장관",
+        "source_keys": [],
+        "content_authority": "existing_exam80_lecture_script",
+        "script_line_spans": [
+          [
+            79,
+            110
+          ],
+          [
+            114,
+            134
+          ]
+        ]
+      }
+    },
+    {
+      "diagram_id": "MS-060-D03-editorial-v1",
+      "operation": "insert",
+      "content": {
+        "lecture_id": "MS-060",
+        "title": "교육일 연기 사유",
+        "subtitle": "시행령 제68조의20제4항 · 제68조제2항 준용",
+        "layout": "compare",
+        "sections": [
+          {
+            "heading": "교육 참여가 어려운 경우",
+            "items": [
+              {
+                "label": "질병·심신장애",
+                "text": "교육을 제대로 받기 어려운 경우",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "가까운 가족 위독·사망",
+                "text": "본인이 아니면 간호나 장례를 감당할 수 없는 경우",
+                "ref": "제80회 강의 원고"
+              }
+            ]
+          },
+          {
+            "heading": "부득이한 사정",
+            "items": [
+              {
+                "label": "천재지변·재난",
+                "text": "본인이 아니면 수습할 수 없는 경우",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "그 밖의 사정",
+                "text": "어쩔 수 없는 사정이 있는 경우",
+                "ref": "제80회 강의 원고"
+              }
+            ]
+          }
+        ],
+        "takeaway": "교육일 연기는 신청에 따라 사유가 없어질 때까지 · 면제가 아님",
+        "source_keys": [],
+        "content_authority": "existing_exam80_lecture_script",
+        "script_line_spans": [
+          [
+            114,
+            122
+          ]
+        ]
+      }
+    }
+  ],
+  "visual_qa": [
+    {
+      "diagram_id": "MS-060-D02-editorial-v1",
+      "visual_review": "pass_local",
+      "dimensions": [
+        1600,
+        1120
+      ],
+      "lossless": true,
+      "pixel_match_svg_raster": true,
+      "text_clipping": false,
+      "overlap": false,
+      "korean_word_split": false,
+      "review_preview_size": [
+        800,
+        560
+      ],
+      "remote_webp_verified": false
+    },
+    {
+      "diagram_id": "MS-060-D03-editorial-v1",
+      "visual_review": "pass_local",
+      "dimensions": [
+        1600,
+        1120
+      ],
+      "lossless": true,
+      "pixel_match_svg_raster": true,
+      "text_clipping": false,
+      "overlap": false,
+      "korean_word_split": false,
+      "review_preview_size": [
+        800,
+        560
+      ],
+      "remote_webp_verified": false
+    }
+  ],
+  "notes": "SVG 렌더와 무손실 WebP 로컬 생성 및 합본 시각 검수. 원격 WebP가 없으므로 봉인 및 완료 금지."
+}
