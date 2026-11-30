@@ -1,0 +1,66 @@
+{
+  "run_id": "dr-20261130-1621-coordinator",
+  "exam": 80,
+  "checked_at": "2026-11-30T07:24:27.533Z",
+  "source_basis": "existing_exam80_scripts",
+  "asset_snapshot": "be6753b54a7cbb904094ebb9616603fca85d7b27",
+  "records": [
+    {
+      "id": "DR-038-D04",
+      "lesson_id": "DR-038",
+      "job_id": "DR-038-D04-parallel-1544-c",
+      "mode": "revision",
+      "visual_review": "passed_no_clipping_overlap",
+      "content_review": "passed_for_targeted_scope",
+      "script_evidence": [
+        {
+          "source_path": "docs/merged-lectures/훈령/본훈_1-49.txt",
+          "source_git_blob": "3c0f95798a31b6798b31897ec33d259ae553ce50",
+          "source_sha256": "ba7e9636f8c7eed1251bac1a8c2cab95dd00d0d662a1de9ac4088a113b602540",
+          "line_numbers": [
+            61,
+            213,
+            219,
+            221,
+            225,
+            243
+          ]
+        }
+      ],
+      "files": [
+        {
+          "path": "defense-directives/lesson-038/diagrams/DR-038-D04-editorial-v1.svg",
+          "bytes": 6426,
+          "sha256": "2f122acb6fd8576d9abced050c46933b4a36c6bc4bfb4ad26c120992356e94a8",
+          "git_blob": "d7c327aea8a05f8068fc88ab7c3cbdc51366265f"
+        },
+        {
+          "path": "defense-directives/lesson-038/diagrams/DR-038-D04-editorial-v1.png",
+          "bytes": 155636,
+          "sha256": "0c707ceecca92e23103f6f65fd2671fb52a21a2187ac070e6e3dfc884bd4f4b6",
+          "git_blob": "8622e6060e28b6f7fc90873a78a1c19b9b269df9"
+        },
+        {
+          "path": "defense-directives/lesson-038/diagrams/DR-038-D04-editorial-v1.webp",
+          "bytes": 48384,
+          "sha256": "61863f123d50f6e5a223b132f21dc86c1f38a979d63cda667f9121c16b67c87d",
+          "git_blob": "0621f130698e521cb3293a38aff97773f08a8c41"
+        }
+      ],
+      "independent_sha256_recomputed": true,
+      "renderer_pixel_equality": true,
+      "independent_pixel_equality_recomputed": false,
+      "details": "D04 개인지참품목, 정화통·모포 수량 및 별표 구분 일치. 줄바꿈은 어절 단위이며 누락 없음. D01~D03 기존 WebP도 직접 확인; 기존 원고 제1~3항과 대조."
+    }
+  ],
+  "completed_lessons": [
+    "DR-038"
+  ],
+  "remaining_lessons": [
+    "DR-028",
+    "DR-057"
+  ],
+  "worker_slots_used": 0,
+  "role_execution_max_concurrency": 1,
+  "duplicate_render_count": 0
+}
