@@ -3,16 +3,17 @@
   "worker_id": "B",
   "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
   "status": "active",
-  "owner_run_id": "B-20261130T1350Z-raster-dispatch",
-  "lease_token": "B-20261130T1350Z-raster-dispatch-v1",
-  "claimed_at": "2026-11-30T13:50:00Z",
-  "heartbeat_at": "2026-11-30T13:50:00Z",
-  "expires_at": "2026-11-30T14:35:00Z",
+  "owner_run_id": "B-20261130T1451Z-recovery-review",
+  "lease_token": "B-20261130T1451Z-recovery-review-v1",
+  "claimed_at": "2026-11-30T14:51:15.438Z",
+  "heartbeat_at": "2026-11-30T14:51:15.438Z",
+  "expires_at": "2026-11-30T15:36:15.438Z",
   "claimed_lecture_ids": [
     "MS-064",
     "MS-066",
     "MS-067",
-    "MS-069"
+    "MS-069",
+    "MS-080"
   ],
   "ready_bundle_refs": [
     {
@@ -413,7 +414,7 @@
     "main_completed_B": 4,
     "main_completed_all": 28,
     "additional_approval_required": false,
-    "coordinator_handoff": "Official request registered; A must fill current branch HEAD and dispatch only after shared slot is free. B branch HEAD remains unchanged during dispatch. Remote WebP bytes and QA still required.",
+    "coordinator_handoff": "Previous request expired before dispatch. No B workflow run found. Revalidated four source blobs and SVGs; preparing new request under fresh lease. MS-080 source and existing diagrams reviewed for missing coverage.",
     "verified_staging_commit": "c9b880bc63c4c6ceddaa49094b0d8a2959f1f05d",
     "remote_svg_rechecked": 4,
     "normalized_lectures": 7,
@@ -426,7 +427,7 @@
   },
   "raster_recovery_handoff": {
     "request_id": "MS-B-raster-recovery-20261130",
-    "status": "raster_dispatch_requested_waiting_A",
+    "status": "expired_request_revalidated_preparing_next_request",
     "approval_request_id": null,
     "additional_user_approval_required": false,
     "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
@@ -799,7 +800,8 @@
           }
         ]
       }
-    ]
+    ],
+    "previous_expired_request": "B-20261130T1350Z-raster-dispatch"
   },
   "normalized_raster_refs": [
     {
@@ -903,21 +905,5 @@
       ]
     }
   ],
-  "raster_dispatch_request": {
-    "schema_version": 1,
-    "request_id": "B-20261130T1350Z-raster-dispatch",
-    "worker_id": "B",
-    "branch": "work/ms-exam80-b-20261129",
-    "lease_token": "B-20261130T1350Z-raster-dispatch-v1",
-    "epoch": "exam80-ms-parallel-v1-20261129",
-    "generation": 2,
-    "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
-    "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
-    "checkpoint_paths": [
-      "military-service-act/parallel/results/B/MS-064/B-20261130T1145-recovery/draft.json",
-      "military-service-act/parallel/results/B/MS-066/B-20261130T1302-raster-normalize/draft.json",
-      "military-service-act/parallel/results/B/MS-067/B-20261130T1302-raster-normalize/draft.json",
-      "military-service-act/parallel/results/B/MS-069/B-20261130T1302-raster-normalize/draft.json"
-    ]
-  }
+  "raster_dispatch_request": null
 }
