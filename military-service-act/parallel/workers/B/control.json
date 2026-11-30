@@ -6,13 +6,11 @@
   "owner_run_id": "B-20261130T204718Z-seal-review",
   "lease_token": "B-20261130T204718Z-seal-review-v1",
   "claimed_at": "2026-11-30T20:47:18.946Z",
-  "heartbeat_at": "2026-11-30T20:47:18.946Z",
-  "expires_at": "2026-11-30T21:32:18.946Z",
+  "heartbeat_at": "2026-11-30T20:51:51.324Z",
+  "expires_at": "2026-11-30T21:36:51.324Z",
   "claimed_lecture_ids": [
-    "MS-043",
     "MS-044",
-    "MS-045",
-    "MS-046"
+    "MS-045"
   ],
   "ready_bundle_refs": [
     {
@@ -76,6 +74,20 @@
       "bundle_sha256": "178d7eb09980ac258452ac87210a5718ef5270a9b3c6e6141c9678191aee244a",
       "full_lecture_complete": false,
       "bundle_commit": "3b8798009863bf48a5e0cc59adb0f940d52fe9a6"
+    },
+    {
+      "lecture_id": "MS-043",
+      "path": "military-service-act/parallel/results/B/MS-043/B-20261130T204718Z-seal-review/bundle.json",
+      "bundle_sha256": "5a6a606843cc1c0985fcaff356e3e9dfe29fc089b410053ccbdc88bc342ac245",
+      "bundle_commit": "542860ed77f300c9bf304ac070e2e2693eab911c",
+      "full_lecture_complete": true
+    },
+    {
+      "lecture_id": "MS-046",
+      "path": "military-service-act/parallel/results/B/MS-046/B-20261130T204718Z-seal-review/bundle.json",
+      "bundle_sha256": "b23f64f190912a6f534b7d6df1b303f21d937c83577d8878052d1e74ffabac63",
+      "bundle_commit": "542860ed77f300c9bf304ac070e2e2693eab911c",
+      "full_lecture_complete": false
     }
   ],
   "last_setup_at": "2026-11-29T09:10:05Z",
@@ -505,6 +517,41 @@
       "new_sealed_bundles": 0,
       "additional_approval_required": false,
       "coordinator_handoff": "A: retry the 12 existing SVGs using new request and latest B branch head; do not rerun old request. Remote visual QA and sealing still required."
+    },
+    "latest_seal": {
+      "at": "2026-11-30T20:51:51.324Z",
+      "source_reviewed": [
+        "MS-043",
+        "MS-046"
+      ],
+      "source_lines": 301,
+      "remote_webp_visual_reviewed": 3,
+      "existing_webp_visual_reviewed": 3,
+      "remote_svg_webp_sha256_recomputed_and_verified": 6,
+      "sealed_page_count": 3,
+      "refs": [
+        {
+          "lecture_id": "MS-043",
+          "path": "military-service-act/parallel/results/B/MS-043/B-20261130T204718Z-seal-review/bundle.json",
+          "bundle_sha256": "5a6a606843cc1c0985fcaff356e3e9dfe29fc089b410053ccbdc88bc342ac245",
+          "bundle_commit": "542860ed77f300c9bf304ac070e2e2693eab911c",
+          "full_lecture_complete": true
+        },
+        {
+          "lecture_id": "MS-046",
+          "path": "military-service-act/parallel/results/B/MS-046/B-20261130T204718Z-seal-review/bundle.json",
+          "bundle_sha256": "b23f64f190912a6f534b7d6df1b303f21d937c83577d8878052d1e74ffabac63",
+          "bundle_commit": "542860ed77f300c9bf304ac070e2e2693eab911c",
+          "full_lecture_complete": false
+        }
+      ],
+      "remaining": [
+        "MS-044",
+        "MS-045"
+      ],
+      "main_completed_B": 8,
+      "main_completed_all": 45,
+      "coordinator_handoff": "A: integrate MS-043 complete-coverage candidate and MS-046 partial page; MS-046 D01 needs explicit system-user wording. No rerender of recovered MS-044/045; review remaining nine pages. All target paths checked."
     }
   },
   "raster_recovery_handoff": {
