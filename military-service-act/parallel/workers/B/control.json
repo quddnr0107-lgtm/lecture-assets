@@ -2,17 +2,13 @@
   "schema_version": 1,
   "worker_id": "B",
   "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
-  "status": "active",
+  "status": "idle",
   "owner_run_id": "B-20261130T0244-recovery",
   "lease_token": "B-20261130T0244-recovery-e75d9d2c",
   "claimed_at": "2026-11-30T02:45:02.951Z",
-  "heartbeat_at": "2026-11-30T02:51:30.512Z",
-  "expires_at": "2026-11-30T03:36:30.512Z",
-  "claimed_lecture_ids": [
-    "MS-065",
-    "MS-069",
-    "MS-078"
-  ],
+  "heartbeat_at": "2026-11-30T02:52:20.277Z",
+  "expires_at": "2026-11-30T02:52:20.277Z",
+  "claimed_lecture_ids": [],
   "ready_bundle_refs": [
     {
       "lecture_id": "MS-065",
@@ -74,19 +70,18 @@
       ]
     }
   ],
-  "released_at": "2026-11-29T12:52:53.820Z",
+  "released_at": "2026-11-30T02:52:20.277Z",
   "last_run_summary": {
     "source_reviewed": [
-      "MS-046",
-      "MS-053",
-      "MS-058",
-      "MS-063"
+      "MS-069",
+      "MS-078"
     ],
     "staged_svg_count": 3,
     "remote_webp_count": 0,
     "new_ready_bundle_count": 0,
+    "reverified_existing_ready_bundle": "MS-065 (2 SVG+2 WebP, partial)",
     "main_completed_B": 4,
     "remaining_B": 38,
-    "blocker": "Local WebP raster validated but binary remote transfer not performed; retain draft references, do not regenerate."
+    "blocker": "Local lossless WebP pixels and SHA verified. Direct GitHub network DNS unavailable; connector has no local-file binary byte bridge. New drafts preserved; not sealed."
   }
 }
