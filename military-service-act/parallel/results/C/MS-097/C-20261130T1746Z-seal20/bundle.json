@@ -1,0 +1,498 @@
+{
+  "schema_version": 1,
+  "worker_id": "C",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "lecture_id": "MS-097",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_61.txt",
+  "script_git_blob_sha": "52b9a3695038b296fb4f61ba63de6b2f3470112c",
+  "script_sha256": "6f8f041d967cc67e791867bacd2c5586932eb6dd6214bfc237185978a0ddb352",
+  "base_main_commit": "a66321333ec18c84bb71f9fc733254335fcbc555",
+  "lease_token": "C-20261130T1746Z-seal20-lease-v1",
+  "lease_claimed_at": "2026-11-30T17:46:26.570Z",
+  "lease_expires_at_at_seal": "2026-11-30T18:35:08.729Z",
+  "sealed_at": "2026-11-30T17:50:08.729Z",
+  "full_script_read": true,
+  "coverage_evidence": {
+    "line_count": 152,
+    "existing_reviewed": [
+      {
+        "diagram_id": "MS-097-D01-editorial-v1",
+        "git_blob_sha": "5b805dac1c162de36eced8e81de71b50aed6e30b",
+        "source_line_spans": [
+          [
+            17,
+            39
+          ],
+          [
+            110,
+            126
+          ]
+        ],
+        "action": "reuse",
+        "summary": "본인 희망·직권 연기 및 30세·수사 요청 1년 유지",
+        "review_status": "prior review reference"
+      }
+    ],
+    "new": [
+      {
+        "diagram_id": "MS-097-D02-editorial-v1",
+        "source_line_spans": [
+          [
+            19,
+            25
+          ],
+          [
+            41,
+            70
+          ]
+        ],
+        "summary": "의무이행일 연기 사유 8가지",
+        "action": "add"
+      },
+      {
+        "diagram_id": "MS-097-D03-editorial-v1",
+        "source_line_spans": [
+          [
+            72,
+            84
+          ]
+        ],
+        "summary": "연기 기간과 원서 제출",
+        "action": "add"
+      },
+      {
+        "diagram_id": "MS-097-D05-editorial-v1",
+        "source_line_spans": [
+          [
+            110,
+            126
+          ]
+        ],
+        "summary": "직권 연기의 세 가지 사유",
+        "action": "add"
+      }
+    ],
+    "remaining": [
+      {
+        "id": "MS-097-D04-editorial-v1",
+        "reason": "제134조 검사 없이 처분 변경 가능한 구체 조건(2년 난치 정신질환·3개 이상 손발가락 등) 및 병원·요양시설 조건 보완",
+        "lines": [
+          103,
+          108
+        ]
+      }
+    ],
+    "prior_review": "military-service-act/parallel/results/C/MS-097/C-20261130-2147-15-normalize/draft.json",
+    "remote_raster_receipt": "military-service-act/parallel/results/C/MS-097/C-20261130T1651Z-raster-recovery19/raster-receipt.json",
+    "remote_raster_commit": "2a95674801d237252e74eaaeef0a9045132fd027",
+    "before_blob_verification": "renderer checked at receipt base; complete compare to current main has no target changes"
+  },
+  "outcome": "partial_publication_ready_recovered_rasters",
+  "full_lecture_complete": false,
+  "file_changes": [
+    {
+      "staging_path": "military-service-act/parallel/results/C/MS-097/C-20261130T1746Z-seal20/MS-097-D02-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-097/diagrams/MS-097-D02-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "f47e1de07d867feb11ab48d6980398bba37e41efbc9af672d81bf0d93f4f07f9",
+      "bytes": 3634,
+      "git_blob_sha": "7a7d6604127089c3cb4f22ee6bd2e8b6851d14d6"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/C/MS-097/C-20261130T1746Z-seal20/MS-097-D02-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-097/diagrams/MS-097-D02-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "691e290ec413ce8dd3adb497425be3b5f028b0658aa782c76a376f24b38e6a0e",
+      "bytes": 55192,
+      "git_blob_sha": "2ca410259a246997e11d88120419ff2e6154af42"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/C/MS-097/C-20261130T1746Z-seal20/MS-097-D03-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-097/diagrams/MS-097-D03-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "8bcc31329ae8b632be566d822e8e937c805c3e27127bcae319494a75012f5628",
+      "bytes": 3592,
+      "git_blob_sha": "39e0bafa1de137ad6922a952a62bba859b52dd9d"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/C/MS-097/C-20261130T1746Z-seal20/MS-097-D03-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-097/diagrams/MS-097-D03-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "feb85c0099479240e7d934a805ddc41fb4be5986db3fb386d8eb7c82494c029a",
+      "bytes": 53474,
+      "git_blob_sha": "2665d043bacdbe8f932bf8995753055bfa24cbde"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/C/MS-097/C-20261130T1746Z-seal20/MS-097-D05-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-097/diagrams/MS-097-D05-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "a8ae64c3981884c6b014d0aeea0653983c22cec40096687f9c0dd41fa36833e4",
+      "bytes": 3607,
+      "git_blob_sha": "fd904cd716aea38ab7ccc3a00369ec6b59420b96"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/C/MS-097/C-20261130T1746Z-seal20/MS-097-D05-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-097/diagrams/MS-097-D05-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "c83a7c9b4ab6762120aab874ff1abe7e0145609bd2d47fc83eabd0fd729ddfe2",
+      "bytes": 53862,
+      "git_blob_sha": "14ff4c6aa244731e183b14401514690520973989"
+    }
+  ],
+  "editorial_fragment": [
+    {
+      "id": "MS-097-D02-editorial-v1",
+      "lecture_id": "MS-097",
+      "title": "의무이행일 연기 사유 8가지",
+      "subtitle": "법 제61조① · 영 제129조①",
+      "layout": "compare",
+      "source_keys": [],
+      "sections": [
+        {
+          "heading": "제1호~제4호",
+          "items": [
+            {
+              "label": "1",
+              "text": "① 질병·심신장애로 의무 이행 곤란",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "2",
+              "text": "② 직계존속·비속·배우자·형제자매",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "3",
+              "text": "또는 세대를 같이하는 가족 위독·사망",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "4",
+              "text": "본인 아니면 간호·장례 등 곤란",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "5",
+              "text": "③ 재난: 본인 아니면 처리 곤란",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "6",
+              "text": "④ 행방을 알 수 없음",
+              "ref": "제80회 강의 원고"
+            }
+          ]
+        },
+        {
+          "heading": "제5호~제8호",
+          "items": [
+            {
+              "label": "1",
+              "text": "⑤ 각 군 모집·전환복무 결과 대기",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "2",
+              "text": "현역 입영일 확정: 30일 전까지 지원",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "3",
+              "text": "⑥ 국외여행·연장허가자 또는 25세 미만",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "4",
+              "text": "출국 대기 또는 국외 체재",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "5",
+              "text": "⑦ 각급 학교 입학시험 응시 예정",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "6",
+              "text": "⑧ 그 밖의 부득이한 의무이행 곤란",
+              "ref": "제80회 강의 원고"
+            }
+          ]
+        }
+      ],
+      "takeaway": "연기 사유는 대통령령 / 제2·3호는 본인이 아니면 처리 곤란 조건",
+      "content_authority": "existing_exam80_lecture_script",
+      "script_line_spans": [
+        [
+          19,
+          25
+        ],
+        [
+          41,
+          70
+        ]
+      ]
+    },
+    {
+      "id": "MS-097-D03-editorial-v1",
+      "lecture_id": "MS-097",
+      "title": "연기 기간과 원서 제출",
+      "subtitle": "영 제129조②·④ · 제129조의2",
+      "layout": "compare",
+      "source_keys": [],
+      "sections": [
+        {
+          "heading": "기간·나이",
+          "items": [
+            {
+              "label": "1",
+              "text": "일반 연기: 통틀어 2년 범위",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "2",
+              "text": "법 제61조① 대상 5종: 30세 한도",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "3",
+              "text": "취업자: 24세까지, 2년에 불산입",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "4",
+              "text": "국가·지자체·공공기관·산업체 등",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "5",
+              "text": "병무청장 고시 업종 제외",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "6",
+              "text": "선출직 재임 중: 30세까지, 불산입",
+              "ref": "제80회 강의 원고"
+            }
+          ]
+        },
+        {
+          "heading": "신청·결정",
+          "items": [
+            {
+              "label": "1",
+              "text": "의무이행일 5일 전까지 연기원서",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "2",
+              "text": "전자문서 가능, 지방병무청장 제출",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "3",
+              "text": "긴급 시 전신 또는 전화로 먼저 신고",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "4",
+              "text": "신고 후 3일 이내 원서 제출",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "5",
+              "text": "지방병무청장이 연기 여부 결정",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "6",
+              "text": "사유별 기간·횟수·나이: 병무청장",
+              "ref": "제80회 강의 원고"
+            }
+          ]
+        }
+      ],
+      "takeaway": "일반 연기 2년 / 취업 24세·선출직 30세 특례는 2년 산정 제외",
+      "content_authority": "existing_exam80_lecture_script",
+      "script_line_spans": [
+        [
+          72,
+          84
+        ]
+      ]
+    },
+    {
+      "id": "MS-097-D05-editorial-v1",
+      "lecture_id": "MS-097",
+      "title": "직권 연기의 세 가지 사유",
+      "subtitle": "법 제61조③ · 영 제129조③",
+      "layout": "compare",
+      "source_keys": [],
+      "sections": [
+        {
+          "heading": "직권 연기 사유",
+          "items": [
+            {
+              "label": "1",
+              "text": "지방병무청장이 사유 해소 시까지",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "2",
+              "text": "① 행방을 알 수 없는 경우",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "3",
+              "text": "② 재난 등으로 연기원서 제출 곤란",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "4",
+              "text": "감염병 / 특별재난지역 거주",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "5",
+              "text": "주민등록 말소 또는 거주불명 등록",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "6",
+              "text": "③ 수사 중인 사람에 대한 연기 요청",
+              "ref": "제80회 강의 원고"
+            }
+          ]
+        },
+        {
+          "heading": "수사 요청 조건",
+          "items": [
+            {
+              "label": "1",
+              "text": "금고 이상 형으로 처벌될 범죄행위",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "2",
+              "text": "관할 공소청 또는 수사기관장 요청",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "3",
+              "text": "공소청: 사건 송치 이후",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "4",
+              "text": "공소제기 여부 결정 전까지",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "5",
+              "text": "제3호 연기기간: 1년 초과 불가",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "6",
+              "text": "제1·2호는 사유 해소 시까지",
+              "ref": "제80회 강의 원고"
+            }
+          ]
+        }
+      ],
+      "takeaway": "직권 연기의 1년 상한은 수사기관 등의 요청에 따른 제3호에만 적용",
+      "content_authority": "existing_exam80_lecture_script",
+      "script_line_spans": [
+        [
+          110,
+          126
+        ]
+      ]
+    }
+  ],
+  "visual_qa": {
+    "status": "pass",
+    "method": "Actual remote WebP individually inspected; SHA-256 independently recalculated; VP8L dimensions and renderer pixel match verified.",
+    "pages": [
+      {
+        "id": "MS-097-D02-editorial-v1",
+        "artifacts": {
+          "svg": {
+            "sha256": "f47e1de07d867feb11ab48d6980398bba37e41efbc9af672d81bf0d93f4f07f9",
+            "git_blob_sha": "7a7d6604127089c3cb4f22ee6bd2e8b6851d14d6",
+            "bytes": 3634,
+            "source_path": "military-service-act/parallel/results/C/MS-097/C-20261130T1651Z-raster-recovery19/MS-097-D02-editorial-v1.svg"
+          },
+          "webp": {
+            "sha256": "691e290ec413ce8dd3adb497425be3b5f028b0658aa782c76a376f24b38e6a0e",
+            "git_blob_sha": "2ca410259a246997e11d88120419ff2e6154af42",
+            "bytes": 55192,
+            "source_path": "military-service-act/parallel/results/C/MS-097/C-20261130T1651Z-raster-recovery19/MS-097-D02-editorial-v1.webp"
+          }
+        },
+        "source_line_spans": [
+          [
+            19,
+            25
+          ],
+          [
+            41,
+            70
+          ]
+        ],
+        "rendered_visual": "pass: actual remote WebP individually inspected; no clipping, overlap, broken Korean"
+      },
+      {
+        "id": "MS-097-D03-editorial-v1",
+        "artifacts": {
+          "svg": {
+            "sha256": "8bcc31329ae8b632be566d822e8e937c805c3e27127bcae319494a75012f5628",
+            "git_blob_sha": "39e0bafa1de137ad6922a952a62bba859b52dd9d",
+            "bytes": 3592,
+            "source_path": "military-service-act/parallel/results/C/MS-097/C-20261130T1651Z-raster-recovery19/MS-097-D03-editorial-v1.svg"
+          },
+          "webp": {
+            "sha256": "feb85c0099479240e7d934a805ddc41fb4be5986db3fb386d8eb7c82494c029a",
+            "git_blob_sha": "2665d043bacdbe8f932bf8995753055bfa24cbde",
+            "bytes": 53474,
+            "source_path": "military-service-act/parallel/results/C/MS-097/C-20261130T1651Z-raster-recovery19/MS-097-D03-editorial-v1.webp"
+          }
+        },
+        "source_line_spans": [
+          [
+            72,
+            84
+          ]
+        ],
+        "rendered_visual": "pass: actual remote WebP individually inspected; no clipping, overlap, broken Korean"
+      },
+      {
+        "id": "MS-097-D05-editorial-v1",
+        "artifacts": {
+          "svg": {
+            "sha256": "a8ae64c3981884c6b014d0aeea0653983c22cec40096687f9c0dd41fa36833e4",
+            "git_blob_sha": "fd904cd716aea38ab7ccc3a00369ec6b59420b96",
+            "bytes": 3607,
+            "source_path": "military-service-act/parallel/results/C/MS-097/C-20261130T1651Z-raster-recovery19/MS-097-D05-editorial-v1.svg"
+          },
+          "webp": {
+            "sha256": "c83a7c9b4ab6762120aab874ff1abe7e0145609bd2d47fc83eabd0fd729ddfe2",
+            "git_blob_sha": "14ff4c6aa244731e183b14401514690520973989",
+            "bytes": 53862,
+            "source_path": "military-service-act/parallel/results/C/MS-097/C-20261130T1651Z-raster-recovery19/MS-097-D05-editorial-v1.webp"
+          }
+        },
+        "source_line_spans": [
+          [
+            110,
+            126
+          ]
+        ],
+        "rendered_visual": "pass: actual remote WebP individually inspected; no clipping, overlap, broken Korean"
+      }
+    ]
+  },
+  "ready_to_integrate": true
+}
