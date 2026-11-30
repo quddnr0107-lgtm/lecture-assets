@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
   "generation": "dr-exam80-parallel-20261129-v1",
-  "state": "idle",
-  "owner_run_id": null,
-  "lease_expires_at": null,
+  "state": "claimed",
+  "owner_run_id": "dr-20261130-1724-coordinator",
+  "lease_expires_at": "2026-11-30T10:25:13.461Z",
   "current_batch_ids": [
     "B/dr-b-20261130-1621-12"
   ],
-  "last_checkpoint": "76/78 completed; DR-038 D01~D04 images reviewed, D04 file hashes verified; B DR-028/057 nine accepted candidate changes (4 new,5 revision) targeted request dr-20261130-1621-b-render published; preserve queue active_run until render finishes. DR-057 line173 source wording conflict held; independent workers 0, sequential role max1.",
-  "claimed_at": "2026-11-30T07:22:26.389Z",
+  "last_checkpoint": "Final QA on existing 9 rendered targets; no new rendering; pending independent image/hash verification.",
+  "claimed_at": "2026-11-30T08:25:13.461Z",
   "released_at": "2026-11-30T07:28:06.242Z",
-  "heartbeat_at": "2026-11-30T07:28:06.242Z"
+  "heartbeat_at": "2026-11-30T08:25:13.461Z"
 }
