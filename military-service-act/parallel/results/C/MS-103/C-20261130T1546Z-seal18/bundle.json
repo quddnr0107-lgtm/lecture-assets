@@ -1,0 +1,792 @@
+{
+  "schema_version": 1,
+  "worker_id": "C",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "lecture_id": "MS-103",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_65의2.txt",
+  "script_git_blob_sha": "883be35e67a7dee807762cab50008bd392068c9b",
+  "script_sha256": "ec2541dd9325410fed03f3657b52d0d1fe524c554419b7236924d76b4bc40fae",
+  "base_main_commit": "8f47b960c86e97c6f3ba6c4bc4e497197501bdbe",
+  "lease_token": "C-20261130T1546Z-seal18-lease-2d8958634d9f",
+  "lease_claimed_at": "2026-11-30T15:46:35.739Z",
+  "lease_expires_at_seal": "2026-11-30T16:31:35.739Z",
+  "sealed_at": "2026-11-30T15:54:33.487Z",
+  "full_script_read": true,
+  "coverage_evidence": {
+    "line_count": 212,
+    "existing_reviewed": [
+      {
+        "diagram_id": "MS-103-D01-editorial-v1",
+        "git_blob_sha": "d44ae616018b7d2751a79d9b47c2d51f47ea5c43",
+        "source_line_spans": [
+          [
+            19,
+            49
+          ],
+          [
+            169,
+            175
+          ]
+        ],
+        "action": "reuse",
+        "summary": "신체검사·귀화·국외이주·영주귀국 처분 유지",
+        "webp_git_blob_sha": "2076bde40e17661d5f72d775fb103264ab68fdc7"
+      }
+    ],
+    "verified_existing_diagram_ids": [
+      "MS-103-D01-editorial-v1"
+    ],
+    "new": [
+      {
+        "diagram_id": "MS-103-D02-editorial-v1",
+        "source_line_spans": [
+          [
+            31,
+            35
+          ],
+          [
+            51,
+            76
+          ],
+          [
+            115,
+            119
+          ]
+        ],
+        "summary": "형에 따른 병역처분의 경계",
+        "action": "add"
+      },
+      {
+        "diagram_id": "MS-103-D03-editorial-v1",
+        "source_line_spans": [
+          [
+            80,
+            119
+          ]
+        ],
+        "summary": "전시근로역과 대체역 공통 사유",
+        "action": "add"
+      },
+      {
+        "diagram_id": "MS-103-D04-editorial-v1",
+        "source_line_spans": [
+          [
+            127,
+            145
+          ]
+        ],
+        "summary": "처분 변경 신청과 제한",
+        "action": "add"
+      },
+      {
+        "diagram_id": "MS-103-D05-editorial-v1",
+        "source_line_spans": [
+          [
+            149,
+            165
+          ]
+        ],
+        "summary": "신청 서류와 심사위원회",
+        "action": "add"
+      },
+      {
+        "diagram_id": "MS-103-D06-editorial-v1",
+        "source_line_spans": [
+          [
+            37,
+            49
+          ],
+          [
+            169,
+            191
+          ]
+        ],
+        "summary": "해외이주 처분과 재복무 기한",
+        "action": "add"
+      }
+    ],
+    "remaining": [
+      "영 제136조 대상과 제외 대상, 사회복무요원 심사 및 수형 사유 처분 세부 예외",
+      "희망 복무 예외·제99조 통보 및 보고 주체와 경로",
+      "D06 본법 제2항 인용 명확화"
+    ],
+    "prior_review": "military-service-act/parallel/results/C/MS-103/C-20261130-1943-13/bundle.json",
+    "remote_raster_receipt": "military-service-act/parallel/results/C/MS-103/C-20261130T1451Z-transport17/raster-receipt.json",
+    "remote_raster_commit": "2d8958634d9faa544a7d6575b94b74d220a7729c"
+  },
+  "outcome": "partial_publication_ready_recovered_rasters",
+  "full_lecture_complete": false,
+  "file_changes": [
+    {
+      "staging_path": "military-service-act/parallel/results/C/MS-103/C-20261130T1546Z-seal18/MS-103-D02-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-103/diagrams/MS-103-D02-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "d281b9fef968cc5c29dc346fb78bfa16f184fe88e131ddc5ade052cc292f6d89",
+      "bytes": 3596,
+      "git_blob_sha": "70793956440edd1d81d0b7df28c87271c234ba63"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/C/MS-103/C-20261130T1546Z-seal18/MS-103-D02-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-103/diagrams/MS-103-D02-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "9dd4822c89ea486b78fe01f2d338dfc2460975d453ee51c6548b2ad8bf3e2f64",
+      "bytes": 50452,
+      "git_blob_sha": "149c463cb4c4f3a5d8828804b8d404e3489fcd5c"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/C/MS-103/C-20261130T1546Z-seal18/MS-103-D03-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-103/diagrams/MS-103-D03-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "65b65fab1918ee34f3628654e57a1ac9f63e7a1a2c6d8f4d303801a230a5a4e1",
+      "bytes": 3711,
+      "git_blob_sha": "b796a3cecff9ab8218e46944ad15f988761b7d25"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/C/MS-103/C-20261130T1546Z-seal18/MS-103-D03-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-103/diagrams/MS-103-D03-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "be3f304c2701ed70bc642c12581388ee3b3edfe0e5c3466c1477b1e472ae52de",
+      "bytes": 54664,
+      "git_blob_sha": "ee593fcee21e69297e65c5d3edf5c91963d61eb6"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/C/MS-103/C-20261130T1546Z-seal18/MS-103-D04-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-103/diagrams/MS-103-D04-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "329dd4c3ad5e8b5422e0a5bd0ed7ce88a4a940d44f6abe55a1296805a18c5227",
+      "bytes": 3693,
+      "git_blob_sha": "c7967f0b6012836590570612ef18583f118b4bb6"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/C/MS-103/C-20261130T1546Z-seal18/MS-103-D04-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-103/diagrams/MS-103-D04-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "da6ae1dc6ee74718c066f52a6cae7cd1d5581ec1007d3b69bd3cc82c057c3a22",
+      "bytes": 56956,
+      "git_blob_sha": "4f476ddb62aa765fe055485c5a2a61e0da113852"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/C/MS-103/C-20261130T1546Z-seal18/MS-103-D05-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-103/diagrams/MS-103-D05-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "5cae77a8b0dc3049f340c407da07f596b0118e9dadabe32d38685bbb5c5c13fe",
+      "bytes": 3644,
+      "git_blob_sha": "96f8182e73e8b53e64b194536da05e1890a61a6b"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/C/MS-103/C-20261130T1546Z-seal18/MS-103-D05-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-103/diagrams/MS-103-D05-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "33b144518e7d8789017d1cb71df29f9eaf7f2525d436cb57da474c685b1b5438",
+      "bytes": 51272,
+      "git_blob_sha": "485684ecd32422d005629661ec2af24e5cb22d02"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/C/MS-103/C-20261130T1546Z-seal18/MS-103-D06-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-103/diagrams/MS-103-D06-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "7535d3c3e6944fed9a28b25513d548f1e538812468dc1d6e27edcf5e00cd1e70",
+      "bytes": 3575,
+      "git_blob_sha": "af7637606fdd51f00e533843cfa756b7c205d782"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/C/MS-103/C-20261130T1546Z-seal18/MS-103-D06-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-103/diagrams/MS-103-D06-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "5a6c206a9f7434ec8d836a8ed9910127dd7260925c2bf2e0b00ae76b17cdd3f1",
+      "bytes": 52706,
+      "git_blob_sha": "9e6fab474e9b3944c978814cc4b17032d34862d8"
+    }
+  ],
+  "editorial_fragment": [
+    {
+      "id": "MS-103-D02-editorial-v1",
+      "lecture_id": "MS-103",
+      "title": "형에 따른 병역처분의 경계",
+      "subtitle": "영 제136조 제1항 · 법 제65조의2 제1항",
+      "layout": "compare",
+      "source_keys": [],
+      "sections": [
+        {
+          "heading": "보충역·전시근로역",
+          "items": [
+            {
+              "label": "1",
+              "text": "실형 6개월 이상~1년 6개월 미만",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "2",
+              "text": "→ 보충역",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "3",
+              "text": "실형 1년 6개월 이상",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "4",
+              "text": "→ 전시근로역",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "5",
+              "text": "선고형 1년 이상: 집행유예",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "6",
+              "text": "징역·금고 → 보충역",
+              "ref": "제80회 강의 원고"
+            }
+          ]
+        },
+        {
+          "heading": "형 계산과 대체역의 예외",
+          "items": [
+            {
+              "label": "1",
+              "text": "부정기형: 장기를 적용",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "2",
+              "text": "여러 형의 형기 합산",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "3",
+              "text": "징역과 금고는 같은 종류로 계산",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "4",
+              "text": "대체역 소집 면제·해제는",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "5",
+              "text": "영 제136조 제1항 제2호 나~바목",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "6",
+              "text": "수형 사유는 해당 범위에서 제외",
+              "ref": "제80회 강의 원고"
+            }
+          ]
+        }
+      ],
+      "takeaway": "형의 기준은 일반 역종 처분 비교 · 대체역은 수형 사유 제외",
+      "content_authority": "existing_exam80_lecture_script",
+      "script_line_spans": [
+        [
+          31,
+          35
+        ],
+        [
+          51,
+          76
+        ],
+        [
+          115,
+          119
+        ]
+      ]
+    },
+    {
+      "id": "MS-103-D03-editorial-v1",
+      "lecture_id": "MS-103",
+      "title": "전시근로역과 대체역 공통 사유",
+      "subtitle": "영 제136조 제1항 제2호 나~바목 · 제3호",
+      "layout": "compare",
+      "source_keys": [],
+      "sections": [
+        {
+          "heading": "가족·시설 사유",
+          "items": [
+            {
+              "label": "1",
+              "text": "등록부상 부모를 알 수 없는 사람",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "2",
+              "text": "13세 이전 부모 사망 + 부양할 가족 없음",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "3",
+              "text": "18세 미만 아동으로 지정 시설에서",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "4",
+              "text": "5년 이상 보호받은 사람",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "5",
+              "text": "아동양육·보호치료시설",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "6",
+              "text": "공동생활가정·학대피해아동쉼터",
+              "ref": "제80회 강의 원고"
+            }
+          ]
+        },
+        {
+          "heading": "국적·성별 및 처분 차이",
+          "items": [
+            {
+              "label": "1",
+              "text": "국적법 제5조~제8조에 따른 국적 취득",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "2",
+              "text": "가족관계등록부상 여성에서",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "3",
+              "text": "남성으로 성별 정정된 사람",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "4",
+              "text": "일반 대상: 전시근로역 편입",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "5",
+              "text": "대체역: 소집 면제 또는 해제",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "6",
+              "text": "실형 사유는 소집 면제·해제에서 제외",
+              "ref": "제80회 강의 원고"
+            }
+          ]
+        }
+      ],
+      "takeaway": "13세 이전 + 부양 가족 없음 / 시설 보호 18세 미만·5년 이상",
+      "content_authority": "existing_exam80_lecture_script",
+      "script_line_spans": [
+        [
+          80,
+          119
+        ]
+      ]
+    },
+    {
+      "id": "MS-103-D04-editorial-v1",
+      "lecture_id": "MS-103",
+      "title": "처분 변경 신청과 제한",
+      "subtitle": "영 제136조 제2항~제9항",
+      "layout": "compare",
+      "source_keys": [],
+      "sections": [
+        {
+          "heading": "신청 및 사실확인",
+          "items": [
+            {
+              "label": "1",
+              "text": "지방병무청장에게 변경원서 제출",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "2",
+              "text": "입영·소집 통지자는 전날까지",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "3",
+              "text": "형 사유 일부: 사실확인 처리 가능",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "4",
+              "text": "제2호 해당 검사대상자는",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "5",
+              "text": "검사 없이 전시근로역 편입 가능",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "6",
+              "text": "시설 보호는 시설장 경유·지자체 확인",
+              "ref": "제80회 강의 원고"
+            }
+          ]
+        },
+        {
+          "heading": "편입 제한과 별도 기준",
+          "items": [
+            {
+              "label": "1",
+              "text": "병역기피·감면 목적 범죄(법 제86조)",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "2",
+              "text": "검사 불응(제87조 제3항)",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "3",
+              "text": "입영·소집·점검 불응(제88조 제1항)",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "4",
+              "text": "거짓 대체역 편입(제88조의2)",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "5",
+              "text": "국외여행허가 위반(제94조 제1·2항)",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "6",
+              "text": "해당 징역형: 보충역·전시근로역 제한",
+              "ref": "제80회 강의 원고"
+            }
+          ]
+        }
+      ],
+      "takeaway": "형에 따른 처분 혜택에서 병역기피 관련 징역형을 제외",
+      "content_authority": "existing_exam80_lecture_script",
+      "script_line_spans": [
+        [
+          127,
+          145
+        ]
+      ]
+    },
+    {
+      "id": "MS-103-D05-editorial-v1",
+      "lecture_id": "MS-103",
+      "title": "신청 서류와 심사위원회",
+      "subtitle": "규칙 제96조~제97조",
+      "layout": "compare",
+      "source_keys": [],
+      "sections": [
+        {
+          "heading": "사유별 증명 서류",
+          "items": [
+            {
+              "label": "1",
+              "text": "형: 판결문 또는 조건부 확정증명서",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "2",
+              "text": "부모 사유: 조건부 제적 등본",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "3",
+              "text": "시설: 보호사실 확인서",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "4",
+              "text": "국적: 귀화허가서·관보·국적증명 등",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "5",
+              "text": "성별 정정: 판결문 및 조건부 진단서",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "6",
+              "text": "제108호 신청서에 첨부",
+              "ref": "제80회 강의 원고"
+            }
+          ]
+        },
+        {
+          "heading": "결정·심사",
+          "items": [
+            {
+              "label": "1",
+              "text": "지방병무청장: 결정·기록·본인 통지",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "2",
+              "text": "행정정보 공동이용 · 미동의 시 첨부",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "3",
+              "text": "병역처분변경심사위원회",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "4",
+              "text": "각 군 본부(육군 군사령부 포함)",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "5",
+              "text": "구성·운영: 각 군 참모총장",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "6",
+              "text": "의무장교 1명 이상 위원 임명",
+              "ref": "제80회 강의 원고"
+            }
+          ]
+        }
+      ],
+      "takeaway": "서류 확인과 위원회 심사는 구별 · 의무장교 1명 이상",
+      "content_authority": "existing_exam80_lecture_script",
+      "script_line_spans": [
+        [
+          149,
+          165
+        ]
+      ]
+    },
+    {
+      "id": "MS-103-D06-editorial-v1",
+      "lecture_id": "MS-103",
+      "title": "해외이주 처분과 재복무 기한",
+      "subtitle": "법 제65조의2 제3~4항 · 규칙 제99조",
+      "layout": "compare",
+      "source_keys": [],
+      "sections": [
+        {
+          "heading": "대체역의 되돌림",
+          "items": [
+            {
+              "label": "1",
+              "text": "가족과 국외이주: 소집해제 가능",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "2",
+              "text": "가족 범위: 대통령령",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "3",
+              "text": "국내 영주 목적 귀국 등 해당 시",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "4",
+              "text": "소집해제 처분 취소 가능",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "5",
+              "text": "병역의무를 다시 부과할 수 있음",
+              "ref": "제80회 강의 원고"
+            }
+          ]
+        },
+        {
+          "heading": "규칙 제99조의 관련 처분 절차",
+          "items": [
+            {
+              "label": "1",
+              "text": "보충역 편입·상근예비역 소집해제 관련",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "2",
+              "text": "1년 6개월 지나도 출국하지 않으면",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "3",
+              "text": "지방병무청장 30일 이내 보고",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "4",
+              "text": "정당한 지연 사유 해소 전 보고 유예 가능",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "5",
+              "text": "취소 후 60일 이내 재복무 부대 지정",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "6",
+              "text": "입영일 15일 전까지 통지서 송달",
+              "ref": "제80회 강의 원고"
+            }
+          ]
+        }
+      ],
+      "takeaway": "관련 처분 절차의 기한을 대체역 본법의 직접 요건과 구별",
+      "content_authority": "existing_exam80_lecture_script",
+      "script_line_spans": [
+        [
+          37,
+          49
+        ],
+        [
+          169,
+          191
+        ]
+      ]
+    }
+  ],
+  "visual_qa": {
+    "status": "pass",
+    "method": "원격 WebP 실제 화면 직접 확인; SVG/WebP 바이트 SHA-256 재계산, VP8L 1600×1120 검사; 원고 문구·주체·조건·예외 대조. 원격 렌더 decoded pixel match 기록 확인.",
+    "pages": [
+      {
+        "id": "MS-103-D02-editorial-v1",
+        "source_line_spans": [
+          [
+            31,
+            35
+          ],
+          [
+            51,
+            76
+          ],
+          [
+            115,
+            119
+          ]
+        ],
+        "artifacts": {
+          "svg": {
+            "sha256": "d281b9fef968cc5c29dc346fb78bfa16f184fe88e131ddc5ade052cc292f6d89",
+            "git_blob_sha": "70793956440edd1d81d0b7df28c87271c234ba63",
+            "bytes": 3596,
+            "source_path": "military-service-act/parallel/results/C/MS-103/C-20261130T1451Z-transport17/MS-103-D02-editorial-v1.svg"
+          },
+          "webp": {
+            "sha256": "9dd4822c89ea486b78fe01f2d338dfc2460975d453ee51c6548b2ad8bf3e2f64",
+            "git_blob_sha": "149c463cb4c4f3a5d8828804b8d404e3489fcd5c",
+            "bytes": 50452,
+            "source_path": "military-service-act/parallel/results/C/MS-103/C-20261130T1451Z-transport17/MS-103-D02-editorial-v1.webp"
+          }
+        },
+        "rendered_visual": "pass: actual remote WebP inspected; no clipping, overlap, broken Korean or mid-word wrap; columns readable"
+      },
+      {
+        "id": "MS-103-D03-editorial-v1",
+        "source_line_spans": [
+          [
+            80,
+            119
+          ]
+        ],
+        "artifacts": {
+          "svg": {
+            "sha256": "65b65fab1918ee34f3628654e57a1ac9f63e7a1a2c6d8f4d303801a230a5a4e1",
+            "git_blob_sha": "b796a3cecff9ab8218e46944ad15f988761b7d25",
+            "bytes": 3711,
+            "source_path": "military-service-act/parallel/results/C/MS-103/C-20261130T1451Z-transport17/MS-103-D03-editorial-v1.svg"
+          },
+          "webp": {
+            "sha256": "be3f304c2701ed70bc642c12581388ee3b3edfe0e5c3466c1477b1e472ae52de",
+            "git_blob_sha": "ee593fcee21e69297e65c5d3edf5c91963d61eb6",
+            "bytes": 54664,
+            "source_path": "military-service-act/parallel/results/C/MS-103/C-20261130T1451Z-transport17/MS-103-D03-editorial-v1.webp"
+          }
+        },
+        "rendered_visual": "pass: actual remote WebP inspected; no clipping, overlap, broken Korean or mid-word wrap; columns readable"
+      },
+      {
+        "id": "MS-103-D04-editorial-v1",
+        "source_line_spans": [
+          [
+            127,
+            145
+          ]
+        ],
+        "artifacts": {
+          "svg": {
+            "sha256": "329dd4c3ad5e8b5422e0a5bd0ed7ce88a4a940d44f6abe55a1296805a18c5227",
+            "git_blob_sha": "c7967f0b6012836590570612ef18583f118b4bb6",
+            "bytes": 3693,
+            "source_path": "military-service-act/parallel/results/C/MS-103/C-20261130T1451Z-transport17/MS-103-D04-editorial-v1.svg"
+          },
+          "webp": {
+            "sha256": "da6ae1dc6ee74718c066f52a6cae7cd1d5581ec1007d3b69bd3cc82c057c3a22",
+            "git_blob_sha": "4f476ddb62aa765fe055485c5a2a61e0da113852",
+            "bytes": 56956,
+            "source_path": "military-service-act/parallel/results/C/MS-103/C-20261130T1451Z-transport17/MS-103-D04-editorial-v1.webp"
+          }
+        },
+        "rendered_visual": "pass: actual remote WebP inspected; no clipping, overlap, broken Korean or mid-word wrap; columns readable"
+      },
+      {
+        "id": "MS-103-D05-editorial-v1",
+        "source_line_spans": [
+          [
+            149,
+            165
+          ]
+        ],
+        "artifacts": {
+          "svg": {
+            "sha256": "5cae77a8b0dc3049f340c407da07f596b0118e9dadabe32d38685bbb5c5c13fe",
+            "git_blob_sha": "96f8182e73e8b53e64b194536da05e1890a61a6b",
+            "bytes": 3644,
+            "source_path": "military-service-act/parallel/results/C/MS-103/C-20261130T1451Z-transport17/MS-103-D05-editorial-v1.svg"
+          },
+          "webp": {
+            "sha256": "33b144518e7d8789017d1cb71df29f9eaf7f2525d436cb57da474c685b1b5438",
+            "git_blob_sha": "485684ecd32422d005629661ec2af24e5cb22d02",
+            "bytes": 51272,
+            "source_path": "military-service-act/parallel/results/C/MS-103/C-20261130T1451Z-transport17/MS-103-D05-editorial-v1.webp"
+          }
+        },
+        "rendered_visual": "pass: actual remote WebP inspected; no clipping, overlap, broken Korean or mid-word wrap; columns readable"
+      },
+      {
+        "id": "MS-103-D06-editorial-v1",
+        "source_line_spans": [
+          [
+            37,
+            49
+          ],
+          [
+            169,
+            191
+          ]
+        ],
+        "artifacts": {
+          "svg": {
+            "sha256": "7535d3c3e6944fed9a28b25513d548f1e538812468dc1d6e27edcf5e00cd1e70",
+            "git_blob_sha": "af7637606fdd51f00e533843cfa756b7c205d782",
+            "bytes": 3575,
+            "source_path": "military-service-act/parallel/results/C/MS-103/C-20261130T1451Z-transport17/MS-103-D06-editorial-v1.svg"
+          },
+          "webp": {
+            "sha256": "5a6c206a9f7434ec8d836a8ed9910127dd7260925c2bf2e0b00ae76b17cdd3f1",
+            "git_blob_sha": "9e6fab474e9b3944c978814cc4b17032d34862d8",
+            "bytes": 52706,
+            "source_path": "military-service-act/parallel/results/C/MS-103/C-20261130T1451Z-transport17/MS-103-D06-editorial-v1.webp"
+          }
+        },
+        "rendered_visual": "pass: actual remote WebP inspected; no clipping, overlap, broken Korean or mid-word wrap; columns readable"
+      }
+    ]
+  },
+  "ready_to_integrate": true
+}
