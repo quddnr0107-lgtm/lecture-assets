@@ -1,0 +1,162 @@
+{
+  "schema_version": 1,
+  "worker_id": "B",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "lecture_id": "MS-069",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_35의2.txt",
+  "script_git_blob_sha": "88c087d883835050bd1c96d123dd70f5fe72331c",
+  "base_main_commit": "64bb572132088438c96765d9c126279f08b98c95",
+  "lease_token": "B-20261130T0244-recovery-e75d9d2c",
+  "lease_claimed_at": "2026-11-30T02:45:02.951Z",
+  "checkpoint_at": "2026-11-30T02:51:30.512Z",
+  "full_script_read": true,
+  "coverage_evidence": {
+    "script_line_count": 123,
+    "existing_assets_reused": [
+      "MS-069-D01-editorial-v1"
+    ],
+    "existing_svg_git_blob_sha": "db0ec87460d2b04f814b4edf93b6ade69b9a0299",
+    "existing_webp_git_blob_sha": "d1493eff201d184cfcf8159fbdf72fb58a18b974",
+    "existing_source_line_spans": [
+      [
+        19,
+        38
+      ],
+      [
+        42,
+        62
+      ],
+      [
+        68,
+        104
+      ]
+    ],
+    "new_source_line_spans": [
+      [
+        37,
+        62
+      ],
+      [
+        68,
+        104
+      ]
+    ],
+    "review": "기존 D01의 14일 통보·취소/5배 연장·종전신분 복귀 보존. 8일 경계와 신분 박탈·상실 조건, 5일 예시, 결격사유 법조문 및 대통령령 기준 보완.",
+    "full_lecture_complete": false
+  },
+  "outcome": "in_progress",
+  "ready_to_integrate": false,
+  "full_lecture_complete": false,
+  "file_changes": [
+    {
+      "staging_path": "military-service-act/parallel/results/B/MS-069/B-20261130T0244-recovery/MS-069-D02-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-069/diagrams/MS-069-D02-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "3426660663b7a679ca39790c39f4b273c8d94f1eb06a61faf14f2692de3a7688",
+      "bytes": 3234,
+      "git_blob_sha": "25dcfbc740c6263307b20fa61f34a4cf25d8835e"
+    }
+  ],
+  "pending_binaries": [
+    {
+      "target_path": "military-service-act/lesson-069/diagrams/MS-069-D02-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "expected_sha256": "0f5bc48fff16f4b6a4db4fd12cf2d8109ceb030846aa33c4ab77a9d6ccfc7e21",
+      "expected_git_blob_sha": "e527af75727b339791c70e0cd187b09fcb98b800",
+      "bytes": 41004,
+      "local_render_exists": true,
+      "remote_uploaded": false
+    }
+  ],
+  "editorial_fragment": [
+    {
+      "diagram_id": "MS-069-D02-editorial-v1",
+      "operation": "insert",
+      "content": {
+        "lecture_id": "MS-069",
+        "title": "7일과 8일, 처분의 경계",
+        "subtitle": "법 제35조의2 제1~3항 · 통틀어 계산",
+        "layout": "compare",
+        "sections": [
+          {
+            "heading": "7일 이내",
+            "items": [
+              {
+                "label": "조건",
+                "text": "정당한 사유 없는 직장 이탈 또는 해당 업무 미복무",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "처리",
+                "text": "제1항 제4호: 병무청장, 해당 일수의 5배 연장. 예: 5일 → 25일",
+                "ref": "제80회 강의 원고"
+              }
+            ]
+          },
+          {
+            "heading": "8일 이상",
+            "items": [
+              {
+                "label": "조건",
+                "text": "정당한 사유 없는 직장 이탈 또는 해당 업무 미복무 등의 사유로 신분을 박탈당하거나 상실한 경우",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "처리",
+                "text": "제1항 제3호: 편입취소. 종전 신분으로 복귀해 남은 기간 복무",
+                "ref": "제80회 강의 원고"
+              }
+            ]
+          }
+        ],
+        "takeaway": "통보는 법무부장관 → 병무청장, 14일 이내 / 취소 후 남은 기간 기준은 대통령령 / 그 밖의 취소: 제1·2·5호, 제5호는 국가공무원법 제33조 각 호 해당",
+        "source_keys": [],
+        "content_authority": "existing_exam80_lecture_script",
+        "script_line_spans": [
+          [
+            37,
+            62
+          ],
+          [
+            68,
+            104
+          ]
+        ]
+      }
+    }
+  ],
+  "visual_qa": [
+    {
+      "diagram_id": "MS-069-D02-editorial-v1",
+      "visual_review": "pass_local",
+      "dimensions": [
+        1600,
+        1120
+      ],
+      "lossless": true,
+      "pixel_match_svg_raster": true,
+      "text_clipping": false,
+      "overlap": false,
+      "korean_word_split": false,
+      "review_preview_size": [
+        800,
+        560
+      ],
+      "source_line_spans": [
+        [
+          37,
+          62
+        ],
+        [
+          68,
+          104
+        ]
+      ],
+      "remote_webp_verified": false
+    }
+  ],
+  "notes": "실제 SVG 및 로컬 무손실 WebP 검수 완료. WebP 바이너리 원격 저장 확인 전 봉인하지 않는다. 기존 초안을 재제작하지 않는다."
+}
