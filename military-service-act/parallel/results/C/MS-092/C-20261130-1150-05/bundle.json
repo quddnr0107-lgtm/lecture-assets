@@ -1,0 +1,118 @@
+{
+  "schema_version": 1,
+  "worker_id": "C",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "lecture_id": "MS-092",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_56.txt",
+  "script_git_blob_sha": "c63e71626edefbb4ef31fd1644f307aa5da72c9b",
+  "base_main_commit": "b380ad80576fb4329f4bad1303eb7205ffca6f21",
+  "lease_token": "C-20261130-1150-05-7f0da292",
+  "lease_claimed_at": "2026-11-30T02:51:30.241Z",
+  "lease_expires_at_at_seal": null,
+  "sealed_at": null,
+  "full_script_read": true,
+  "coverage_evidence": {
+    "existing_reviewed": [
+      {
+        "diagram_id": "MS-092-D01-editorial-v1",
+        "git_blob_sha": "7ca1b3c72d9352c0dfbeaa69b1d61981ac44b6e5"
+      }
+    ],
+    "new": [
+      {
+        "diagram_id": "MS-092-D02-editorial-v1",
+        "source_line_spans": [
+          [
+            21,
+            65
+          ],
+          [
+            69,
+            99
+          ]
+        ],
+        "summary": "군사교육소집의 치유기간과 처우",
+        "action": "add"
+      }
+    ],
+    "limitations": [
+      "WebP 바이너리 원격 저장 미완료; 정식 통합 금지"
+    ]
+  },
+  "outcome": "svg_staged_local_webp_remote_pending",
+  "file_changes": [
+    {
+      "staging_path": "military-service-act/parallel/results/C/MS-092/C-20261130-1150-05/MS-092-D02-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-092/diagrams/MS-092-D02-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "b7bca4b645088bab5998ce0c650efbe1fc04dc1e113ea1d1d2e4404568c2d757",
+      "bytes": 3612,
+      "git_blob_sha": "19ed4130df67f1bee5bdf5ba0b2f809abf0c26a5"
+    }
+  ],
+  "pending_raster_changes": [
+    {
+      "diagram_id": "MS-092-D02-editorial-v1",
+      "staging_path": "military-service-act/parallel/results/C/MS-092/C-20261130-1150-05/MS-092-D02-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-092/diagrams/MS-092-D02-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "b4a4f3c90efef178935bb223a3c7a052e07f0ca6db020cda37b47b401411c169",
+      "bytes": 44514,
+      "expected_git_blob_sha": "e120857536a317ff7655ee71282047fbc2f282a2",
+      "remote_verified": false
+    }
+  ],
+  "editorial_fragment": [
+    {
+      "diagram_id": "MS-092-D02-editorial-v1",
+      "title": "군사교육소집의 치유기간과 처우",
+      "subtitle": "법 제56조제2항·제3항 · 원고의 비교 정리",
+      "columns": [
+        [
+          "제47조 준용과 치환",
+          [
+            "입영한 날부터 2일 이내 검사",
+            "병력동원소집 → 군사교육소집"
+          ],
+          [
+            "병력동원소집: 15일 이상 치유",
+            "군사교육소집: 7일 이상 치유",
+            "예: 10일 치유 → 군사교육은 귀가 가능"
+          ]
+        ],
+        [
+          "복무 표현 비교",
+          [
+            "현역과 같이: 병력동원소집",
+            "전시근로소집(제54조 준용)",
+            "군사교육소집"
+          ],
+          [
+            "현역에 준하여 복무:",
+            "병력동원훈련소집"
+          ]
+        ]
+      ],
+      "summary": "귀가의 치유기간 기준: 7일 이상 · 복무와 처우: 현역의 경우와 같이.",
+      "svg_path": "military-service-act/lesson-092/diagrams/MS-092-D02-editorial-v1.svg",
+      "webp_path": "military-service-act/lesson-092/diagrams/MS-092-D02-editorial-v1.webp",
+      "local_webp_sha256": "b4a4f3c90efef178935bb223a3c7a052e07f0ca6db020cda37b47b401411c169",
+      "local_webp_bytes": 44514
+    }
+  ],
+  "visual_qa": {
+    "status": "local_render_reviewed",
+    "size": [
+      1600,
+      1120
+    ],
+    "lossless_pixel_match": true,
+    "renderer": "Inkscape + Pillow",
+    "contact_sheet_review": "수정본 6장 800×560 축소 화면에서 글자·겹침·잘림·줄바꿈 대조",
+    "remote_webp_verified": false
+  },
+  "ready_to_integrate": false
+}

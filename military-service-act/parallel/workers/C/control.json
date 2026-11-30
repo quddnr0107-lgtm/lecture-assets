@@ -6,8 +6,8 @@
   "owner_run_id": "C-20261130-1150-05",
   "lease_token": "C-20261130-1150-05-7f0da292",
   "claimed_at": "2026-11-30T02:51:30.241Z",
-  "heartbeat_at": "2026-11-30T02:51:30.241Z",
-  "expires_at": "2026-11-30T03:36:30.241Z",
+  "heartbeat_at": "2026-11-30T03:00:52.399Z",
+  "expires_at": "2026-11-30T03:45:52.399Z",
   "claimed_lecture_ids": [
     "MS-090",
     "MS-092",
@@ -118,6 +118,30 @@
       "path": "military-service-act/parallel/results/C/MS-088/C-20261129-2149-04/bundle.json",
       "state": "webp_pending",
       "pages": 1
+    },
+    {
+      "lecture_id": "MS-090",
+      "path": "military-service-act/parallel/results/C/MS-090/C-20261130-1150-05/bundle.json",
+      "state": "webp_pending",
+      "pages": 1
+    },
+    {
+      "lecture_id": "MS-092",
+      "path": "military-service-act/parallel/results/C/MS-092/C-20261130-1150-05/bundle.json",
+      "state": "webp_pending",
+      "pages": 1
+    },
+    {
+      "lecture_id": "MS-118",
+      "path": "military-service-act/parallel/results/C/MS-118/C-20261130-1150-05/bundle.json",
+      "state": "webp_pending",
+      "pages": 2
+    },
+    {
+      "lecture_id": "MS-125",
+      "path": "military-service-act/parallel/results/C/MS-125/C-20261130-1150-05/bundle.json",
+      "state": "webp_pending",
+      "pages": 2
     }
   ],
   "raster_receipt_refs": [
@@ -183,12 +207,13 @@
     }
   ],
   "last_run_summary": {
-    "run_id": "C-20261129-2149-04",
-    "full_script_reviewed": 3,
-    "svg_new": 4,
-    "local_rasters": 4,
+    "run_id": "C-20261130-1150-05",
+    "full_script_reviewed": 4,
+    "svg_new": 5,
+    "svg_corrected": 1,
+    "local_rasters": 6,
     "ready_to_integrate_new": 0,
     "main_completed": 3,
-    "notes": "SVG 원격 blob 및 로컬 무손실 WebP 검증. 바이너리 원격 저장 미완료."
+    "notes": "SVG blob SHA matched local; WebP binary transfer pending."
   }
 }
