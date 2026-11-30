@@ -6,8 +6,8 @@
   "owner_run_id": "B-20261130T1043-recovery",
   "lease_token": "B-20261130T1043-recovery-v1",
   "claimed_at": "2026-11-30T10:43:31.928Z",
-  "heartbeat_at": "2026-11-30T10:43:31.928Z",
-  "expires_at": "2026-11-30T11:28:31.928Z",
+  "heartbeat_at": "2026-11-30T10:50:40.709Z",
+  "expires_at": "2026-11-30T11:35:40.709Z",
   "claimed_lecture_ids": [
     "MS-045",
     "MS-051"
@@ -290,26 +290,55 @@
         "4e121a3dafc357b7ac30ce76fcb55ccc253f1c39",
         "d500c459ceaf8de90d37ffec19e1f66863a807df"
       ]
+    },
+    {
+      "lecture_id": "MS-045",
+      "path": "military-service-act/parallel/results/B/MS-045/B-20261130T1043-recovery/draft.json",
+      "status": "in_progress",
+      "svg_git_blob_shas": [
+        "d6be69c5bd33453426d48bf053e0be28916928ff",
+        "dbbd2e3300c2d7bda4f398ec4e5179dcc444412d",
+        "f2ed741c795d3ca3ae687032df648038405af4bc",
+        "8098169c1de1d0d0935c20d5ec9bee798c883d49"
+      ],
+      "webp_git_blob_shas": [
+        "b48db7691ab7928df5afb68c888b7af09cdec354",
+        "42bae6423683c3dcb3076f57ac2d9964319ddbd2",
+        "fbc56d8405e4d015291d1a727b98a5ee19b8f2d0",
+        "365c9e8bd8bad9ccd81b0f45cfab3204ae630ea5"
+      ]
+    },
+    {
+      "lecture_id": "MS-051",
+      "path": "military-service-act/parallel/results/B/MS-051/B-20261130T1043-recovery/draft.json",
+      "status": "in_progress",
+      "svg_git_blob_shas": [
+        "22fc309bba94fb024028d239776dbb5bd2905a11",
+        "ffc55911491c69833149654d949b33e91102d812",
+        "0515bff3e2f1cdebb4c7e0aeb45be554cc04bc88",
+        "5d50f114aeba857e2362ad20eaefaf6e970d46df"
+      ],
+      "webp_git_blob_shas": [
+        "a4ac4bebb7686a5e9ad2febfb7a756857242c887",
+        "9ec550b5b315c0e3ef67d4cbeb40bb8e4ccc4f64",
+        "914c966fd92b6dcf26a862981407e7b6487548d4",
+        "d393a2e1271aeaa3c5e4ecf8590544f574c90c19"
+      ]
     }
   ],
   "last_run_summary": {
     "source_reviewed": [
-      "MS-050",
-      "MS-070"
+      "MS-045",
+      "MS-051"
     ],
-    "staged_svg_count": 3,
-    "local_lossless_webp_count": 3,
+    "staged_svg_count": 8,
+    "local_lossless_webp_count": 8,
     "remote_webp_count": 0,
     "new_ready_bundle_count": 0,
     "additional_approval_required": false,
     "approval_request_id": null,
-    "approval_requests": 0,
-    "blocker": "Direct git DNS failure; five earlier expected WebP blobs returned GitHub 404; local-to-connector binary transport unresolved.",
-    "coordinator_handoff": "MS-050 and MS-070 staged SVG and draft evidence; no new approval request.",
-    "verified_remote_svg_count": 3,
-    "verified_staging_commit": "73e605508f7e7db4accacf8dfd8e014da49f255d",
-    "main_completed_B": 4,
-    "main_completed_all": 26
+    "blocker": "Direct Git DNS failure; no container binary input in connector; remote WebP unverified.",
+    "coordinator_handoff": "8 locally verified SVG/WebP pairs, staged SVG pending remote reread. Exact WebP hashes and rendering recipe in draft evidence."
   },
   "released_at": "2026-11-30T09:55:36.133Z"
 }
