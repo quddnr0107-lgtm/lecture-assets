@@ -2,16 +2,13 @@
   "schema_version": 1,
   "worker_id": "C",
   "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
-  "status": "active",
-  "owner_run_id": "C-20261130-2147-15-normalize",
-  "lease_token": "C-20261130-2147-15-normalize-531dc1",
+  "status": "idle",
+  "owner_run_id": null,
+  "lease_token": null,
   "claimed_at": "2026-11-30T12:58:35.531Z",
-  "heartbeat_at": "2026-11-30T12:59:24.350Z",
-  "expires_at": "2026-11-30T13:44:24.350Z",
-  "claimed_lecture_ids": [
-    "MS-091",
-    "MS-097"
-  ],
+  "heartbeat_at": "2026-11-30T13:00:19.163Z",
+  "expires_at": null,
+  "claimed_lecture_ids": [],
   "ready_bundle_refs": [
     {
       "lecture_id": "MS-094",
@@ -312,8 +309,16 @@
       "MS-122"
     ],
     "handoff_to": "A",
-    "handoff_reason": "Renderer status requires review before transport.",
-    "approval_status": "Existing approval reused; no additional authorization observed."
+    "handoff_reason": "Fixed-owner renderer now supports C; 13 new pages normalized and verified. The single main request is currently owned by A. C cannot modify main. C must acquire fresh lease for selected dispatch batch; A records request against that exact branch HEAD/token and invokes existing workflow. Then C verifies remote files and seals.",
+    "approval_status": "Existing approval reused; no additional authorization observed.",
+    "renderer_git_blob_sha": "b78e5631c68dbdadbacbe606ec12cc0e7e83d90f",
+    "renderer_fixed_owner_extension_confirmed": true,
+    "new_dispatch_inputs": 2,
+    "new_dispatch_pages": 13,
+    "previous_dispatch_inputs": 4,
+    "previous_dispatch_pages": 17,
+    "active_shared_request": "A-20261130T1245Z-owner-transport",
+    "actual_C_remote_raster_started": false
   },
   "raster_recovery_request_refs": [
     {
@@ -360,7 +365,10 @@
       "pages": 9,
       "state": "dispatch_input_ready",
       "source_draft_commit": "28f2bb4a4d71cf949b55c6f95d9b872a21ddd17b",
-      "renderer_git_blob_sha": "b78e5631c68dbdadbacbe606ec12cc0e7e83d90f"
+      "renderer_git_blob_sha": "b78e5631c68dbdadbacbe606ec12cc0e7e83d90f",
+      "draft_git_blob_sha": "5c2cb814e883832a5d7fdc705f8d38a743379569",
+      "draft_commit": "65017662958d01ed5809c316b76bc90bad01b53f",
+      "remote_svg_verified": true
     },
     {
       "lecture_id": "MS-097",
@@ -368,7 +376,49 @@
       "pages": 4,
       "state": "dispatch_input_ready",
       "source_draft_commit": "28f2bb4a4d71cf949b55c6f95d9b872a21ddd17b",
-      "renderer_git_blob_sha": "b78e5631c68dbdadbacbe606ec12cc0e7e83d90f"
+      "renderer_git_blob_sha": "b78e5631c68dbdadbacbe606ec12cc0e7e83d90f",
+      "draft_git_blob_sha": "a35c2a5a42408ec1c2a196ef4bd1546028acd18a",
+      "draft_commit": "65017662958d01ed5809c316b76bc90bad01b53f",
+      "remote_svg_verified": true
     }
-  ]
+  ],
+  "transport_dispatch_queue": {
+    "status": "ready_waiting_for_A_shared_request_slot",
+    "renderer_git_blob_sha": "b78e5631c68dbdadbacbe606ec12cc0e7e83d90f",
+    "request_limit": {
+      "lectures": 4,
+      "pages": 20
+    },
+    "batches": [
+      {
+        "lecture_ids": [
+          "MS-098",
+          "MS-103",
+          "MS-104",
+          "MS-124"
+        ],
+        "checkpoint_paths": [
+          "military-service-act/parallel/results/C/MS-098/C-20261130-raster-preflight-14/raster-recovery-request.json",
+          "military-service-act/parallel/results/C/MS-103/C-20261130-raster-preflight-14/raster-recovery-request.json",
+          "military-service-act/parallel/results/C/MS-104/C-20261130-raster-preflight-14/raster-recovery-request.json",
+          "military-service-act/parallel/results/C/MS-124/C-20261130-raster-preflight-14/raster-recovery-request.json"
+        ],
+        "pages": 17
+      },
+      {
+        "lecture_ids": [
+          "MS-091",
+          "MS-097"
+        ],
+        "checkpoint_paths": [
+          "military-service-act/parallel/results/C/MS-091/C-20261130-2147-15-normalize/draft.json",
+          "military-service-act/parallel/results/C/MS-097/C-20261130-2147-15-normalize/draft.json"
+        ],
+        "pages": 13
+      }
+    ],
+    "observed_shared_request": "A-20261130T1245Z-owner-transport",
+    "requires_fresh_C_lease_and_A_main_dispatch": true,
+    "ready_to_integrate": false
+  }
 }
