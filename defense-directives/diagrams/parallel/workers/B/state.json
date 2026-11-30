@@ -2,12 +2,14 @@
   "schema_version": 1,
   "generation": "dr-exam80-parallel-20261129-v1",
   "worker_key": "B",
-  "state": "idle",
-  "owner_run_id": null,
-  "claimed_at": "2026-11-30T07:25:11.825Z",
-  "heartbeat_at": "2026-11-30T07:26:51.229Z",
-  "lease_expires_at": null,
-  "current_lesson_ids": [],
+  "state": "claimed",
+  "owner_run_id": "dr-20261130-1827-worker-b",
+  "claimed_at": "2026-11-30T09:28:00Z",
+  "heartbeat_at": "2026-11-30T09:28:00Z",
+  "lease_expires_at": "2026-11-30T11:28:00Z",
+  "current_lesson_ids": [
+    "DR-057"
+  ],
   "pending_batches": [
     {
       "batch_id": "dr-b-20261129-1828-08",
@@ -75,5 +77,5 @@
       "followup_of": "dr-b-20261130-1537-11"
     }
   ],
-  "last_checkpoint": "DR-028 revised candidate + DR-057 candidate submitted; source conflict DR-057 line 173 recorded; preview and canonical final QA pending"
+  "last_checkpoint": "D14 hold acknowledged; only missing prior nonattendance condition."
 }
