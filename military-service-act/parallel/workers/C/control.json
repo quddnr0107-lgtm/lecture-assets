@@ -2,16 +2,13 @@
   "schema_version": 1,
   "worker_id": "C",
   "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
-  "status": "leased",
-  "owner_run_id": "C-20261130-1943-13",
-  "lease_token": "C-20261130-1943-13-f649d69ee1fb",
+  "status": "idle",
+  "owner_run_id": null,
+  "lease_token": null,
   "claimed_at": "2026-11-30T10:43:59.354Z",
-  "heartbeat_at": "2026-11-30T10:55:38.056Z",
-  "expires_at": "2026-11-30T11:40:38.056Z",
-  "claimed_lecture_ids": [
-    "MS-098",
-    "MS-103"
-  ],
+  "heartbeat_at": "2026-11-30T10:56:18.060Z",
+  "expires_at": null,
+  "claimed_lecture_ids": [],
   "ready_bundle_refs": [
     {
       "lecture_id": "MS-094",
@@ -203,13 +200,17 @@
       "lecture_id": "MS-098",
       "path": "military-service-act/parallel/results/C/MS-098/C-20261130-1943-13/bundle.json",
       "state": "webp_pending",
-      "pages": 7
+      "pages": 7,
+      "bundle_commit": "70ff82884b33c94f9906a6e0a900a00dc7963d17",
+      "bundle_git_blob_sha": "a6c72fe43ce8430c3c94c2337ebb24e63b9874f1"
     },
     {
       "lecture_id": "MS-103",
       "path": "military-service-act/parallel/results/C/MS-103/C-20261130-1943-13/bundle.json",
       "state": "webp_pending",
-      "pages": 5
+      "pages": 5,
+      "bundle_commit": "70ff82884b33c94f9906a6e0a900a00dc7963d17",
+      "bundle_git_blob_sha": "e26394667fd58959be8da6e907404dbeb113c974"
     }
   ],
   "raster_receipt_refs": [
@@ -282,8 +283,15 @@
     "ready_to_integrate_new": 0,
     "main_completed": 3,
     "pending_webp_pages": 66,
-    "approval_status": "Previously authorized; no new approval requested.",
+    "approval_status": "Existing user approval reused; no service authorization request observed.",
     "handoff_to": "A",
-    "handoff_reason": "Git direct DNS failure reproduced. 12 local WebPs pixel-matched, binary transfer not available from local runtime. A owns common remote rendering; verify remote rasters and seal only under valid lease."
+    "handoff_reason": "A: common WebP rendering/transfer unresolved; direct git DNS failure reproduced, 12 local WebP lossless pixel matches. New bundle records contain raster expected SHA256 and Git blob hashes; do not treat as sealed. Remaining coverage gaps recorded.",
+    "remote_svg_verified": 12,
+    "remote_webp_verified": 0,
+    "new_draft_commit": "70ff82884b33c94f9906a6e0a900a00dc7963d17",
+    "verified_at": "2026-11-30T10:56:18.060Z",
+    "overall_main_completed": 26,
+    "actual_worker_slots": 1,
+    "full_coverage_not_certified": true
   }
 }
