@@ -6,13 +6,12 @@
   "owner_run_id": "B-20261130T234230Z-seal-review",
   "lease_token": "B-20261130T234230Z-seal-review-v1",
   "claimed_at": "2026-11-30T23:42:30.000Z",
-  "heartbeat_at": "2026-11-30T23:42:30.000Z",
-  "expires_at": "2026-12-01T00:27:30.000Z",
+  "heartbeat_at": "2026-11-30T23:47:22.517Z",
+  "expires_at": "2026-12-01T00:32:22.517Z",
   "claimed_lecture_ids": [
     "MS-047",
     "MS-050",
-    "MS-051",
-    "MS-053"
+    "MS-051"
   ],
   "ready_bundle_refs": [
     {
@@ -104,6 +103,12 @@
       "bundle_sha256": "556957fa5d7a7c9658ee9c2b374a88dee7b9591199baadeece94cc15a3744e02",
       "bundle_commit": "ab4a68c5bca5179fd256fe3cc9fa2b18563e725a",
       "full_lecture_complete": false
+    },
+    {
+      "lecture_id": "MS-053",
+      "path": "military-service-act/parallel/results/B/MS-053/B-20261130T234230Z-seal-review/bundle.json",
+      "bundle_sha256": "87652438e92dbb2bd3f790246ede73c3b5aa7594711aae32307e768d62edd9a5",
+      "full_lecture_complete": true
     }
   ],
   "last_setup_at": "2026-11-29T09:10:05Z",

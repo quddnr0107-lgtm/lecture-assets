@@ -1,0 +1,224 @@
+{
+  "schema_version": 1,
+  "worker_id": "B",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "lecture_id": "MS-053",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_32의3.txt",
+  "script_git_blob_sha": "4c116f81a25dabb5812e22f57ab81311252337f8",
+  "base_main_commit": "ef04c5b47fbe3fc9933da2ce58f49431e185c904",
+  "lease_token": "B-20261130T234230Z-seal-review-v1",
+  "lease_claimed_at": "2026-11-30T23:42:30.000Z",
+  "lease_expires_at_at_seal": "2026-12-01T00:32:22.517Z",
+  "sealed_at": "2026-11-30T23:47:22.517Z",
+  "full_script_read": true,
+  "coverage_evidence": {
+    "script_line_count": 183,
+    "existing_assets": [
+      {
+        "name": "MS-053-D01-editorial-v1.svg",
+        "git_blob_sha": "9228a5a4548baf41bed1515f4779cf7efaefacd7"
+      },
+      {
+        "name": "MS-053-D01-editorial-v1.webp",
+        "git_blob_sha": "bcd24eb157ddbfc8fdda4489e4bfcc5d904f8840"
+      },
+      {
+        "name": "MS-053-D02-editorial-v1.svg",
+        "git_blob_sha": "67b20ff4c4033e020657d01b5728315c9ca83763"
+      },
+      {
+        "name": "MS-053-D02-editorial-v1.webp",
+        "git_blob_sha": "d4a1765cec1b94f9a08834d953cbd8387d161d51"
+      }
+    ],
+    "existing_source_line_spans": [
+      [
+        19,
+        29
+      ],
+      [
+        33,
+        75
+      ],
+      [
+        77,
+        89
+      ]
+    ],
+    "new_source_line_spans": [
+      [
+        91,
+        111
+      ],
+      [
+        113,
+        165
+      ],
+      [
+        169,
+        178
+      ]
+    ],
+    "review": "기존 두 도식은 법 제32조의3 1~3항을 지원한다. 제4항 위임 근거 및 시행령 65조의5 목적 3·행위 5개, 본인 투표 구분을 추가한다. 167행의 경고·복무기간 연장은 다음 54강 조문과의 연결 설명으로 중복 도식화하지 않는다.",
+    "full_lecture_complete": true,
+    "retained_asset_git_blobs": [
+      {
+        "path": "military-service-act/lesson-053/diagrams/MS-053-D01-editorial-v1.svg",
+        "git_blob_sha": "9228a5a4548baf41bed1515f4779cf7efaefacd7"
+      },
+      {
+        "path": "military-service-act/lesson-053/diagrams/MS-053-D01-editorial-v1.webp",
+        "git_blob_sha": "bcd24eb157ddbfc8fdda4489e4bfcc5d904f8840"
+      },
+      {
+        "path": "military-service-act/lesson-053/diagrams/MS-053-D02-editorial-v1.svg",
+        "git_blob_sha": "67b20ff4c4033e020657d01b5728315c9ca83763"
+      },
+      {
+        "path": "military-service-act/lesson-053/diagrams/MS-053-D02-editorial-v1.webp",
+        "git_blob_sha": "d4a1765cec1b94f9a08834d953cbd8387d161d51"
+      }
+    ],
+    "current_review": "기존 D01 정당 결성·가입 및 타인 위반 요구·이익/불이익 약속, D02 선거 관련 다섯 행위와 목적. D03 시행령의 세 목적·다섯 행위 결합, 대통령령 위임과 본인 투표 가능 보완. 경고처분 연결은 다음 강의 중복 도식화하지 않음.",
+    "remaining_review": "없음"
+  },
+  "outcome": "added_missing",
+  "file_changes": [
+    {
+      "staging_path": "military-service-act/parallel/results/B/MS-053/B-20261130T234230Z-seal-review/MS-053-D03-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-053/diagrams/MS-053-D03-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "850481dee5746bacf765c640493d96bb2fed3eff79285079e26e00736710f7d2",
+      "bytes": 4517,
+      "git_blob_sha": "4317657dc9a2ef145bd9b592ba56a0b237dc11fc"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/B/MS-053/B-20261130T234230Z-seal-review/MS-053-D03-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-053/diagrams/MS-053-D03-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "9b6da37af9cc5c9a7bc9a34f152c013a55ecfd12dfaddeb58167d464a132eb14",
+      "bytes": 58980,
+      "git_blob_sha": "70b008e999da7da6414f1e407a371e3ddc1d0d08"
+    }
+  ],
+  "editorial_fragment": [
+    {
+      "diagram_id": "MS-053-D03-editorial-v1",
+      "operation": "insert",
+      "content": {
+        "lecture_id": "MS-053",
+        "title": "정치적 행위의 금지 한계",
+        "subtitle": "시행령 제65조의5 · 목적과 행위를 함께 판단",
+        "layout": "compare",
+        "sections": [
+          {
+            "heading": "정치적 목적 3가지",
+            "items": [
+              {
+                "label": "정당 조직",
+                "text": "정당의 조직·확장 및 목적 달성",
+                "ref": "영 제65조의5"
+              },
+              {
+                "label": "특정 정당",
+                "text": "지지 또는 반대",
+                "ref": "영 제65조의5"
+              },
+              {
+                "label": "공직선거 후보자",
+                "text": "당선 또는 낙선 목적",
+                "ref": "영 제65조의5"
+              }
+            ]
+          },
+          {
+            "heading": "금지 행위 5가지",
+            "items": [
+              {
+                "label": "시위운동",
+                "text": "기획·조직·지휘·참가·원조",
+                "ref": "영 제65조의5"
+              },
+              {
+                "label": "정당 기관지",
+                "text": "발행·편집·배부·원조·방해",
+                "ref": "영 제65조의5"
+              },
+              {
+                "label": "정당·후보 지지·반대 의견",
+                "text": "집회 등 발표·간행물 수록·정보통신망 게시",
+                "ref": "영 제65조의5"
+              },
+              {
+                "label": "정당 표지(기·완장·복식 등)",
+                "text": "제작·배부·착용 / 착용 권유·방해",
+                "ref": "영 제65조의5"
+              },
+              {
+                "label": "금전·물질",
+                "text": "어떤 명목이든 특정 정당 지지·반대",
+                "ref": "영 제65조의5"
+              }
+            ]
+          }
+        ],
+        "takeaway": "정치적 목적과 행위를 함께 판단. 법 제32조의3④는 대통령령으로 위임. 본인 투표 가능.",
+        "source_keys": [],
+        "content_authority": "existing_exam80_lecture_script",
+        "script_line_spans": [
+          [
+            91,
+            165
+          ],
+          [
+            169,
+            178
+          ]
+        ]
+      }
+    }
+  ],
+  "visual_qa": [
+    {
+      "diagram_id": "MS-053-D03-editorial-v1",
+      "visual_review": "pass",
+      "actual_webp_displayed_in_current_run": true,
+      "dimensions": [
+        1600,
+        1120
+      ],
+      "lossless": true,
+      "decoded_pixel_match": true,
+      "text_clipping": false,
+      "overlap": false,
+      "korean_word_split": false,
+      "remote_webp_sha256": "9b6da37af9cc5c9a7bc9a34f152c013a55ecfd12dfaddeb58167d464a132eb14",
+      "source_line_spans": [
+        [
+          91,
+          165
+        ],
+        [
+          169,
+          178
+        ]
+      ],
+      "notes": "실제 원격 WebP 시각검수 및 SVG/WebP SHA-256 독립 재계산; 픽셀 일치 receipt 확인."
+    }
+  ],
+  "raster_receipt": {
+    "path": "military-service-act/parallel/results/B/MS-053/B-20261130T225129Z-raster-batch4/raster-receipt.json",
+    "git_blob_sha": "4411342312e599b28b70637f6912035e4aa8e72d",
+    "commit": "08d953395dd80838e3aab558ebb10f57c08dc21d"
+  },
+  "prior_checkpoint": {
+    "path": "military-service-act/parallel/results/B/MS-053/B-20261130T214937Z-raster-preflight/draft.json",
+    "git_blob_sha": "5c23ffd2553fa5a557c62353af5ccfcab8012a3d"
+  },
+  "status": "ready_to_integrate",
+  "ready_to_integrate": true,
+  "full_lecture_complete": true
+}
