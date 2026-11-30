@@ -3,9 +3,9 @@
   "generation": "dr-exam80-parallel-20261129-v1",
   "worker_key": "C",
   "batch_id": "dr-c-20261130-1541-12",
-  "status": "accepted_render_pending",
+  "status": "completed",
   "run_id": "dr-20261130-1544-c-render",
-  "updated_at": "2026-11-30T06:43:56.019Z",
+  "updated_at": "2026-11-30T07:24:27.533Z",
   "lessons": [
     {
       "lesson_id": "DR-038",
@@ -16,13 +16,16 @@
           "id": "DR-038-D04",
           "mode": "revision",
           "job_id": "DR-038-D04-parallel-1544-c",
-          "final_qa": "pending",
+          "final_qa": "passed_for_targeted_scope",
           "preview_qa": "pending",
-          "visual_qa": "pending"
+          "visual_qa": "passed_no_clipping_overlap",
+          "webp_git_blob": "0621f130698e521cb3293a38aff97773f08a8c41"
         }
       ],
       "held": [],
-      "final_qa": "pending"
+      "final_qa": "completed",
+      "note": "D01~D04 원고 대조와 실제 이미지 확인, D04 세 파일 SHA-256 일치"
     }
-  ]
+  ],
+  "review_record": "defense-directives/diagrams/reviews/dr-20261130-1621-c-finalqa.json"
 }
