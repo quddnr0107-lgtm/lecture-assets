@@ -2,15 +2,13 @@
   "schema_version": 1,
   "worker_id": "A",
   "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
-  "status": "active",
+  "status": "idle",
   "owner_run_id": "A-20261130T044537430Z-integrator",
   "lease_token": "A-20261130T044537430Z-integrator-lease",
   "claimed_at": "2026-11-30T04:45:37.430Z",
-  "heartbeat_at": "2026-11-30T04:46:59.086Z",
-  "expires_at": "2026-11-30T05:31:59.086Z",
-  "claimed_lecture_ids": [
-    "MS-037"
-  ],
+  "heartbeat_at": "2026-11-30T04:49:21.539Z",
+  "expires_at": "2026-11-30T04:49:21.539Z",
+  "claimed_lecture_ids": [],
   "ready_bundle_refs": [],
   "last_setup_at": "2026-11-29T09:10:05Z",
   "coverage_checkpoint_refs": [
@@ -81,27 +79,32 @@
       "path": "military-service-act/parallel/results/A/MS-003/A-20261130T034608460Z-integration/draft.json",
       "status": "local_render_reviewed_remote_webp_pending",
       "candidate_count": 1
+    },
+    {
+      "lecture_id": "MS-037",
+      "path": "military-service-act/parallel/results/A/MS-037/A-20261130T044537430Z-integrator/draft.json",
+      "status": "local_render_reviewed_remote_webp_pending",
+      "candidate_count": 4
     }
   ],
-  "last_released_at": "2026-11-30T03:54:06.773Z",
+  "last_released_at": "2026-11-30T04:49:21.539Z",
   "last_run_checkpoint": {
-    "run_id": "A-20261130T034608460Z-integration",
+    "run_id": "A-20261130T044537430Z-integrator",
     "reviewed_lecture_ids": [
-      "MS-003"
+      "MS-037"
     ],
-    "integrated_lectures": [
-      "MS-149"
-    ],
-    "reused_published_pages": 3,
-    "corrected_svg_count": 1,
-    "local_render_count": 1,
-    "verified_remote_svg_count": 1,
-    "remote_webp_pending": 1,
+    "integrated_lectures": [],
+    "existing_reuse_candidate": 1,
+    "new_svg_count": 4,
+    "local_render_count": 4,
+    "verified_remote_svg_count": 4,
+    "remote_webp_pending": 4,
     "ready_count": 0,
     "unconsumed_ready_count": 0,
+    "consumed_bundle_refs_rechecked": 6,
     "completed_main_count": 26,
-    "verified_checkpoint_commit": "165921e7458c7deafb69fcf84e43b78d58d51831",
-    "publication_commit": "61d2cea8f5cc0f1ccf5a4612a34f255f947c38ab",
-    "at": "2026-11-30T03:54:06.773Z"
+    "verified_checkpoint_commit": "677329136c441ce5ac8d97e69d0537362f63ae83",
+    "at": "2026-11-30T04:49:21.539Z",
+    "blocker": "Direct GitHub DNS unavailable; new WebP exact binary bytes not transferred via connector."
   }
 }
