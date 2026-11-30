@@ -2486,8 +2486,8 @@
       "title": "병역법 제34조의4, 병역판정검사전담의사의 복무기간 연장 등",
       "priority": 2,
       "generation": 2,
-      "status": "pending",
-      "script_alignment_status": "script_alignment_pending",
+      "status": "completed",
+      "script_alignment_status": "script_alignment_verified",
       "source": {
         "path": "docs/merged-lectures/병역법/본법_34의4.txt",
         "script_git_blob_sha": "ff87307c2e70789b0bc6e02752a491f9e5db7b92"
@@ -2500,9 +2500,10 @@
       "lease": null,
       "checkpoint": 1,
       "evidence_refs": [
-        "military-service-act/production-evidence/exam80-generation-2/MS-064/001-parallel-B-publication-20261201.json"
+        "military-service-act/production-evidence/exam80-generation-2/MS-064/001-parallel-B-publication-20261201.json",
+        "military-service-act/production-evidence/exam80-generation-2/MS-064/002-parallel-B-publication-receipt-20261201.json"
       ],
-      "outcome": null,
+      "outcome": "added_missing",
       "changed_diagram_ids": [],
       "new_diagram_ids": [
         "MS-064-D03-editorial-v1"
@@ -2520,13 +2521,20 @@
       },
       "partition_id": "B",
       "script_fulltext_retrieved": true,
-      "publication_readback_pending": true,
+      "publication_readback_pending": false,
       "partial_publication": {
         "published_supplements": 1,
-        "review_ref": "military-service-act/production-evidence/exam80-generation-2/MS-064/001-parallel-B-publication-20261201.json",
+        "review_ref": "military-service-act/production-evidence/exam80-generation-2/MS-064/002-parallel-B-publication-receipt-20261201.json",
         "remaining": [],
-        "full_lecture_complete": false,
-        "readback_pending": true
+        "full_lecture_complete": true,
+        "readback_pending": false
+      },
+      "publication_commit": "4555ef0590d1cd018b0238d10970ec8e84afd389",
+      "consumed_bundle": {
+        "bundle_commit": "da9979e7d9fc1b910df78a9124feba8b6895a52d",
+        "bundle_path": "military-service-act/parallel/results/B/MS-064/B-20261130T1544Z-seal-review/bundle.json",
+        "bundle_sha256": "3447cffd8dfc23691dff1286b38003476cb8a68c7091604176d623f73e4a0330",
+        "publication_commit": "4555ef0590d1cd018b0238d10970ec8e84afd389"
       }
     },
     {
@@ -6250,7 +6258,7 @@
     "audit": "military-service-act/script-alignment-audit-exam80.json",
     "verified_existing_pages": 283,
     "pending_existing_pages": 0,
-    "scope": "현재 공개340장 문구 대조. 원고 전체 범위 30강 완료·136강 미완료.",
+    "scope": "현재 공개340장 문구 대조. 원고 전체 범위 31강 완료·135강 미완료.",
     "published_diagram_claims_verified_pages": 340,
     "latest_full_asset_audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/REPORT.md"
   },
@@ -6323,11 +6331,14 @@
     ],
     "published_new": 1,
     "published_corrections": 0,
-    "completed_lectures": [],
-    "evidence_refs": [
-      "military-service-act/production-evidence/exam80-generation-2/MS-064/001-parallel-B-publication-20261201.json"
+    "completed_lectures": [
+      "MS-064"
     ],
-    "readback_pending": true
+    "evidence_refs": [
+      "military-service-act/production-evidence/exam80-generation-2/MS-064/002-parallel-B-publication-receipt-20261201.json"
+    ],
+    "readback_pending": false,
+    "publication_commit": "4555ef0590d1cd018b0238d10970ec8e84afd389"
   },
   "last_coverage_checkpoint": {
     "date_kst": "2026-11-30",
