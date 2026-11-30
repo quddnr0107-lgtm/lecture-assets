@@ -2,12 +2,12 @@
   "schema_version": 1,
   "worker_id": "B",
   "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
-  "status": "active",
+  "status": "idle",
   "owner_run_id": "B-20261130T234230Z-seal-review",
   "lease_token": "B-20261130T234230Z-seal-review-v1",
   "claimed_at": "2026-11-30T23:42:30.000Z",
-  "heartbeat_at": "2026-11-30T23:52:00.876Z",
-  "expires_at": "2026-12-01T00:37:00.876Z",
+  "heartbeat_at": "2026-11-30T23:52:59.432Z",
+  "expires_at": "2026-11-30T23:52:59.432Z",
   "claimed_lecture_ids": [],
   "ready_bundle_refs": [
     {
@@ -125,7 +125,8 @@
       "lecture_id": "MS-051",
       "path": "military-service-act/parallel/results/B/MS-051/B-20261130T234230Z-seal-review/bundle.json",
       "bundle_sha256": "8e1f0f1f4eef986f1b807a20edef8c31ad9aa23a106340091124203b90a24153",
-      "full_lecture_complete": false
+      "full_lecture_complete": false,
+      "bundle_commit": "a2f6fd1664d3d1b6bc43f0de833feb03c3785469"
     }
   ],
   "last_setup_at": "2026-11-29T09:10:05Z",
@@ -557,59 +558,57 @@
       "coordinator_handoff": "A: retry the 12 existing SVGs using new request and latest B branch head; do not rerun old request. Remote visual QA and sealing still required."
     },
     "latest_seal": {
-      "at": "2026-11-30T20:57:24.702Z",
+      "at": "2026-11-30T23:52:59.432Z",
       "source_reviewed": [
-        "MS-043",
-        "MS-044",
-        "MS-045",
-        "MS-046"
+        "MS-053",
+        "MS-047",
+        "MS-050",
+        "MS-051"
       ],
-      "source_lines": 699,
-      "remote_webp_visual_reviewed": 12,
-      "existing_webp_visual_reviewed": 3,
-      "remote_svg_webp_sha256_recomputed_and_verified": 18,
-      "sealed_page_count": 9,
+      "source_lines": 743,
+      "remote_webp_visual_reviewed": 7,
+      "existing_svg_content_reviewed": 12,
+      "remote_svg_webp_sha256_recomputed_and_verified": 12,
+      "sealed_page_count": 6,
       "refs": [
         {
-          "lecture_id": "MS-043",
-          "path": "military-service-act/parallel/results/B/MS-043/B-20261130T204718Z-seal-review/bundle.json",
-          "bundle_sha256": "5a6a606843cc1c0985fcaff356e3e9dfe29fc089b410053ccbdc88bc342ac245",
-          "bundle_commit": "542860ed77f300c9bf304ac070e2e2693eab911c",
-          "full_lecture_complete": true
+          "lecture_id": "MS-053",
+          "path": "military-service-act/parallel/results/B/MS-053/B-20261130T234230Z-seal-review/bundle.json",
+          "bundle_sha256": "87652438e92dbb2bd3f790246ede73c3b5aa7594711aae32307e768d62edd9a5",
+          "full_lecture_complete": true,
+          "bundle_commit": "56426b980e649517301f14feaa16dbad2b99529d"
         },
         {
-          "lecture_id": "MS-046",
-          "path": "military-service-act/parallel/results/B/MS-046/B-20261130T204718Z-seal-review/bundle.json",
-          "bundle_sha256": "b23f64f190912a6f534b7d6df1b303f21d937c83577d8878052d1e74ffabac63",
-          "bundle_commit": "542860ed77f300c9bf304ac070e2e2693eab911c",
-          "full_lecture_complete": false
+          "lecture_id": "MS-047",
+          "path": "military-service-act/parallel/results/B/MS-047/B-20261130T234230Z-seal-review/bundle.json",
+          "bundle_sha256": "93d0bb7a7525521cd6ca01b22256672985f8b1db5d3d5d12e03129b4ec2ba0bd",
+          "full_lecture_complete": true,
+          "bundle_commit": "d54aa18c38480af45d3e8b0bf0ed3782e9da94ff"
         },
         {
-          "lecture_id": "MS-044",
-          "path": "military-service-act/parallel/results/B/MS-044/B-20261130T204718Z-seal-review/bundle.json",
-          "bundle_sha256": "bfc04c6383135765cb2deac0599100d0e4604b5e46844d4499ec8979e77ab785",
-          "bundle_commit": "ab4a68c5bca5179fd256fe3cc9fa2b18563e725a",
-          "full_lecture_complete": false
+          "lecture_id": "MS-050",
+          "path": "military-service-act/parallel/results/B/MS-050/B-20261130T234230Z-seal-review/bundle.json",
+          "bundle_sha256": "f6b5de2fa09a9b12602a78867f05e33d3d224f05d62f5d5f5e849d00c50e95df",
+          "full_lecture_complete": true,
+          "bundle_commit": "be0342a3b809101df55c0661654060c47a9a53bc"
         },
         {
-          "lecture_id": "MS-045",
-          "path": "military-service-act/parallel/results/B/MS-045/B-20261130T204718Z-seal-review/bundle.json",
-          "bundle_sha256": "556957fa5d7a7c9658ee9c2b374a88dee7b9591199baadeece94cc15a3744e02",
-          "bundle_commit": "ab4a68c5bca5179fd256fe3cc9fa2b18563e725a",
-          "full_lecture_complete": false
+          "lecture_id": "MS-051",
+          "path": "military-service-act/parallel/results/B/MS-051/B-20261130T234230Z-seal-review/bundle.json",
+          "bundle_sha256": "8e1f0f1f4eef986f1b807a20edef8c31ad9aa23a106340091124203b90a24153",
+          "full_lecture_complete": false,
+          "bundle_commit": "a2f6fd1664d3d1b6bc43f0de833feb03c3785469"
         }
       ],
       "held_diagram_ids": [
-        "MS-044-D03-editorial-v1",
-        "MS-044-D04-editorial-v1",
-        "MS-045-D05-editorial-v1"
+        "MS-051-D04-editorial-v1",
+        "MS-051-D07-editorial-v1"
       ],
-      "existing_correction_needed": [
-        "MS-046-D01-editorial-v1"
-      ],
-      "main_completed_B": 8,
-      "main_completed_all": 45,
-      "coordinator_handoff": "A: integrate 9 verified pages in four bundles (43 full candidate, 44/45/46 partial); do not rerender them. Held 44 D03/D04 and 45 D05 need wording corrections; 46 existing D01 needs user-of-system clarification. Next independent unsealed draft candidate MS-047, subject to fresh preflight. No active B renderer request."
+      "main_completed_B": 9,
+      "main_completed_all": 50,
+      "observed_main": "fe50a68d8ac639919c9553355628f7266c29da02",
+      "additional_approval_required": false,
+      "coordinator_handoff": "A: integrate six verified pages from 47/50/53 full-lecture candidates and 51 partial bundle only after current before-blob guard. Do not rerender sealed pages. 51 D04/D07 require precise conditions/subject wording and new render QA. All four bundles and twelve staging assets remotely reread. No active B renderer request."
     },
     "latest_raster_recovery": {
       "at": "2026-11-30T22:53:23.180Z",
