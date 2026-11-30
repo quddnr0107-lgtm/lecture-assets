@@ -2,15 +2,13 @@
   "schema_version": 1,
   "worker_id": "C",
   "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
-  "status": "active",
-  "owner_run_id": "C-20261130-1745-11",
-  "lease_token": "C-20261130-1745-11-1796028443909",
+  "status": "idle",
+  "owner_run_id": null,
+  "lease_token": null,
   "claimed_at": "2026-11-30T08:47:23.909Z",
-  "heartbeat_at": "2026-11-30T08:52:42.499Z",
-  "expires_at": "2026-11-30T09:37:42.499Z",
-  "claimed_lecture_ids": [
-    "MS-099"
-  ],
+  "heartbeat_at": "2026-11-30T08:53:06.544Z",
+  "expires_at": null,
+  "claimed_lecture_ids": [],
   "ready_bundle_refs": [
     {
       "lecture_id": "MS-094",
@@ -256,6 +254,10 @@
     "pending_webp_pages": 49,
     "approval_status": "previously authorized; no new user approval requested",
     "handoff_to": "A",
-    "handoff_reason": "Direct GitHub DNS failed again; no binary bridge to connector. Do not seal until WebP remote hashes match."
+    "handoff_reason": "Direct GitHub DNS failed again; no binary bridge to connector. Do not seal until WebP remote hashes match.",
+    "remote_svg_verified": 3,
+    "remote_webp_verified": 0,
+    "new_draft_commit": "4b303a7ec96c3cfb51c27d624d6c1b510c1700ee",
+    "bundle_git_blob_sha": "0def8d97b05aefa1e17b74060bfc2d5fc1076fff"
   }
 }
