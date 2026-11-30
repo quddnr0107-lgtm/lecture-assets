@@ -1,0 +1,265 @@
+{
+  "schema_version": 1,
+  "worker_id": "D",
+  "bundle_commit": "44af374bd0811340b5417cd5fbecd580c3ee09a6",
+  "bundle_path": "military-service-act/parallel/results/D/MS-135/D-20261130T1842Z-seal19/bundle.json",
+  "bundle_sha256": "c2d4a09ea591b56438da0ea14503c00c9025ec2edd480c0d11281b8c607f8abc",
+  "lecture_id": "MS-135",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_81의2.txt",
+  "script_git_blob_sha": "c96ea18dc2509405b2981ed2e5869790e86b4b19",
+  "full_script_read": true,
+  "coverage_evidence": {
+    "source_checkpoint_coverage": {
+      "script_lines": 215,
+      "reused_existing_diagram_ids": [
+        "MS-135-D01-editorial-v1",
+        "MS-135-D02-editorial-v1",
+        "MS-135-D03-editorial-v1"
+      ],
+      "existing_svg_blobs": [
+        "93277d12a35b8d0e2263a20fafb6649451fa49e2",
+        "2f5744329eb94cd0bbd57e68cf689ddb2b5b892b",
+        "8b27fc08fae44acb33513839ea475b86a0e1e9a0"
+      ],
+      "added_coverage": [
+        {
+          "id": "MS-135-D04-editorial-v1",
+          "script_line_spans": [
+            [
+              17,
+              57
+            ]
+          ],
+          "topic": "병역의무 기피자 공개 대상"
+        },
+        {
+          "id": "MS-135-D05-editorial-v1",
+          "script_line_spans": [
+            [
+              61,
+              109
+            ]
+          ],
+          "topic": "공개 관련 주체와 위임 범위"
+        },
+        {
+          "id": "MS-135-D06-editorial-v1",
+          "script_line_spans": [
+            [
+              125,
+              127
+            ],
+            [
+              147,
+              165
+            ]
+          ],
+          "topic": "공개 통지 및 게시자료 삭제"
+        },
+        {
+          "id": "MS-135-D07-editorial-v1",
+          "script_line_spans": [
+            [
+              169,
+              191
+            ]
+          ],
+          "topic": "공개심의위원회 위원 선정"
+        }
+      ],
+      "scope": "existing script only; no final completion claim; check DB operation detail in MS-126 at seal"
+    },
+    "existing_review": "D01 초기 심의·통지·6개월 재심의 및 이행 상황 고려, D02 공개 항목·제외 사유·삭제, D03 11명 구성·임기·의결 기준과 대조. D04~07은 공개 대상과 위임·통지/삭제 주체 및 위원 임명·위촉을 보완.",
+    "existing_svg_blobs": [
+      {
+        "id": "MS-135-D01-editorial-v1",
+        "svg_git_blob_sha": "93277d12a35b8d0e2263a20fafb6649451fa49e2"
+      },
+      {
+        "id": "MS-135-D02-editorial-v1",
+        "svg_git_blob_sha": "2f5744329eb94cd0bbd57e68cf689ddb2b5b892b"
+      },
+      {
+        "id": "MS-135-D03-editorial-v1",
+        "svg_git_blob_sha": "8b27fc08fae44acb33513839ea475b86a0e1e9a0"
+      }
+    ],
+    "accepted_diagram_ids": [
+      "MS-135-D04-editorial-v1",
+      "MS-135-D05-editorial-v1",
+      "MS-135-D06-editorial-v1",
+      "MS-135-D07-editorial-v1"
+    ]
+  },
+  "visual_qa": {
+    "status": "pass",
+    "dimensions": [
+      1600,
+      1120
+    ],
+    "webp_lossless": true,
+    "webp_pixel_equal": true,
+    "remote_file_hashes_verified": true,
+    "fresh_visual_inspection": true,
+    "inspection": "원격 WebP 개별 시각검수 및 실제 바이트 SHA256·VP8L 규격·현재 main before blob 확인. 통과한 도식만 봉인.",
+    "per_diagram": [
+      {
+        "diagram_id": "MS-135-D04-editorial-v1",
+        "actual_remote_visual_review": "pass",
+        "content_review": "pass",
+        "sha256_recomputed": true,
+        "dimensions": [
+          1600,
+          1120
+        ],
+        "webp_lossless": true,
+        "same_as_previous_local_bytes": true,
+        "decoded_pixel_match_to_renderer_png": true
+      },
+      {
+        "diagram_id": "MS-135-D05-editorial-v1",
+        "actual_remote_visual_review": "pass",
+        "content_review": "pass",
+        "sha256_recomputed": true,
+        "dimensions": [
+          1600,
+          1120
+        ],
+        "webp_lossless": true,
+        "same_as_previous_local_bytes": true,
+        "decoded_pixel_match_to_renderer_png": true
+      },
+      {
+        "diagram_id": "MS-135-D06-editorial-v1",
+        "actual_remote_visual_review": "pass",
+        "content_review": "pass",
+        "sha256_recomputed": true,
+        "dimensions": [
+          1600,
+          1120
+        ],
+        "webp_lossless": true,
+        "same_as_previous_local_bytes": true,
+        "decoded_pixel_match_to_renderer_png": true
+      },
+      {
+        "diagram_id": "MS-135-D07-editorial-v1",
+        "actual_remote_visual_review": "pass",
+        "content_review": "pass",
+        "sha256_recomputed": true,
+        "dimensions": [
+          1600,
+          1120
+        ],
+        "webp_lossless": true,
+        "same_as_previous_local_bytes": true,
+        "decoded_pixel_match_to_renderer_png": true
+      }
+    ]
+  },
+  "integrator_review": {
+    "source_fulltext_retrieved": true,
+    "source_sha256_verified": true,
+    "bundle_sha256_verified": true,
+    "seal_lease_verified": true,
+    "asset_sha256_verified": true,
+    "webp_vp8l_dimensions_verified": true,
+    "target_before_blob_verified": true,
+    "existing_diagram_retained": true,
+    "visual_evidence_basis": "sealed owner actual remote visual review; no new independent glyph measurement"
+  },
+  "file_changes": [
+    {
+      "staging_path": "military-service-act/parallel/results/D/MS-135/D-20261130T1842Z-seal19/MS-135-D04-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-135/diagrams/MS-135-D04-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "68b0149924d81210d45471a531c9e259e0234ec18bd1b94c92047be1d78c14e8",
+      "after_git_blob_sha": "fbd10dfc848894fd7d10d5c6737baadcb73f6e2e",
+      "bytes": 5020,
+      "diagram_id": "MS-135-D04-editorial-v1"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/D/MS-135/D-20261130T1842Z-seal19/MS-135-D04-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-135/diagrams/MS-135-D04-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "4af61004c5ca1da000a91874509cf87be3ab1d117b807d33fa6a6c5c398d1b02",
+      "after_git_blob_sha": "b7d728f56643a766383abe8ec54d9eca9da3046e",
+      "bytes": 53164,
+      "diagram_id": "MS-135-D04-editorial-v1"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/D/MS-135/D-20261130T1842Z-seal19/MS-135-D05-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-135/diagrams/MS-135-D05-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "e50f921af8b81efeccaae7682e62cc096c366884ca4f8a8ab62d55b71ab8712e",
+      "after_git_blob_sha": "970c20480502866dbcd84d2351fba3d69759fe89",
+      "bytes": 4645,
+      "diagram_id": "MS-135-D05-editorial-v1"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/D/MS-135/D-20261130T1842Z-seal19/MS-135-D05-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-135/diagrams/MS-135-D05-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "d34d3fd914d2f54adb2548e145176b5bbe331d7f32acaa6695e12dc422f697af",
+      "after_git_blob_sha": "b423000db1cec9a4cb3d3a70b2960848940b2271",
+      "bytes": 50386,
+      "diagram_id": "MS-135-D05-editorial-v1"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/D/MS-135/D-20261130T1842Z-seal19/MS-135-D06-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-135/diagrams/MS-135-D06-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "644ad832fdda130caa19cbea3878bd879ad61c10947588639a4630d8e60a0b31",
+      "after_git_blob_sha": "4f0e774605333be76576d8b4ca9e6a6ac292741c",
+      "bytes": 4445,
+      "diagram_id": "MS-135-D06-editorial-v1"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/D/MS-135/D-20261130T1842Z-seal19/MS-135-D06-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-135/diagrams/MS-135-D06-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "936bef801746e82eb84a0de5b31c2bf7314eb4cbfc90635189a912e30772e4eb",
+      "after_git_blob_sha": "a9abb82fe8cd258f4ef4affec488d36fd8c22214",
+      "bytes": 45984,
+      "diagram_id": "MS-135-D06-editorial-v1"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/D/MS-135/D-20261130T1842Z-seal19/MS-135-D07-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-135/diagrams/MS-135-D07-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "a40695fc64a43b90246f60092c32a6631b31227fae64320479c799a4112cf714",
+      "after_git_blob_sha": "7f23fb0b61384553af1e5e9fadeb7f856c2ef225",
+      "bytes": 4998,
+      "diagram_id": "MS-135-D07-editorial-v1"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/D/MS-135/D-20261130T1842Z-seal19/MS-135-D07-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-135/diagrams/MS-135-D07-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "861be8ad9a77a02e9055c4e004b362f20fd85a05d9a3656596b7423769dc61a7",
+      "after_git_blob_sha": "5be6f2d6942d7e936774c73f78491a6ffba9247f",
+      "bytes": 53140,
+      "diagram_id": "MS-135-D07-editorial-v1"
+    }
+  ],
+  "outcome": "added_missing",
+  "reused_diagram_ids": [
+    "MS-135-D01-editorial-v1",
+    "MS-135-D02-editorial-v1",
+    "MS-135-D03-editorial-v1"
+  ],
+  "new_diagram_ids": [
+    "MS-135-D04-editorial-v1",
+    "MS-135-D05-editorial-v1",
+    "MS-135-D06-editorial-v1",
+    "MS-135-D07-editorial-v1"
+  ],
+  "corrected_diagram_ids": [],
+  "remaining": [],
+  "full_lecture_complete": true,
+  "publication_readback_pending": true
+}

@@ -4961,14 +4961,22 @@
       "existing_diagram_ids": [
         "MS-127-D01-editorial-v1"
       ],
-      "full_script_read": false,
+      "full_script_read": true,
       "lease": null,
       "checkpoint": 0,
-      "evidence_refs": [],
-      "outcome": null,
+      "evidence_refs": [
+        "military-service-act/production-evidence/exam80-generation-2/MS-127/001-parallel-D-publication-20261201.json"
+      ],
+      "outcome": "added_missing",
       "changed_diagram_ids": [],
-      "new_diagram_ids": [],
-      "previously_verified_existing_diagram_ids": [],
+      "new_diagram_ids": [
+        "MS-127-D02-editorial-v1",
+        "MS-127-D03-editorial-v1",
+        "MS-127-D04-editorial-v1"
+      ],
+      "previously_verified_existing_diagram_ids": [
+        "MS-127-D01-editorial-v1"
+      ],
       "published_diagram_claim_review": {
         "status": "verified",
         "reviewed_date_kst": "2026-11-28",
@@ -4976,7 +4984,16 @@
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-111-166.json",
         "full_script_coverage_completed_by_this_review": false
       },
-      "partition_id": "D"
+      "partition_id": "D",
+      "script_fulltext_retrieved": true,
+      "publication_readback_pending": true,
+      "partial_publication": {
+        "published_supplements": 3,
+        "review_ref": "military-service-act/production-evidence/exam80-generation-2/MS-127/001-parallel-D-publication-20261201.json",
+        "remaining": [],
+        "full_lecture_complete": false,
+        "readback_pending": true
+      }
     },
     {
       "lecture_id": "MS-128",
@@ -5118,14 +5135,22 @@
       "existing_diagram_ids": [
         "MS-132-D01-editorial-v1"
       ],
-      "full_script_read": false,
+      "full_script_read": true,
       "lease": null,
       "checkpoint": 0,
-      "evidence_refs": [],
-      "outcome": null,
+      "evidence_refs": [
+        "military-service-act/production-evidence/exam80-generation-2/MS-132/001-parallel-D-publication-20261201.json"
+      ],
+      "outcome": "added_missing",
       "changed_diagram_ids": [],
-      "new_diagram_ids": [],
-      "previously_verified_existing_diagram_ids": [],
+      "new_diagram_ids": [
+        "MS-132-D02-editorial-v1",
+        "MS-132-D03-editorial-v1",
+        "MS-132-D04-editorial-v1"
+      ],
+      "previously_verified_existing_diagram_ids": [
+        "MS-132-D01-editorial-v1"
+      ],
       "published_diagram_claim_review": {
         "status": "verified",
         "reviewed_date_kst": "2026-11-28",
@@ -5133,7 +5158,16 @@
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-111-166.json",
         "full_script_coverage_completed_by_this_review": false
       },
-      "partition_id": "D"
+      "partition_id": "D",
+      "script_fulltext_retrieved": true,
+      "publication_readback_pending": true,
+      "partial_publication": {
+        "published_supplements": 3,
+        "review_ref": "military-service-act/production-evidence/exam80-generation-2/MS-132/001-parallel-D-publication-20261201.json",
+        "remaining": [],
+        "full_lecture_complete": false,
+        "readback_pending": true
+      }
     },
     {
       "lecture_id": "MS-133",
@@ -5219,14 +5253,25 @@
         "MS-135-D02-editorial-v1",
         "MS-135-D03-editorial-v1"
       ],
-      "full_script_read": false,
+      "full_script_read": true,
       "lease": null,
       "checkpoint": 0,
-      "evidence_refs": [],
-      "outcome": null,
+      "evidence_refs": [
+        "military-service-act/production-evidence/exam80-generation-2/MS-135/001-parallel-D-publication-20261201.json"
+      ],
+      "outcome": "added_missing",
       "changed_diagram_ids": [],
-      "new_diagram_ids": [],
-      "previously_verified_existing_diagram_ids": [],
+      "new_diagram_ids": [
+        "MS-135-D04-editorial-v1",
+        "MS-135-D05-editorial-v1",
+        "MS-135-D06-editorial-v1",
+        "MS-135-D07-editorial-v1"
+      ],
+      "previously_verified_existing_diagram_ids": [
+        "MS-135-D01-editorial-v1",
+        "MS-135-D02-editorial-v1",
+        "MS-135-D03-editorial-v1"
+      ],
       "published_diagram_claim_review": {
         "status": "verified",
         "reviewed_date_kst": "2026-11-28",
@@ -5234,7 +5279,16 @@
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-111-166.json",
         "full_script_coverage_completed_by_this_review": false
       },
-      "partition_id": "D"
+      "partition_id": "D",
+      "script_fulltext_retrieved": true,
+      "publication_readback_pending": true,
+      "partial_publication": {
+        "published_supplements": 4,
+        "review_ref": "military-service-act/production-evidence/exam80-generation-2/MS-135/001-parallel-D-publication-20261201.json",
+        "remaining": [],
+        "full_lecture_complete": false,
+        "readback_pending": true
+      }
     },
     {
       "lecture_id": "MS-136",
@@ -6587,21 +6641,19 @@
   "last_publication_checkpoint": {
     "date_kst": "2026-12-01",
     "lecture_ids": [
-      "MS-151",
-      "MS-166"
+      "MS-132",
+      "MS-127",
+      "MS-135"
     ],
-    "published_new": 2,
+    "published_new": 10,
     "published_corrections": 0,
-    "completed_lectures": [
-      "MS-151",
-      "MS-166"
-    ],
+    "completed_lectures": [],
     "evidence_refs": [
-      "military-service-act/production-evidence/exam80-generation-2/MS-151/002-parallel-D-publication-receipt-20261201.json",
-      "military-service-act/production-evidence/exam80-generation-2/MS-166/002-parallel-D-publication-receipt-20261201.json"
+      "military-service-act/production-evidence/exam80-generation-2/MS-132/001-parallel-D-publication-20261201.json",
+      "military-service-act/production-evidence/exam80-generation-2/MS-127/001-parallel-D-publication-20261201.json",
+      "military-service-act/production-evidence/exam80-generation-2/MS-135/001-parallel-D-publication-20261201.json"
     ],
-    "readback_pending": false,
-    "publication_commit": "7c96d4494df3b063036078262aa64ba187c13621"
+    "readback_pending": true
   },
   "last_coverage_checkpoint": {
     "date_kst": "2026-11-30",
