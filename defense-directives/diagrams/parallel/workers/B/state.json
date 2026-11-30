@@ -2,14 +2,12 @@
   "schema_version": 1,
   "generation": "dr-exam80-parallel-20261129-v1",
   "worker_key": "B",
-  "state": "claimed",
-  "owner_run_id": "dr-20261130-1827-worker-b",
+  "state": "idle",
+  "owner_run_id": null,
   "claimed_at": "2026-11-30T09:28:00Z",
-  "heartbeat_at": "2026-11-30T09:28:00Z",
-  "lease_expires_at": "2026-11-30T11:28:00Z",
-  "current_lesson_ids": [
-    "DR-057"
-  ],
+  "heartbeat_at": "2026-11-30T09:29:00Z",
+  "lease_expires_at": null,
+  "current_lesson_ids": [],
   "pending_batches": [
     {
       "batch_id": "dr-b-20261129-1828-08",
@@ -75,7 +73,18 @@
       ],
       "status": "submitted_render_pending",
       "followup_of": "dr-b-20261130-1537-11"
+    },
+    {
+      "batch_id": "dr-b-20261130-1828-13",
+      "lesson_ids": [
+        "DR-057"
+      ],
+      "commit": "9cf03157baf0a5f8740b935f80572493f9daf8d0",
+      "path": "defense-directives/diagrams/parallel/workers/B/batches/dr-b-20261130-1828-13/DR-057/candidate.json",
+      "candidate_git_blob": "bdad4c6092dbfab7b94df6d88aa19ca1cfe6b8df",
+      "status": "submitted_render_pending",
+      "followup_of": "dr-b-20261130-1621-12"
     }
   ],
-  "last_checkpoint": "D14 hold acknowledged; only missing prior nonattendance condition."
+  "last_checkpoint": "dr-b-20261130-1828-13: D14 only, prior nonattendance condition restored; preview/final QA pending"
 }
