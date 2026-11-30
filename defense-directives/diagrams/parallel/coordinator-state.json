@@ -1,14 +1,12 @@
 {
   "schema_version": 1,
   "generation": "dr-exam80-parallel-20261129-v1",
-  "state": "claimed",
-  "owner_run_id": "dr-20261130-1724-coordinator",
-  "lease_expires_at": "2026-11-30T10:25:13.461Z",
-  "current_batch_ids": [
-    "B/dr-b-20261130-1621-12"
-  ],
-  "last_checkpoint": "Final QA on existing 9 rendered targets; no new rendering; pending independent image/hash verification.",
+  "state": "idle",
+  "owner_run_id": null,
+  "lease_expires_at": null,
+  "current_batch_ids": [],
+  "last_checkpoint": "77/78 coverage completed; DR-028 D01~D05 verified; 9 WebP visual passes, 27 files independent SHA256 match, 8 targeted content passes. DR-057-D14 held for missing prior nonattendance condition; B follow-up only; line 173 shooting wording conflict preserved. No new renderer, no worker call.",
   "claimed_at": "2026-11-30T08:25:13.461Z",
-  "released_at": "2026-11-30T07:28:06.242Z",
-  "heartbeat_at": "2026-11-30T08:25:13.461Z"
+  "released_at": "2026-11-30T08:30:42.209Z",
+  "heartbeat_at": "2026-11-30T08:30:42.209Z"
 }

@@ -3,9 +3,9 @@
   "generation": "dr-exam80-parallel-20261129-v1",
   "worker_key": "B",
   "batch_id": "dr-b-20261130-1621-12",
-  "status": "accepted_render_pending",
+  "status": "partially_completed",
   "run_id": "dr-20261130-1621-b-render",
-  "updated_at": "2026-11-30T07:27:40.996Z",
+  "updated_at": "2026-11-30T08:30:42.209Z",
   "lessons": [
     {
       "lesson_id": "DR-028",
@@ -16,29 +16,35 @@
           "id": "DR-028-D03",
           "mode": "new",
           "job_id": "DR-028-D03-parallel-1621-b",
-          "final_qa": "pending",
+          "final_qa": "completed",
           "preview_qa": "pending",
-          "visual_qa": "pending"
+          "visual_qa": "passed",
+          "content_qa": "passed",
+          "review_record": "defense-directives/diagrams/reviews/dr-20261130-1724-b-finalqa.json"
         },
         {
           "id": "DR-028-D04",
           "mode": "new",
           "job_id": "DR-028-D04-parallel-1621-b",
-          "final_qa": "pending",
+          "final_qa": "completed",
           "preview_qa": "pending",
-          "visual_qa": "pending"
+          "visual_qa": "passed",
+          "content_qa": "passed",
+          "review_record": "defense-directives/diagrams/reviews/dr-20261130-1724-b-finalqa.json"
         },
         {
           "id": "DR-028-D05",
           "mode": "new",
           "job_id": "DR-028-D05-parallel-1621-b",
-          "final_qa": "pending",
+          "final_qa": "completed",
           "preview_qa": "pending",
-          "visual_qa": "pending"
+          "visual_qa": "passed",
+          "content_qa": "passed",
+          "review_record": "defense-directives/diagrams/reviews/dr-20261130-1724-b-finalqa.json"
         }
       ],
       "held": [],
-      "final_qa": "pending"
+      "final_qa": "completed"
     },
     {
       "lesson_id": "DR-057",
@@ -49,58 +55,85 @@
           "id": "DR-057-D01",
           "mode": "revision",
           "job_id": "DR-057-D01-parallel-1621-b",
-          "final_qa": "pending",
+          "final_qa": "completed",
           "preview_qa": "pending",
-          "visual_qa": "pending"
+          "visual_qa": "passed",
+          "content_qa": "passed",
+          "review_record": "defense-directives/diagrams/reviews/dr-20261130-1724-b-finalqa.json"
         },
         {
           "id": "DR-057-D03",
           "mode": "revision",
           "job_id": "DR-057-D03-parallel-1621-b",
-          "final_qa": "pending",
+          "final_qa": "completed",
           "preview_qa": "pending",
-          "visual_qa": "pending"
+          "visual_qa": "passed",
+          "content_qa": "passed",
+          "review_record": "defense-directives/diagrams/reviews/dr-20261130-1724-b-finalqa.json"
         },
         {
           "id": "DR-057-D06",
           "mode": "revision",
           "job_id": "DR-057-D06-parallel-1621-b",
-          "final_qa": "pending",
+          "final_qa": "completed",
           "preview_qa": "pending",
-          "visual_qa": "pending"
+          "visual_qa": "passed",
+          "content_qa": "passed",
+          "review_record": "defense-directives/diagrams/reviews/dr-20261130-1724-b-finalqa.json"
         },
         {
           "id": "DR-057-D09",
           "mode": "revision",
           "job_id": "DR-057-D09-parallel-1621-b",
-          "final_qa": "pending",
+          "final_qa": "completed",
           "preview_qa": "pending",
-          "visual_qa": "pending"
+          "visual_qa": "passed",
+          "content_qa": "passed",
+          "review_record": "defense-directives/diagrams/reviews/dr-20261130-1724-b-finalqa.json"
         },
         {
           "id": "DR-057-D14",
           "mode": "revision",
           "job_id": "DR-057-D14-parallel-1621-b",
-          "final_qa": "pending",
+          "final_qa": "held",
           "preview_qa": "pending",
-          "visual_qa": "pending"
+          "visual_qa": "passed",
+          "content_qa": "held_condition_missing",
+          "review_record": "defense-directives/diagrams/reviews/dr-20261130-1724-b-finalqa.json",
+          "hold_reason": "제4항제1호의 Ⅰ형 미참석(빠진 뒤) 선행조건 누락. '추가훈련 없으면 Ⅱ형 참석'만 표기하면 Ⅰ형 이수자도 해당하는 것으로 읽힐 수 있음. 원고 173행 근거로 해당 조건을 명시하는 B 소유 follow-up 1장 필요."
         },
         {
           "id": "DR-057-D15",
           "mode": "new",
           "job_id": "DR-057-D15-parallel-1621-b",
-          "final_qa": "pending",
+          "final_qa": "completed",
           "preview_qa": "pending",
-          "visual_qa": "pending"
+          "visual_qa": "passed",
+          "content_qa": "passed",
+          "review_record": "defense-directives/diagrams/reviews/dr-20261130-1724-b-finalqa.json"
         }
       ],
       "held": [
         {
           "line": 173,
           "issue": "원고 내 사격 횟수와 합계 표현이 산술상 모호함. 추정 교정 없이 해당 구절 시각화 보류."
+        },
+        {
+          "diagram_id": "DR-057-D14",
+          "line": 173,
+          "issue": "제4항제1호의 Ⅰ형 미참석(빠진 뒤) 선행조건 누락. '추가훈련 없으면 Ⅱ형 참석'만 표기하면 Ⅰ형 이수자도 해당하는 것으로 읽힐 수 있음. 원고 173행 근거로 해당 조건을 명시하는 B 소유 follow-up 1장 필요."
         }
       ],
-      "final_qa": "pending"
+      "final_qa": "partial"
     }
-  ]
+  ],
+  "workflow_run_id": 46373907681,
+  "review_record": "defense-directives/diagrams/reviews/dr-20261130-1724-b-finalqa.json",
+  "remaining_lesson_ids": [
+    "DR-057"
+  ],
+  "completed_lesson_ids": [
+    "DR-028"
+  ],
+  "asset_snapshot": "db21ed5b860b5cb9840a4693eb78a2b0c2fee0d1"
 }
