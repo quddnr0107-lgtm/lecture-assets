@@ -6,8 +6,8 @@
   "owner_run_id": "C-20261130-1745-11",
   "lease_token": "C-20261130-1745-11-1796028443909",
   "claimed_at": "2026-11-30T08:47:23.909Z",
-  "heartbeat_at": "2026-11-30T08:47:23.909Z",
-  "expires_at": "2026-11-30T09:32:23.909Z",
+  "heartbeat_at": "2026-11-30T08:52:42.499Z",
+  "expires_at": "2026-11-30T09:37:42.499Z",
   "claimed_lecture_ids": [
     "MS-099"
   ],
@@ -175,6 +175,12 @@
       "path": "military-service-act/parallel/results/C/MS-121/C-20261130-1643-10/bundle.json",
       "state": "webp_pending",
       "pages": 3
+    },
+    {
+      "lecture_id": "MS-099",
+      "path": "military-service-act/parallel/results/C/MS-099/C-20261130-1745-11/bundle.json",
+      "state": "webp_pending",
+      "pages": 3
     }
   ],
   "raster_receipt_refs": [
@@ -240,21 +246,16 @@
     }
   ],
   "last_run_summary": {
-    "run_id": "C-20261130-1643-10",
+    "run_id": "C-20261130-1745-11",
     "full_script_reviewed": 1,
     "svg_new": 3,
     "svg_corrected": 0,
     "local_rasters": 3,
     "ready_to_integrate_new": 0,
     "main_completed": 3,
-    "pending_webp_pages": 46,
-    "notes": "기존 승인 범위. 별도 사용자 승인 없음. WebP 바이너리 전송 차단은 기술적 병목이며 총괄 A 공통 대응 사항.",
-    "remote_svg_verified": 3,
-    "new_draft_commit": "c1a4975e476327d3cded1c0b61bdaab45a42cd66",
-    "bundle_git_blob_sha": "6e8a7f2c735d99f71c977232f1911f6b47ce327d",
-    "remote_webp_verified": 0,
+    "pending_webp_pages": 49,
     "approval_status": "previously authorized; no new user approval requested",
     "handoff_to": "A",
-    "handoff_reason": "GitHub DNS failure in local rendering environment; binary upload unavailable, remote WebP paths 404. Do not seal until actual raster hashes match."
+    "handoff_reason": "Direct GitHub DNS failed again; no binary bridge to connector. Do not seal until WebP remote hashes match."
   }
 }

@@ -1,0 +1,263 @@
+{
+  "schema_version": 1,
+  "worker_id": "C",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "lecture_id": "MS-099",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_63.txt",
+  "script_git_blob_sha": "e03b1a70f9b29cf7999beb5cc7e23003de394250",
+  "base_main_commit": "92e4c83c96048ae61a2fbc0e85561adc4895d7ba",
+  "lease_token": "C-20261130-1745-11-1796028443909",
+  "lease_claimed_at": "2026-11-30T08:47:23.909Z",
+  "lease_expires_at_at_seal": null,
+  "sealed_at": null,
+  "full_script_read": true,
+  "coverage_evidence": {
+    "source_lines": 163,
+    "existing_reviewed": [
+      {
+        "diagram_id": "MS-099-D01-editorial-v1",
+        "git_blob_sha": "6fbd01d27d3781bf8b9881038b0552db6e130679",
+        "source_line_spans": [
+          [
+            23,
+            39
+          ],
+          [
+            47,
+            65
+          ],
+          [
+            69,
+            85
+          ]
+        ],
+        "action": "reuse",
+        "summary": "기본 처분 및 소집통지서 포함 일치. 세부조건과 행정절차 보완."
+      }
+    ],
+    "new": [
+      {
+        "diagram_id": "MS-099-D02-editorial-v1",
+        "source_line_spans": [
+          [
+            23,
+            43
+          ],
+          [
+            47,
+            65
+          ],
+          [
+            69,
+            87
+          ]
+        ],
+        "summary": "상근예비역·전환복무 포함, 가족 범위, 신분별 종료처분, 본인 희망",
+        "action": "add"
+      },
+      {
+        "diagram_id": "MS-099-D03-editorial-v1",
+        "source_line_spans": [
+          [
+            91,
+            129
+          ]
+        ],
+        "summary": "원서 준용, 권한, 1개월·만료 다음 날·지체 없이, 전자원서와 송부 서류",
+        "action": "add"
+      },
+      {
+        "diagram_id": "MS-099-D04-editorial-v1",
+        "source_line_spans": [
+          [
+            135,
+            145
+          ]
+        ],
+        "summary": "허위사실로 인한 처분 오류 시 군 요청 또는 직접 취소와 남은 복무",
+        "action": "add"
+      }
+    ],
+    "limitations": [
+      "원격 WebP 미저장. 봉인 금지."
+    ]
+  },
+  "outcome": "svg_staged_local_webp_remote_pending",
+  "file_changes": [
+    {
+      "staging_path": "military-service-act/parallel/results/C/MS-099/C-20261130-1745-11/MS-099-D02-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-099/diagrams/MS-099-D02-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "2cc447b273588e2fbc181a211a7596e174da53fd68107f8db0cb1427b9f3ef3e",
+      "bytes": 3924,
+      "git_blob_sha": "a858f9c2384e79e88b8d657d8f4b2758d397bd3b"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/C/MS-099/C-20261130-1745-11/MS-099-D03-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-099/diagrams/MS-099-D03-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "86e7374758cefb7144b84739de7e2733e6a78a0d08d237bb3affcfe79a0f1c3e",
+      "bytes": 4012,
+      "git_blob_sha": "5775063aedab54e3046af5cf90d997edb077a3e5"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/C/MS-099/C-20261130-1745-11/MS-099-D04-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-099/diagrams/MS-099-D04-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "27e08c90b9aad61bc4f6abd2677dc3f0bfff6999d3a95fe587af891924f80267",
+      "bytes": 3947,
+      "git_blob_sha": "1c84e490aba14e17d9535d31d44e95b0d3501d39"
+    }
+  ],
+  "pending_raster_changes": [
+    {
+      "diagram_id": "MS-099-D02-editorial-v1",
+      "staging_path": "military-service-act/parallel/results/C/MS-099/C-20261130-1745-11/MS-099-D02-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-099/diagrams/MS-099-D02-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "a69b0e18d63bb11bdcb2918a674995b0daa403b2caf23d25de61af05bf4b5e2c",
+      "bytes": 52136,
+      "expected_git_blob_sha": "e135982d962575b2ef30780f48bb33c1f6833c03",
+      "remote_verified": false
+    },
+    {
+      "diagram_id": "MS-099-D03-editorial-v1",
+      "staging_path": "military-service-act/parallel/results/C/MS-099/C-20261130-1745-11/MS-099-D03-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-099/diagrams/MS-099-D03-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "a2f3a35e1c306c74e9818f3c31e39865cf2ff89c959784069bec65121bc97b64",
+      "bytes": 58868,
+      "expected_git_blob_sha": "6d1c79f9f48ea84ebdfe4668591f99156cc81400",
+      "remote_verified": false
+    },
+    {
+      "diagram_id": "MS-099-D04-editorial-v1",
+      "staging_path": "military-service-act/parallel/results/C/MS-099/C-20261130-1745-11/MS-099-D04-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-099/diagrams/MS-099-D04-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "1b10d337e0d521f8014071e29009f4114d264ef31b25a32892a6a78887d0226c",
+      "bytes": 52102,
+      "expected_git_blob_sha": "3a4fd910ab6028cf630a8f91c701d57d1a1455ac",
+      "remote_verified": false
+    }
+  ],
+  "editorial_fragment": [
+    {
+      "diagram_id": "MS-099-D02-editorial-v1",
+      "title": "감면 사유와 복무 신분",
+      "subtitle": "법 제63조 제1항~제3항 · 대상과 도착지",
+      "columns": [
+        [
+          "생계유지곤란",
+          [
+            "본인이 아니면 생계 유지 불가",
+            "현역병(상근예비역·전환복무 포함)",
+            "원할 경우 전시근로역 편입 가능",
+            "동원·전시근로소집 중인 병",
+            "소집 통지서 받은 사람도 포함",
+            "전시근로역 편입·소집 해제·연기"
+          ]
+        ],
+        [
+          "전사·순직 등 가족",
+          [
+            "부모·배우자·형제자매 중",
+            "전사·순직 또는 전상·공상 장애",
+            "법 제62조 제1항 제2호 해당",
+            "현역병·사회복무요원, 본인 희망",
+            "복무기간 6개월로 단축 가능",
+            "현역병 보충역 / 사회복무 소집 해제"
+          ]
+        ]
+      ],
+      "summary": "제3항도 본인 희망 조건 / 제2항은 6개월을 마친 뒤 처분",
+      "svg_path": "military-service-act/lesson-099/diagrams/MS-099-D02-editorial-v1.svg",
+      "webp_path": "military-service-act/lesson-099/diagrams/MS-099-D02-editorial-v1.webp",
+      "local_webp_sha256": "a69b0e18d63bb11bdcb2918a674995b0daa403b2caf23d25de61af05bf4b5e2c",
+      "local_webp_bytes": 52136
+    },
+    {
+      "diagram_id": "MS-099-D03-editorial-v1",
+      "title": "감면원서와 처리 기한",
+      "subtitle": "영 제133조 제1항~제4항 · 규칙 제92조",
+      "columns": [
+        [
+          "원서와 처리 주체",
+          [
+            "전시근로역: 영 제132조 제1항 준용",
+            "기간 단축: 제132조 제3항 준용",
+            "지방병무청장 → 군에 의뢰(현역병)",
+            "해당 군 참모총장 또는 소속 군부대의 장",
+            "사회·대체복무: 제62조①2호 해당",
+            "직접 6개월 단축, 마치면 소집 해제"
+          ]
+        ],
+        [
+          "군의 처리와 서류",
+          [
+            "생계곤란: 1개월 이내 전시근로역 편입",
+            "단축 기간 만료 다음 날 보충역",
+            "이미 지난 경우: 지체 없이 보충역",
+            "동원·전시근로소집: 감면원서 제출",
+            "생계곤란 원서(전자 가능), 현역병 절차",
+            "인사명령서·병적기록표 → 지방병무청장"
+          ]
+        ]
+      ],
+      "summary": "현역병: 군에 편입·단축 의뢰 / 단축 기간 종료 후 보충역 편입 의뢰",
+      "svg_path": "military-service-act/lesson-099/diagrams/MS-099-D03-editorial-v1.svg",
+      "webp_path": "military-service-act/lesson-099/diagrams/MS-099-D03-editorial-v1.webp",
+      "local_webp_sha256": "a2f3a35e1c306c74e9818f3c31e39865cf2ff89c959784069bec65121bc97b64",
+      "local_webp_bytes": 58868
+    },
+    {
+      "diagram_id": "MS-099-D04-editorial-v1",
+      "title": "허위 신청이 발견되면",
+      "subtitle": "영 제133조 제5항 · 잘못된 처분의 취소",
+      "columns": [
+        [
+          "군에 복무하던 사람",
+          [
+            "전시근로역·보충역 편입 또는 소집 해제",
+            "출원 내용의 허위사실로 처분 오류",
+            "현역병 또는 병력동원·전시근로소집 병",
+            "지방병무청장이 지체 없이",
+            "해당 군 참모총장·소속 군부대의 장에게",
+            "처분 취소 및 재복무를 요청"
+          ]
+        ],
+        [
+          "사회·대체복무요원",
+          [
+            "지방병무청장이 직접 처리",
+            "잘못된 처분을 취소",
+            "남은 복무기간을 마치도록 함",
+            "이미 복무한 기간은 그대로 인정",
+            "군에 의뢰하는 절차와 구별",
+            "처음부터 다시 복무하는 것이 아님"
+          ]
+        ]
+      ],
+      "summary": "영 제133조 제2항~제4항에 따른 처분 / 남은 복무기간을 이행",
+      "svg_path": "military-service-act/lesson-099/diagrams/MS-099-D04-editorial-v1.svg",
+      "webp_path": "military-service-act/lesson-099/diagrams/MS-099-D04-editorial-v1.webp",
+      "local_webp_sha256": "1b10d337e0d521f8014071e29009f4114d264ef31b25a32892a6a78887d0226c",
+      "local_webp_bytes": 52102
+    }
+  ],
+  "visual_qa": {
+    "status": "local_render_reviewed",
+    "size": [
+      1600,
+      1120
+    ],
+    "lossless_pixel_match": true,
+    "renderer": "Inkscape + Pillow",
+    "contact_sheet_review": "800×560 페이지 축소본 3장 최종 시각 검토. 잘림·겹침·단어 중간 줄바꿈 발견 없음.",
+    "remote_webp_verified": false
+  },
+  "ready_to_integrate": false
+}
