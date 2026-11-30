@@ -3,11 +3,11 @@
   "worker_id": "D",
   "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
   "status": "active",
-  "owner_run_id": "D-20261130T1649Z-recovery17",
-  "lease_token": "D-20261130T1649Z-recovery17-lease",
-  "claimed_at": "2026-11-30T16:48:53.193Z",
-  "heartbeat_at": "2026-11-30T16:49:59.732Z",
-  "expires_at": "2026-11-30T17:34:59.732Z",
+  "owner_run_id": "D-20261130T1746Z-seal18",
+  "lease_token": "D-20261130T1746Z-seal18-lease-6007cf",
+  "claimed_at": "2026-11-30T17:46:54.975Z",
+  "heartbeat_at": "2026-11-30T17:46:54.975Z",
+  "expires_at": "2026-11-30T18:31:54.975Z",
   "claimed_lecture_ids": [
     "MS-132",
     "MS-151",
@@ -244,22 +244,6 @@
   },
   "previous_raster_dispatch_request": {
     "schema_version": 1,
-    "request_id": "D-20261130T1555Z-transport16",
-    "worker_id": "D",
-    "branch": "work/ms-exam80-d-20261129",
-    "lease_token": "D-20261130T1548Z-seal16-f29a71",
-    "epoch": "exam80-ms-parallel-v1-20261129",
-    "generation": 2,
-    "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
-    "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
-    "checkpoint_paths": [
-      "military-service-act/parallel/results/D/MS-132/D-20261130T1555Z-preflight16/draft.json",
-      "military-service-act/parallel/results/D/MS-151/D-20261130T1555Z-preflight16/draft.json"
-    ],
-    "status": "expired_no_receipt_found"
-  },
-  "raster_dispatch_request": {
-    "schema_version": 1,
     "request_id": "D-20261130T1649Z-recovery17-transport",
     "worker_id": "D",
     "branch": "work/ms-exam80-d-20261129",
@@ -273,6 +257,8 @@
       "military-service-act/parallel/results/D/MS-151/D-20261130T1555Z-preflight16/draft.json",
       "military-service-act/parallel/results/D/MS-152/D-20261130T1649Z-recovery17/draft.json",
       "military-service-act/parallel/results/D/MS-166/D-20261130T1649Z-recovery17/draft.json"
-    ]
+    ],
+    "status": "remote_render_success_pending_owner_review",
+    "receipt_commit": "6007cf21d633c77ca0ab719c8c6a329d33221da7"
   }
 }
