@@ -17,7 +17,7 @@
   "coverage": {
     "expected_lessons": 78,
     "included_lessons": 78,
-    "diagrams": 287,
+    "diagrams": 290,
     "missing_lessons": []
   },
   "law_versions": [
@@ -674,12 +674,13 @@
     {
       "id": "DR-052",
       "title": "예비군 교육훈련 훈령 제8조, 훈련대상 및 시간",
-      "diagram_count": 4,
+      "diagram_count": 5,
       "diagram_ids": [
         "DR-052-D01",
         "DR-052-D02",
         "DR-052-D03",
-        "DR-052-D04"
+        "DR-052-D04",
+        "DR-052-D05"
       ],
       "path": "defense-directives/lesson-052/diagrams/",
       "script_ref": "DR-052"
@@ -766,12 +767,14 @@
     {
       "id": "DR-058",
       "title": "예비군 교육훈련 훈령 제14조, 지역예비군훈련",
-      "diagram_count": 4,
+      "diagram_count": 6,
       "diagram_ids": [
         "DR-058-D01",
         "DR-058-D02",
         "DR-058-D03",
-        "DR-058-D04"
+        "DR-058-D04",
+        "DR-058-D05",
+        "DR-058-D06"
       ],
       "path": "defense-directives/lesson-058/diagrams/",
       "script_ref": "DR-058"
@@ -8671,18 +8674,18 @@
       "files": {
         "svg": {
           "path": "defense-directives/lesson-052/diagrams/DR-052-D04-editorial-v1.svg",
-          "bytes": 5979,
-          "sha256": "e6634512f36877ad90a3febd1ac9c0719cbd0dee9ea995a992ac410d41b858f5"
+          "bytes": 6005,
+          "sha256": "80ab6e16b277cff2b2cb59a7ae122770e24bffb064d9e18304abad849ece9ab6"
         },
         "png": {
           "path": "defense-directives/lesson-052/diagrams/DR-052-D04-editorial-v1.png",
-          "bytes": 117326,
-          "sha256": "9c8d4b8db4fc573f256beaf58d7b5b016cc875935d49e4fd87e4ec7a2834d3bd"
+          "bytes": 123964,
+          "sha256": "00d0bd42137dcc8801364a68aee0e0b8c8495a3b3d8f3c144086daa265d722fe"
         },
         "webp": {
           "path": "defense-directives/lesson-052/diagrams/DR-052-D04-editorial-v1.webp",
-          "bytes": 38972,
-          "sha256": "3326c415a7d594ad41be5730a5405b4292edbc7beb5337cfc7013e99d4341e38"
+          "bytes": 40634,
+          "sha256": "171f13117998d22583563df720693d2907cca6786a4ae0c6a2f745c528587e1d"
         }
       },
       "script_ref": "DR-052",
@@ -8695,10 +8698,60 @@
           59,
           61,
           69,
+          81,
           145,
           147,
           148,
           149
+        ]
+      }
+    },
+    {
+      "id": "DR-052-D05",
+      "lecture_id": "DR-052",
+      "lesson_number": 52,
+      "title": "Ⅰ형 미참석자의 재부과",
+      "article": "교육훈련 훈령 제8조",
+      "article_key": "2-8",
+      "source_clauses": [
+        "제2항",
+        "별표 3 단서"
+      ],
+      "source_url": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000286712#J8-0:0",
+      "source_version": "국방부훈령 제3216호",
+      "effective_date": "2026-10-14",
+      "note": "병 1~4년차 Ⅰ형 미참석자 칸: Ⅰ형 28시간·2박3일 / Ⅱ형 32시간·4일.",
+      "width": 1600,
+      "height": 1120,
+      "body_font_size": 36,
+      "files": {
+        "svg": {
+          "path": "defense-directives/lesson-052/diagrams/DR-052-D05-editorial-v1.svg",
+          "bytes": 5973,
+          "sha256": "bfae4f96ab8d923a8234f3094a0ccbf034e1455411ba78dd74d6e2566559602c"
+        },
+        "png": {
+          "path": "defense-directives/lesson-052/diagrams/DR-052-D05-editorial-v1.png",
+          "bytes": 167313,
+          "sha256": "c1c08d72cd00d4a7e7c117c9a264498d517d308edc183a09a66442dd82decfe4"
+        },
+        "webp": {
+          "path": "defense-directives/lesson-052/diagrams/DR-052-D05-editorial-v1.webp",
+          "bytes": 52328,
+          "sha256": "c32a5250b6f53bfef53c3de2fe2ee6538f21fbc880e781a8a7c12df13c0ab6d0"
+        }
+      },
+      "script_ref": "DR-052",
+      "script_evidence": {
+        "source_git_blob": "59dae998b4bb42f2b72e76a1b1c9a5da317a691b",
+        "source_sha256": "09fa7f04a92f047298b141b2659a4bf4ebfb5260a8e6f9fffcb3606ec610763e",
+        "lines": [
+          53,
+          85,
+          87,
+          89,
+          91,
+          150
         ]
       }
     },
@@ -10367,35 +10420,53 @@
       "article": "교육훈련 훈령 제14조",
       "article_key": "2-14",
       "source_clauses": [
+        "제2호가목",
         "제2호다목",
-        "제2호라목",
         "제2호마목"
       ],
       "source_url": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000286712#J14-0:0",
       "source_version": "국방부훈령 제3216호",
       "effective_date": "2026-10-14",
-      "note": "",
+      "note": "참가규모와 훈련규모를 구분한다.",
       "width": 1600,
       "height": 1120,
       "body_font_size": 36,
       "files": {
         "svg": {
           "path": "defense-directives/lesson-058/diagrams/DR-058-D02-editorial-v1.svg",
-          "bytes": 5752,
-          "sha256": "cc054f3f93dc7585be1b30897483a88485a1d5f2bd3ed18ae6ef0d02c326ccd1"
+          "bytes": 6739,
+          "sha256": "b94a3989bc4e0aef6c2dcf1798d8a3798e2b06ae2993a8f7e8697aef38d20703"
         },
         "png": {
           "path": "defense-directives/lesson-058/diagrams/DR-058-D02-editorial-v1.png",
-          "bytes": 146692,
-          "sha256": "a479351c2dce980e00b7f7e81cc7f1234f483d91aa8e7d8024560061503f6002"
+          "bytes": 190431,
+          "sha256": "f31d12104e5a2992d3869c1f7d5cf0d9eb29431f61919bcbe2e55d57f4ad6c9f"
         },
         "webp": {
           "path": "defense-directives/lesson-058/diagrams/DR-058-D02-editorial-v1.webp",
-          "bytes": 43960,
-          "sha256": "9eb4c304691969732d0d65597c09bb78031e216ab5f7a337ab614341b8df8438"
+          "bytes": 59390,
+          "sha256": "3c15e1f507073b08ef60303a833a330aa7b09ba825b9323b530e7153899b8300"
         }
       },
-      "script_ref": "DR-058"
+      "script_ref": "DR-058",
+      "script_evidence": {
+        "source_git_blob": "ed736f79b3265ee998f543622d310d467876b545",
+        "source_sha256": "182a21b7ac545d1ae91da0c880653391950036b8677ec8d6793278a7bf6a21c9",
+        "lines": [
+          57,
+          91,
+          93,
+          95,
+          99,
+          103,
+          109,
+          113,
+          115,
+          141,
+          145,
+          151
+        ]
+      }
     },
     {
       "id": "DR-058-D03",
@@ -10494,6 +10565,107 @@
           133,
           135,
           137
+        ]
+      }
+    },
+    {
+      "id": "DR-058-D05",
+      "lecture_id": "DR-058",
+      "lesson_number": 58,
+      "title": "지역예비군훈련의 책임·판단",
+      "article": "교육훈련 훈령 제14조",
+      "article_key": "2-14",
+      "source_clauses": [
+        "제2호바목",
+        "제2호사목",
+        "제2호아목"
+      ],
+      "source_url": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000286712#J14-0:0",
+      "source_version": "국방부훈령 제3216호",
+      "effective_date": "2026-10-14",
+      "note": "",
+      "width": 1600,
+      "height": 1120,
+      "body_font_size": 36,
+      "files": {
+        "svg": {
+          "path": "defense-directives/lesson-058/diagrams/DR-058-D05-editorial-v1.svg",
+          "bytes": 5757,
+          "sha256": "3e9ac08391f3ebdd154ddff786c0a0f25096cbb359cec7dd2abe7136903a6e7e"
+        },
+        "png": {
+          "path": "defense-directives/lesson-058/diagrams/DR-058-D05-editorial-v1.png",
+          "bytes": 144862,
+          "sha256": "6f71862920110a183ee7abf61a11b5857b57bccdccbcdbeac094566defc5c181"
+        },
+        "webp": {
+          "path": "defense-directives/lesson-058/diagrams/DR-058-D05-editorial-v1.webp",
+          "bytes": 43746,
+          "sha256": "302388234dbc13c75538e721c21e3f637837d515c620ea89233469186f3e15eb"
+        }
+      },
+      "script_ref": "DR-058",
+      "script_evidence": {
+        "source_git_blob": "ed736f79b3265ee998f543622d310d467876b545",
+        "source_sha256": "182a21b7ac545d1ae91da0c880653391950036b8677ec8d6793278a7bf6a21c9",
+        "lines": [
+          155,
+          159,
+          161,
+          165,
+          167,
+          169,
+          171,
+          185
+        ]
+      }
+    },
+    {
+      "id": "DR-058-D06",
+      "lecture_id": "DR-058",
+      "lesson_number": 58,
+      "title": "작계훈련 대체와 감시정찰반",
+      "article": "교육훈련 훈령 제14조",
+      "article_key": "2-14",
+      "source_clauses": [
+        "제2호자목",
+        "제3호"
+      ],
+      "source_url": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000286712#J14-0:0",
+      "source_version": "국방부훈령 제3216호",
+      "effective_date": "2026-10-14",
+      "note": "",
+      "width": 1600,
+      "height": 1120,
+      "body_font_size": 36,
+      "files": {
+        "svg": {
+          "path": "defense-directives/lesson-058/diagrams/DR-058-D06-editorial-v1.svg",
+          "bytes": 5702,
+          "sha256": "4024e6b9973fc2220349d1c2ddafac8f084e722eb34728f6614098f50b31369f"
+        },
+        "png": {
+          "path": "defense-directives/lesson-058/diagrams/DR-058-D06-editorial-v1.png",
+          "bytes": 145180,
+          "sha256": "0e3dc3fcc72e67779b32544d36e9e0389cc46d512c984028eb59bc81246cd003"
+        },
+        "webp": {
+          "path": "defense-directives/lesson-058/diagrams/DR-058-D06-editorial-v1.webp",
+          "bytes": 43862,
+          "sha256": "5a43515cf906f83246c14f05bbec60d7dc2e5dc9578d6d00dcc41da5d6280fb2"
+        }
+      },
+      "script_ref": "DR-058",
+      "script_evidence": {
+        "source_git_blob": "ed736f79b3265ee998f543622d310d467876b545",
+        "source_sha256": "182a21b7ac545d1ae91da0c880653391950036b8677ec8d6793278a7bf6a21c9",
+        "lines": [
+          173,
+          175,
+          179,
+          181,
+          186,
+          187
         ]
       }
     },
