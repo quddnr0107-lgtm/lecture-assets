@@ -1,0 +1,182 @@
+{
+  "schema_version": 1,
+  "worker_id": "D",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "lecture_id": "MS-151",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_89.txt",
+  "script_git_blob_sha": "c401f2c22ad1d83466e6ebff00cecd7283c8a9e8",
+  "script_sha256": "631deed800ba46017601521785f1aba3bbb3875954125c6022f41d331bac199b",
+  "base_main_commit": "a66321333ec18c84bb71f9fc733254335fcbc555",
+  "lease_token": "D-20261130T1746Z-seal18-lease-6007cf",
+  "lease_claimed_at": "2026-11-30T17:46:54.975Z",
+  "lease_expires_at_at_seal": "2026-11-30T18:31:54.975Z",
+  "sealed_at": "2026-11-30T17:50:52.520Z",
+  "full_script_read": true,
+  "script_line_count": 99,
+  "coverage_evidence": [
+    {
+      "source_lines": [
+        [
+          17,
+          41
+        ],
+        [
+          53,
+          63
+        ]
+      ],
+      "existing_diagram_id": "MS-151-D01-editorial-v1",
+      "outcome": "reuse",
+      "reason": "대리복무 대상 3유형, 처벌대상 및 법정형 일치",
+      "existing_svg_git_blob_sha": "e429d2ed7b8489dd5a041a3ead1ac7ee4c4318d6",
+      "existing_webp_git_blob_sha": "aa4d92981407f7a5c285afbfc52e8233c06e051d"
+    },
+    {
+      "source_lines": [
+        [
+          41,
+          57
+        ],
+        [
+          69,
+          79
+        ],
+        [
+          89,
+          94
+        ]
+      ],
+      "topic": "대리자와 기피 목적의 본인, 제89조 벌금형 없음",
+      "proposed_diagram_id": "MS-151-D02-editorial-v1"
+    }
+  ],
+  "outcome": "added_missing",
+  "reused_diagram_ids": [
+    "MS-151-D01-editorial-v1"
+  ],
+  "new_diagram_ids": [
+    "MS-151-D02-editorial-v1"
+  ],
+  "changed_diagram_ids": [],
+  "file_changes": [
+    {
+      "staging_path": "military-service-act/parallel/results/D/MS-151/D-20261130T1746Z-seal18/MS-151-D02-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-151/diagrams/MS-151-D02-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "939208dc7423da17066af1ecc065f3c91af4872cbdfbae0e670be86cecf44125",
+      "after_git_blob_sha": "02402a21d8fb54d11c7a513fb596ce1076665446",
+      "bytes": 4217,
+      "diagram_id": "MS-151-D02-editorial-v1"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/D/MS-151/D-20261130T1746Z-seal18/MS-151-D02-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-151/diagrams/MS-151-D02-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "ab01a2a90a98c04bbbb2e3861fc23f254b9e1cab33ed2d63f0ec9513fd74f26d",
+      "after_git_blob_sha": "cd7f3825e9e9d5289738d6465adaa932782f7675",
+      "bytes": 45008,
+      "diagram_id": "MS-151-D02-editorial-v1"
+    }
+  ],
+  "editorial_fragment": [
+    {
+      "id": "MS-151-D02-editorial-v1",
+      "outcome": "add_missing",
+      "content": {
+        "lecture_id": "MS-151",
+        "diagram_id": "MS-151-D02-editorial-v1",
+        "title": "대리자와 기피 목적의 본인",
+        "subtitle": "법 제86조·제87조·제88조②·제89조 · 형량 비교",
+        "layout": "compare",
+        "source_keys": [
+          "병역법|본법|89"
+        ],
+        "sections": [
+          {
+            "heading": "대리자",
+            "items": [
+              {
+                "label": "검사 대리",
+                "text": "병역판정검사를 대신 받은 사람 (제87조)",
+                "ref": "법 제87조"
+              },
+              {
+                "label": "입영·소집 대리",
+                "text": "입영하거나 소집에 응한 대리자 (제88조②)",
+                "ref": "법 제88조②"
+              },
+              {
+                "label": "복무 대리",
+                "text": "사회복무·예술·체육·대체복무 대리자 (제89조) / 위 세 대리 유형: 1년 이상 3년 이하 징역",
+                "ref": "법 제89조 및 원고 비교"
+              }
+            ]
+          },
+          {
+            "heading": "기피 목적의 본인",
+            "items": [
+              {
+                "label": "기피 목적의 본인",
+                "text": "기피·감면 목적의 도망, 행방감춤, 신체손상, 속임수 / 1년 이상 5년 이하 징역 (제86조)",
+                "ref": "법 제86조"
+              }
+            ]
+          },
+          {
+            "heading": "제89조 형종",
+            "items": [
+              {
+                "label": "제89조 형종",
+                "text": "벌금형 없이 징역형만 규정",
+                "ref": "법 제89조"
+              }
+            ]
+          }
+        ],
+        "script_line_spans": [
+          [
+            41,
+            57
+          ],
+          [
+            69,
+            79
+          ],
+          [
+            89,
+            94
+          ]
+        ]
+      }
+    }
+  ],
+  "visual_qa": {
+    "status": "pass",
+    "dimensions": [
+      1600,
+      1120
+    ],
+    "webp_lossless": true,
+    "webp_pixel_equal": true,
+    "remote_file_hashes_verified": true,
+    "fresh_visual_inspection": true,
+    "inspection": "원격 WebP 개별 시각검수, 잘림·겹침·단어 중간 줄바꿈 없음. SHA256/VP8L 크기/기존 target blob 독립 확인.",
+    "per_diagram": [
+      {
+        "diagram_id": "MS-151-D02-editorial-v1",
+        "actual_remote_visual_review": "pass",
+        "same_as_previous_local_bytes": true,
+        "decoded_pixel_match_to_renderer_png": true
+      }
+    ]
+  },
+  "previous_draft": "military-service-act/parallel/results/D/MS-151/D-20261130T1555Z-preflight16/draft.json",
+  "raster_receipt_path": "military-service-act/parallel/results/D/MS-151/D-20261130T1649Z-recovery17-transport/raster-receipt.json",
+  "raster_receipt_commit": "6007cf21d633c77ca0ab719c8c6a329d33221da7",
+  "remaining": [],
+  "full_lecture_complete": true,
+  "ready_to_integrate": true
+}

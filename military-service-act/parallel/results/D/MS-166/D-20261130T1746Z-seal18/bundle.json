@@ -1,0 +1,162 @@
+{
+  "schema_version": 1,
+  "worker_id": "D",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "lecture_id": "MS-166",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_97.txt",
+  "script_git_blob_sha": "5f611f7f719bd79b89bbba97bc474a9f4c0cd60e",
+  "script_sha256": "814eb0e9f6e2476ceb79fdfb8ad5e6ba9f12ca4b3a7af605b6c8d6c1305d47e8",
+  "base_main_commit": "a66321333ec18c84bb71f9fc733254335fcbc555",
+  "lease_token": "D-20261130T1746Z-seal18-lease-6007cf",
+  "lease_claimed_at": "2026-11-30T17:46:54.975Z",
+  "lease_expires_at_at_seal": "2026-11-30T18:31:54.975Z",
+  "sealed_at": "2026-11-30T17:50:53.814Z",
+  "full_script_read": true,
+  "script_line_count": 97,
+  "coverage_evidence": [
+    {
+      "source_lines": [
+        [
+          17,
+          51
+        ],
+        [
+          55,
+          80
+        ]
+      ],
+      "topic": "일반 형 가중 계산·장기·절반까지 및 입영소집 특례의 숫자 비교",
+      "proposed_diagram_id": "MS-166-D02-editorial-v1"
+    },
+    {
+      "source_lines": [
+        [
+          17,
+          25
+        ],
+        [
+          55,
+          59
+        ]
+      ],
+      "topic": "D01 기존 원칙과 특례 보존",
+      "diagram_id": "MS-166-D01-editorial-v1"
+    }
+  ],
+  "outcome": "added_missing",
+  "reused_diagram_ids": [
+    "MS-166-D01-editorial-v1"
+  ],
+  "new_diagram_ids": [
+    "MS-166-D02-editorial-v1"
+  ],
+  "changed_diagram_ids": [],
+  "file_changes": [
+    {
+      "staging_path": "military-service-act/parallel/results/D/MS-166/D-20261130T1746Z-seal18/MS-166-D02-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-166/diagrams/MS-166-D02-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "5b8d53322e349c000b28a2b8284adf645c8481a045e7d2b959be8bf4375f7aaf",
+      "after_git_blob_sha": "c99a9d099343d18ab0c91cbc4c0951ddb0f79b07",
+      "bytes": 2635,
+      "diagram_id": "MS-166-D02-editorial-v1"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/D/MS-166/D-20261130T1746Z-seal18/MS-166-D02-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-166/diagrams/MS-166-D02-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "2a503276a9d20670d271a58aef01b1ecf6d38141591bfae5912691688ea71a9f",
+      "after_git_blob_sha": "0a785f63bf93c6fd19666f07636b2811cd1fae3e",
+      "bytes": 50598,
+      "diagram_id": "MS-166-D02-editorial-v1"
+    }
+  ],
+  "editorial_fragment": [
+    {
+      "id": "MS-166-D02-editorial-v1",
+      "outcome": "add_missing",
+      "content": {
+        "lecture_id": "MS-166",
+        "diagram_id": "MS-166-D02-editorial-v1",
+        "title": "전시 형 가중 계산과 특례",
+        "subtitle": "일반 상한과 제88조제1항 본문",
+        "layout": "compare",
+        "source_keys": [
+          "병역법|본법|97"
+        ],
+        "sections": [
+          {
+            "heading": "일반 원칙",
+            "items": [
+              {
+                "label": "계산 예시",
+                "text": "3년 + 장기의 1/2(1년 6개월) = 최대 4년 6개월",
+                "ref": "법 제97조 본문"
+              },
+              {
+                "label": "주의",
+                "text": "단기가 아닌 장기, 반드시 절반이 아니라 절반까지",
+                "ref": "원고 핵심"
+              }
+            ]
+          },
+          {
+            "heading": "입영·소집 기피",
+            "items": [
+              {
+                "label": "특례",
+                "text": "평시 3년 이하 징역 → 전시 7년 이하 징역 (7년 이상이 아님)",
+                "ref": "법 제97조 단서"
+              },
+              {
+                "label": "정당한 사유 없이 기한 경과",
+                "text": "현역입영·사회복무요원 소집·군사교육소집 3일, 병력동원·전시근로소집 2일",
+                "ref": "원고 비교"
+              }
+            ]
+          }
+        ],
+        "script_line_spans": [
+          [
+            17,
+            51
+          ],
+          [
+            55,
+            80
+          ]
+        ],
+        "footer": "전시·사변 또는 동원령 선포 시 적용"
+      }
+    }
+  ],
+  "visual_qa": {
+    "status": "pass",
+    "dimensions": [
+      1600,
+      1120
+    ],
+    "webp_lossless": true,
+    "webp_pixel_equal": true,
+    "remote_file_hashes_verified": true,
+    "fresh_visual_inspection": true,
+    "inspection": "원격 WebP 개별 시각검수, 잘림·겹침·단어 중간 줄바꿈 없음. SHA256/VP8L 크기/기존 target blob 독립 확인.",
+    "per_diagram": [
+      {
+        "diagram_id": "MS-166-D02-editorial-v1",
+        "actual_remote_visual_review": "pass",
+        "same_as_previous_local_bytes": true,
+        "decoded_pixel_match_to_renderer_png": true
+      }
+    ]
+  },
+  "previous_draft": "military-service-act/parallel/results/D/MS-166/D-20261130T1649Z-recovery17/draft.json",
+  "raster_receipt_path": "military-service-act/parallel/results/D/MS-166/D-20261130T1649Z-recovery17-transport/raster-receipt.json",
+  "raster_receipt_commit": "6007cf21d633c77ca0ab719c8c6a329d33221da7",
+  "remaining": [],
+  "full_lecture_complete": true,
+  "ready_to_integrate": true
+}
