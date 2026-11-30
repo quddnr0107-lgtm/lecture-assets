@@ -1,0 +1,103 @@
+{
+  "worker_id": "A",
+  "bundle_commit": "162ae525b9f4419baec928b4acfbc25b43b9a151",
+  "bundle_path": "military-service-act/parallel/results/A/MS-025/A-20261130T1451Z-integrator/bundle.json",
+  "bundle_sha256": "d02e011a7e6e002fdbce536793074ed44fce9e4e15aa344e7895b258201d42fc",
+  "lecture_id": "MS-025",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_19.txt",
+  "script_git_blob_sha": "4479b8b67bcfa605aa46c36afb2c63f450f3d0cb",
+  "full_script_read": true,
+  "coverage_evidence": [
+    {
+      "source_lines": [
+        21,
+        77
+      ],
+      "diagram": "MS-025-D01-editorial-v1",
+      "result": "기존 도식의 6/3/6개월 조건과 방향을 보존. 제1호 네 조건 및 제2호·제3호 요건 대조."
+    },
+    {
+      "source_lines": [
+        29,
+        31
+      ],
+      "diagram": "MS-025-D02-editorial-v1",
+      "result": "사전 국무회의 심의 및 대통령 승인 범위를 1·3호로 명시."
+    },
+    {
+      "source_lines": [
+        81,
+        117
+      ],
+      "diagram": "MS-025-D02-editorial-v1",
+      "result": "제2호 기간·사유 통지, 즉시 해제, 국방부장관의 각 군 참모총장 위임 범위를 보완."
+    },
+    {
+      "source_lines": [
+        121,
+        149
+      ],
+      "diagram": "MS-025-D02-editorial-v1",
+      "result": "국회 상임위원회 보고 항목과 추후 보고 예외, 면제 아님을 명시."
+    },
+    {
+      "source_lines": [
+        151,
+        159
+      ],
+      "diagram": "MS-025-D02-editorial-v1",
+      "result": "전역 보류와 연장, 즉시 조치의 차이를 비교."
+    }
+  ],
+  "visual_qa": {
+    "actual_webp_visual_review": true,
+    "dimensions": [
+      1600,
+      1120
+    ],
+    "lossless": true,
+    "exact_pixel_match_to_inkscape_render": true,
+    "checks": [
+      "800×560 축소 화면 확인",
+      "잘림·겹침·한글 중간 줄바꿈 없음",
+      "비교 주체와 조건 분리"
+    ],
+    "new_render_only_changed_svg": true,
+    "actual_remote_sha256_verified": true,
+    "remote_webp_verified": true,
+    "remote_visual_review": "Remote SVG and WebP independently SHA-256 checked; exact identity to prior visually inspected local bytes; no new visual review claimed.",
+    "renderer_run_id": 46431671514,
+    "raster_receipt": "military-service-act/parallel/results/A/MS-025/A-20261130T1344Z-raster-retry/raster-receipt.json"
+  },
+  "file_changes": [
+    {
+      "staging_path": "military-service-act/parallel/results/A/MS-025/A-20261130T1451Z-integrator/MS-025-D02-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-025/diagrams/MS-025-D02-editorial-v1.svg",
+      "before_git_blob_sha": "a2303c431debbcaf9e346fd1d23e385036b08c2a",
+      "after_git_blob_sha": "95110731b415749c9d7b66e2b1de2848cbadc24c",
+      "after_sha256": "7451a683a67bcaef627909207d90857cf7a411f6dbb7f8254c3505f565a1da7c",
+      "bytes": 3493,
+      "git_blob_sha": "95110731b415749c9d7b66e2b1de2848cbadc24c",
+      "remote_verified": true,
+      "remote_saved": true
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/A/MS-025/A-20261130T1451Z-integrator/MS-025-D02-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-025/diagrams/MS-025-D02-editorial-v1.webp",
+      "before_git_blob_sha": "82eac2f17fa6fff69761370609f604da4f0d8747",
+      "after_git_blob_sha": "bc3fe7215ed644e87dc48ca771709755f9751832",
+      "after_sha256": "4fd13e44e231d5f96fb2d4e55f446a2f996640a212f871554212450897af28a9",
+      "bytes": 62802,
+      "remote_saved": true,
+      "git_blob_sha": "bc3fe7215ed644e87dc48ca771709755f9751832",
+      "remote_verified": true
+    }
+  ],
+  "outcome": "correct_existing",
+  "state": "published_readback_pending",
+  "base_main_commit": "0defeb812f581534e8d42ab3c739848fa8bcb8c1"
+}

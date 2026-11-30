@@ -8,9 +8,9 @@
 
 [강의용 WebP](MS-025-D01-editorial-v1.webp) · [편집용 SVG](MS-025-D01-editorial-v1.svg)
 
-## 02. 현역 복무기간의 조정
+## 02. 조정의 승인·보고·위임
 
-![현역 복무기간의 조정](MS-025-D02-editorial-v1.webp)
+![조정의 승인·보고·위임](MS-025-D02-editorial-v1.webp)
 
 [강의용 WebP](MS-025-D02-editorial-v1.webp) · [편집용 SVG](MS-025-D02-editorial-v1.svg)
 

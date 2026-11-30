@@ -1,0 +1,87 @@
+{
+  "worker_id": "A",
+  "bundle_commit": "162ae525b9f4419baec928b4acfbc25b43b9a151",
+  "bundle_path": "military-service-act/parallel/results/A/MS-003/A-20261130T1451Z-integrator/bundle.json",
+  "bundle_sha256": "1a8599fdc74346cc5ff3cc79d471e7895df28fa3e0ee842339b80c60daa27c16",
+  "lecture_id": "MS-003",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_3.txt",
+  "script_git_blob_sha": "ba913acb0d18fe5258942504ea5aba1f6625b0f3",
+  "full_script_read": true,
+  "coverage_evidence": [
+    {
+      "source_lines": [
+        17,
+        77
+      ],
+      "diagram": "MS-003-D01-editorial-v1",
+      "result": "남성 의무·여성 지원의 역종 제한·특례 및 차별금지 원칙 포함. 실제 WebP 화면 재확인."
+    },
+    {
+      "source_lines": [
+        81,
+        109
+      ],
+      "diagram": "MS-003-D02-editorial-v1",
+      "result": "사형·무기·6년 이상 징역/금고·복무불가 및 제적 포함"
+    },
+    {
+      "source_lines": [
+        113,
+        123
+      ],
+      "diagram": "MS-003-D02-editorial-v1",
+      "result": "전환복무자 포함의 수식 대상이 군복무 중인 사람임을 명확히 교정"
+    }
+  ],
+  "visual_qa": {
+    "actual_webp_visual_review": true,
+    "dimensions": [
+      1600,
+      1120
+    ],
+    "lossless": true,
+    "exact_pixel_match_to_inkscape_render": true,
+    "checks": [
+      "한글 잘림·겹침 없음",
+      "전환복무자 포함 문구가 처분 대상에 연결됨",
+      "가로 화면 글자 간격과 대비 유지"
+    ],
+    "new_render_only_changed_svg": true,
+    "actual_remote_sha256_verified": true,
+    "remote_webp_verified": true,
+    "remote_visual_review": "Remote SVG and WebP independently SHA-256 checked; exact identity to prior visually inspected local bytes; no new visual review claimed.",
+    "renderer_run_id": 46431671514,
+    "raster_receipt": "military-service-act/parallel/results/A/MS-003/A-20261130T1344Z-raster-retry/raster-receipt.json"
+  },
+  "file_changes": [
+    {
+      "staging_path": "military-service-act/parallel/results/A/MS-003/A-20261130T1451Z-integrator/MS-003-D02-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-003/diagrams/MS-003-D02-editorial-v1.svg",
+      "before_git_blob_sha": "8537f5335d9da12bd19b7e938861ab2286e483e3",
+      "after_sha256": "103dcf4500d88aad6b6737432760cd6dacb3dd89cb0d5180d73f184f87d44b95",
+      "after_git_blob_sha": "b9e0d127881fc1b1700bc6c4359f86b213d422d6",
+      "bytes": 6000,
+      "git_blob_sha": "b9e0d127881fc1b1700bc6c4359f86b213d422d6",
+      "remote_verified": true,
+      "remote_saved": true
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/A/MS-003/A-20261130T1451Z-integrator/MS-003-D02-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-003/diagrams/MS-003-D02-editorial-v1.webp",
+      "before_git_blob_sha": "5bca37a1f8a32777890c34e0b11bff166c7a4fcd",
+      "after_sha256": "5076fbc2ad3a879f93d9976bd3c0ff44960d9016adbae309276b59ae87ef1d6e",
+      "after_git_blob_sha": "61dcb18304d02c57625c8874cde862581e7f79c1",
+      "bytes": 41490,
+      "remote_saved": true,
+      "git_blob_sha": "61dcb18304d02c57625c8874cde862581e7f79c1",
+      "remote_verified": true
+    }
+  ],
+  "outcome": "correct_existing",
+  "state": "published_readback_pending",
+  "base_main_commit": "0defeb812f581534e8d42ab3c739848fa8bcb8c1"
+}

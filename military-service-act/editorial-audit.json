@@ -5,7 +5,7 @@
     "expected_lectures": 166,
     "actual_lectures": 166,
     "missing_lectures": [],
-    "content_diagrams": 315,
+    "content_diagrams": 316,
     "rendered_diagrams": 339,
     "vector_files": 339,
     "lossless_webp_files": 339
@@ -89,10 +89,10 @@
   ],
   "asset_sizes": {
     "webp_min_bytes": 25526,
-    "webp_median_bytes": 52338,
+    "webp_median_bytes": 52402,
     "webp_max_bytes": 74434,
-    "webp_total_bytes": 17326718,
-    "all_formats_total_bytes": 19483867
+    "webp_total_bytes": 17359376,
+    "all_formats_total_bytes": 19516425
   },
   "limitations": [
     "핵심 구조를 요약한 강의 보조 도식으로, 강의 대본 전체나 모든 항·호의 전문은 포함하지 않음",
@@ -117,7 +117,7 @@
   },
   "current_publication": {
     "diagram_count": 339,
-    "concept_diagram_count": 315,
+    "concept_diagram_count": 316,
     "existing_pages": 283,
     "new_script_supplement_pages": 56,
     "verified_existing_pages": 283,
@@ -167,5 +167,16 @@
       "MS-036"
     ],
     "publication_commit": "d29276da9fa69627f5041228316a7c9118f26709"
+  },
+  "pending_parallel_correction_readback": {
+    "lecture_ids": [
+      "MS-003",
+      "MS-025"
+    ],
+    "evidence": [
+      "military-service-act/production-evidence/exam80-generation-2/MS-003/001-parallel-A-correction-20261130.json",
+      "military-service-act/production-evidence/exam80-generation-2/MS-025/001-parallel-A-correction-20261130.json"
+    ],
+    "corrected_pages": 2
   }
 }

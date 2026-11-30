@@ -20,7 +20,7 @@
         "병역법|본법|19"
       ],
       "part": 1,
-      "parts": 2,
+      "parts": 1,
       "content_index": 46,
       "files": {
         "svg": {
@@ -111,47 +111,88 @@
       "lecture_id": "MS-025",
       "lesson_number": 25,
       "diagram_number": 2,
-      "title": "현역 복무기간의 조정",
-      "layout": "numbers",
+      "title": "조정의 승인·보고·위임",
+      "layout": "compare",
       "source_keys": [
-        "병역법|본법|19"
+        "병역법|본법|19",
+        "병역법|본법|18"
       ],
-      "part": 2,
-      "parts": 2,
-      "content_index": 46,
+      "part": 1,
+      "parts": 1,
+      "content_index": 315,
       "files": {
         "svg": {
           "path": "military-service-act/lesson-025/diagrams/MS-025-D02-editorial-v1.svg",
-          "bytes": 3593,
-          "sha256": "c2ddb5c6b18c906bef58cb5cc47725960df94526808726a55e93991ebcbc9330"
+          "bytes": 3493,
+          "sha256": "7451a683a67bcaef627909207d90857cf7a411f6dbb7f8254c3505f565a1da7c"
         },
         "webp": {
           "path": "military-service-act/lesson-025/diagrams/MS-025-D02-editorial-v1.webp",
-          "bytes": 29820,
-          "sha256": "cd27e14fb5669a04d87420c7c90991c6edc5f67f0c5c2c5e0baffed2228b4eb9"
+          "bytes": 62802,
+          "sha256": "4fd13e44e231d5f96fb2d4e55f446a2f996640a212f871554212450897af28a9"
         }
       },
       "content": {
         "lecture_id": "MS-025",
-        "title": "현역 복무기간의 조정",
-        "subtitle": "국방부장관이 조정할 수 있는 사유와 한도",
-        "layout": "numbers",
+        "title": "조정의 승인·보고·위임",
+        "subtitle": "국방부장관 · 제19조 제1호·제3호와 제2호의 구별",
+        "layout": "compare",
         "source_keys": [
-          "병역법|본법|19"
+          "병역법|본법|19",
+          "병역법|본법|18"
         ],
         "sections": [
           {
-            "heading": "6개월 이내",
+            "heading": "제1호·제3호",
             "items": [
               {
-                "label": "사전 승인",
-                "text": "미리 국무회의 심의를 거쳐 대통령의 승인을 받아야 함",
-                "ref": "법 제19조제1항"
+                "label": "승인",
+                "text": "미리 국무회의 심의 후 대통령 승인",
+                "ref": "법 제19조①"
+              },
+              {
+                "label": "보고",
+                "text": "기간·사유·대책방안 등을 국회 소관 상임위원회에 미리 보고. 전시·사변, 특별재난지역 선포 등은 추후 보고 가능. (보고 면제 아님)",
+                "ref": "법 제19조④"
+              }
+            ]
+          },
+          {
+            "heading": "제2호",
+            "items": [
+              {
+                "label": "승인",
+                "text": "국무회의 심의·대통령 승인 불요",
+                "ref": "법 제19조①"
+              },
+              {
+                "label": "통지·해제",
+                "text": "기간·사유 본인 통지. 사유 소멸 시 즉시 연장조치 해제.",
+                "ref": "법 제19조②"
+              },
+              {
+                "label": "위임",
+                "text": "국방부장관은 각 군 참모총장에게 연장·해제 권한 위임 가능.",
+                "ref": "법 제19조③"
+              }
+            ]
+          },
+          {
+            "heading": "제18조 비교",
+            "items": [
+              {
+                "label": "전역 보류",
+                "text": "중요 작전·훈련, 본인 희망. 만료일 이후 3개월 이내. 사유 소멸 시 즉시 전역조치.",
+                "ref": "법 제18조"
+              },
+              {
+                "label": "연장",
+                "text": "항해·파병 3개월 이내 연장. 사유 소멸 시 즉시 연장조치 해제.",
+                "ref": "법 제19조"
               }
             ]
           }
-        ],
-        "takeaway": "6개월 조정은 국회 소관 상임위에 사전 보고. 전시·사변·특별재난지역 선포 등은 추후 보고 가능."
+        ]
       },
       "lecture_title": "병역법 제19조, 현역 복무기간의 조정",
       "main_article": "병역법 제19조",
@@ -159,6 +200,12 @@
         {
           "key": "병역법|본법|19",
           "url": "https://www.law.go.kr/LSW/lsSideInfoP.do?docCls=jo&joBrNo=00&joNo=0019&lsiSeq=286755&urlMode=lsScJoRltInfoR",
+          "effective_date": "2026-12-10",
+          "promulgation": "법률 제21769호"
+        },
+        {
+          "key": "병역법|본법|18",
+          "url": "https://www.law.go.kr/LSW/lsSideInfoP.do?docCls=jo&joBrNo=00&joNo=0018&lsiSeq=286755&urlMode=lsScJoRltInfoR",
           "effective_date": "2026-12-10",
           "promulgation": "법률 제21769호"
         }
@@ -172,9 +219,9 @@
       },
       "script_alignment": {
         "status": "verified",
-        "scope": "published_diagram_claims_only",
-        "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-001-055.json",
-        "reviewed_date_kst": "2026-11-28",
+        "scope": "corrected_diagram_claims",
+        "audit": "military-service-act/production-evidence/exam80-generation-2/MS-025/001-parallel-A-correction-20261130.json",
+        "reviewed_date_kst": "2026-11-30",
         "full_script_coverage_certified_by_this_claim_review": false
       }
     }
@@ -191,6 +238,7 @@
     "published_diagram_claims_verified_pages": 2,
     "published_supplement_pages": 0,
     "full_lecture_complete": false,
-    "latest_claim_review": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-001-055.json"
+    "latest_claim_review": "military-service-act/production-evidence/exam80-generation-2/MS-025/001-parallel-A-correction-20261130.json",
+    "publication_readback_pending": true
   }
 }

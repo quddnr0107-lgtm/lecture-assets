@@ -377,7 +377,9 @@
       "full_script_read": false,
       "lease": null,
       "checkpoint": 0,
-      "evidence_refs": [],
+      "evidence_refs": [
+        "military-service-act/production-evidence/exam80-generation-2/MS-003/001-parallel-A-correction-20261130.json"
+      ],
       "outcome": null,
       "changed_diagram_ids": [],
       "new_diagram_ids": [],
@@ -389,7 +391,8 @@
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-001-055.json",
         "full_script_coverage_completed_by_this_review": false
       },
-      "partition_id": "A"
+      "partition_id": "A",
+      "publication_readback_pending": true
     },
     {
       "lecture_id": "MS-004",
@@ -1127,7 +1130,9 @@
       "full_script_read": false,
       "lease": null,
       "checkpoint": 0,
-      "evidence_refs": [],
+      "evidence_refs": [
+        "military-service-act/production-evidence/exam80-generation-2/MS-025/001-parallel-A-correction-20261130.json"
+      ],
       "outcome": null,
       "changed_diagram_ids": [],
       "new_diagram_ids": [],
@@ -1139,7 +1144,8 @@
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-001-055.json",
         "full_script_coverage_completed_by_this_review": false
       },
-      "partition_id": "A"
+      "partition_id": "A",
+      "publication_readback_pending": true
     },
     {
       "lecture_id": "MS-026",
@@ -6346,5 +6352,16 @@
     "full_lecture_complete": false,
     "new_images": 0,
     "corrected_images": 0
+  },
+  "last_pending_correction_publication": {
+    "lecture_ids": [
+      "MS-003",
+      "MS-025"
+    ],
+    "evidence_refs": [
+      "military-service-act/production-evidence/exam80-generation-2/MS-003/001-parallel-A-correction-20261130.json",
+      "military-service-act/production-evidence/exam80-generation-2/MS-025/001-parallel-A-correction-20261130.json"
+    ],
+    "readback_pending": true
   }
 }
