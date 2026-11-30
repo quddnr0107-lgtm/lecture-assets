@@ -1,0 +1,129 @@
+{
+  "schema_version": 1,
+  "worker_id": "C",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "lecture_id": "MS-095",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_59.txt",
+  "script_git_blob_sha": "ee5f7a9c576541e385942405f14959d7bdadff60",
+  "script_sha256": "f38de329393c412c8aa69d342a70fb237d181c446fd8776bb2a93516e1cb4849",
+  "base_main_commit": "22ea37c6c59067f02a4fbfab4a5195e16a854742",
+  "lease_token": "C-20261130T1850Z-preflight21-lease-v1",
+  "lease_claimed_at": "2026-11-30T18:51:12.344Z",
+  "lease_expires_at_at_seal": "2026-11-30T19:36:12.344Z",
+  "sealed_at": "2026-11-30T18:57:21.091Z",
+  "full_script_read": true,
+  "full_lecture_complete": false,
+  "coverage_evidence": {
+    "existing_diagram_ids": [
+      "MS-095-D01-editorial-v1"
+    ],
+    "notes": "131–135행: 교육기간 산입 예외 및 기본군사훈련 면제 주체. D02–D04 추가 교정 필요.",
+    "previous_draft_path": "military-service-act/parallel/results/C/MS-095/C-20261129-1948-02/bundle.json",
+    "previous_draft_git_blob_sha": "109599859593beb15de61a8d9a57027070482594",
+    "source_line_count": 159,
+    "remaining_review": "전체 강의 완결성과 원격 WebP 시각검수 별도."
+  },
+  "outcome": "corrected_and_revalidated_svg_draft_webp_transport_pending",
+  "file_changes": [
+    {
+      "diagram_id": "MS-095-D05-editorial-v1",
+      "staging_path": "military-service-act/parallel/results/C/MS-095/C-20261130T1850Z-preflight21/MS-095-D05-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-095/diagrams/MS-095-D05-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "81c8631395f434346852e3edb4807572dd2d4ebea4fac32b39c8ed7061b1b05b",
+      "bytes": 6181,
+      "git_blob_sha": "691ace43894892c7507e142a184b64fead20d53a",
+      "remote_verified": true,
+      "local_render_verified": true
+    },
+    {
+      "diagram_id": "MS-095-D05-editorial-v1",
+      "staging_path": "military-service-act/parallel/results/C/MS-095/C-20261130T1850Z-preflight21/MS-095-D05-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-095/diagrams/MS-095-D05-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "e2bd31215a114b01115304ec137f9e2edd414fc1445b539f712fc26dcfe83c6f",
+      "bytes": 52518,
+      "expected_git_blob_sha": "3573588ec1820481a0f03e1d7cfeb744da8c0785",
+      "remote_verified": false,
+      "local_render_verified": true
+    }
+  ],
+  "editorial_fragment": [
+    {
+      "id": "MS-095-D05-editorial-v1",
+      "lecture_id": "MS-095",
+      "title": "퇴교 전 교육기간 산입",
+      "subtitle": "복무기간 포함의 기준과 예외",
+      "layout": "compare",
+      "source_keys": [
+        "병역법|본법|59"
+      ],
+      "sections": [
+        {
+          "heading": "교육기간 포함",
+          "items": [
+            {
+              "label": "현역병 복귀·전환",
+              "text": "현역병·승선근무예비역\n사회복무·예술·체육요원",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "그 밖의 대상",
+              "text": "전문연구·산업기능요원\n제4항에 따라 현역병이 된 사람",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "예외",
+              "text": "법 제63조제2항에 따른\n6개월 복무기간 단축자",
+              "ref": "제80회 강의 원고"
+            }
+          ]
+        },
+        {
+          "heading": "기준·면제",
+          "items": [
+            {
+              "label": "각 군 참모총장",
+              "text": "국방부장관 승인 받아 기준 결정",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "교육기관의 장",
+              "text": "그 기준에 따라 교육기간 결정",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "기본군사훈련 · 각 군 참모총장",
+              "text": "교육기간이 기본군사훈련기간\n이상인 사람 등 면제 가능",
+              "ref": "제80회 강의 원고"
+            }
+          ]
+        }
+      ],
+      "takeaway": "현역병의 첫 계급은 국방부령으로 정함",
+      "script_line_spans": [
+        [
+          131,
+          135
+        ]
+      ],
+      "content_authority": "existing_exam80_lecture_script"
+    }
+  ],
+  "visual_qa": {
+    "status": "local_render_reviewed",
+    "contact_sheet_reviewed": true,
+    "dimensions": [
+      1600,
+      1120
+    ],
+    "local_lossless_webp": true,
+    "pixel_match": true,
+    "renderer": "Inkscape + Pillow",
+    "contact_sheet_review": "640×448 축소본 확인; 잘림·겹침·한글 줄바꿈 검토, PNG와 VP8L 디코드 픽셀 동일. 원격 WebP 미확인."
+  },
+  "ready_to_integrate": false
+}

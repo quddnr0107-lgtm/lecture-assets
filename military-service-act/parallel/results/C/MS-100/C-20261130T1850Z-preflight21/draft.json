@@ -1,0 +1,128 @@
+{
+  "schema_version": 1,
+  "worker_id": "C",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "lecture_id": "MS-100",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_63의2.txt",
+  "script_git_blob_sha": "82a1eeadb3219091efbc40dfed1eee4fb48c1257",
+  "script_sha256": "54bf8b86eaab6514a0026ad841fce41a76203f3ea9d03bab05d15a7c038f768c",
+  "base_main_commit": "22ea37c6c59067f02a4fbfab4a5195e16a854742",
+  "lease_token": "C-20261130T1850Z-preflight21-lease-v1",
+  "lease_claimed_at": "2026-11-30T18:51:12.344Z",
+  "lease_expires_at_at_seal": "2026-11-30T19:36:12.344Z",
+  "sealed_at": "2026-11-30T18:57:21.867Z",
+  "full_script_read": true,
+  "full_lecture_complete": false,
+  "coverage_evidence": {
+    "existing_diagram_ids": [
+      "MS-100-D01-editorial-v1"
+    ],
+    "notes": "21–79행: 생계유지곤란과 희생 가족, 소집 전/복무 중, 6개월로 단축 구별.",
+    "previous_draft_path": "military-service-act/parallel/results/C/MS-100/C-20261129-1948-02/bundle.json",
+    "previous_draft_git_blob_sha": "53b37867c71d6f8189e0d342dc37e3ba6b716b42",
+    "source_line_count": 105,
+    "remaining_review": "전체 강의 완결성과 원격 WebP 시각검수 별도."
+  },
+  "outcome": "corrected_and_revalidated_svg_draft_webp_transport_pending",
+  "file_changes": [
+    {
+      "diagram_id": "MS-100-D02-editorial-v1",
+      "staging_path": "military-service-act/parallel/results/C/MS-100/C-20261130T1850Z-preflight21/MS-100-D02-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-100/diagrams/MS-100-D02-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "2c534d31a6ea671aeec15be45a0f4dd56de0b209a2aaa2379203a3bb8a91ca9a",
+      "bytes": 5775,
+      "git_blob_sha": "d8c51604e9d98f6a688973b732338cfce95a3dc9",
+      "remote_verified": true,
+      "local_render_verified": true
+    },
+    {
+      "diagram_id": "MS-100-D02-editorial-v1",
+      "staging_path": "military-service-act/parallel/results/C/MS-100/C-20261130T1850Z-preflight21/MS-100-D02-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-100/diagrams/MS-100-D02-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "d854bbf7e29d6aeeae1edacc77a97852e3c97dab34b5b897b2b69248f143b695",
+      "bytes": 47666,
+      "expected_git_blob_sha": "3d2cf72856bb45b03123aada07a05ce00cff9f53",
+      "remote_verified": false,
+      "local_render_verified": true
+    }
+  ],
+  "editorial_fragment": [
+    {
+      "id": "MS-100-D02-editorial-v1",
+      "lecture_id": "MS-100",
+      "title": "가사사정의 두 갈래",
+      "subtitle": "제62조제1항제1호와 제2호",
+      "layout": "compare",
+      "source_keys": [
+        "병역법|본법|63의2"
+      ],
+      "sections": [
+        {
+          "heading": "제1호 · 생계유지곤란",
+          "items": [
+            {
+              "label": "대체역",
+              "text": "본인이 아니면 가족의 생계를\n유지할 수 없는 경우",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "본인이 원하는 경우",
+              "text": "소집 전 → 소집 면제 가능\n복무 중 → 소집 해제 가능",
+              "ref": "제80회 강의 원고"
+            }
+          ]
+        },
+        {
+          "heading": "제2호 · 가족의 희생",
+          "items": [
+            {
+              "label": "가족 범위",
+              "text": "부모·배우자·형제자매",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "해당 사정",
+              "text": "전사·순직 또는\n전상·공상으로 장애",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "대체복무요원",
+              "text": "원하면 복무기간을 6개월로 단축\n복무기간을 마치면 소집 해제",
+              "ref": "제80회 강의 원고"
+            }
+          ]
+        }
+      ],
+      "takeaway": "6개월만큼이 아니라 6개월로 단축",
+      "script_line_spans": [
+        [
+          21,
+          47
+        ],
+        [
+          51,
+          79
+        ]
+      ],
+      "content_authority": "existing_exam80_lecture_script"
+    }
+  ],
+  "visual_qa": {
+    "status": "local_render_reviewed",
+    "contact_sheet_reviewed": true,
+    "dimensions": [
+      1600,
+      1120
+    ],
+    "local_lossless_webp": true,
+    "pixel_match": true,
+    "renderer": "Inkscape + Pillow",
+    "contact_sheet_review": "640×448 축소본 확인; 잘림·겹침·한글 줄바꿈 검토, PNG와 VP8L 디코드 픽셀 동일. 원격 WebP 미확인."
+  },
+  "ready_to_integrate": false
+}
