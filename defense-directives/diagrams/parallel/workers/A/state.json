@@ -2,14 +2,12 @@
   "schema_version": 1,
   "generation": "dr-exam80-parallel-20261129-v1",
   "worker_key": "A",
-  "state": "claimed",
-  "owner_run_id": "dr-a-20261130-1328-07",
-  "claimed_at": "2026-11-30T04:28:52Z",
-  "heartbeat_at": "2026-11-30T04:28:52Z",
-  "lease_expires_at": "2026-11-30T06:28:52Z",
-  "current_lesson_ids": [
-    "DR-059"
-  ],
+  "state": "idle",
+  "owner_run_id": null,
+  "claimed_at": null,
+  "heartbeat_at": "2026-11-30T04:29:50Z",
+  "lease_expires_at": null,
+  "current_lesson_ids": [],
   "pending_batches": [
     {
       "batch_id": "dr-a-20261129-1825-01",
@@ -32,21 +30,19 @@
           "blob_sha": "55b2235f0be3decf1c4ca3b7c6a285e822f106ff"
         }
       ],
-      "status": "partially_accepted_followup_submitted",
+      "status": "completed",
       "new_diagrams": 5,
       "modified_diagrams": 3,
       "render_status": "canonical_rendered",
-      "visual_qa": "targeted_checked_followup_required",
-      "coordinator_receipt_status": "targeted_qa_checked_followups_pending",
-      "coordinator_receipt_blob_sha": "be9ec9a10ae0d5e4515e4b0bbd23dd7bd346faa2",
+      "visual_qa": "completed",
+      "coordinator_receipt_status": "completed",
+      "coordinator_receipt_blob_sha": "c658eb9b30c82b36a9c34a00a8e9a2d80767e55c",
       "coordinator_receipt_path": "defense-directives/diagrams/parallel/receipts/A/dr-a-20261129-1825-01.json",
       "coordinator_lesson_results": [
         {
           "lesson_id": "DR-059",
-          "final_qa": "targeted_checked_followup_required",
-          "held": [
-            "DR-059-D02"
-          ]
+          "final_qa": "completed",
+          "held": []
         },
         {
           "lesson_id": "DR-073",
@@ -84,7 +80,19 @@
       "local_preview_checked": 4,
       "coordinator_receipt_status": "completed",
       "coordinator_receipt_blob_sha": "912e10504de38c9da0ae332e1acc5b312db5069a",
-      "coordinator_receipt_path": "defense-directives/diagrams/parallel/receipts/A/dr-a-20261129-1930-02.json"
+      "coordinator_receipt_path": "defense-directives/diagrams/parallel/receipts/A/dr-a-20261129-1930-02.json",
+      "coordinator_lesson_results": [
+        {
+          "lesson_id": "DR-019",
+          "final_qa": "completed",
+          "held": []
+        },
+        {
+          "lesson_id": "DR-035",
+          "final_qa": "completed",
+          "held": []
+        }
+      ]
     },
     {
       "batch_id": "dr-a-20261129-2126-03",
@@ -100,36 +108,43 @@
           "blob_sha": "d604fc4dbfb0ef66322ef904da25afc8ecbef89a"
         }
       ],
-      "status": "canonical_rendered_pending_final_qa",
+      "status": "completed",
       "new_diagrams": 0,
       "modified_diagrams": 1,
       "render_status": "canonical_rendered",
-      "visual_qa": "pending_canonical",
+      "visual_qa": "completed",
       "local_preview_checked": 1,
       "followup_of": "dr-a-20261129-1825-01",
-      "coordinator_receipt_status": "accepted_for_render",
-      "coordinator_receipt_blob_sha": "2c39b8f3e0dcd9b96a5241ccb759abdd085d167b",
+      "coordinator_receipt_status": "completed",
+      "coordinator_receipt_blob_sha": "5f8ccb2f9ea9a6129b7f2a1a8b74eebaff846a2a",
       "coordinator_receipt_path": "defense-directives/diagrams/parallel/receipts/A/dr-a-20261129-2126-03.json",
-      "workflow_run_id": 46340806911
+      "workflow_run_id": 46340806911,
+      "coordinator_lesson_results": [
+        {
+          "lesson_id": "DR-059",
+          "final_qa": "completed",
+          "held": []
+        }
+      ]
     }
   ],
   "last_checkpoint": {
-    "run_id": "dr-a-20261130-1222-06",
+    "run_id": "dr-a-20261130-1328-07",
     "submitted": [],
     "remaining_review": [],
-    "coordinator_qa": [
+    "coordinator_qa": [],
+    "coordinator_acceptance_pending": [],
+    "canonical_completed_since_prior": [
       "DR-059"
     ],
-    "coordinator_acceptance_pending": [],
-    "canonical_completed_since_prior": [],
-    "canonical_completed_count": 25,
+    "canonical_completed_count": 26,
     "owned_lesson_count": 26,
     "script_blobs_matched": 26,
-    "queue_blob_sha": "dcc16c6daf78916646839bbd721e35785aab8ab3",
+    "queue_blob_sha": "e326daef1d27029493441a3bc920cf7c4356c19a",
     "manifest_blob_sha": "919dc9425202a78ac631b5fe6f51d9c764144eb5",
-    "receipt_blob_sha": "2c39b8f3e0dcd9b96a5241ccb759abdd085d167b",
-    "private_source_head": "fd3b059d6f55f3e872a8bdcc118d9bc9b664ea95",
-    "note": "Read latest ownership, basis, queue, receipts, manifest and private script directory. All 26 original script blob hashes match; exam/map unchanged. Catalog differences against original basis concern version/timeline and narration metadata, not script mapping. Source delta from prior coordinator commit concerns already submitted DR-059-D02. Workflow 46340806911 succeeded, corrected names present in current SVG. No new candidate, no duplicate production, no canonical writes. Coordinator final QA status follows current receipt and queue.",
-    "coordinator_state": "claimed"
+    "receipt_blob_sha": "5f8ccb2f9ea9a6129b7f2a1a8b74eebaff846a2a",
+    "private_source_head": "0b6be6069d14a91668af597b9e5739768d907c93",
+    "note": "All three receipts match exact submitted commits/blobs and final QA. Prior 26 verified private script blobs retained by comparison of previous source head to current main; no script or mapping changes. Manifest unchanged. No candidate generated, no canonical writes, A complete; coordinator retains scheduling authority.",
+    "coordinator_state": "idle"
   }
 }
