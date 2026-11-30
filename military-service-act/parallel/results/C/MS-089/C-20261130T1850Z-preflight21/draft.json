@@ -1,0 +1,210 @@
+{
+  "schema_version": 1,
+  "worker_id": "C",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "lecture_id": "MS-089",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_53.txt",
+  "script_git_blob_sha": "de5d74caae933186123cb66c5172f1726c02daf3",
+  "script_sha256": "7d02c6ed1c6708c4019e929a7c5dca545f3c9e01930949755412a68e0b7f5513",
+  "base_main_commit": "22ea37c6c59067f02a4fbfab4a5195e16a854742",
+  "lease_token": "C-20261130T1850Z-preflight21-lease-v1",
+  "lease_claimed_at": "2026-11-30T18:51:12.344Z",
+  "lease_expires_at_at_seal": "2026-11-30T19:36:12.344Z",
+  "sealed_at": "2026-11-30T18:56:40.874Z",
+  "full_script_read": true,
+  "full_lecture_complete": false,
+  "coverage_evidence": {
+    "existing_diagram_ids": [
+      "MS-089-D01-editorial-v1"
+    ],
+    "notes": "19–140행: 대상별 제외 범위 분리, 실제 소집 및 점검 준용.",
+    "previous_draft_path": "military-service-act/parallel/results/C/MS-089/C-20261129-1948-02/bundle.json",
+    "previous_draft_git_blob_sha": "bf1f483125a1f658f3a10da9a23310104aaed42a",
+    "source_line_count": 162,
+    "remaining_review": "전체 강의 완결성과 원격 WebP 시각검수 별도."
+  },
+  "outcome": "corrected_and_revalidated_svg_draft_webp_transport_pending",
+  "file_changes": [
+    {
+      "diagram_id": "MS-089-D02-editorial-v1",
+      "staging_path": "military-service-act/parallel/results/C/MS-089/C-20261130T1850Z-preflight21/MS-089-D02-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-089/diagrams/MS-089-D02-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "30ea88de4853b5a45e7e635327e142d002c60d102d226b5827f973d1d6461568",
+      "bytes": 5522,
+      "git_blob_sha": "5ad069d13c04ead3c7a7af46f97dffa680380192",
+      "remote_verified": true,
+      "local_render_verified": true
+    },
+    {
+      "diagram_id": "MS-089-D02-editorial-v1",
+      "staging_path": "military-service-act/parallel/results/C/MS-089/C-20261130T1850Z-preflight21/MS-089-D02-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-089/diagrams/MS-089-D02-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "990fb8b5469ea4c2810071941ecb408258ce601d9aa1c60cb7b9303c08e27e94",
+      "bytes": 43822,
+      "expected_git_blob_sha": "7266e393db2a01d71e8fc53cf9ea4ade068d7225",
+      "remote_verified": false,
+      "local_render_verified": true
+    },
+    {
+      "diagram_id": "MS-089-D03-editorial-v1",
+      "staging_path": "military-service-act/parallel/results/C/MS-089/C-20261130T1850Z-preflight21/MS-089-D03-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-089/diagrams/MS-089-D03-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "b2cb5bf4d8a16ee93113aab337a6f673cf9c070529445ced3a67ec4ea3181e2a",
+      "bytes": 5433,
+      "git_blob_sha": "62d470db8d1caf3f2b2e747f6ebe1c94125b5a8f",
+      "remote_verified": true,
+      "local_render_verified": true
+    },
+    {
+      "diagram_id": "MS-089-D03-editorial-v1",
+      "staging_path": "military-service-act/parallel/results/C/MS-089/C-20261130T1850Z-preflight21/MS-089-D03-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-089/diagrams/MS-089-D03-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "e5d8198fbd2d273ee4d51e673e1fe404b6165a2296b89485f2c5acfdc05bb273",
+      "bytes": 49102,
+      "expected_git_blob_sha": "dfcb8ad5a604a605b8c23d588c033344e6165b5d",
+      "remote_verified": false,
+      "local_render_verified": true
+    }
+  ],
+  "editorial_fragment": [
+    {
+      "id": "MS-089-D02-editorial-v1",
+      "lecture_id": "MS-089",
+      "title": "전시근로소집의 목적과 제외",
+      "subtitle": "병력동원소집과 비교",
+      "layout": "compare",
+      "source_keys": [
+        "병역법|본법|53"
+      ],
+      "sections": [
+        {
+          "heading": "소집의 때·목적",
+          "items": [
+            {
+              "label": "공통 시점",
+              "text": "전시·사변 또는 이에 준하는\n국가비상사태",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "전시근로소집",
+              "text": "군사업무 지원",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "병력동원소집",
+              "text": "부대편성 또는 작전수요",
+              "ref": "제80회 강의 원고"
+            }
+          ]
+        },
+        {
+          "heading": "대상별 제외 요건",
+          "items": [
+            {
+              "label": "전시근로역 · 국내 면허·자격",
+              "text": "국가기술자격법 등 법령에 따른\n면허·자격 보유자 등",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "전시근로역 · 외국 기술면허·자격",
+              "text": "행정안전부장관 인정자",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "대체역 · 별도 제외",
+              "text": "대체복무요원 제외",
+              "ref": "제80회 강의 원고"
+            }
+          ]
+        }
+      ],
+      "takeaway": "",
+      "script_line_spans": [
+        [
+          19,
+          43
+        ],
+        [
+          61,
+          86
+        ]
+      ],
+      "content_authority": "existing_exam80_lecture_script"
+    },
+    {
+      "id": "MS-089-D03-editorial-v1",
+      "lecture_id": "MS-089",
+      "title": "실제 소집과 점검의 준용",
+      "subtitle": "시행령 제105조·시행규칙 제74조의2",
+      "layout": "compare",
+      "source_keys": [
+        "병역법|본법|53"
+      ],
+      "sections": [
+        {
+          "heading": "실제 전시근로소집",
+          "items": [
+            {
+              "label": "시행령 94~99조",
+              "text": "병력동원소집의 절차 준용",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "바꾸어 읽기",
+              "text": "병력동원소집 대상자\n→ 전시근로소집 대상자",
+              "ref": "제80회 강의 원고"
+            }
+          ]
+        },
+        {
+          "heading": "전시근로소집 점검",
+          "items": [
+            {
+              "label": "연간 2일 이내",
+              "text": "시행령 100~104조 준용",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "명부",
+              "text": "전시근로소집자 명부 사용",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "인도·인접과 보고",
+              "text": "규칙 제73조제3항 준용\n입영 현황서 명칭 변경",
+              "ref": "제80회 강의 원고"
+            }
+          ]
+        }
+      ],
+      "takeaway": "실제는 동원소집, 점검은 동원훈련소집 규정을 준용",
+      "script_line_spans": [
+        [
+          92,
+          140
+        ]
+      ],
+      "content_authority": "existing_exam80_lecture_script"
+    }
+  ],
+  "visual_qa": {
+    "status": "local_render_reviewed",
+    "contact_sheet_reviewed": true,
+    "dimensions": [
+      1600,
+      1120
+    ],
+    "local_lossless_webp": true,
+    "pixel_match": true,
+    "renderer": "Inkscape + Pillow",
+    "contact_sheet_review": "640×448 축소본 확인; 잘림·겹침·한글 줄바꿈 검토, PNG와 VP8L 디코드 픽셀 동일. 원격 WebP 미확인."
+  },
+  "ready_to_integrate": false
+}
