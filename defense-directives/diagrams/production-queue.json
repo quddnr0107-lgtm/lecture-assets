@@ -66,19 +66,7 @@
     ]
   },
   "state": {
-    "active_run": {
-      "id": "dr-20261130-1544-c-render",
-      "status": "running",
-      "started_at": "2026-11-30T06:43:56.019Z",
-      "lease_expires_at": "2026-11-30T17:29:00+09:00",
-      "lesson_ids": [
-        "DR-038"
-      ],
-      "diagram_ids": [
-        "DR-038-D04"
-      ],
-      "worker_slots_used": 0
-    },
+    "active_run": null,
     "last_successful_run": {
       "id": "dr-20261130-1539-b-finalqa",
       "status": "visual_checkpoint_completed",
@@ -117,7 +105,7 @@
       "visual_review": "3 rendered PNGs visually checked: no clipping or overlap"
     },
     "production_jobs_queued": 0,
-    "production_jobs_qa": 0,
+    "production_jobs_qa": 1,
     "production_jobs_completed": 277,
     "production_jobs_running": 1,
     "full_audit": {
@@ -20441,10 +20429,30 @@
           ]
         }
       ],
-      "status": "running",
-      "claimed_by": "dr-20261130-1544-c-render",
-      "claimed_at": "2026-11-30T06:43:56.019Z",
-      "lease_expires_at": "2026-11-30T17:29:00+09:00"
+      "status": "qa",
+      "claimed_by": null,
+      "claimed_at": null,
+      "lease_expires_at": null,
+      "outputs": [
+        {
+          "path": "defense-directives/lesson-038/diagrams/DR-038-D04-editorial-v1.svg",
+          "bytes": 6426,
+          "sha256": "2f122acb6fd8576d9abced050c46933b4a36c6bc4bfb4ad26c120992356e94a8"
+        },
+        {
+          "path": "defense-directives/lesson-038/diagrams/DR-038-D04-editorial-v1.png",
+          "bytes": 155636,
+          "sha256": "0c707ceecca92e23103f6f65fd2671fb52a21a2187ac070e6e3dfc884bd4f4b6"
+        },
+        {
+          "path": "defense-directives/lesson-038/diagrams/DR-038-D04-editorial-v1.webp",
+          "bytes": 48384,
+          "sha256": "61863f123d50f6e5a223b132f21dc86c1f38a979d63cda667f9121c16b67c87d"
+        }
+      ],
+      "layout_errors": [],
+      "png_webp_pixel_equal": true,
+      "visual_review": "pending"
     }
   ],
   "runs": [
@@ -22494,6 +22502,16 @@
       "review_record": "defense-directives/diagrams/reviews/dr-20261130-1539-b-finalqa.json",
       "worker_slots_used": 0,
       "role_execution_max_concurrency": 1
+    },
+    {
+      "id": "dr-20261130-1544-c-render",
+      "status": "rendered_pending_visual_qa",
+      "new_diagrams": 0,
+      "revised_diagrams": 1,
+      "completed_reviews": 0,
+      "diagram_ids": [
+        "DR-038-D04"
+      ]
     }
   ],
   "exam": {
