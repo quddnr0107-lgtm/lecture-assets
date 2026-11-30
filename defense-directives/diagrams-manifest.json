@@ -17,7 +17,7 @@
   "coverage": {
     "expected_lessons": 78,
     "included_lessons": 78,
-    "diagrams": 291,
+    "diagrams": 293,
     "missing_lessons": []
   },
   "law_versions": [
@@ -812,10 +812,12 @@
     {
       "id": "DR-061",
       "title": "예비군 교육훈련 훈령 제17조, 훈련관리",
-      "diagram_count": 2,
+      "diagram_count": 4,
       "diagram_ids": [
         "DR-061-D01",
-        "DR-061-D02"
+        "DR-061-D02",
+        "DR-061-D03",
+        "DR-061-D04"
       ],
       "path": "defense-directives/lesson-061/diagrams/",
       "script_ref": "DR-061"
@@ -11289,28 +11291,44 @@
       "source_url": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000286712#J17-0:0",
       "source_version": "국방부훈령 제3216호",
       "effective_date": "2026-10-14",
-      "note": "",
+      "note": "평가·분석은 각 부대 지휘관, 연간 실시결과 보고는 각 군 참모총장.",
       "width": 1600,
       "height": 1120,
       "body_font_size": 36,
       "files": {
         "svg": {
           "path": "defense-directives/lesson-061/diagrams/DR-061-D01-editorial-v1.svg",
-          "bytes": 5630,
-          "sha256": "f982609cdbbeed9a271d68a4f2cc4f3fdca33f4524941744d4830dd4b5664ff1"
+          "bytes": 6185,
+          "sha256": "dfe3f2a3116fba0ca87ef976de38ab47d4d81df762909fbb21a2dee000a1d76d"
         },
         "png": {
           "path": "defense-directives/lesson-061/diagrams/DR-061-D01-editorial-v1.png",
-          "bytes": 126069,
-          "sha256": "6a29cd9453c5d08ef1b4251c462d6cdf1c6263aab480fce147300ed5acba6355"
+          "bytes": 145386,
+          "sha256": "99e932c9237aba1abd8c14ab81143e6614ead06f3a5a16be342ad5ecd63feb90"
         },
         "webp": {
           "path": "defense-directives/lesson-061/diagrams/DR-061-D01-editorial-v1.webp",
-          "bytes": 38864,
-          "sha256": "dc62147212648382879f8bb9f91c33e4502df5886f3ca2b99bbfc270944e2679"
+          "bytes": 43120,
+          "sha256": "6efd226aa1c454f5989ac52763829ce802fbbf1b21a9c9a54ab655e8c43c087f"
         }
       },
-      "script_ref": "DR-061"
+      "script_ref": "DR-061",
+      "script_evidence": {
+        "source_git_blob": "74766f884a7bf034fa21a61e312f65ab3f297d95",
+        "source_sha256": "b9f11187f63ebc620de1b7db05a6d27f0029825a24039b5ed5c79f0e4ab0705b",
+        "lines": [
+          15,
+          17,
+          49,
+          87,
+          89,
+          93,
+          95,
+          99,
+          133,
+          140
+        ]
+      }
     },
     {
       "id": "DR-061-D02",
@@ -11327,28 +11345,149 @@
       "source_url": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000286712#J17-0:0",
       "source_version": "국방부훈령 제3216호",
       "effective_date": "2026-10-14",
-      "note": "연간 계획·결과: 각 군 참모총장. 운영계획 변경: 각 군 참모총장·국직부대장.",
+      "note": "계획과 변경은 국방부장관 승인. 연간 실시결과는 보고.",
       "width": 1600,
       "height": 1120,
       "body_font_size": 36,
       "files": {
         "svg": {
           "path": "defense-directives/lesson-061/diagrams/DR-061-D02-editorial-v1.svg",
-          "bytes": 5872,
-          "sha256": "4b58193d0ce9002494f3864dd114de2358b080b8a3997d17190a11418f45769a"
+          "bytes": 6602,
+          "sha256": "4ab5ca263f5d9ce78d5ec71784b18ee81567171831ae98b3e15757f7dde7fa41"
         },
         "png": {
           "path": "defense-directives/lesson-061/diagrams/DR-061-D02-editorial-v1.png",
-          "bytes": 167818,
-          "sha256": "b66c9137eb3e28f59e5b92e51d7c378d6876a256c8bd69a136a6ae27e8a9b0bd"
+          "bytes": 206009,
+          "sha256": "f4ac6aeff76af3ac0b83d5e68afe92aa46af24690a27b0224c84949437f46358"
         },
         "webp": {
           "path": "defense-directives/lesson-061/diagrams/DR-061-D02-editorial-v1.webp",
-          "bytes": 51118,
-          "sha256": "cd7132b20c3e81582a8abc72dcd98954a0b3f4a2840800dc9d243f4c6e488f47"
+          "bytes": 63184,
+          "sha256": "e986598f164b5aef5e86245a8a735f4c3f681ad831d9c924d03899654177bbec"
         }
       },
-      "script_ref": "DR-061"
+      "script_ref": "DR-061",
+      "script_evidence": {
+        "source_git_blob": "74766f884a7bf034fa21a61e312f65ab3f297d95",
+        "source_sha256": "b9f11187f63ebc620de1b7db05a6d27f0029825a24039b5ed5c79f0e4ab0705b",
+        "lines": [
+          29,
+          33,
+          35,
+          45,
+          77,
+          81,
+          103,
+          111,
+          117,
+          121,
+          122,
+          123,
+          124
+        ]
+      }
+    },
+    {
+      "id": "DR-061-D03",
+      "lecture_id": "DR-061",
+      "lesson_number": 61,
+      "title": "훈령 하달·훈련준비",
+      "article": "교육훈련 훈령 제17조",
+      "article_key": "2-17",
+      "source_clauses": [
+        "제2항제1호",
+        "제3항"
+      ],
+      "source_url": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000286712#J17-0:0",
+      "source_version": "국방부훈령 제3216호",
+      "effective_date": "2026-10-14",
+      "note": "훈령 하달 주체와 훈련준비 주체를 바꾸지 않는다.",
+      "width": 1600,
+      "height": 1120,
+      "body_font_size": 36,
+      "files": {
+        "svg": {
+          "path": "defense-directives/lesson-061/diagrams/DR-061-D03-editorial-v1.svg",
+          "bytes": 6034,
+          "sha256": "e0858903edbd28afa706ea87db902f35bbba72b5f47299a0aea1a8c4cda416b1"
+        },
+        "png": {
+          "path": "defense-directives/lesson-061/diagrams/DR-061-D03-editorial-v1.png",
+          "bytes": 144507,
+          "sha256": "bc70b3dfcc6be606fa6fe755816f636edee983a06d6048aae3b9b03129ae4dcb"
+        },
+        "webp": {
+          "path": "defense-directives/lesson-061/diagrams/DR-061-D03-editorial-v1.webp",
+          "bytes": 44774,
+          "sha256": "078f0316432b7df08516f6a4957c440cc941c4056d323c5b0d6baf8a53949a46"
+        }
+      },
+      "script_ref": "DR-061",
+      "script_evidence": {
+        "source_git_blob": "74766f884a7bf034fa21a61e312f65ab3f297d95",
+        "source_sha256": "b9f11187f63ebc620de1b7db05a6d27f0029825a24039b5ed5c79f0e4ab0705b",
+        "lines": [
+          23,
+          25,
+          49,
+          51,
+          53,
+          55,
+          134,
+          137
+        ]
+      }
+    },
+    {
+      "id": "DR-061-D04",
+      "lecture_id": "DR-061",
+      "lesson_number": 61,
+      "title": "학급편성과 실습훈련",
+      "article": "교육훈련 훈령 제17조",
+      "article_key": "2-17",
+      "source_clauses": [
+        "제4항제1호",
+        "제4항제2호"
+      ],
+      "source_url": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000286712#J17-0:0",
+      "source_version": "국방부훈령 제3216호",
+      "effective_date": "2026-10-14",
+      "note": "자원과다와 자원부족을 구별한다.",
+      "width": 1600,
+      "height": 1120,
+      "body_font_size": 36,
+      "files": {
+        "svg": {
+          "path": "defense-directives/lesson-061/diagrams/DR-061-D04-editorial-v1.svg",
+          "bytes": 6275,
+          "sha256": "bc210f427b05ba2870c584d72e8eb47630ae7a94ac28190928d2f91fd5704769"
+        },
+        "png": {
+          "path": "defense-directives/lesson-061/diagrams/DR-061-D04-editorial-v1.png",
+          "bytes": 168795,
+          "sha256": "46d8ee2fb75c3c4a0b26a7230168b634981fcc62cd80d66e701f08bd648cf61a"
+        },
+        "webp": {
+          "path": "defense-directives/lesson-061/diagrams/DR-061-D04-editorial-v1.webp",
+          "bytes": 50704,
+          "sha256": "5dbfef8d90d18c56408d3291d60bda270d5a941d772159b88d882204ffbf924c"
+        }
+      },
+      "script_ref": "DR-061",
+      "script_evidence": {
+        "source_git_blob": "74766f884a7bf034fa21a61e312f65ab3f297d95",
+        "source_sha256": "b9f11187f63ebc620de1b7db05a6d27f0029825a24039b5ed5c79f0e4ab0705b",
+        "lines": [
+          61,
+          63,
+          65,
+          69,
+          71,
+          73,
+          138,
+          139
+        ]
+      }
     },
     {
       "id": "DR-062-D01",

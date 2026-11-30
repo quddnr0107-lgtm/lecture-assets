@@ -14752,42 +14752,47 @@
       "lessonId": "DR-061",
       "articleKey": "2-17",
       "title": "훈련관리의 순환",
-      "subtitle": "평가결과를 다음 훈련계획에 구체적으로 반영한다.",
-      "layout": "split",
+      "subtitle": "제1항·제5항제1호: 네 단계와 평가결과 환류",
+      "layout": "equal",
       "left": {
-        "title": "관리 4단계",
-        "subtitle": "제1항",
+        "title": "관리 절차",
+        "subtitle": "계획 → 준비 → 실시 → 평가",
         "items": [
           {
-            "label": "계획",
-            "text": "훈련목표와 시행계획 수립",
-            "bold": false
-          },
-          {
-            "label": "준비",
-            "text": "훈련 개시 전 준비 완료",
-            "bold": false
+            "label": "계획·준비",
+            "text": "계획 수립 및 훈련개시 전 준비",
+            "bold": true
           },
           {
             "label": "실시·평가",
-            "text": "훈련 실시 후 내용·방법·성과 평가",
-            "bold": false
+            "text": "훈련 실시 및 평가",
+            "bold": true
+          },
+          {
+            "label": "환류",
+            "text": "평가결과를 차후 훈련계획에 구체적으로 반영",
+            "bold": true
           }
         ]
       },
       "right": {
-        "title": "평가의 환류",
-        "subtitle": "제1항·제5항",
+        "title": "평가·분석",
+        "subtitle": "각 부대 지휘관",
         "items": [
           {
-            "label": "평가 방식",
-            "text": "각 부대 지휘관이 정기 또는 수시 평가·분석",
-            "bold": false
+            "label": "목적",
+            "text": "기본정책·훈련지침 수립에 필요한 자료수집 및 성과측정",
+            "bold": true
           },
           {
-            "label": "다음 계획",
-            "text": "평가결과를 차후 훈련계획에 구체적으로 반영",
-            "bold": false
+            "label": "대상",
+            "text": "훈련 내용·방법·성과 등",
+            "bold": true
+          },
+          {
+            "label": "시기",
+            "text": "정기 또는 수시",
+            "bold": true
           }
         ]
       },
@@ -14797,61 +14802,64 @@
         "제3항",
         "제5항제1호"
       ],
-      "note": "",
-      "evidence": [
-        {
-          "claim": "① 예비군훈련의 관리절차",
-          "quote": "제17조 (훈련관리) ① 예비군훈련의 관리절차는 계획, 준비, 실시 및 평가가 포함되며, 평가결과는 구체적으로 차후 훈련계획에 반영되어야 한다."
-        },
-        {
-          "claim": "훈련개시 전에",
-          "quote": "③ 훈련준비를 위하여 각 군 및 국방부 직할부대는 훈련개시 전에 예비군훈련 계획 수립 등 모든 훈련준비를 완료하여야 하며, 훈련 준비세미나 등을 통하여 훈련내용과 방법을 제시하고 훈련 담당 부대의 교육준비에 필요한 지침을 제공한다."
-        },
-        {
-          "claim": "정기 또는 수시로",
-          "quote": "1. 예비군훈련에 관한 기본정책 및 훈련지침 수립에 필요한 자료수집과 성과측정을 위하여 각 부대 지휘관은 예비군훈련 내용, 방법 및 성과 등에 관하여 정기 또는 수시로 평가ㆍ분석 한다."
-        }
-      ],
+      "note": "평가·분석은 각 부대 지휘관, 연간 실시결과 보고는 각 군 참모총장.",
+      "evidence": [],
       "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000286712#J17-0:0",
       "sourceVersion": "국방부훈령 제3216호",
       "effectiveDate": "2026-10-14",
-      "scriptRef": "DR-061"
+      "scriptRef": "DR-061",
+      "scriptEvidence": {
+        "source_git_blob": "74766f884a7bf034fa21a61e312f65ab3f297d95",
+        "source_sha256": "b9f11187f63ebc620de1b7db05a6d27f0029825a24039b5ed5c79f0e4ab0705b",
+        "lines": [
+          15,
+          17,
+          49,
+          87,
+          89,
+          93,
+          95,
+          99,
+          133,
+          140
+        ]
+      }
     },
     {
       "lessonId": "DR-061",
       "articleKey": "2-17",
       "title": "계획·변경·결과의 제출 기한",
-      "subtitle": "동원훈련 운영계획과 연간 예비군 교육훈련계획의 날짜를 비교한다.",
-      "layout": "split",
+      "subtitle": "제2항제2호·제4항제3호·제5항제2호: 날짜와 근거 법령",
+      "layout": "equal",
       "left": {
         "title": "다음 해의 계획",
-        "subtitle": "제2항제2호",
+        "subtitle": "각 군 참모총장",
         "items": [
           {
-            "label": "10월 31일까지",
-            "text": "병력동원훈련 운영계획서를 국방부장관에게 제출·승인",
-            "bold": false
+            "label": "매년 10월 31일까지",
+            "text": "병력동원훈련 운영계획서 제출·승인\n병역법 시행령 제100조제1항",
+            "bold": true
           },
           {
-            "label": "12월 31일까지",
-            "text": "교육훈련계획·대상인원 국방부장관 승인 후 하달",
-            "bold": false
+            "label": "매년 12월 31일까지",
+            "text": "교육훈련계획·대상인원 승인 후 작전사·수임군부대 하달\n예비군법 시행규칙 제16조",
+            "bold": true
           }
         ]
       },
       "right": {
         "title": "변경·결과",
-        "subtitle": "제4항·제5항",
+        "subtitle": "승인과 보고의 구별",
         "items": [
           {
-            "label": "훈련 60일 전까지",
-            "text": "승인된 운영계획 변경계획서 제출·승인",
-            "bold": false
+            "label": "동원훈련 60일 전까지",
+            "text": "각 군 참모총장·국방부 직할부대장: 변경계획서 제출·승인\n병역법 시행령 제100조제1항",
+            "bold": true
           },
           {
             "label": "매년 12월 31일까지",
-            "text": "연간 교육훈련 실시결과를 국방부장관에게 보고",
-            "bold": false
+            "text": "각 군 참모총장: 연간 실시결과 국방부장관 보고\n예비군법 시행규칙 제16조제2항",
+            "bold": true
           }
         ]
       },
@@ -14861,25 +14869,179 @@
         "제4항제3호",
         "제5항제2호"
       ],
-      "note": "연간 계획·결과: 각 군 참모총장. 운영계획 변경: 각 군 참모총장·국직부대장.",
-      "evidence": [
-        {
-          "claim": "매년 10월 31일까지",
-          "quote": "2. 각 군 참모총장은「예비군법 시행규칙」제16조의 규정에 따라 다음 해의 예비군 교육훈련계획과 예비군 교육훈련 대상 인원을 매년 12월 31일까지 국방부 장관의 승인을 얻어 작전사 및 수임군 부대에 하달하며,「병역법 시행령」제100조 제1항의 규정에 따라 매년 10월 31일까지 다음해의 병력동원훈련 운영 계획서를 국방부 장관에게 제출하여 승인을 받아야 한다."
-        },
-        {
-          "claim": "동원훈련 60일 전까지",
-          "quote": "3. 각 군 참모총장 및 국방부 직할부대장은 국방부장관이 승인한 병력동원훈련 운영계획을 변경하고자 할 때에는「병역법 시행령」제100조 제1항의 규정에 따라 동원훈련 60일 전까지 변경계획서를 제출하여 승인을 얻어야 한다."
-        },
-        {
-          "claim": "연간 예비군교육훈련 실시결과",
-          "quote": "2. 각 군 참모총장은「예비군법 시행규칙」제16조 제2항의 규정에 따라 연간 예비군교육훈련 실시결과를 매년 12월 31일까지 국방부장관에게 보고하여야 한다."
-        }
-      ],
+      "note": "계획과 변경은 국방부장관 승인. 연간 실시결과는 보고.",
+      "evidence": [],
       "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000286712#J17-0:0",
       "sourceVersion": "국방부훈령 제3216호",
       "effectiveDate": "2026-10-14",
-      "scriptRef": "DR-061"
+      "scriptRef": "DR-061",
+      "scriptEvidence": {
+        "source_git_blob": "74766f884a7bf034fa21a61e312f65ab3f297d95",
+        "source_sha256": "b9f11187f63ebc620de1b7db05a6d27f0029825a24039b5ed5c79f0e4ab0705b",
+        "lines": [
+          29,
+          33,
+          35,
+          45,
+          77,
+          81,
+          103,
+          111,
+          117,
+          121,
+          122,
+          123,
+          124
+        ]
+      }
+    },
+    {
+      "lessonId": "DR-061",
+      "articleKey": "2-17",
+      "title": "훈령 하달·훈련준비",
+      "subtitle": "제2항제1호·제3항: 정책과 현장 준비의 주체 구별",
+      "layout": "equal",
+      "left": {
+        "title": "정책·훈령",
+        "subtitle": "국방부장관",
+        "items": [
+          {
+            "label": "목적",
+            "text": "국방정책 목적 달성",
+            "bold": true
+          },
+          {
+            "label": "조치",
+            "text": "예비군훈련 정책 구체화",
+            "bold": true
+          },
+          {
+            "label": "하달",
+            "text": "모든 훈련 활동에 시행·적용되도록 교육훈련 훈령 하달",
+            "bold": true
+          }
+        ]
+      },
+      "right": {
+        "title": "훈련준비",
+        "subtitle": "각 군 및 국방부 직할부대",
+        "items": [
+          {
+            "label": "기한",
+            "text": "훈련개시 전 모든 훈련준비 완료",
+            "bold": true
+          },
+          {
+            "label": "준비세미나 등",
+            "text": "훈련내용과 방법 제시",
+            "bold": true
+          },
+          {
+            "label": "지침 제공",
+            "text": "훈련담당부대의 교육준비에 필요한 지침",
+            "bold": true
+          }
+        ]
+      },
+      "sourceArticle": "교육훈련 훈령 제17조",
+      "sourceClauses": [
+        "제2항제1호",
+        "제3항"
+      ],
+      "note": "훈령 하달 주체와 훈련준비 주체를 바꾸지 않는다.",
+      "evidence": [],
+      "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000286712#J17-0:0",
+      "sourceVersion": "국방부훈령 제3216호",
+      "effectiveDate": "2026-10-14",
+      "scriptRef": "DR-061",
+      "scriptEvidence": {
+        "source_git_blob": "74766f884a7bf034fa21a61e312f65ab3f297d95",
+        "source_sha256": "b9f11187f63ebc620de1b7db05a6d27f0029825a24039b5ed5c79f0e4ab0705b",
+        "lines": [
+          23,
+          25,
+          49,
+          51,
+          53,
+          55,
+          134,
+          137
+        ]
+      }
+    },
+    {
+      "lessonId": "DR-061",
+      "articleKey": "2-17",
+      "title": "학급편성과 실습훈련",
+      "subtitle": "제4항제1·2호: 훈련 실시의 원칙·조정 조건",
+      "layout": "equal",
+      "left": {
+        "title": "학급편성·입소 통제",
+        "subtitle": "각 군(해병대사령부) 및 국방부 직할부대",
+        "items": [
+          {
+            "label": "학급편성",
+            "text": "훈련담당부대의 훈련장 여건 고려",
+            "bold": true
+          },
+          {
+            "label": "일일 입소인원",
+            "text": "수용능력과 순환식 훈련 가능 여부 고려",
+            "bold": true
+          },
+          {
+            "label": "인접훈련장 조정",
+            "text": "자원과다로 훈련 제한 시 수임군부대장 판단 하 가능",
+            "bold": true
+          }
+        ]
+      },
+      "right": {
+        "title": "훈련 실시",
+        "subtitle": "성과달성 보장",
+        "items": [
+          {
+            "label": "원칙",
+            "text": "전 인원 동시 실습위주",
+            "bold": true
+          },
+          {
+            "label": "교보재 활용",
+            "text": "과학화 교전훈련장비·영상모의 사격장비·서바이벌 마일즈 장비 등",
+            "bold": true
+          },
+          {
+            "label": "발전",
+            "text": "창의적인 훈련방법 발전",
+            "bold": true
+          }
+        ]
+      },
+      "sourceArticle": "교육훈련 훈령 제17조",
+      "sourceClauses": [
+        "제4항제1호",
+        "제4항제2호"
+      ],
+      "note": "자원과다와 자원부족을 구별한다.",
+      "evidence": [],
+      "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000286712#J17-0:0",
+      "sourceVersion": "국방부훈령 제3216호",
+      "effectiveDate": "2026-10-14",
+      "scriptRef": "DR-061",
+      "scriptEvidence": {
+        "source_git_blob": "74766f884a7bf034fa21a61e312f65ab3f297d95",
+        "source_sha256": "b9f11187f63ebc620de1b7db05a6d27f0029825a24039b5ed5c79f0e4ab0705b",
+        "lines": [
+          61,
+          63,
+          65,
+          69,
+          71,
+          73,
+          138,
+          139
+        ]
+      }
     },
     {
       "lessonId": "DR-062",
