@@ -1,0 +1,160 @@
+{
+  "schema_version": 1,
+  "worker_id": "A",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "lecture_id": "MS-035",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_23의3.txt",
+  "script_git_blob_sha": "337da684f459c47bb4401ab68406a6d654c9e9bd",
+  "base_main_commit": "eadbc94fb89489affb5bb08a285dfffb6bf9cb52",
+  "lease_token": "A-20261130T064151090Z-integrator-lease",
+  "lease_claimed_at": "2026-11-30T06:41:51.090Z",
+  "checkpoint_at": "2026-11-30T06:46:40.936Z",
+  "full_script_read": true,
+  "source_line_count": 141,
+  "coverage_evidence": [
+    {
+      "lines": [
+        15,
+        49
+      ],
+      "existing": [
+        "MS-035-D01-editorial-v1",
+        "MS-035-D02-editorial-v1"
+      ],
+      "topic": "14일·통보 주체·관할"
+    },
+    {
+      "lines": [
+        49,
+        81
+      ],
+      "existing": [
+        "MS-035-D01-editorial-v1",
+        "MS-035-D02-editorial-v1"
+      ],
+      "topic": "본법 7가지 사유와 3년·5년·30세"
+    },
+    {
+      "lines": [
+        83,
+        99
+      ],
+      "existing": [
+        "MS-035-D03-editorial-v1",
+        "MS-035-D04-editorial-v1"
+      ],
+      "topic": "시행령 추가 6가지"
+    },
+    {
+      "lines": [
+        101,
+        121
+      ],
+      "new": [
+        "MS-035-D05-editorial-v1"
+      ],
+      "topic": "7일 보고 대상과 수신 시점, 통보·명부 서식 및 명부 정리"
+    }
+  ],
+  "outcome": "added_missing_candidate",
+  "existing_svg_blobs": [
+    {
+      "name": "MS-035-D01-editorial-v1.svg",
+      "sha": "67c52547c6599d10f5ef41109c635da21264f19d"
+    },
+    {
+      "name": "MS-035-D02-editorial-v1.svg",
+      "sha": "15daf8eb8e125864504289751ad2ed5773be4ee2"
+    },
+    {
+      "name": "MS-035-D03-editorial-v1.svg",
+      "sha": "711e428fbe041228edf97b3f32e71fd8b9302ad0"
+    },
+    {
+      "name": "MS-035-D04-editorial-v1.svg",
+      "sha": "abf46944f11b673f2f0ff0cd42db210a6aa43802"
+    }
+  ],
+  "file_changes": [
+    {
+      "staging_path": "military-service-act/parallel/results/A/MS-035/A-20261130T064151090Z-integrator/MS-035-D05-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-035/diagrams/MS-035-D05-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "3e1b3deebadbf1f5e4a39b4be7daac58ac747edc70c2fb84cb0579be987c646e",
+      "bytes": 3336,
+      "remote_git_blob_sha": "17ae288dac03e4c98bd55663cebb10d9c390842b"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/A/MS-035/A-20261130T064151090Z-integrator/MS-035-D05-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-035/diagrams/MS-035-D05-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "102e5088de7aead332a4bfa6b6c39318487fd7e677ee40842ac5608c067d5e3f",
+      "bytes": 62786,
+      "local_git_blob_sha": "6ef8d459ac2b06447ef7243086ea382ed9ebc2c6",
+      "remote_verified": false
+    }
+  ],
+  "editorial_fragment": {
+    "lecture_id": "MS-035",
+    "title": "신상변동 통보 이후 처리",
+    "subtitle": "시행령 제40조의6 제2항 · 시행규칙 제34조의5",
+    "layout": "groups",
+    "source_keys": [
+      "병역법|시행령|40의6",
+      "병역법|시행규칙|34의5"
+    ],
+    "sections": [
+      {
+        "heading": "14일 통보",
+        "items": [
+          {
+            "label": "업체장 → 관할청",
+            "text": "사유 발생일부터 14일 이내, 별지 제31호의7서식",
+            "ref": "법 제23조의3·규칙 제34조의5제1항"
+          }
+        ]
+      },
+      {
+        "heading": "7일 보고",
+        "items": [
+          {
+            "label": "관할청 → 병무청장",
+            "text": "통보받은 때부터 7일 이내, 명칭·소재지 변경, 법정 선박 미보유, 휴업·영업정지·직장폐쇄·폐업",
+            "ref": "영 제40조의6제2항"
+          }
+        ]
+      },
+      {
+        "heading": "명부 정리",
+        "items": [
+          {
+            "label": "관할청",
+            "text": "신상변동 통보를 받으면 별지 제31호의4서식 명부 정리",
+            "ref": "규칙 제34조의5제2항"
+          }
+        ]
+      }
+    ],
+    "takeaway": "보고 7일은 지정된 업체 변동에 한정; 명부 정리는 신상변동 통보 수신 시 실시."
+  },
+  "visual_qa": {
+    "canvas": [
+      1600,
+      1120
+    ],
+    "lossless_webp_local": true,
+    "decoded_pixel_match": true,
+    "visual_inspection": "실제 PNG 렌더 확인, 글자 잘림·겹침·단어 중간 줄바꿈 없음",
+    "svg_remote_verified": true,
+    "webp_remote_verified": false,
+    "existing_svg_content_checked": 4,
+    "existing_webp_byte_recheck_pending": true
+  },
+  "state": "local_render_reviewed_remote_webp_pending",
+  "ready_to_integrate": false,
+  "full_lecture_complete": false,
+  "blocker": "Container DNS failure; previous attachment reader yielded no original WebP bytes. Local exact raster not remotely transferred."
+}
