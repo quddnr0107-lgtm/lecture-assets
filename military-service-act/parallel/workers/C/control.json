@@ -6,10 +6,9 @@
   "owner_run_id": "C-20261130-1848-12",
   "lease_token": "C-20261130-1848-12-e3b749d8-0f2c-4d36-91bc",
   "claimed_at": "2026-11-30T09:48:50.200Z",
-  "heartbeat_at": "2026-11-30T09:48:50.200Z",
-  "expires_at": "2026-11-30T10:33:50.200Z",
+  "heartbeat_at": "2026-11-30T09:57:54.232Z",
+  "expires_at": "2026-11-30T10:42:54.232Z",
   "claimed_lecture_ids": [
-    "MS-103",
     "MS-104",
     "MS-124"
   ],
@@ -183,6 +182,18 @@
       "path": "military-service-act/parallel/results/C/MS-099/C-20261130-1745-11/bundle.json",
       "state": "webp_pending",
       "pages": 3
+    },
+    {
+      "lecture_id": "MS-104",
+      "path": "military-service-act/parallel/results/C/MS-104/C-20261130-1848-12/bundle.json",
+      "state": "webp_pending",
+      "pages": 2
+    },
+    {
+      "lecture_id": "MS-124",
+      "path": "military-service-act/parallel/results/C/MS-124/C-20261130-1848-12/bundle.json",
+      "state": "webp_pending",
+      "pages": 3
     }
   ],
   "raster_receipt_refs": [
@@ -248,20 +259,18 @@
     }
   ],
   "last_run_summary": {
-    "run_id": "C-20261130-1745-11",
-    "full_script_reviewed": 1,
-    "svg_new": 3,
+    "run_id": "C-20261130-1848-12",
+    "full_script_reviewed": 2,
+    "svg_new": 5,
     "svg_corrected": 0,
-    "local_rasters": 3,
+    "local_rasters": 5,
     "ready_to_integrate_new": 0,
     "main_completed": 3,
-    "pending_webp_pages": 49,
-    "approval_status": "previously authorized; no new user approval requested",
+    "pending_webp_pages": 54,
+    "approval_status": "Previously authorized; no new approval requested.",
     "handoff_to": "A",
-    "handoff_reason": "Direct GitHub DNS failed again; no binary bridge to connector. Do not seal until WebP remote hashes match.",
-    "remote_svg_verified": 3,
-    "remote_webp_verified": 0,
-    "new_draft_commit": "4b303a7ec96c3cfb51c27d624d6c1b510c1700ee",
-    "bundle_git_blob_sha": "0def8d97b05aefa1e17b74060bfc2d5fc1076fff"
+    "handoff_reason": "Direct DNS resolution still unavailable. A owns shared remote rendering workflow. Do not seal until remote WebP hash and QA verified.",
+    "remote_svg_verified": 0,
+    "remote_webp_verified": 0
   }
 }

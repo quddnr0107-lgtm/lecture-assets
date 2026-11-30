@@ -1,0 +1,209 @@
+{
+  "schema_version": 1,
+  "worker_id": "C",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "lecture_id": "MS-104",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_66.txt",
+  "script_git_blob_sha": "d1b2b75bfa5fd8dcf0c91cf3d601748bc28bdd00",
+  "base_main_commit": "7d169e105aae523a10992517620eda1fb1a9ecef",
+  "lease_token": "C-20261130-1848-12-e3b749d8-0f2c-4d36-91bc",
+  "lease_claimed_at": "2026-11-30T09:48:50.200Z",
+  "lease_expires_at_at_seal": null,
+  "sealed_at": null,
+  "full_script_read": true,
+  "coverage_evidence": {
+    "source_lines": 205,
+    "existing_reviewed": [
+      {
+        "diagram_id": "MS-104-D01-editorial-v1",
+        "git_blob_sha": "69bef03adc3831410162cbb2a24a382972b45a88",
+        "source_line_spans": [
+          [
+            19,
+            49
+          ],
+          [
+            55,
+            85
+          ]
+        ],
+        "action": "reuse",
+        "summary": "기본 편입·취소·비소급·체력 예외 유지; 간부 계급 명확화 D03"
+      },
+      {
+        "diagram_id": "MS-104-D02-editorial-v1",
+        "git_blob_sha": "121f5ac013be906dc0eb614026dd8a623cbb6b78",
+        "source_line_spans": [
+          [
+            89,
+            105
+          ]
+        ],
+        "action": "reuse",
+        "summary": "취소일 기준 연령정년·예비역·퇴역 유지"
+      }
+    ],
+    "new": [
+      {
+        "diagram_id": "MS-104-D03-editorial-v1",
+        "source_line_spans": [
+          [
+            19,
+            37
+          ],
+          [
+            127,
+            151
+          ]
+        ],
+        "summary": "편입 계급·처분 및 위임 권한·취소 기준·효력 상실",
+        "action": "add"
+      },
+      {
+        "diagram_id": "MS-104-D04-editorial-v1",
+        "source_line_spans": [
+          [
+            109,
+            125
+          ],
+          [
+            155,
+            185
+          ]
+        ],
+        "summary": "신청서류·공동이용·통보 상대·명부·병적 정리",
+        "action": "add"
+      }
+    ],
+    "limitations": [
+      "원격 WebP 미저장. 봉인 금지."
+    ]
+  },
+  "outcome": "svg_staged_local_webp_remote_pending",
+  "file_changes": [
+    {
+      "staging_path": "military-service-act/parallel/results/C/MS-104/C-20261130-1848-12/MS-104-D03-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-104/diagrams/MS-104-D03-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "3830f0ea580ef270c2595c4f37882bc58f89e952ec94821e973e59f183f19b24",
+      "bytes": 3692,
+      "git_blob_sha": "594f8996cc2a23dbd4c7eb13fdd7974e552d9ca9"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/C/MS-104/C-20261130-1848-12/MS-104-D04-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-104/diagrams/MS-104-D04-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "8b4c08e8576a4aa32e5e09601a26913155ca120ba7cc00a51e37bd222e71932d",
+      "bytes": 3828,
+      "git_blob_sha": "012490ebdba7c9e46c500ce9c6283fa32738c6d3"
+    }
+  ],
+  "pending_raster_changes": [
+    {
+      "diagram_id": "MS-104-D03-editorial-v1",
+      "staging_path": "military-service-act/parallel/results/C/MS-104/C-20261130-1848-12/MS-104-D03-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-104/diagrams/MS-104-D03-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "2568e0ebca8cf17384667431f8f70cd5bbcf44d03f2ad27e6c19c38c1fd1a0c9",
+      "bytes": 56092,
+      "expected_git_blob_sha": "a60e6d4ac5f75267fce801b5db91e110f713c09d",
+      "remote_verified": false
+    },
+    {
+      "diagram_id": "MS-104-D04-editorial-v1",
+      "staging_path": "military-service-act/parallel/results/C/MS-104/C-20261130-1848-12/MS-104-D04-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-104/diagrams/MS-104-D04-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "d6b1defbb814463e1352d7ba3c3e5fcdd6a37a7982b7fb0b44ca81c2163ed7a8",
+      "bytes": 59934,
+      "expected_git_blob_sha": "58975eac1c71309d840f4c32bf3fa4c2a3f573f6",
+      "remote_verified": false
+    }
+  ],
+  "editorial_fragment": [
+    {
+      "diagram_id": "MS-104-D03-editorial-v1",
+      "title": "보충역 편입·취소의 권한",
+      "subtitle": "법 제66조 · 영 제140조~제141조 · 규칙 제102조",
+      "columns": [
+        [
+          "나가는 경우",
+          [
+            "현역·예비역 간부: 임용결격으로 제적·신분상실",
+            "보충역의 장교·준사관·부사관 편입",
+            "예비역: 지방병무청장 처분",
+            "해당 군 참모총장에게 명단 송부",
+            "현역: 국방부장관이 보충역 계급 부여",
+            "군 참모총장·소속 부대장에 위임 가능"
+          ]
+        ],
+        [
+          "되돌아오는 경우",
+          [
+            "취소·예비역 편입·퇴역: 국방부장관",
+            "편입 당시 대령 이하 장교·준사관·부사관",
+            "각 군 참모총장에게 위임",
+            "장성급 사건 관련자는 위임 제외",
+            "취소 요건: 현역 간부 임용 기준 적용",
+            "정년 미초과 장애인: 전역 기준 준용"
+          ]
+        ]
+      ],
+      "summary": "편입 취소일에 기존 보충역 계급 부여 처분도 효력 상실",
+      "svg_path": "military-service-act/lesson-104/diagrams/MS-104-D03-editorial-v1.svg",
+      "webp_path": "military-service-act/lesson-104/diagrams/MS-104-D03-editorial-v1.webp",
+      "local_webp_sha256": "2568e0ebca8cf17384667431f8f70cd5bbcf44d03f2ad27e6c19c38c1fd1a0c9",
+      "local_webp_bytes": 56092
+    },
+    {
+      "diagram_id": "MS-104-D04-editorial-v1",
+      "title": "편입처분 취소 신청과 통보",
+      "subtitle": "규칙 제100조·제103조·제104조 · 법 제66조 제5항",
+      "columns": [
+        [
+          "신청 단계",
+          [
+            "신청서: 별지 제121호(전자문서 가능)",
+            "국방부장관 또는 각 군 참모총장에게",
+            "편입처분 사유 증명서류",
+            "편입사유 소멸 증명서류",
+            "병원급 이상 건강진단서 1부",
+            "연령정년 미초과자만 진단서 첨부"
+          ]
+        ],
+        [
+          "결정 이후",
+          [
+            "취소: 별지 제122호 심사결과 통보서",
+            "장관 → 각 군 참모총장·병무청장·신청인",
+            "참모총장 → 장관·병무청장·신청인",
+            "불취소: 사유 명시하여 신청인에게 통지",
+            "국방부장관: 별지 제123호 명부 관리",
+            "병무청장: 통보받으면 병적 즉시 정리",
+            "퇴역처분 절차는 규칙 제95조 준용"
+          ]
+        ]
+      ],
+      "summary": "병적증명서는 공동이용 확인 / 미동의 시 첨부 · 절차 위임: 대통령령",
+      "svg_path": "military-service-act/lesson-104/diagrams/MS-104-D04-editorial-v1.svg",
+      "webp_path": "military-service-act/lesson-104/diagrams/MS-104-D04-editorial-v1.webp",
+      "local_webp_sha256": "d6b1defbb814463e1352d7ba3c3e5fcdd6a37a7982b7fb0b44ca81c2163ed7a8",
+      "local_webp_bytes": 59934
+    }
+  ],
+  "visual_qa": {
+    "status": "local_render_reviewed",
+    "size": [
+      1600,
+      1120
+    ],
+    "lossless_pixel_match": true,
+    "renderer": "Inkscape + Pillow",
+    "contact_sheet_review": "800×560 축소본 시각 검토. 잘림·겹침·단어 중간 줄바꿈 발견 없음.",
+    "remote_webp_verified": false
+  },
+  "ready_to_integrate": false
+}
