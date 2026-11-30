@@ -1,0 +1,272 @@
+{
+  "schema_version": 1,
+  "generation": "dr-exam80-parallel-20261129-v1",
+  "worker_key": "B",
+  "batch_id": "dr-b-20261130-1424-09",
+  "lesson_id": "DR-052",
+  "base_main_commit": "fb6263a4725c1da46e89ed7e711935cc3e90cb25",
+  "script_git_blob_sha": "59dae998b4bb42f2b72e76a1b1c9a5da317a691b",
+  "script_sha256": "09fa7f04a92f047298b141b2659a4bf4ebfb5260a8e6f9fffcb3606ec610763e",
+  "source_ranges": [
+    [
+      47,
+      57,
+      59,
+      61,
+      69,
+      81,
+      145,
+      147,
+      148,
+      149
+    ],
+    [
+      53,
+      85,
+      87,
+      89,
+      91,
+      150
+    ]
+  ],
+  "learning_purpose": [
+    "연차·신분별 훈련 구분",
+    "Ⅰ형 미참석자의 재부과"
+  ],
+  "style_version": "editorial-v1",
+  "deduplication_key": [
+    "DR-052|09fa7f04a92f047298b141b2659a4bf4ebfb5260a8e6f9fffcb3606ec610763e|47,57,59,61,69,81,145,147,148,149|연차·신분별 훈련 구분|editorial-v1",
+    "DR-052|09fa7f04a92f047298b141b2659a4bf4ebfb5260a8e6f9fffcb3606ec610763e|53,85,87,89,91,150|Ⅰ형 미참석자의 재부과|editorial-v1"
+  ],
+  "existing_diagram_hashes": [
+    {
+      "id": "DR-052-D01",
+      "svg_sha256": "07907e46d554b0552c247b767335ccfa43c3269a3b263ca89d7b4f1241bc9e85",
+      "png_sha256": "8f743032a9a2acbdef677bcd2d1732fed861fc50850d51e77f7f8137d8ab4510",
+      "webp_sha256": "aa808a9ae0af81f0f4e45b18b24d29e05c430d26c4a0b18bd92dadba816a7fa8",
+      "svg_git_blob": "c476494969109f32b8436d3815262357355827b5"
+    },
+    {
+      "id": "DR-052-D02",
+      "svg_sha256": "1622d58ebb0614518aa49a26347d2879ecc00b7d74946364316d73ec25e79a85",
+      "png_sha256": "4d79d13300a1f1789081791a52e18a4602c52c6e6d6dbd335c7958f67b2c8a81",
+      "webp_sha256": "26883c89272ed495b22f47848628083b0c3cddc1c89ad56396661f18cb873858",
+      "svg_git_blob": "0c0de6d53f9efcaa81c944beff2b548a28dd1c9a"
+    },
+    {
+      "id": "DR-052-D03",
+      "svg_sha256": "c69cb5341560ed6fe44cc274ef513caadf39f5a68a6626a549ca63c7963caa84",
+      "png_sha256": "77266a61f4818f9a3159f1d422cf8430b1b684a63eb073e551d87879171ab478",
+      "webp_sha256": "1942b6d40052a342bd88a46c5b5005884682262c93ca2ddf81425b07fa49c9e7",
+      "svg_git_blob": "d05a995f44bfdad9cc5bbbc170e7f828fd2cec52"
+    },
+    {
+      "id": "DR-052-D04",
+      "svg_sha256": "e6634512f36877ad90a3febd1ac9c0719cbd0dee9ea995a992ac410d41b858f5",
+      "png_sha256": "9c8d4b8db4fc573f256beaf58d7b5b016cc875935d49e4fd87e4ec7a2834d3bd",
+      "webp_sha256": "3326c415a7d594ad41be5730a5405b4292edbc7beb5337cfc7013e99d4341e38",
+      "svg_git_blob": "756795e00d328975b86759a252d343cd525cb9ad"
+    }
+  ],
+  "existing_max": 4,
+  "changes": [
+    {
+      "id": "DR-052-D04",
+      "mode": "revision",
+      "slide": {
+        "lessonId": "DR-052",
+        "articleKey": "2-8",
+        "title": "연차·신분별 훈련 구분",
+        "subtitle": "별표 3: 신규 전역자, 지역훈련, 미이수 훈련을 구분한다.",
+        "layout": "equal",
+        "left": {
+          "title": "병",
+          "subtitle": "연차별 기준",
+          "items": [
+            {
+              "label": "전역 당해 연도",
+              "text": "신규 전역자: 부과 없음",
+              "bold": true
+            },
+            {
+              "label": "5~6년차",
+              "text": "기본훈련 8시간 · 작계훈련 12시간",
+              "bold": true
+            },
+            {
+              "label": "7~8년차",
+              "text": "미이수 훈련",
+              "bold": true
+            }
+          ]
+        },
+        "right": {
+          "title": "간부",
+          "subtitle": "연차별 기준",
+          "items": [
+            {
+              "label": "전역 당해 연도",
+              "text": "신규 전역자: 부과 없음",
+              "bold": true
+            },
+            {
+              "label": "1~6년차",
+              "text": "병력동원소집 대상자: Ⅰ형 / 미대상자: Ⅱ형\n각각 28시간 · 2박 3일",
+              "bold": true
+            },
+            {
+              "label": "7년차~연령정년",
+              "text": "미이수 훈련",
+              "bold": true
+            }
+          ]
+        },
+        "sourceArticle": "교육훈련 훈령 제8조",
+        "sourceClauses": [
+          "제2항",
+          "별표 3"
+        ],
+        "note": "간부의 Ⅱ형은 예외적 숙영훈련이다.",
+        "evidence": [],
+        "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000286712#J8-0:0",
+        "sourceVersion": "국방부훈령 제3216호",
+        "effectiveDate": "2026-10-14",
+        "scriptRef": "DR-052",
+        "scriptEvidence": {
+          "source_git_blob": "59dae998b4bb42f2b72e76a1b1c9a5da317a691b",
+          "source_sha256": "09fa7f04a92f047298b141b2659a4bf4ebfb5260a8e6f9fffcb3606ec610763e",
+          "lines": [
+            47,
+            57,
+            59,
+            61,
+            69,
+            81,
+            145,
+            147,
+            148,
+            149
+          ]
+        }
+      },
+      "learning_purpose": "연차·신분별 훈련 구분",
+      "source_ranges": [
+        47,
+        57,
+        59,
+        61,
+        69,
+        81,
+        145,
+        147,
+        148,
+        149
+      ],
+      "deduplication_key": "DR-052|09fa7f04a92f047298b141b2659a4bf4ebfb5260a8e6f9fffcb3606ec610763e|47,57,59,61,69,81,145,147,148,149|연차·신분별 훈련 구분|editorial-v1",
+      "before": {
+        "text": "Ⅰ형 대상 / Ⅱ형 미대상: 각각 28시간 · 2박 3일"
+      },
+      "after": {
+        "text": "병력동원소집 대상자: Ⅰ형 / 미대상자: Ⅱ형\n각각 28시간 · 2박 3일"
+      }
+    },
+    {
+      "id": "DR-052-D05",
+      "mode": "new",
+      "slide": {
+        "lessonId": "DR-052",
+        "articleKey": "2-8",
+        "title": "Ⅰ형 미참석자의 재부과",
+        "subtitle": "별표 3 단서: 입영훈련 원칙과 일정 예외를 구분한다.",
+        "layout": "equal",
+        "left": {
+          "title": "병력동원소집 대상자",
+          "subtitle": "Ⅰ형 미참가",
+          "items": [
+            {
+              "label": "원칙",
+              "text": "제13조제2항제8호에 따른 입영훈련",
+              "bold": true
+            },
+            {
+              "label": "예외",
+              "text": "계획된 Ⅰ형 입영훈련이 없으면 각 군 지침에 따라 실시",
+              "bold": true
+            }
+          ]
+        },
+        "right": {
+          "title": "Ⅰ형 최대한 재부과",
+          "subtitle": "부대일정 가용 범위",
+          "items": [
+            {
+              "label": "대상",
+              "text": "Ⅰ형 미참석 간부",
+              "bold": true
+            },
+            {
+              "label": "적용 부대",
+              "text": "육군 동원사단·동원포병단·동원보충대대 / 공군 전 부대 / 해병대 동원지원단",
+              "bold": true
+            },
+            {
+              "label": "조건",
+              "text": "부대일정 가용 범위 내 Ⅰ형 최대한 재부과",
+              "bold": true
+            }
+          ]
+        },
+        "sourceArticle": "교육훈련 훈령 제8조",
+        "sourceClauses": [
+          "제2항",
+          "별표 3 단서"
+        ],
+        "note": "병 1~4년차 Ⅰ형 미참석자 칸: Ⅰ형 28시간·2박3일 / Ⅱ형 32시간·4일.",
+        "evidence": [],
+        "sourceUrl": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000286712#J8-0:0",
+        "sourceVersion": "국방부훈령 제3216호",
+        "effectiveDate": "2026-10-14",
+        "scriptRef": "DR-052",
+        "scriptEvidence": {
+          "source_git_blob": "59dae998b4bb42f2b72e76a1b1c9a5da317a691b",
+          "source_sha256": "09fa7f04a92f047298b141b2659a4bf4ebfb5260a8e6f9fffcb3606ec610763e",
+          "lines": [
+            53,
+            85,
+            87,
+            89,
+            91,
+            150
+          ]
+        }
+      },
+      "learning_purpose": "Ⅰ형 미참석자의 재부과",
+      "source_ranges": [
+        53,
+        85,
+        87,
+        89,
+        91,
+        150
+      ],
+      "deduplication_key": "DR-052|09fa7f04a92f047298b141b2659a4bf4ebfb5260a8e6f9fffcb3606ec610763e|53,85,87,89,91,150|Ⅰ형 미참석자의 재부과|editorial-v1",
+      "before": {
+        "text": "기존 보류 후보: 간부 및 별표 3에 열거된 부대"
+      },
+      "after": {
+        "text": "원고상 열거 부대 명시"
+      }
+    }
+  ],
+  "followup_of": "dr-b-20261129-1828-08",
+  "review_result": {
+    "scope": "기존 보류 2건만 보완. 원고 61·69행의 소집대상 구별과 89·91행의 열거 부대 반영. 기존 D01~D03 유지. 별표의 시간과 예외 대조.",
+    "source_blob_verified": true,
+    "source_sha256_basis": "verified Git blob equals pinned mapping; SHA256 from mapping",
+    "visual_review": "pending",
+    "render_status": "pending",
+    "full_review_completed": false,
+    "execution_mode": "sequential isolated worker-role fallback; independent subagent unavailable"
+  },
+  "status": "candidate_ready_render_pending"
+}
