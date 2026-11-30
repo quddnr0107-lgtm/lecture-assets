@@ -1,0 +1,371 @@
+{
+  "schema_version": 1,
+  "worker_id": "D",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "lecture_id": "MS-138",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_82의3.txt",
+  "script_git_blob_sha": "3db3a898f975614f4057a3ce51eb05a16160cde0",
+  "script_sha256": "396c66a32d8e97bb9f4a91e167caf4027e57eb87f648de736571d93aa6d5aa38",
+  "base_main_commit": "59a27201254c007b061e12e802c5e3fd2839206f",
+  "lease_token": "D-20261130T2250Z-seal23-lease-a9c709524c4b",
+  "lease_claimed_at": "2026-11-30T22:51:01.323Z",
+  "lease_expires_at_at_seal": "2026-11-30T23:41:28.015Z",
+  "sealed_at": "2026-11-30T22:57:08.040Z",
+  "full_script_read": true,
+  "script_line_count": 207,
+  "coverage_evidence": {
+    "source_checkpoint_coverage": [
+      {
+        "existing": "MS-138-D01-editorial-v1",
+        "source_line_spans": [
+          [
+            19,
+            51
+          ],
+          [
+            79,
+            109
+          ]
+        ],
+        "finding": "기존 기본요건 보존. 주체·근거법 및 선정/제외 5가지 기준 보완."
+      },
+      {
+        "existing": "MS-138-D02-editorial-v1",
+        "source_line_spans": [
+          [
+            147,
+            159
+          ]
+        ],
+        "finding": "신청·심의·14일 통지 보존. 자료 요청 및 위임 추가."
+      },
+      {
+        "existing": "MS-138-D03-editorial-v1",
+        "source_line_spans": [
+          [
+            161,
+            179
+          ]
+        ],
+        "finding": "구성·임기·정족수·존속 보존. 심의 범위·간사·운영 추가."
+      }
+    ],
+    "existing_review": "기존 선정·신청·통지 기준과 신규 선정/제외·심의 기준 대조. 기존 D03 위원 자격 표현 교정 별도 보류.",
+    "existing_svg_blobs": [
+      {
+        "id": "MS-138-D01-editorial-v1",
+        "svg_git_blob_sha": "3adc0fd53095b469c21ee1128cdbc654f8de8f83",
+        "webp_git_blob_sha": "b77ea027f9ebd73e4bcd0921d9f876fb83f961ce"
+      },
+      {
+        "id": "MS-138-D02-editorial-v1",
+        "svg_git_blob_sha": "d78705111395e2a569a18741eb52a6c668f7fbeb",
+        "webp_git_blob_sha": "5126f240d2814484074b5d30e5db5e21bbbe7e8f"
+      },
+      {
+        "id": "MS-138-D03-editorial-v1",
+        "svg_git_blob_sha": "c48e33480e492b74303abc184d2c6c058f17e6ad",
+        "webp_git_blob_sha": "aea2da7cf042a285e9d8fe90cd3eeee2092888c6"
+      }
+    ],
+    "accepted_diagram_ids": [
+      "MS-138-D04-editorial-v1",
+      "MS-138-D05-editorial-v1",
+      "MS-138-D06-editorial-v1"
+    ]
+  },
+  "outcome": "added_missing",
+  "reused_diagram_ids": [
+    "MS-138-D01-editorial-v1",
+    "MS-138-D02-editorial-v1"
+  ],
+  "new_diagram_ids": [
+    "MS-138-D04-editorial-v1",
+    "MS-138-D05-editorial-v1",
+    "MS-138-D06-editorial-v1"
+  ],
+  "changed_diagram_ids": [],
+  "file_changes": [
+    {
+      "staging_path": "military-service-act/parallel/results/D/MS-138/D-20261130T2250Z-seal23/MS-138-D04-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-138/diagrams/MS-138-D04-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "86e81e2460e3465a69ea7576f36b223fe69cb44b307256a219adae6b3f5f6e1a",
+      "after_git_blob_sha": "937d2d7578889325085d3dbfb66d2a4cecbf2368",
+      "bytes": 4214,
+      "diagram_id": "MS-138-D04-editorial-v1"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/D/MS-138/D-20261130T2250Z-seal23/MS-138-D04-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-138/diagrams/MS-138-D04-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "624775c475741435cf569f90e718d71e0e4d6d2c49fe88fd3ab72e158b36ea75",
+      "after_git_blob_sha": "cd00220f8cccca2cfd45a441dc0091f4a84c5851",
+      "bytes": 42874,
+      "diagram_id": "MS-138-D04-editorial-v1"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/D/MS-138/D-20261130T2250Z-seal23/MS-138-D05-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-138/diagrams/MS-138-D05-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "7995c015c8cb89ac384e45d959d813adc4b112fa90e63f98b72b157fa5ca126f",
+      "after_git_blob_sha": "240855db199b23483b8cd221c450e050d9d4bb36",
+      "bytes": 4197,
+      "diagram_id": "MS-138-D05-editorial-v1"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/D/MS-138/D-20261130T2250Z-seal23/MS-138-D05-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-138/diagrams/MS-138-D05-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "584dd09e2e9b1ee3c767a7fc66cddf6083b7846fb520903fd1a5d58c689d87a1",
+      "after_git_blob_sha": "14ea9933006eff33b4c45f7b132aa26b90237e15",
+      "bytes": 45552,
+      "diagram_id": "MS-138-D05-editorial-v1"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/D/MS-138/D-20261130T2250Z-seal23/MS-138-D06-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-138/diagrams/MS-138-D06-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "aa4fad7e025c64381748c93f56d6c1f5a74548426927c0c2e200bba980b69b42",
+      "after_git_blob_sha": "1a3ab8b4a4792bf8f217ec1e0a4ed3d6bf8810d4",
+      "bytes": 4254,
+      "diagram_id": "MS-138-D06-editorial-v1"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/D/MS-138/D-20261130T2250Z-seal23/MS-138-D06-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-138/diagrams/MS-138-D06-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "086af4dd9be19d1e08ed282cba73c77c9993566ed78549bf33787606ed5994de",
+      "after_git_blob_sha": "66fd5551d92dea3846be3c338f77693ce6db8e39",
+      "bytes": 47802,
+      "diagram_id": "MS-138-D06-editorial-v1"
+    }
+  ],
+  "editorial_fragment": [
+    {
+      "id": "MS-138-D04-editorial-v1",
+      "outcome": "add_missing",
+      "content": {
+        "lecture_id": "MS-138",
+        "title": "성실한 현역복무 등: 5가지",
+        "subtitle": "시행령 제163조제1항 · 3대가 각각 해당하는 범위",
+        "layout": "numbers",
+        "sections": [
+          {
+            "heading": "핵심 보완",
+            "items": [
+              {
+                "label": "현역 의무복무 완료",
+                "text": "징집 또는 지원: 장교·준사관·부사관·병 / 현역 의무복무기간을 마친 사람",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "복무 중 사망·부상",
+                "text": "현역복무 중 전사·순직한 사람 / 전상·공상으로 의무복무기간 미완료 전역한 사람",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "6·25 전쟁",
+                "text": "6·25 전쟁 참전자",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "독립유공자",
+                "text": "독립유공자예우에 관한 법률상 순국선열·애국지사",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "고시 대상",
+                "text": "병무청장이 성실히 마친 것으로 정하여 고시한 사람",
+                "ref": "제80회 강의 원고"
+              }
+            ]
+          }
+        ],
+        "source_keys": [],
+        "content_authority": "existing_exam80_lecture_script",
+        "script_line_spans": [
+          [
+            53,
+            71
+          ]
+        ],
+        "diagram_id": "MS-138-D04-editorial-v1"
+      }
+    },
+    {
+      "id": "MS-138-D05-editorial-v1",
+      "outcome": "add_missing",
+      "content": {
+        "lecture_id": "MS-138",
+        "title": "병역명문가 제외 대상: 5가지",
+        "subtitle": "시행령 제163조제2항 · 선정 제외 / 이미 선정 시 취소 가능",
+        "layout": "numbers",
+        "sections": [
+          {
+            "heading": "핵심 보완",
+            "items": [
+              {
+                "label": "병역법 위반",
+                "text": "제86·87·87의2·88·88의2·94조의 죄 / 유죄판결 확정",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "군인사법상 전역",
+                "text": "제37조제1항제2호 또는 제4호에 따른 전역",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "군형법 위반",
+                "text": "제30조제1항 또는 제2항의 죄로 유죄판결 확정",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "군 복무 중 범죄",
+                "text": "제1~3호 이외: 금고 이상 실형 또는 / 금고 이상 형의 집행유예 선고",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "고시 대상",
+                "text": "병무청장이 성실히 마친 것으로 보기 어렵다고 고시",
+                "ref": "제80회 강의 원고"
+              }
+            ]
+          }
+        ],
+        "source_keys": [],
+        "content_authority": "existing_exam80_lecture_script",
+        "script_line_spans": [
+          [
+            111,
+            131
+          ]
+        ],
+        "diagram_id": "MS-138-D05-editorial-v1"
+      }
+    },
+    {
+      "id": "MS-138-D06-editorial-v1",
+      "outcome": "add_missing",
+      "content": {
+        "lecture_id": "MS-138",
+        "title": "선정·심사에서 구별할 주체",
+        "subtitle": "법 제82조의3 · 시행령 제163조의2·제163조의4",
+        "layout": "numbers",
+        "sections": [
+          {
+            "heading": "핵심 보완",
+            "items": [
+              {
+                "label": "선정·제외·취소",
+                "text": "병무청장: 선정·취소 가능, 제외 의무 / 3대째 여성 특례의 근거: 군인사법 제7조",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "절차의 기준",
+                "text": "대통령령으로 정함 / 나머지 절차는 병무청장 고시",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "자료 요청",
+                "text": "병무청장이 필요한 자료를 각 군 참모총장에게 요청 가능",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "심의 범위",
+                "text": "선정·제외·취소, 병역명문가 포상 및 예우",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "간사와 운영",
+                "text": "간사 1명: 병무청장이 소속 공무원 중 지명 / 그 밖의 위원회 운영사항: 병무청장이 정함",
+                "ref": "제80회 강의 원고"
+              }
+            ]
+          }
+        ],
+        "source_keys": [],
+        "content_authority": "existing_exam80_lecture_script",
+        "script_line_spans": [
+          [
+            19,
+            51
+          ],
+          [
+            79,
+            109
+          ],
+          [
+            135,
+            179
+          ]
+        ],
+        "diagram_id": "MS-138-D06-editorial-v1"
+      }
+    }
+  ],
+  "visual_qa": {
+    "status": "pass",
+    "dimensions": [
+      1600,
+      1120
+    ],
+    "webp_lossless": true,
+    "webp_pixel_equal": true,
+    "remote_file_hashes_verified": true,
+    "fresh_visual_inspection": true,
+    "inspection": "신규 및 기존 원격 이미지 각 3장 검수. SHA-256·VP8L 헤더 재계산, 영수증 픽셀 일치 확인. 신규 잘림·겹침·단어 중간 줄바꿈 없음. 이전 축소 검수 근거 재사용.",
+    "per_diagram": [
+      {
+        "diagram_id": "MS-138-D04-editorial-v1",
+        "actual_remote_visual_review": "pass",
+        "content_review": "pass",
+        "sha256_recomputed": true,
+        "dimensions": [
+          1600,
+          1120
+        ],
+        "webp_lossless": true,
+        "decoded_pixel_match_to_renderer_png": true
+      },
+      {
+        "diagram_id": "MS-138-D05-editorial-v1",
+        "actual_remote_visual_review": "pass",
+        "content_review": "pass",
+        "sha256_recomputed": true,
+        "dimensions": [
+          1600,
+          1120
+        ],
+        "webp_lossless": true,
+        "decoded_pixel_match_to_renderer_png": true
+      },
+      {
+        "diagram_id": "MS-138-D06-editorial-v1",
+        "actual_remote_visual_review": "pass",
+        "content_review": "pass",
+        "sha256_recomputed": true,
+        "dimensions": [
+          1600,
+          1120
+        ],
+        "webp_lossless": true,
+        "decoded_pixel_match_to_renderer_png": true
+      }
+    ]
+  },
+  "previous_draft": "military-service-act/parallel/results/D/MS-138/D-20261130T2045Z-next21/draft.json",
+  "raster_receipt_path": "military-service-act/parallel/results/D/MS-138/D-20261130T2143Z-recover22-transport/raster-receipt.json",
+  "raster_receipt_commit": "a9c709524c4bf9f1ca978f22d91ced78956215b5",
+  "remaining": [
+    {
+      "diagram_id": "MS-138-D03-editorial-v1",
+      "reason": "161~179행 위원 자격: 병무행정에 관한 학식과 경험이 풍부한 사람으로 명확화."
+    }
+  ],
+  "full_lecture_complete": false,
+  "ready_to_integrate": true
+}
