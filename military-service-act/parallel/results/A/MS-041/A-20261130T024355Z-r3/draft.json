@@ -1,0 +1,264 @@
+{
+  "schema_version": 1,
+  "worker_id": "A",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "lecture_id": "MS-041",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_27.txt",
+  "script_git_blob_sha": "d9763ef903780e869d9dd5a5b7222555bd95bdbc",
+  "base_main_commit": "64bb572132088438c96765d9c126279f08b98c95",
+  "lease_token": "A-20261130T024355Z-r3-lease-f74c",
+  "lease_claimed_at": "2026-11-30T02:43:55Z",
+  "checkpoint_at": "2026-11-30T02:49:00Z",
+  "full_script_read": true,
+  "coverage_evidence": {
+    "reused": [
+      {
+        "id": "MS-041-D01-editorial-v1",
+        "spans": [
+          [
+            19,
+            25
+          ],
+          [
+            49,
+            77
+          ],
+          [
+            79,
+            97
+          ]
+        ],
+        "svg_blob": "61fe2b740fd6a867012c77c5567114f4135e706b",
+        "webp_blob": "2a8348205b862948464010e5290aabcd91cab5df"
+      }
+    ],
+    "new": [
+      {
+        "id": "MS-041-D02-editorial-v1",
+        "source_line_spans": [
+          [
+            19,
+            25
+          ],
+          [
+            49,
+            77
+          ]
+        ],
+        "reason": "기존 공개 도식에 없는 시험 핵심 조건·절차·주체·서식 보완"
+      },
+      {
+        "id": "MS-041-D03-editorial-v1",
+        "source_line_spans": [
+          [
+            99,
+            115
+          ]
+        ],
+        "reason": "기존 공개 도식에 없는 시험 핵심 조건·절차·주체·서식 보완"
+      }
+    ]
+  },
+  "outcome": "added_missing_draft",
+  "file_changes": [
+    {
+      "staging_path": "military-service-act/parallel/results/A/MS-041/A-20261130T024355Z-r3/MS-041-D02-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-041/diagrams/MS-041-D02-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "f207c739a2888b97e2c702f984c3bedd018c99dd2079d1fd5452b503851974e3",
+      "git_blob_sha": "3a73d42afeba49e769848c8dfb62e0bca04571ff",
+      "bytes": 4469,
+      "remote_stored": true
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/A/MS-041/A-20261130T024355Z-r3/MS-041-D02-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-041/diagrams/MS-041-D02-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "6f6ef30f7df2a1656099afe0ea47d021d091a65247d65309fb1465cee4cc3c6d",
+      "git_blob_sha": "64b7ce82e4a947b5a4d71493c61b3c4f5713ff3c",
+      "bytes": 47334,
+      "remote_stored": false
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/A/MS-041/A-20261130T024355Z-r3/MS-041-D03-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-041/diagrams/MS-041-D03-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "92b47c966dc78e51d587bee976169d97fb9304379f8ece853fc93d164b62c675",
+      "git_blob_sha": "f1657d5f1f05f9145e60f9d7ed9910a0c993e5fb",
+      "bytes": 3917,
+      "remote_stored": true
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/A/MS-041/A-20261130T024355Z-r3/MS-041-D03-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-041/diagrams/MS-041-D03-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "fdeae16b56ace1b2dadf90834fa3652a4bb3d3f10b646489b76997093ca6fc50",
+      "git_blob_sha": "b737741754f10d178bae0a3e23a6f2f0926cb4e2",
+      "bytes": 44228,
+      "remote_stored": false
+    }
+  ],
+  "editorial_fragment": [
+    {
+      "id": "MS-041-D02-editorial-v1",
+      "lecture_id": "MS-041",
+      "title": "배정 요청과 결정의 주체",
+      "subtitle": "사회복무요원 다음 해 배정 · 요청 서류와 결정사항",
+      "layout": "groups",
+      "sections": [
+        {
+          "heading": "요청하는 사람",
+          "items": [
+            {
+              "label": "요청하는 사람",
+              "text": "국가기관·지방자치단체 또는 공공단체의 장",
+              "ref": "병역법 제27조 · 시행령 제48조 · 시행규칙 제36조"
+            }
+          ]
+        },
+        {
+          "heading": "사회복지시설 특례",
+          "items": [
+            {
+              "label": "사회복지시설 특례",
+              "text": "특별자치시장·특별자치도지사 시장·군수·자치구청장이 요청",
+              "ref": "병역법 제27조 · 시행령 제48조 · 시행규칙 제36조"
+            }
+          ]
+        },
+        {
+          "heading": "요청서",
+          "items": [
+            {
+              "label": "요청서",
+              "text": "별지 제33호서식",
+              "ref": "병역법 제27조 · 시행령 제48조 · 시행규칙 제36조"
+            }
+          ]
+        },
+        {
+          "heading": "활용 계획서 제출",
+          "items": [
+            {
+              "label": "활용 계획서 제출",
+              "text": "근무지별 필요인원 복무분야 · 복무형태 등 기재",
+              "ref": "병역법 제27조 · 시행령 제48조 · 시행규칙 제36조"
+            }
+          ]
+        },
+        {
+          "heading": "결정하는 사람",
+          "items": [
+            {
+              "label": "결정하는 사람",
+              "text": "지방병무청장",
+              "ref": "병역법 제27조 · 시행령 제48조 · 시행규칙 제36조"
+            }
+          ]
+        },
+        {
+          "heading": "결정하는 사항",
+          "items": [
+            {
+              "label": "결정하는 사항",
+              "text": "복무기관 · 복무분야 복무형태 · 배정인원 등",
+              "ref": "병역법 제27조 · 시행령 제48조 · 시행규칙 제36조"
+            }
+          ]
+        }
+      ],
+      "takeaway": "요청은 매년 2월 말일까지, 다음 해에 필요한 인원",
+      "source_line_spans": [
+        [
+          19,
+          25
+        ],
+        [
+          49,
+          77
+        ]
+      ],
+      "source_keys": [
+        "병역법|본법|27",
+        "병역법|시행령|48",
+        "병역법|시행규칙|36"
+      ]
+    },
+    {
+      "id": "MS-041-D03-editorial-v1",
+      "lecture_id": "MS-041",
+      "title": "배정인원 제한·취소와 고시",
+      "subtitle": "지방병무청장의 결정 권한과 병무청장의 기준 고시",
+      "layout": "groups",
+      "sections": [
+        {
+          "heading": "배정인원 제한",
+          "items": [
+            {
+              "label": "배정인원 제한",
+              "text": "해당 연도까지 복무기관의 사회복무요원 운영 실태 등 고려 배정인원을 제한할 수 있음",
+              "ref": "시행령 제49조제2항·제3항"
+            }
+          ]
+        },
+        {
+          "heading": "배정 취소",
+          "items": [
+            {
+              "label": "배정 취소",
+              "text": "결정된 배정인원이 복무하기 전까지 배정을 취소할 수 있음",
+              "ref": "시행령 제49조제2항·제3항"
+            }
+          ]
+        },
+        {
+          "heading": "병무청장",
+          "items": [
+            {
+              "label": "병무청장",
+              "text": "인원배정 기준 및 방법 등 필요한 사항을 정하여 고시",
+              "ref": "시행령 제49조제2항·제3항"
+            }
+          ]
+        },
+        {
+          "heading": "구별",
+          "items": [
+            {
+              "label": "구별",
+              "text": "배정인원 결정: 지방병무청장 배정 기준 고시: 병무청장",
+              "ref": "시행령 제49조제2항·제3항"
+            }
+          ]
+        }
+      ],
+      "takeaway": "제한·취소는 가능 규정, 취소의 한계는 복무하기 전까지",
+      "source_line_spans": [
+        [
+          99,
+          115
+        ]
+      ],
+      "source_keys": [
+        "병역법|시행령|49"
+      ]
+    }
+  ],
+  "visual_qa": {
+    "canvas": [
+      1600,
+      1120
+    ],
+    "local_lossless_webp": true,
+    "local_rgb_pixel_match": true,
+    "local_visual_review": "제목·본문·구획·여백·단어 줄바꿈·잘림·겹침 확인. 6강 D04 중복 문장 수정 후 재렌더링 확인.",
+    "remote_svg_git_blob_verified": true,
+    "remote_webp_pending": true
+  },
+  "ready_to_integrate": false,
+  "status": "local_render_reviewed_remote_webp_pending",
+  "blocked_reason": "로컬 렌더링 WebP의 원격 전송 경로 미확보; SVG와 증거만 원격 저장. 봉인하지 않음."
+}

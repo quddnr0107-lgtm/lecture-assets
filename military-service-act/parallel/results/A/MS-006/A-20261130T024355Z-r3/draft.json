@@ -1,0 +1,262 @@
+{
+  "schema_version": 1,
+  "worker_id": "A",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "lecture_id": "MS-006",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_5의2.txt",
+  "script_git_blob_sha": "83d299ff131f858a9f85e45b5c69f7c65b997e3a",
+  "base_main_commit": "64bb572132088438c96765d9c126279f08b98c95",
+  "lease_token": "A-20261130T024355Z-r3-lease-f74c",
+  "lease_claimed_at": "2026-11-30T02:43:55Z",
+  "checkpoint_at": "2026-11-30T02:49:00Z",
+  "full_script_read": true,
+  "coverage_evidence": {
+    "reused": [
+      {
+        "id": "MS-006-D01-editorial-v1",
+        "spans": [
+          [
+            17,
+            49
+          ],
+          [
+            93,
+            99
+          ]
+        ],
+        "svg_blob": "16a448dd73d7cab0f128a2a55c2445a99506bc01",
+        "webp_blob": "2910afca8a5901a42c903800bf936d13de7c03f2"
+      },
+      {
+        "id": "MS-006-D02-editorial-v1",
+        "spans": [
+          [
+            101,
+            123
+          ]
+        ],
+        "svg_blob": "238ad1af1b500e12f323d39407246fd0b5fd68e8",
+        "webp_blob": "5397bfe86a6cfbe80b68d66b36eea1d145f43b69"
+      }
+    ],
+    "new": [
+      {
+        "id": "MS-006-D03-editorial-v1",
+        "source_line_spans": [
+          [
+            55,
+            85
+          ]
+        ],
+        "reason": "기존 공개 도식에 없는 시험 핵심 조건·절차·주체·서식 보완"
+      },
+      {
+        "id": "MS-006-D04-editorial-v1",
+        "source_line_spans": [
+          [
+            125,
+            161
+          ]
+        ],
+        "reason": "기존 공개 도식에 없는 시험 핵심 조건·절차·주체·서식 보완"
+      }
+    ]
+  },
+  "outcome": "added_missing_draft",
+  "file_changes": [
+    {
+      "staging_path": "military-service-act/parallel/results/A/MS-006/A-20261130T024355Z-r3/MS-006-D03-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-006/diagrams/MS-006-D03-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "5b8200ad169ae796487a46214f1b30c50148d686d3ba5b36cffc675fb56813f1",
+      "git_blob_sha": "b7c1272c9087a4a256c82a2e7c7c1a5c50c10aa5",
+      "bytes": 4820,
+      "remote_stored": true
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/A/MS-006/A-20261130T024355Z-r3/MS-006-D03-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-006/diagrams/MS-006-D03-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "da2a33018c432a2b893a14a7a8c5be6fad05826d86baf4be5c23bbccb2209e44",
+      "git_blob_sha": "58886b468eadb597609e83f1d96cf61dc4eaf19d",
+      "bytes": 55418,
+      "remote_stored": false
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/A/MS-006/A-20261130T024355Z-r3/MS-006-D04-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-006/diagrams/MS-006-D04-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "5a837fc78969c02c02c66b7cf27398d14769e7a8db8aea6340b91204f09b1a76",
+      "git_blob_sha": "0cb8098e65023e5c272ee2ce2ca4cc5b8c878ce1",
+      "bytes": 4323,
+      "remote_stored": true
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/A/MS-006/A-20261130T024355Z-r3/MS-006-D04-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-006/diagrams/MS-006-D04-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "40f66ca7ca1053ca75ff8f9b17995662f29bc2b4521987ea8a162428741a52",
+      "git_blob_sha": "a389fb6f0b68230078779a7e21545ae0b16f7c01",
+      "bytes": 48876,
+      "remote_stored": false
+    }
+  ],
+  "editorial_fragment": [
+    {
+      "id": "MS-006-D03-editorial-v1",
+      "lecture_id": "MS-006",
+      "title": "대리 신고가 가능한 부득이한 사유",
+      "subtitle": "대통령령 위임 · 시행령 제3조제1항의 여섯 가지 사유",
+      "layout": "groups",
+      "sections": [
+        {
+          "heading": "01 · 가족 위독·사망",
+          "items": [
+            {
+              "label": "01 · 가족 위독·사망",
+              "text": "직계존속·직계비속, 배우자, 형제자매, 세대를 같이하는 가족 본인 아니면 간호·장례 등 가사정리 곤란",
+              "ref": "병역법 제5조의2 · 시행령 제3조"
+            }
+          ]
+        },
+        {
+          "heading": "02 · 재난",
+          "items": [
+            {
+              "label": "02 · 재난",
+              "text": "천재지변 또는 그 밖의 재난 본인 아니면 복구·수습 등 곤란",
+              "ref": "병역법 제5조의2 · 시행령 제3조"
+            }
+          ]
+        },
+        {
+          "heading": "03 · 선원",
+          "items": [
+            {
+              "label": "03 · 선원",
+              "text": "국외를 왕래하는 선박의 선원",
+              "ref": "병역법 제5조의2 · 시행령 제3조"
+            }
+          ]
+        },
+        {
+          "heading": "04 · 국외 체재·거주",
+          "items": [
+            {
+              "label": "04 · 국외 체재·거주",
+              "text": "국외에 체재하거나 거주 중",
+              "ref": "병역법 제5조의2 · 시행령 제3조"
+            }
+          ]
+        },
+        {
+          "heading": "05 · 구속·형 집행",
+          "items": [
+            {
+              "label": "05 · 구속·형 집행",
+              "text": "범죄로 인하여 구속되거나 형의 집행 중",
+              "ref": "병역법 제5조의2 · 시행령 제3조"
+            }
+          ]
+        },
+        {
+          "heading": "06 · 준하는 사유",
+          "items": [
+            {
+              "label": "06 · 준하는 사유",
+              "text": "제1~5호에 준하는 사유 발생 직접 신고·출원할 수 없다고 병무청장이 인정",
+              "ref": "병역법 제5조의2 · 시행령 제3조"
+            }
+          ]
+        }
+      ],
+      "takeaway": "제1·2호는 본인이 아니면 처리하기 어려운 경우에 해당",
+      "source_line_spans": [
+        [
+          55,
+          85
+        ]
+      ],
+      "source_keys": [
+        "병역법|본법|5의2",
+        "병역법|시행령|3"
+      ]
+    },
+    {
+      "id": "MS-006-D04-editorial-v1",
+      "lecture_id": "MS-006",
+      "title": "사회복무요원 지연도착",
+      "subtitle": "소집일부터 3일 이내 · 신고와 명단 통보",
+      "layout": "groups",
+      "sections": [
+        {
+          "heading": "지연도착 사유",
+          "items": [
+            {
+              "label": "지연도착 사유",
+              "text": "사회복무요원 소집 대상자로서 천재지변 · 교통 두절 통지서 송달 지연 · 기타 부득이한 사유 소집일에 응할 수 없는 사람",
+              "ref": "시행령 제55조제1항~제4항"
+            }
+          ]
+        },
+        {
+          "heading": "본인",
+          "items": [
+            {
+              "label": "본인",
+              "text": "지방병무청장에게 지연도착 신고 신고응소일에 소집에 응해야 함 부득이한 경우 전신·전화 등 가능",
+              "ref": "시행령 제55조제1항~제4항"
+            }
+          ]
+        },
+        {
+          "heading": "지방병무청장",
+          "items": [
+            {
+              "label": "지방병무청장",
+              "text": "지연도착할 사람의 명단을 해당 복무기관의 장에게 통보",
+              "ref": "시행령 제55조제1항~제4항"
+            }
+          ]
+        },
+        {
+          "heading": "복무기관의 장",
+          "items": [
+            {
+              "label": "복무기관의 장",
+              "text": "신고된 신고일에 응소 여부 확인 응소하지 않은 사람 명단을 지방병무청장에게 통보",
+              "ref": "시행령 제55조제1항~제4항"
+            }
+          ]
+        }
+      ],
+      "takeaway": "기간 기준은 신고일이 아닌 소집일부터 3일 이내",
+      "source_line_spans": [
+        [
+          125,
+          161
+        ]
+      ],
+      "source_keys": [
+        "병역법|시행령|55"
+      ]
+    }
+  ],
+  "visual_qa": {
+    "canvas": [
+      1600,
+      1120
+    ],
+    "local_lossless_webp": true,
+    "local_rgb_pixel_match": true,
+    "local_visual_review": "제목·본문·구획·여백·단어 줄바꿈·잘림·겹침 확인. 6강 D04 중복 문장 수정 후 재렌더링 확인.",
+    "remote_svg_git_blob_verified": true,
+    "remote_webp_pending": true
+  },
+  "ready_to_integrate": false,
+  "status": "local_render_reviewed_remote_webp_pending",
+  "blocked_reason": "로컬 렌더링 WebP의 원격 전송 경로 미확보; SVG와 증거만 원격 저장. 봉인하지 않음."
+}
