@@ -414,20 +414,23 @@
   ],
   "parallel_transport": {
     "schema_version": 1,
-    "request_id": "C-20261130T1850Z-preflight21-raster",
-    "worker_id": "C",
-    "branch": "work/ms-exam80-c-20261129",
-    "branch_head": "20e42b236150921b449fa4aa7a1119362bc9c7b6",
-    "lease_token": "C-20261130T1850Z-preflight21-lease-v1",
+    "request_id": "D-20261130T1842Z-next19-transport",
+    "worker_id": "D",
+    "branch": "work/ms-exam80-d-20261129",
+    "lease_token": "D-20261130T1842Z-seal19-lease-7c2a8759b594",
     "epoch": "exam80-ms-parallel-v1-20261129",
     "generation": 2,
     "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
     "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
     "checkpoint_paths": [
-      "military-service-act/parallel/results/C/MS-085/C-20261130T1850Z-preflight21/draft.json",
-      "military-service-act/parallel/results/C/MS-089/C-20261130T1850Z-preflight21/draft.json",
-      "military-service-act/parallel/results/C/MS-095/C-20261130T1850Z-preflight21/draft.json",
-      "military-service-act/parallel/results/C/MS-100/C-20261130T1850Z-preflight21/draft.json"
-    ]
+      "military-service-act/parallel/results/D/MS-128/D-20261130T1842Z-next19/draft.json",
+      "military-service-act/parallel/results/D/MS-131/D-20261130T1842Z-next19/draft.json",
+      "military-service-act/parallel/results/D/MS-133/D-20261130T1842Z-next19/draft.json",
+      "military-service-act/parallel/results/D/MS-139/D-20261130T1842Z-next19/draft.json"
+    ],
+    "status": "waiting_for_A_coordinator_single_slot",
+    "requested_at": "2026-11-30T18:55:04.380Z",
+    "approval_required": false,
+    "branch_head": "2cee2b6d78d49b890f82bb447639be40133a5847"
   }
 }
