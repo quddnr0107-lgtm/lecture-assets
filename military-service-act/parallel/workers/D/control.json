@@ -6,8 +6,8 @@
   "owner_run_id": "D-20261130T1245Z-preflight13",
   "lease_token": "D-20261130T1245Z-preflight13-norm-6c12",
   "claimed_at": "2026-11-30T12:47:17.875Z",
-  "heartbeat_at": "2026-11-30T12:47:17.875Z",
-  "expires_at": "2026-11-30T13:32:17.875Z",
+  "heartbeat_at": "2026-11-30T12:51:24.706Z",
+  "expires_at": "2026-11-30T13:36:24.706Z",
   "claimed_lecture_ids": [
     "MS-153",
     "MS-159",
@@ -94,24 +94,30 @@
     },
     {
       "lecture_id": "MS-153",
-      "path": "military-service-act/parallel/results/D/MS-153/D-20261130T1049Z-render11/draft.json",
-      "state": "local_render_reviewed_remote_webp_pending",
-      "previous_path": "military-service-act/parallel/results/D/MS-153/D-20261129T1043Z-run02/draft.json",
-      "commit_sha": "ca78874dd33b3cfdeb59ac76c6b668140f684df9"
+      "path": "military-service-act/parallel/results/D/MS-153/D-20261130T1245Z-preflight13/draft.json",
+      "previous_path": "military-service-act/parallel/results/D/MS-153/D-20261130T1049Z-render11/draft.json",
+      "source_checkpoint_blob": "da936d54d474c534e95fce7c88c7021e4b5d12d2",
+      "source_blob": "355e32173269b62f3a246c44a66b2c3bacceecc9",
+      "images": 1,
+      "state": "recovery_preflight_verified_pending_remote_webp"
     },
     {
       "lecture_id": "MS-161",
-      "path": "military-service-act/parallel/results/D/MS-161/D-20261130T1146Z-render12/draft.json",
-      "state": "local_render_reviewed_remote_webp_pending",
-      "previous_path": "military-service-act/parallel/results/D/MS-161/D-20261129T1043Z-run02/draft.json",
-      "commit_sha": "ae2fc84a92ce9d52e7a3e356ec1ba87b01c47833"
+      "path": "military-service-act/parallel/results/D/MS-161/D-20261130T1245Z-preflight13/draft.json",
+      "previous_path": "military-service-act/parallel/results/D/MS-161/D-20261130T1146Z-render12/draft.json",
+      "source_checkpoint_blob": "68bf6f60160034fee069017d6998130439c965e0",
+      "source_blob": "9f8b8ea18ae6082642f17674e6b16f46d2a3dbf8",
+      "images": 2,
+      "state": "recovery_preflight_verified_pending_remote_webp"
     },
     {
       "lecture_id": "MS-163",
-      "path": "military-service-act/parallel/results/D/MS-163/D-20261130T1146Z-render12/draft.json",
-      "state": "local_render_reviewed_remote_webp_pending",
-      "previous_path": "military-service-act/parallel/results/D/MS-163/D-20261129T1043Z-run02/draft.json",
-      "commit_sha": "ae2fc84a92ce9d52e7a3e356ec1ba87b01c47833"
+      "path": "military-service-act/parallel/results/D/MS-163/D-20261130T1245Z-preflight13/draft.json",
+      "previous_path": "military-service-act/parallel/results/D/MS-163/D-20261130T1146Z-render12/draft.json",
+      "source_checkpoint_blob": "fe803e2b6c265c20bbda468b83234e4853b59e86",
+      "source_blob": "4c5e1d0f746a2aae516d5c2224ba40134745a1ff",
+      "images": 4,
+      "state": "recovery_preflight_verified_pending_remote_webp"
     },
     {
       "lecture_id": "MS-166",
@@ -157,10 +163,12 @@
     },
     {
       "lecture_id": "MS-159",
-      "path": "military-service-act/parallel/results/D/MS-159/D-20261130T1146Z-render12/draft.json",
-      "state": "local_render_reviewed_remote_webp_pending",
-      "previous_path": "military-service-act/parallel/results/D/MS-159/D-20261130T0248Z-recovery/draft.json",
-      "commit_sha": "ae2fc84a92ce9d52e7a3e356ec1ba87b01c47833"
+      "path": "military-service-act/parallel/results/D/MS-159/D-20261130T1245Z-preflight13/draft.json",
+      "previous_path": "military-service-act/parallel/results/D/MS-159/D-20261130T1146Z-render12/draft.json",
+      "source_checkpoint_blob": "979564f4db3a58a63e77d402ab68b195af17c953",
+      "source_blob": "30f48840709d8eb70acb3acd46b81802c506f881",
+      "images": 2,
+      "state": "recovery_preflight_verified_pending_remote_webp"
     },
     {
       "lecture_id": "MS-126",
@@ -215,8 +223,8 @@
     "completed_main_count": 28
   },
   "raster_transport_handoff": {
-    "request_id": "D-exam80-raster-recovery",
-    "status": "awaiting_A_worker_aware_transport",
+    "request_id": "D-20261130T1245Z-raster-pilot13",
+    "status": "ready_for_A_coordinator_transport_request",
     "worker_id": "D",
     "branch": "work/ms-exam80-d-20261129",
     "epoch": "exam80-ms-parallel-v1-20261129",
@@ -224,12 +232,26 @@
     "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
     "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
     "checkpoint_paths": [
-      "military-service-act/parallel/results/D/MS-159/D-20261130T1146Z-render12/draft.json",
-      "military-service-act/parallel/results/D/MS-161/D-20261130T1146Z-render12/draft.json",
-      "military-service-act/parallel/results/D/MS-163/D-20261130T1146Z-render12/draft.json"
+      "military-service-act/parallel/results/D/MS-153/D-20261130T1245Z-preflight13/draft.json",
+      "military-service-act/parallel/results/D/MS-159/D-20261130T1245Z-preflight13/draft.json",
+      "military-service-act/parallel/results/D/MS-161/D-20261130T1245Z-preflight13/draft.json",
+      "military-service-act/parallel/results/D/MS-163/D-20261130T1245Z-preflight13/draft.json"
     ],
-    "requested_at": "2026-11-30T11:56:03.988Z",
+    "requested_at": "2026-11-30T12:51:24.706Z",
     "approval_required": false,
-    "reason": "A-only guard; no D-safe workflow entry point; preserve D lease and A-only common writes."
+    "reason": "A-only guard; no D-safe workflow entry point; preserve D lease and A-only common writes.",
+    "lease_token": "D-20261130T1245Z-preflight13-norm-6c12",
+    "pilot_lecture_ids": [
+      "MS-153",
+      "MS-159",
+      "MS-161",
+      "MS-163"
+    ],
+    "pilot_images": 9,
+    "validated_main_head": "aa124079831160a1fc8762fff4aaec8c24ef9911",
+    "source_branch_head": "21d20f9ea1744548baee02436714e2cf3a87331e",
+    "branch_head_instruction": "Resolve latest D branch HEAD containing this control atomically before A writes the main transport request; do not use source_branch_head. Claim remains live only through expires_at.",
+    "normalization": "Current worker-aware renderer supported; paired canonical staging paths and fresh pixel review. A must schedule main request after its current request has finished. No remote WebP or sealing yet.",
+    "remaining_draft_lectures": 23
   }
 }
