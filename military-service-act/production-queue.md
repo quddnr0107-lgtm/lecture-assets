@@ -2,7 +2,7 @@
 
 내용 기준은 **기존 제80회(27년 전반기) 병역법 강의 대본 166편**입니다. 2027-02-02는 요청된 학습 법령 기준일이며, 확정 시험일을 뜻하지 않습니다.
 
-현재 **367장(기존283장+보완84장)이 공개된 상태**이며, 공개 도식의 문구 대조·검수를 마쳤습니다. 대본 전문과의 일치 여부와 중요한 설명의 누락 여부를 확인하는 강의별 검토 166건 중 42강은 검토 완료, 124강은 미완료입니다. 대본 전체 범위의 제작이 끝났다고 표시하지 않습니다.
+현재 **372장(기존283장+보완89장)이 공개된 상태**이며, 공개 도식의 문구 대조·검수를 마쳤습니다. 대본 전문과의 일치 여부와 중요한 설명의 누락 여부를 확인하는 강의별 검토 166건 중 42강은 검토 완료, 124강은 미완료입니다. 대본 전체 범위의 제작이 끝났다고 표시하지 않습니다.
 
 ## 진행 방법
 
@@ -181,3 +181,5 @@
 - 10장 추가, 공개 파일 SHA-256·목록 재조회 완료. [MS-132 근거](production-evidence/exam80-generation-2/MS-132/001-parallel-D-publication-20261201.json) · [MS-127 근거](production-evidence/exam80-generation-2/MS-127/001-parallel-D-publication-20261201.json) · [MS-135 근거](production-evidence/exam80-generation-2/MS-135/001-parallel-D-publication-20261201.json)
 
 - 127·132·135강 정식 완료. [MS-127 공개 검증](production-evidence/exam80-generation-2/MS-127/002-parallel-D-publication-receipt-20261201.json) · [MS-132 공개 검증](production-evidence/exam80-generation-2/MS-132/002-parallel-D-publication-receipt-20261201.json) · [MS-135 공개 검증](production-evidence/exam80-generation-2/MS-135/002-parallel-D-publication-receipt-20261201.json)
+
+- MS-128·MS-131·MS-139 도식 5장 신규 공개, 원격 재조회 전. [MS-128 근거](production-evidence/exam80-generation-2/MS-128/001-parallel-D-publication-20261201.json) · [MS-131 근거](production-evidence/exam80-generation-2/MS-131/001-parallel-D-publication-20261201.json) · [MS-139 근거](production-evidence/exam80-generation-2/MS-139/001-parallel-D-publication-20261201.json)

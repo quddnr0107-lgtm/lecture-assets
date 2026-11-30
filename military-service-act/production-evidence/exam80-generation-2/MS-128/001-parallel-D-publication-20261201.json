@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "worker_id": "D",
+  "bundle_commit": "7a9673d7a815321d37533a47cbd8447db311ef3b",
+  "bundle_path": "military-service-act/parallel/results/D/MS-128/D-20261130T1946Z-seal20/bundle.json",
+  "bundle_sha256": "b52d05fb2a72fffad8060f59d793728ffe918266869d4a94d0a0baebe46ff2a6",
+  "lecture_id": "MS-128",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_77의6.txt",
+  "script_git_blob_sha": "2512bdd27f3b0098c9c7a48a015bc9fe120daf69",
+  "full_script_read": true,
+  "coverage_evidence": {
+    "source_checkpoint_coverage": [
+      {
+        "lines": [
+          19,
+          49
+        ],
+        "covered": "D01",
+        "topic": "병무청장·전년도·6월30일·작성 및 공개 의무"
+      },
+      {
+        "lines": [
+          53,
+          97
+        ],
+        "covered": "D01+D02",
+        "topic": "필수 7개 항목과 분류"
+      },
+      {
+        "lines": [
+          101,
+          119
+        ],
+        "covered": "D02",
+        "topic": "절차 결정 주체와 개인 정보·통계 비교"
+      }
+    ],
+    "existing_review": "D01의 7개 항목·전년도 범위와 D02의 법정 항목 구분 및 병무청장 절차 결정·개인정보 비교가 상호 보완됨.",
+    "existing_svg_blobs": [
+      {
+        "id": "MS-128-D01-editorial-v1",
+        "svg_git_blob_sha": "449cc7de538d620ff6e09c8eba844da9a11851c4",
+        "webp_git_blob_sha": "23d803ba61a44eb4f090898255ed022ca9280c4f"
+      }
+    ],
+    "accepted_diagram_ids": [
+      "MS-128-D02-editorial-v1"
+    ]
+  },
+  "visual_qa": {
+    "status": "pass",
+    "dimensions": [
+      1600,
+      1120
+    ],
+    "webp_lossless": true,
+    "webp_pixel_equal": true,
+    "remote_file_hashes_verified": true,
+    "fresh_visual_inspection": true,
+    "inspection": "실제 원격 WebP 개별 확인: 잘림·겹침·단어 중간 줄바꿈 없음. 원고 전문과 기존 D01 대조, 원격 바이트 해시 및 VP8L 헤더 재검증; 렌더러의 픽셀 일치 영수증 대조.",
+    "per_diagram": [
+      {
+        "diagram_id": "MS-128-D02-editorial-v1",
+        "actual_remote_visual_review": "pass",
+        "content_review": "pass",
+        "sha256_recomputed": true,
+        "dimensions": [
+          1600,
+          1120
+        ],
+        "webp_lossless": true,
+        "same_as_previous_local_bytes": true,
+        "decoded_pixel_match_to_renderer_png": true
+      }
+    ]
+  },
+  "integrator_review": {
+    "source_fulltext_retrieved": true,
+    "source_sha256_verified": true,
+    "bundle_sha256_verified": true,
+    "seal_lease_verified": true,
+    "asset_sha256_verified": true,
+    "webp_vp8l_dimensions_verified": true,
+    "target_before_blob_verified": true,
+    "existing_diagram_retained": true,
+    "visual_evidence_basis": "sealed owner actual remote visual review; no new independent glyph measurement",
+    "validated_main": "e094df4ab4f6cb758c752767ee1f5f2ed3a4d6be"
+  },
+  "file_changes": [
+    {
+      "staging_path": "military-service-act/parallel/results/D/MS-128/D-20261130T1946Z-seal20/MS-128-D02-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-128/diagrams/MS-128-D02-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "3f722c1aed2e4b896086fb6e603dfda79aaa7f785bb90ca0a8590dac9b41ca7c",
+      "after_git_blob_sha": "16108601fffd2afba52843afbb6a540e71f0af19",
+      "bytes": 6736,
+      "diagram_id": "MS-128-D02-editorial-v1"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/D/MS-128/D-20261130T1946Z-seal20/MS-128-D02-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-128/diagrams/MS-128-D02-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "5e8d8794ad647a91d8a9ed29f29ea78d241f4553fa46cc8974d2c2a6bcbe4186",
+      "after_git_blob_sha": "487a09971fcf46bd00539ed41ce9170c7e072d4b",
+      "bytes": 53534,
+      "diagram_id": "MS-128-D02-editorial-v1"
+    }
+  ],
+  "outcome": "added_missing",
+  "reused_diagram_ids": [
+    "MS-128-D01-editorial-v1"
+  ],
+  "new_diagram_ids": [
+    "MS-128-D02-editorial-v1"
+  ],
+  "corrected_diagram_ids": [],
+  "remaining": [],
+  "full_lecture_complete": true,
+  "publication_readback_pending": true
+}
