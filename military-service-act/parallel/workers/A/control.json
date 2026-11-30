@@ -2,13 +2,18 @@
   "schema_version": 1,
   "worker_id": "A",
   "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
-  "status": "idle",
-  "owner_run_id": null,
-  "lease_token": null,
-  "claimed_at": null,
-  "heartbeat_at": null,
-  "expires_at": null,
-  "claimed_lecture_ids": [],
+  "status": "active",
+  "owner_run_id": "A-20261130T1245Z-owner-transport",
+  "lease_token": "A-20261130T1245Z-owner-transport-v1",
+  "claimed_at": "2026-11-30T12:46:01.464Z",
+  "heartbeat_at": "2026-11-30T12:46:01.464Z",
+  "expires_at": "2026-11-30T13:31:01.464Z",
+  "claimed_lecture_ids": [
+    "MS-003",
+    "MS-025",
+    "MS-037",
+    "MS-012"
+  ],
   "ready_bundle_refs": [
     {
       "lecture_id": "MS-002",
