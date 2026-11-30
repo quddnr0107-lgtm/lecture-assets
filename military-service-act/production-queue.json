@@ -5784,8 +5784,8 @@
       "title": "병역법 제89조, 사회복무요원 등의 대리복무",
       "priority": 2,
       "generation": 2,
-      "status": "pending",
-      "script_alignment_status": "script_alignment_pending",
+      "status": "completed",
+      "script_alignment_status": "script_alignment_verified",
       "source": {
         "path": "docs/merged-lectures/병역법/본법_89.txt",
         "script_git_blob_sha": "c401f2c22ad1d83466e6ebff00cecd7283c8a9e8"
@@ -5798,7 +5798,8 @@
       "checkpoint": 2,
       "evidence_refs": [
         "military-service-act/production-evidence/exam80-generation-2/MS-151/001-01e14884eae10b11aabec5c2622175dc92aaf8437d12396248129d5b911173c2.json",
-        "military-service-act/production-evidence/exam80-generation-2/MS-151/001-parallel-D-publication-20261201.json"
+        "military-service-act/production-evidence/exam80-generation-2/MS-151/001-parallel-D-publication-20261201.json",
+        "military-service-act/production-evidence/exam80-generation-2/MS-151/002-parallel-D-publication-receipt-20261201.json"
       ],
       "outcome": "added_missing",
       "changed_diagram_ids": [],
@@ -5819,20 +5820,21 @@
       "evidence_sha256": "01e14884eae10b11aabec5c2622175dc92aaf8437d12396248129d5b911173c2",
       "coverage_review_ref": "military-service-act/production-evidence/exam80-generation-2/MS-151/001-01e14884eae10b11aabec5c2622175dc92aaf8437d12396248129d5b911173c2.json",
       "partition_id": "D",
-      "publication_readback_pending": true,
+      "publication_readback_pending": false,
       "partial_publication": {
         "published_supplements": 1,
-        "review_ref": "military-service-act/production-evidence/exam80-generation-2/MS-151/001-parallel-D-publication-20261201.json",
+        "review_ref": "military-service-act/production-evidence/exam80-generation-2/MS-151/002-parallel-D-publication-receipt-20261201.json",
         "remaining": [],
-        "full_lecture_complete": false,
-        "readback_pending": true
+        "full_lecture_complete": true,
+        "readback_pending": false
       },
       "consumed_bundle": {
         "bundle_commit": "c63582cc2e786091d52d83d392346dc02d4e5a9a",
         "bundle_path": "military-service-act/parallel/results/D/MS-151/D-20261130T1746Z-seal18/bundle.json",
         "bundle_sha256": "d9af51a24b25fed5182537c7459a329c13e1c4bae2ca867033d974af448ce3f9",
-        "publication_commit": null
-      }
+        "publication_commit": "7c96d4494df3b063036078262aa64ba187c13621"
+      },
+      "publication_commit": "7c96d4494df3b063036078262aa64ba187c13621"
     },
     {
       "lecture_id": "MS-152",
@@ -6459,8 +6461,8 @@
       "title": "병역법 제97조, 전시 등에서의 형의 가중",
       "priority": 2,
       "generation": 2,
-      "status": "pending",
-      "script_alignment_status": "script_alignment_pending",
+      "status": "completed",
+      "script_alignment_status": "script_alignment_verified",
       "source": {
         "path": "docs/merged-lectures/병역법/본법_97.txt",
         "script_git_blob_sha": "5f611f7f719bd79b89bbba97bc474a9f4c0cd60e"
@@ -6473,7 +6475,8 @@
       "checkpoint": 2,
       "evidence_refs": [
         "military-service-act/production-evidence/exam80-generation-2/MS-166/001-d48aa2484dcbc8a865aaa440552082dcd5463144f262835f746c8b88220438aa.json",
-        "military-service-act/production-evidence/exam80-generation-2/MS-166/001-parallel-D-publication-20261201.json"
+        "military-service-act/production-evidence/exam80-generation-2/MS-166/001-parallel-D-publication-20261201.json",
+        "military-service-act/production-evidence/exam80-generation-2/MS-166/002-parallel-D-publication-receipt-20261201.json"
       ],
       "outcome": "added_missing",
       "changed_diagram_ids": [],
@@ -6494,20 +6497,21 @@
       "evidence_sha256": "d48aa2484dcbc8a865aaa440552082dcd5463144f262835f746c8b88220438aa",
       "coverage_review_ref": "military-service-act/production-evidence/exam80-generation-2/MS-166/001-d48aa2484dcbc8a865aaa440552082dcd5463144f262835f746c8b88220438aa.json",
       "partition_id": "D",
-      "publication_readback_pending": true,
+      "publication_readback_pending": false,
       "partial_publication": {
         "published_supplements": 1,
-        "review_ref": "military-service-act/production-evidence/exam80-generation-2/MS-166/001-parallel-D-publication-20261201.json",
+        "review_ref": "military-service-act/production-evidence/exam80-generation-2/MS-166/002-parallel-D-publication-receipt-20261201.json",
         "remaining": [],
-        "full_lecture_complete": false,
-        "readback_pending": true
+        "full_lecture_complete": true,
+        "readback_pending": false
       },
       "consumed_bundle": {
         "bundle_commit": "c63582cc2e786091d52d83d392346dc02d4e5a9a",
         "bundle_path": "military-service-act/parallel/results/D/MS-166/D-20261130T1746Z-seal18/bundle.json",
         "bundle_sha256": "59bde2ecb8d30994d8b5609848a31b28a34f01360dcac0bf6ae9f15712189fe8",
-        "publication_commit": null
-      }
+        "publication_commit": "7c96d4494df3b063036078262aa64ba187c13621"
+      },
+      "publication_commit": "7c96d4494df3b063036078262aa64ba187c13621"
     }
   ],
   "existing_diagram_support_review": {
@@ -6588,13 +6592,16 @@
     ],
     "published_new": 2,
     "published_corrections": 0,
-    "completed_lectures": [],
-    "evidence_refs": [
-      "military-service-act/production-evidence/exam80-generation-2/MS-151/001-parallel-D-publication-20261201.json",
-      "military-service-act/production-evidence/exam80-generation-2/MS-166/001-parallel-D-publication-20261201.json"
+    "completed_lectures": [
+      "MS-151",
+      "MS-166"
     ],
-    "readback_pending": true,
-    "publication_commit": null
+    "evidence_refs": [
+      "military-service-act/production-evidence/exam80-generation-2/MS-151/002-parallel-D-publication-receipt-20261201.json",
+      "military-service-act/production-evidence/exam80-generation-2/MS-166/002-parallel-D-publication-receipt-20261201.json"
+    ],
+    "readback_pending": false,
+    "publication_commit": "7c96d4494df3b063036078262aa64ba187c13621"
   },
   "last_coverage_checkpoint": {
     "date_kst": "2026-11-30",
