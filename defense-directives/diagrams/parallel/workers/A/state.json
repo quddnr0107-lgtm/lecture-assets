@@ -2,12 +2,14 @@
   "schema_version": 1,
   "generation": "dr-exam80-parallel-20261129-v1",
   "worker_key": "A",
-  "state": "idle",
-  "owner_run_id": null,
-  "claimed_at": null,
-  "heartbeat_at": "2026-11-30T02:30:09Z",
-  "lease_expires_at": null,
-  "current_lesson_ids": [],
+  "state": "claimed",
+  "owner_run_id": "dr-a-20261130-1222-06",
+  "claimed_at": "2026-11-30T03:22:34Z",
+  "heartbeat_at": "2026-11-30T03:22:34Z",
+  "lease_expires_at": "2026-11-30T05:22:34Z",
+  "current_lesson_ids": [
+    "DR-059"
+  ],
   "pending_batches": [
     {
       "batch_id": "dr-a-20261129-1825-01",
