@@ -423,47 +423,21 @@
     }
   ],
   "last_run_summary": {
-    "run_id": "C-20261130T2346Z-preflight26",
+    "run_id": "C-20261201T0041Z-recovery27",
     "main_completed": 4,
-    "overall_main_completed": 50,
-    "source_fulltext_retrieved_lines": 472,
+    "overall_main_completed": 53,
     "prepared_pages": 6,
+    "source_fulltext_retrieved_lines": 472,
     "new_visual_review": false,
     "new_sealed_pages": 0,
+    "handoff_to": "A",
+    "approval_status": "existing approval reused",
+    "verified_main": "c68626cadd9fea3381d42e9015ec9b841fbf9914",
+    "request_state": "registered_not_dispatched",
     "held_pages": [
       {
         "id": "MS-107-D03-editorial-v1",
-        "reason": "관할 구역에 거주하는 요건 명시 필요"
-      }
-    ],
-    "handoff_to": "A",
-    "approval_status": "existing approval reused",
-    "verified_main": "fe50a68d8ac639919c9553355628f7266c29da02",
-    "request_state": "registered_not_dispatched",
-    "details": [
-      {
-        "id": "MS-092",
-        "pages": 1,
-        "source_lines": 104,
-        "review": "검사 2일, 치유 15일/7일 및 10일 사례, 처우 비교; 기존 D01 적용 대상 확인."
-      },
-      {
-        "id": "MS-107",
-        "pages": 1,
-        "source_lines": 126,
-        "review": "제69조 신고 14일·현역/대체복무 제외 및 시행령 제143조 정보화자료 매주 1회 이상 확인. D03은 관할 구역 거주 조건 명시가 필요하여 이번 요청에서 제외."
-      },
-      {
-        "id": "MS-118",
-        "pages": 2,
-        "source_lines": 109,
-        "review": "시정요구 30일 이내·국방부 제출·고발 재량·센터의 법/영 업무 구분 확인. 연간 30일과 이행 30일 비교는 최종 범위 재검토."
-      },
-      {
-        "id": "MS-125",
-        "pages": 2,
-        "source_lines": 133,
-        "review": "제외기간 2/3/1, 복무중단기간, 결정 및 협의 주체, 정산 절차 확인. 기존 D01에 지급주기 및 대상·기간 있음."
+        "reason": "관할 구역 거주 조건 교정 필요"
       }
     ]
   },
@@ -610,7 +584,7 @@
       "lecture_id": "MS-092",
       "path": "military-service-act/parallel/results/C/MS-092/C-20261130T2245Z-seal25-preflight/draft.json",
       "pages": 1,
-      "state": "dispatch_input_ready",
+      "state": "superseded_by_lease_recovery",
       "draft_git_blob_sha": "9df00266c3ab4d5411da07b940652d65a14b6c58",
       "remote_svg_verified": true
     },
@@ -618,7 +592,7 @@
       "lecture_id": "MS-107",
       "path": "military-service-act/parallel/results/C/MS-107/C-20261130T2346Z-preflight26/draft.json",
       "pages": 1,
-      "state": "dispatch_input_ready",
+      "state": "superseded_by_lease_recovery",
       "previous_draft_path": "military-service-act/parallel/results/C/MS-107/C-20261130-1248-06/bundle.json",
       "previous_draft_git_blob_sha": "6fbbe88c3783e00505965b5171ac5b73f7bbf2dd",
       "remote_svg_verified": true
@@ -627,7 +601,7 @@
       "lecture_id": "MS-118",
       "path": "military-service-act/parallel/results/C/MS-118/C-20261130T2346Z-preflight26/draft.json",
       "pages": 2,
-      "state": "dispatch_input_ready",
+      "state": "superseded_by_lease_recovery",
       "previous_draft_path": "military-service-act/parallel/results/C/MS-118/C-20261130-1150-05/bundle.json",
       "previous_draft_git_blob_sha": "998a0f78669d2f8917c8205816ce7f32649ae7b0",
       "remote_svg_verified": true
@@ -636,10 +610,50 @@
       "lecture_id": "MS-125",
       "path": "military-service-act/parallel/results/C/MS-125/C-20261130T2346Z-preflight26/draft.json",
       "pages": 2,
-      "state": "dispatch_input_ready",
+      "state": "superseded_by_lease_recovery",
       "previous_draft_path": "military-service-act/parallel/results/C/MS-125/C-20261130-1150-05/bundle.json",
       "previous_draft_git_blob_sha": "c3dec315fee7b0218c63dd85bb9a7081541d399d",
       "remote_svg_verified": true
+    },
+    {
+      "lecture_id": "MS-092",
+      "path": "military-service-act/parallel/results/C/MS-092/C-20261201T0041Z-recovery27/draft.json",
+      "pages": 1,
+      "state": "dispatch_input_ready",
+      "draft_git_blob_sha": "9dfa015eafc47bdb718b414c55ef66517d193d5c",
+      "remote_svg_verified": true,
+      "previous_draft_path": "military-service-act/parallel/results/C/MS-092/C-20261130T2245Z-seal25-preflight/draft.json",
+      "previous_draft_git_blob_sha": "9df00266c3ab4d5411da07b940652d65a14b6c58"
+    },
+    {
+      "lecture_id": "MS-107",
+      "path": "military-service-act/parallel/results/C/MS-107/C-20261201T0041Z-recovery27/draft.json",
+      "pages": 1,
+      "state": "dispatch_input_ready",
+      "draft_git_blob_sha": "d76d928238be0e12387886671fdb2423b0e6e484",
+      "remote_svg_verified": true,
+      "previous_draft_path": "military-service-act/parallel/results/C/MS-107/C-20261130T2346Z-preflight26/draft.json",
+      "previous_draft_git_blob_sha": "a037f6d4b779b5ebf7e6977082a1015d24c7061a"
+    },
+    {
+      "lecture_id": "MS-118",
+      "path": "military-service-act/parallel/results/C/MS-118/C-20261201T0041Z-recovery27/draft.json",
+      "pages": 2,
+      "state": "dispatch_input_ready",
+      "draft_git_blob_sha": "7681d9789a8933421fed7855c0acbeec75d16cde",
+      "remote_svg_verified": true,
+      "previous_draft_path": "military-service-act/parallel/results/C/MS-118/C-20261130T2346Z-preflight26/draft.json",
+      "previous_draft_git_blob_sha": "a77c6836c49f76c85d7c98acb092f9f54cb92874"
+    },
+    {
+      "lecture_id": "MS-125",
+      "path": "military-service-act/parallel/results/C/MS-125/C-20261201T0041Z-recovery27/draft.json",
+      "pages": 2,
+      "state": "dispatch_input_ready",
+      "draft_git_blob_sha": "4090358fbafb42c9408f6ecfdaddc2edf5438ee0",
+      "remote_svg_verified": true,
+      "previous_draft_path": "military-service-act/parallel/results/C/MS-125/C-20261130T2346Z-preflight26/draft.json",
+      "previous_draft_git_blob_sha": "63dedc8dae356f792e79e7562358b58dd25cb664"
     }
   ],
   "transport_dispatch_queue": {
@@ -650,7 +664,7 @@
     },
     "batches": [
       {
-        "request_id": "C-20261130T2346Z-preflight26-raster",
+        "request_id": "C-20261201T0041Z-recovery27-raster",
         "lecture_ids": [
           "MS-092",
           "MS-107",
@@ -659,10 +673,10 @@
         ],
         "pages": 6,
         "checkpoint_paths": [
-          "military-service-act/parallel/results/C/MS-092/C-20261130T2245Z-seal25-preflight/draft.json",
-          "military-service-act/parallel/results/C/MS-107/C-20261130T2346Z-preflight26/draft.json",
-          "military-service-act/parallel/results/C/MS-118/C-20261130T2346Z-preflight26/draft.json",
-          "military-service-act/parallel/results/C/MS-125/C-20261130T2346Z-preflight26/draft.json"
+          "military-service-act/parallel/results/C/MS-092/C-20261201T0041Z-recovery27/draft.json",
+          "military-service-act/parallel/results/C/MS-107/C-20261201T0041Z-recovery27/draft.json",
+          "military-service-act/parallel/results/C/MS-118/C-20261201T0041Z-recovery27/draft.json",
+          "military-service-act/parallel/results/C/MS-125/C-20261201T0041Z-recovery27/draft.json"
         ]
       }
     ],
@@ -686,5 +700,22 @@
       "military-service-act/parallel/results/C/MS-125/C-20261130T2346Z-preflight26/draft.json"
     ]
   },
-  "raster_dispatch_request": null
+  "raster_dispatch_request": {
+    "schema_version": 1,
+    "request_id": "C-20261201T0041Z-recovery27-raster",
+    "worker_id": "C",
+    "branch": "work/ms-exam80-c-20261129",
+    "branch_head": null,
+    "lease_token": "C-20261201T0041Z-recovery27-lease-733fb38ca44b",
+    "epoch": "exam80-ms-parallel-v1-20261129",
+    "generation": 2,
+    "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+    "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+    "checkpoint_paths": [
+      "military-service-act/parallel/results/C/MS-092/C-20261201T0041Z-recovery27/draft.json",
+      "military-service-act/parallel/results/C/MS-107/C-20261201T0041Z-recovery27/draft.json",
+      "military-service-act/parallel/results/C/MS-118/C-20261201T0041Z-recovery27/draft.json",
+      "military-service-act/parallel/results/C/MS-125/C-20261201T0041Z-recovery27/draft.json"
+    ]
+  }
 }

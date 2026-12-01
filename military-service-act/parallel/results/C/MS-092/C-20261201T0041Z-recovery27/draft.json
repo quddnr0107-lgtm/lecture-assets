@@ -1,0 +1,142 @@
+{
+  "schema_version": 1,
+  "worker_id": "C",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "lecture_id": "MS-092",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_56.txt",
+  "script_git_blob_sha": "c63e71626edefbb4ef31fd1644f307aa5da72c9b",
+  "base_main_commit": "c68626cadd9fea3381d42e9015ec9b841fbf9914",
+  "lease_token": "C-20261201T0041Z-recovery27-lease-733fb38ca44b",
+  "lease_claimed_at": "2026-12-01T00:41:07Z",
+  "lease_expires_at_at_seal": null,
+  "sealed_at": null,
+  "full_script_read": true,
+  "coverage_evidence": {
+    "existing_reviewed": [
+      {
+        "diagram_id": "MS-092-D01-editorial-v1",
+        "git_blob_sha": "7ca1b3c72d9352c0dfbeaa69b1d61981ac44b6e5"
+      }
+    ],
+    "new": [
+      {
+        "diagram_id": "MS-092-D02-editorial-v1",
+        "source_line_spans": [
+          [
+            21,
+            65
+          ],
+          [
+            69,
+            99
+          ]
+        ],
+        "summary": "군사교육소집의 치유기간과 처우",
+        "action": "add"
+      }
+    ],
+    "limitations": [
+      "WebP 바이너리 원격 저장 미완료; 정식 통합 금지"
+    ],
+    "source_line_count": 104,
+    "previous_draft_path": "military-service-act/parallel/results/C/MS-092/C-20261130-1150-05/bundle.json",
+    "previous_draft_git_blob_sha": "2337f078bdeee363c0d10a3d2e34497c08dd84ab",
+    "current_source_and_existing_svg_review": "제56조 검사·귀가 기준 2일/15일/7일 및 열흘 사례, 복무·처우 비교 원고 확인."
+  },
+  "outcome": "unchanged_svg_revalidated_prior_render_evidence_normalized_remote_transport_pending",
+  "file_changes": [
+    {
+      "staging_path": "military-service-act/parallel/results/C/MS-092/C-20261201T0041Z-recovery27/MS-092-D02-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-092/diagrams/MS-092-D02-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "b7bca4b645088bab5998ce0c650efbe1fc04dc1e113ea1d1d2e4404568c2d757",
+      "bytes": 3612,
+      "git_blob_sha": "19ed4130df67f1bee5bdf5ba0b2f809abf0c26a5",
+      "diagram_id": "MS-092-D02-editorial-v1",
+      "remote_verified": true,
+      "local_render_verified": true
+    },
+    {
+      "diagram_id": "MS-092-D02-editorial-v1",
+      "staging_path": "military-service-act/parallel/results/C/MS-092/C-20261201T0041Z-recovery27/MS-092-D02-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-092/diagrams/MS-092-D02-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "b4a4f3c90efef178935bb223a3c7a052e07f0ca6db020cda37b47b401411c169",
+      "bytes": 44514,
+      "expected_git_blob_sha": "e120857536a317ff7655ee71282047fbc2f282a2",
+      "remote_verified": false,
+      "local_render_verified": true
+    }
+  ],
+  "editorial_fragment": [
+    {
+      "diagram_id": "MS-092-D02-editorial-v1",
+      "title": "군사교육소집의 치유기간과 처우",
+      "subtitle": "법 제56조제2항·제3항 · 원고의 비교 정리",
+      "columns": [
+        [
+          "제47조 준용과 치환",
+          [
+            "입영한 날부터 2일 이내 검사",
+            "병력동원소집 → 군사교육소집"
+          ],
+          [
+            "병력동원소집: 15일 이상 치유",
+            "군사교육소집: 7일 이상 치유",
+            "예: 10일 치유 → 군사교육은 귀가 가능"
+          ]
+        ],
+        [
+          "복무 표현 비교",
+          [
+            "현역과 같이: 병력동원소집",
+            "전시근로소집(제54조 준용)",
+            "군사교육소집"
+          ],
+          [
+            "현역에 준하여 복무:",
+            "병력동원훈련소집"
+          ]
+        ]
+      ],
+      "summary": "귀가의 치유기간 기준: 7일 이상 · 복무와 처우: 현역의 경우와 같이.",
+      "svg_path": "military-service-act/lesson-092/diagrams/MS-092-D02-editorial-v1.svg",
+      "webp_path": "military-service-act/lesson-092/diagrams/MS-092-D02-editorial-v1.webp",
+      "local_webp_sha256": "b4a4f3c90efef178935bb223a3c7a052e07f0ca6db020cda37b47b401411c169",
+      "local_webp_bytes": 44514
+    }
+  ],
+  "visual_qa": {
+    "status": "prior_local_render_evidence_reused_for_identical_svg_pending_new_remote_visual_review",
+    "contact_sheet_reviewed": true,
+    "dimensions": [
+      1600,
+      1120
+    ],
+    "local_lossless_webp": true,
+    "pixel_match": true,
+    "renderer": "Inkscape + Pillow",
+    "contact_sheet_review": "수정본 6장 800×560 축소 화면에서 글자·겹침·잘림·줄바꿈 대조",
+    "review_provenance": "Prior local raster evidence reused for identical remote SVG blob; current run source/asset text review only, no new raster review. Final remote visual review required.",
+    "previous_review_blob": "2337f078bdeee363c0d10a3d2e34497c08dd84ab",
+    "remote_webp_verified": false
+  },
+  "ready_to_integrate": false,
+  "script_sha256": "77bd3003abbf9412d0fa6cedfa8a43876015ca1bf7f256c37d56f9c5c0b9c9e3",
+  "full_lecture_complete": false,
+  "previous_checkpoint": {
+    "path": "military-service-act/parallel/results/C/MS-092/C-20261130T2245Z-seal25-preflight/draft.json",
+    "git_blob_sha": "9df00266c3ab4d5411da07b940652d65a14b6c58",
+    "branch_head": "bd989113b51b8d51fcc3228b5cf90151eeb3d566"
+  },
+  "recovery_review": {
+    "source_blob_reconfirmed": true,
+    "remote_svg_blob_reconfirmed": true,
+    "target_before_blobs_reconfirmed": true,
+    "new_visual_review": false,
+    "reason": "Rebind identical reviewed SVG and previous raster evidence to current valid lease; fresh remote raster visual QA required before seal."
+  }
+}
