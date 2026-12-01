@@ -2,18 +2,13 @@
   "schema_version": 1,
   "worker_id": "B",
   "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
-  "status": "active",
+  "status": "idle",
   "owner_run_id": "B-20261201T024646Z-seal7",
   "lease_token": "B-20261201T024646Z-seal7-lease",
   "claimed_at": "2026-12-01T02:46:46.000Z",
-  "heartbeat_at": "2026-12-01T02:46:46.000Z",
-  "expires_at": "2026-12-01T03:31:46.000Z",
-  "claimed_lecture_ids": [
-    "MS-058",
-    "MS-060",
-    "MS-062",
-    "MS-070"
-  ],
+  "heartbeat_at": "2026-12-01T02:51:57.277Z",
+  "expires_at": "2026-12-01T02:51:57.277Z",
+  "claimed_lecture_ids": [],
   "ready_bundle_refs": [
     {
       "lecture_id": "MS-065",
@@ -132,6 +127,34 @@
       "bundle_sha256": "8e1f0f1f4eef986f1b807a20edef8c31ad9aa23a106340091124203b90a24153",
       "full_lecture_complete": false,
       "bundle_commit": "a2f6fd1664d3d1b6bc43f0de833feb03c3785469"
+    },
+    {
+      "lecture_id": "MS-058",
+      "path": "military-service-act/parallel/results/B/MS-058/B-20261201T024646Z-seal7/bundle.json",
+      "bundle_sha256": "a70b597a0c976a7e18d154ce54fb22e578d6520cf40b62237091015314043231",
+      "bundle_commit": "48fee61fcdbdc6fd051767705228303952eb21e8",
+      "full_lecture_complete": false
+    },
+    {
+      "lecture_id": "MS-060",
+      "path": "military-service-act/parallel/results/B/MS-060/B-20261201T024646Z-seal7/bundle.json",
+      "bundle_sha256": "89f860f2bc48ac4790d36d951226c64575fbd93bd79dfd7a2ca5ae157e25def8",
+      "bundle_commit": "f04a6704180204f6140ec7fdccc29e12545102c0",
+      "full_lecture_complete": false
+    },
+    {
+      "lecture_id": "MS-062",
+      "path": "military-service-act/parallel/results/B/MS-062/B-20261201T024646Z-seal7/bundle.json",
+      "bundle_sha256": "d36f66f1b50f76abfcf9007f8136fcbf9810edc4739e8dab08ecfcf133bef6e6",
+      "bundle_commit": "f04a6704180204f6140ec7fdccc29e12545102c0",
+      "full_lecture_complete": false
+    },
+    {
+      "lecture_id": "MS-070",
+      "path": "military-service-act/parallel/results/B/MS-070/B-20261201T024646Z-seal7/bundle.json",
+      "bundle_sha256": "ff05387df92973621da856a6414545f1805e5b2d19b98be09af670249b56b16b",
+      "bundle_commit": "f04a6704180204f6140ec7fdccc29e12545102c0",
+      "full_lecture_complete": false
     }
   ],
   "last_setup_at": "2026-11-29T09:10:05Z",
@@ -1413,5 +1436,62 @@
       "status": "in_progress",
       "svg_count": 1
     }
-  ]
+  ],
+  "released_at": "2026-12-01T02:51:57.277Z",
+  "last_seal_review": {
+    "at": "2026-12-01T02:51:57.277Z",
+    "refs": [
+      {
+        "lecture_id": "MS-058",
+        "path": "military-service-act/parallel/results/B/MS-058/B-20261201T024646Z-seal7/bundle.json",
+        "bundle_sha256": "a70b597a0c976a7e18d154ce54fb22e578d6520cf40b62237091015314043231",
+        "bundle_commit": "48fee61fcdbdc6fd051767705228303952eb21e8",
+        "full_lecture_complete": false
+      },
+      {
+        "lecture_id": "MS-060",
+        "path": "military-service-act/parallel/results/B/MS-060/B-20261201T024646Z-seal7/bundle.json",
+        "bundle_sha256": "89f860f2bc48ac4790d36d951226c64575fbd93bd79dfd7a2ca5ae157e25def8",
+        "bundle_commit": "f04a6704180204f6140ec7fdccc29e12545102c0",
+        "full_lecture_complete": false
+      },
+      {
+        "lecture_id": "MS-062",
+        "path": "military-service-act/parallel/results/B/MS-062/B-20261201T024646Z-seal7/bundle.json",
+        "bundle_sha256": "d36f66f1b50f76abfcf9007f8136fcbf9810edc4739e8dab08ecfcf133bef6e6",
+        "bundle_commit": "f04a6704180204f6140ec7fdccc29e12545102c0",
+        "full_lecture_complete": false
+      },
+      {
+        "lecture_id": "MS-070",
+        "path": "military-service-act/parallel/results/B/MS-070/B-20261201T024646Z-seal7/bundle.json",
+        "bundle_sha256": "ff05387df92973621da856a6414545f1805e5b2d19b98be09af670249b56b16b",
+        "bundle_commit": "f04a6704180204f6140ec7fdccc29e12545102c0",
+        "full_lecture_complete": false
+      }
+    ],
+    "source_files": 4,
+    "source_lines": 672,
+    "remote_diagrams": 7,
+    "sha256_verified_files": 14,
+    "target_paths_checked": 14,
+    "main_completed_B": 12,
+    "main_completed_total": 55,
+    "held_diagram_ids": [
+      "MS-070-D02-editorial-v1"
+    ],
+    "ready_for_coordinator": true,
+    "additional_approval_required": false,
+    "next_candidate_ids": [
+      "MS-078",
+      "MS-079",
+      "MS-084",
+      "MS-081",
+      "MS-082",
+      "MS-083",
+      "MS-074",
+      "MS-076",
+      "MS-080"
+    ]
+  }
 }
