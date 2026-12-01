@@ -1,0 +1,144 @@
+{
+  "schema_version": 1,
+  "worker_id": "B",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "lecture_id": "MS-081",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_45.txt",
+  "script_git_blob_sha": "cbed407503724c7dc0e4bc67d163edf011fde41b",
+  "base_main_commit": "d9b75ce78d372d376043b9ac36658d3a629231e2",
+  "lease_token": "B-20261201T0442Z-seal78-lease",
+  "lease_claimed_at": "2026-12-01T04:42:37.292Z",
+  "checkpoint_at": "2026-12-01T03:46:27.703Z",
+  "full_script_read": true,
+  "coverage_evidence": {
+    "script_line_count": 178,
+    "existing_assets_reused": [
+      "MS-081-D01-editorial-v1"
+    ],
+    "existing_svg_git_blob_sha": "a54091d1ea3e05851547aac045c52fed4c83309f",
+    "existing_webp_git_blob_sha": "adace194f191668c2d63627bcd81fd22eec185ce",
+    "existing_source_line_spans": [
+      [
+        19,
+        35
+      ],
+      [
+        57,
+        97
+      ]
+    ],
+    "new_source_line_spans": [
+      [
+        19,
+        55
+      ],
+      [
+        99,
+        149
+      ]
+    ],
+    "remaining": "대체지정 병적사항의 구체 예시(계급·병과·군사특기) 및 인접 조문 비교 추가 검토",
+    "full_lecture_complete": false,
+    "current_review": "원고 전문 178행 대조: 명부 제79호·12월15일, 현황 제80호·9월30일 기준 10월20일, 대체지정 주체·통보 확인."
+  },
+  "outcome": "added_missing",
+  "ready_to_integrate": true,
+  "full_lecture_complete": false,
+  "file_changes": [
+    {
+      "staging_path": "military-service-act/parallel/results/B/MS-081/B-20261201T0442Z-seal78/MS-081-D02-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-081/diagrams/MS-081-D02-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "8a03f053adcbc4d6a9a995938751b3ce00d37a34fdd447469be30f3a258f23f6",
+      "after_git_blob_sha": "cb20a81b55cfc84242d6196432e6b57b90870782",
+      "bytes": 3526
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/B/MS-081/B-20261201T0442Z-seal78/MS-081-D02-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-081/diagrams/MS-081-D02-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "1fc99b269b23449509f39ec7b4b1017c4a8ce0cb21b9e7ad1f635336e33c22f2",
+      "after_git_blob_sha": "b4dbb5bde0f63fed8dfa00f6e804bae38c61175c",
+      "bytes": 56498
+    }
+  ],
+  "editorial_fragment": [
+    {
+      "diagram_id": "MS-081-D02-editorial-v1",
+      "operation": "insert",
+      "content": {
+        "lecture_id": "MS-081",
+        "title": "동원 지정 명부와 대체지정",
+        "subtitle": "시행규칙 제67·68조",
+        "layout": "compare",
+        "sections": [
+          {
+            "heading": "명부 작성·전송 | 지방병무청장",
+            "items": [
+              {
+                "label": "동원보직",
+                "text": "입영부대의 장과 협의하여 / 지방병무청장이 부여할 수 있음",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "제79호서식 | 12월 15일까지",
+                "text": "입영부대별 명부 작성·보관 / 입영부대·예비군부대의 장에게 / 정보통신망으로 전송",
+                "ref": "제80회 강의 원고"
+              }
+            ]
+          },
+          {
+            "heading": "대체지정·보고 | 지방병무청장",
+            "items": [
+              {
+                "label": "신상변동 | 필요한 경우",
+                "text": "지정 해제 후 병적사항이 같거나 / 유사한 사람을 새로 지정 가능 / 두 부대의 장에게 각각 통보",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "제80호서식 | 10월 20일까지",
+                "text": "매년 9월 30일 기준 지정 현황서 / 지방병무청장 → 병무청장 제출",
+                "ref": "제80회 강의 원고"
+              }
+            ]
+          }
+        ],
+        "takeaway": "가을에는 현황을 올리고, 연말에는 명부를 보낸다. / 법 제45조②: 제1항에 따른 지정에 필요한 사항은 대통령령으로 정한다.",
+        "source_keys": [],
+        "content_authority": "existing_exam80_lecture_script",
+        "script_line_spans": [
+          [
+            19,
+            55
+          ],
+          [
+            99,
+            149
+          ]
+        ]
+      }
+    }
+  ],
+  "visual_qa": {
+    "dimensions": [
+      1600,
+      1120
+    ],
+    "remote_webp": true,
+    "lossless": true,
+    "pixel_match": true,
+    "remote_raster_receipt": "military-service-act/parallel/results/B/MS-081/B-20261201T0344Z-recovery78-raster/raster-receipt.json",
+    "remote_raster_commit": "0bcee714fe1b7e42b942313c0d7111ac68da8c32",
+    "workflow_run_id": 46571328393,
+    "visual_review": "원격 WebP 직접 확인: 글리프·잘림·겹침 이상 없음, 실기기 미검증.",
+    "sha256_recomputed": true
+  },
+  "status": "ready_to_integrate",
+  "prior_checkpoint": "military-service-act/parallel/results/B/MS-081/B-20261201T025440Z-next-preflight/draft.json",
+  "lease_expires_at_at_seal": "2026-12-01T05:27:37.292Z",
+  "sealed_at": "2026-12-01T04:45:57.557Z",
+  "previous_checkpoint": "military-service-act/parallel/results/B/MS-081/B-20261201T0344Z-recovery78/draft.json"
+}
