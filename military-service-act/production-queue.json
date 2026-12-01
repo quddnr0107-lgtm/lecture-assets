@@ -5973,12 +5973,19 @@
       "lease": null,
       "checkpoint": 1,
       "evidence_refs": [
-        "military-service-act/production-evidence/exam80-generation-2/MS-146/001-coverage-review-20261129.json"
+        "military-service-act/production-evidence/exam80-generation-2/MS-146/001-coverage-review-20261129.json",
+        "military-service-act/production-evidence/exam80-generation-2/MS-146/002-parallel-D-publication-20261201.json"
       ],
-      "outcome": null,
+      "outcome": "added_missing",
       "changed_diagram_ids": [],
-      "new_diagram_ids": [],
-      "previously_verified_existing_diagram_ids": [],
+      "new_diagram_ids": [
+        "MS-146-D02-editorial-v1",
+        "MS-146-D03-editorial-v1",
+        "MS-146-D04-editorial-v1"
+      ],
+      "previously_verified_existing_diagram_ids": [
+        "MS-146-D01-editorial-v1"
+      ],
       "published_diagram_claim_review": {
         "status": "verified",
         "reviewed_date_kst": "2026-11-28",
@@ -5988,7 +5995,15 @@
       },
       "script_fulltext_retrieved": true,
       "coverage_review_ref": "military-service-act/production-evidence/exam80-generation-2/MS-146/001-coverage-review-20261129.json",
-      "partition_id": "D"
+      "partition_id": "D",
+      "publication_readback_pending": true,
+      "partial_publication": {
+        "published_supplements": 3,
+        "review_ref": "military-service-act/production-evidence/exam80-generation-2/MS-146/002-parallel-D-publication-20261201.json",
+        "remaining": [],
+        "full_lecture_complete": false,
+        "readback_pending": true
+      }
     },
     {
       "lecture_id": "MS-147",
@@ -6676,12 +6691,19 @@
       "lease": null,
       "checkpoint": 1,
       "evidence_refs": [
-        "military-service-act/production-evidence/exam80-generation-2/MS-162/001-453e5b667a58ef4e8a197065dc2de05ea8bccab9508d7052b9d500f5a5813e68.json"
+        "military-service-act/production-evidence/exam80-generation-2/MS-162/001-453e5b667a58ef4e8a197065dc2de05ea8bccab9508d7052b9d500f5a5813e68.json",
+        "military-service-act/production-evidence/exam80-generation-2/MS-162/002-parallel-D-publication-20261201.json"
       ],
-      "outcome": null,
+      "outcome": "added_missing",
       "changed_diagram_ids": [],
-      "new_diagram_ids": [],
-      "previously_verified_existing_diagram_ids": [],
+      "new_diagram_ids": [
+        "MS-162-D02-editorial-v1",
+        "MS-162-D03-editorial-v1",
+        "MS-162-D04-editorial-v1"
+      ],
+      "previously_verified_existing_diagram_ids": [
+        "MS-162-D01-editorial-v1"
+      ],
       "published_diagram_claim_review": {
         "status": "verified",
         "reviewed_date_kst": "2026-11-28",
@@ -6692,7 +6714,15 @@
       "script_fulltext_retrieved": true,
       "evidence_sha256": "453e5b667a58ef4e8a197065dc2de05ea8bccab9508d7052b9d500f5a5813e68",
       "coverage_review_ref": "military-service-act/production-evidence/exam80-generation-2/MS-162/001-453e5b667a58ef4e8a197065dc2de05ea8bccab9508d7052b9d500f5a5813e68.json",
-      "partition_id": "D"
+      "partition_id": "D",
+      "publication_readback_pending": true,
+      "partial_publication": {
+        "published_supplements": 3,
+        "review_ref": "military-service-act/production-evidence/exam80-generation-2/MS-162/002-parallel-D-publication-20261201.json",
+        "remaining": [],
+        "full_lecture_complete": false,
+        "readback_pending": true
+      }
     },
     {
       "lecture_id": "MS-163",
@@ -6963,16 +6993,17 @@
   "last_publication_checkpoint": {
     "date_kst": "2026-12-01",
     "lecture_ids": [
-      "MS-090"
+      "MS-146",
+      "MS-162"
     ],
-    "published_new": 1,
+    "published_new": 6,
     "published_corrections": 0,
     "completed_lectures": [],
     "evidence_refs": [
-      "military-service-act/production-evidence/exam80-generation-2/MS-090/002-parallel-C-publication-receipt-20261201.json"
+      "military-service-act/production-evidence/exam80-generation-2/MS-146/002-parallel-D-publication-20261201.json",
+      "military-service-act/production-evidence/exam80-generation-2/MS-162/002-parallel-D-publication-20261201.json"
     ],
-    "readback_pending": false,
-    "publication_commit": "a4c0e1b93c777e7448ce88681de039eb3ca74e5a"
+    "readback_pending": true
   },
   "last_coverage_checkpoint": {
     "date_kst": "2026-11-30",
