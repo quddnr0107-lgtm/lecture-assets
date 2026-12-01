@@ -1,0 +1,139 @@
+{
+  "schema_version": 1,
+  "worker_id": "C",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "lecture_id": "MS-107",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_69.txt",
+  "script_git_blob_sha": "cc576105b8927289e41edfb09cfa53b9bcd4769d",
+  "script_sha256": "10feeab19898f96d3ff0d902588e39ffb22a8f032aee4db6e7c96c7f1e790687",
+  "base_main_commit": "4ff2213930267dc90fcab3ef4edebb93a109ba59",
+  "lease_token": "C-20261201T0144Z-seal28-lease-7ff4717105c8",
+  "lease_claimed_at": "2026-12-01T01:44:46.664Z",
+  "lease_expires_at_at_seal": "2026-12-01T02:29:46.664Z",
+  "sealed_at": "2026-12-01T01:48:42.516Z",
+  "full_script_read": true,
+  "full_lecture_complete": false,
+  "coverage_evidence": {
+    "existing_diagrams": [
+      {
+        "id": "MS-107-D01-editorial-v1",
+        "svg_git_blob_sha": "70eb6f53f0936a834bac8abc4d8ae5aa03b6d343",
+        "webp_git_blob_sha": "2c2beacac3691f33d158c20f1a2b7ee35ecce15f"
+      }
+    ],
+    "source_line_count": 126,
+    "mapping": [
+      {
+        "source_line_spans": [
+          [
+            19,
+            53
+          ]
+        ],
+        "covered": "D01: 전입신고 14일·현역 및 대체복무 제외·통보 주체"
+      },
+      {
+        "source_line_spans": [
+          [
+            55,
+            75
+          ]
+        ],
+        "covered": "D02: 신상변동 범위 및 매주 1회 이상"
+      }
+    ],
+    "limitations": [
+      "D03: 병적관리 지방병무청장(병무지청장 포함) 송부 및 관할 구역에 거주하는 병역의무자 중 병적 없는 자 발견 요건·지체 없이 조회·관리 또는 통보(77~109행) 보완."
+    ],
+    "previous_draft_path": "military-service-act/parallel/results/C/MS-107/C-20261201T0041Z-recovery27/draft.json",
+    "previous_draft_git_blob_sha": "d76d928238be0e12387886671fdb2423b0e6e484",
+    "remote_raster_receipt": "military-service-act/parallel/results/C/MS-107/C-20261201T0041Z-recovery27-raster/raster-receipt.json",
+    "remote_raster_receipt_git_blob_sha": "eabc8115514ca726eeeed75fe0e88e9042db91bf",
+    "remote_raster_commit": "7ff4717105c835fb06eae616016e31b0d9e47533",
+    "before_blob_verification": "current main existing diagrams and all selected target before blobs matched"
+  },
+  "outcome": "partial_coverage_recovered_rasters",
+  "file_changes": [
+    {
+      "staging_path": "military-service-act/parallel/results/C/MS-107/C-20261201T0144Z-seal28/MS-107-D02-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-107/diagrams/MS-107-D02-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "caff6bc48be6f0527a97b76736d729381a1f1d00672156ce5b160af24d4f570b",
+      "bytes": 2920,
+      "git_blob_sha": "69870ef93352ff4337e15877ed237aadf0c39b00"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/C/MS-107/C-20261201T0144Z-seal28/MS-107-D02-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-107/diagrams/MS-107-D02-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "57a7c25c4227850b89177cf67c456dd426fc841e4326ee6b47724938c3a49627",
+      "bytes": 36126,
+      "git_blob_sha": "de2d826d2081615a631ccfbe32990b1bdf7e8ead"
+    }
+  ],
+  "editorial_fragment": [
+    {
+      "diagram_id": "MS-107-D02-editorial-v1",
+      "title": "신상변동 자료는 매주 통보",
+      "subtitle": "시행령 제143조제1항 · 신고기한과 통보주기를 구분",
+      "columns": [
+        [
+          "신상변동자 범위",
+          [
+            "전입자 · 말소자 · 재등록자",
+            "재외국민",
+            "국적편입자 · 국적상실자",
+            "사망자 · 실종자"
+          ]
+        ],
+        [
+          "정정 및 신규설정",
+          [
+            "성명 · 주민등록번호 · 계급",
+            "군번 · 성별 정정자",
+            "신규설정자 등"
+          ]
+        ]
+      ],
+      "summary": "행정안전부장관 → 병무청장  |  정보화자료 매주 1회 이상",
+      "svg_path": "military-service-act/lesson-107/diagrams/MS-107-D02-editorial-v1.svg",
+      "webp_path": "military-service-act/lesson-107/diagrams/MS-107-D02-editorial-v1.webp",
+      "local_webp_sha256": "57a7c25c4227850b89177cf67c456dd426fc841e4326ee6b47724938c3a49627",
+      "local_webp_bytes": 36126
+    }
+  ],
+  "visual_qa": {
+    "status": "pass",
+    "method": "Actual returned WebPs and existing WebPs individually viewed. Independent SHA-256, byte lengths, VP8L dimensions verified; renderer receipt decoded pixel match confirmed.",
+    "pages": [
+      {
+        "id": "MS-107-D02-editorial-v1",
+        "artifacts": {
+          "svg": {
+            "sha256": "caff6bc48be6f0527a97b76736d729381a1f1d00672156ce5b160af24d4f570b",
+            "git_blob_sha": "69870ef93352ff4337e15877ed237aadf0c39b00",
+            "bytes": 2920,
+            "source_path": "military-service-act/parallel/results/C/MS-107/C-20261201T0041Z-recovery27-raster/MS-107-D02-editorial-v1.svg"
+          },
+          "webp": {
+            "sha256": "57a7c25c4227850b89177cf67c456dd426fc841e4326ee6b47724938c3a49627",
+            "git_blob_sha": "de2d826d2081615a631ccfbe32990b1bdf7e8ead",
+            "bytes": 36126,
+            "source_path": "military-service-act/parallel/results/C/MS-107/C-20261201T0041Z-recovery27-raster/MS-107-D02-editorial-v1.webp"
+          }
+        },
+        "source_line_spans": [
+          [
+            55,
+            75
+          ]
+        ],
+        "rendered_visual": "pass: actual 1600×1120 WebP viewed; no clipping, overlap or broken Korean; clear two-column text"
+      }
+    ]
+  },
+  "ready_to_integrate": true
+}

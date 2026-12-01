@@ -1,0 +1,161 @@
+{
+  "schema_version": 1,
+  "worker_id": "C",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "lecture_id": "MS-092",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_56.txt",
+  "script_git_blob_sha": "c63e71626edefbb4ef31fd1644f307aa5da72c9b",
+  "script_sha256": "77bd3003abbf9412d0fa6cedfa8a43876015ca1bf7f256c37d56f9c5c0b9c9e3",
+  "base_main_commit": "4ff2213930267dc90fcab3ef4edebb93a109ba59",
+  "lease_token": "C-20261201T0144Z-seal28-lease-7ff4717105c8",
+  "lease_claimed_at": "2026-12-01T01:44:46.664Z",
+  "lease_expires_at_at_seal": "2026-12-01T02:29:46.664Z",
+  "sealed_at": "2026-12-01T01:48:42.516Z",
+  "full_script_read": true,
+  "full_lecture_complete": true,
+  "coverage_evidence": {
+    "existing_diagrams": [
+      {
+        "id": "MS-092-D01-editorial-v1",
+        "svg_git_blob_sha": "7ca1b3c72d9352c0dfbeaa69b1d61981ac44b6e5",
+        "webp_git_blob_sha": "e9b0ec5e077c9e897b15fdd265ddbd6396c384b2"
+      }
+    ],
+    "source_line_count": 104,
+    "mapping": [
+      {
+        "source_line_spans": [
+          [
+            21,
+            43
+          ]
+        ],
+        "covered": "D01: 적용 대상과 제47조 준용"
+      },
+      {
+        "source_line_spans": [
+          [
+            47,
+            65
+          ],
+          [
+            91,
+            99
+          ]
+        ],
+        "covered": "D01·D02: 2일 검사, 15일→7일 기준과 열흘 사례"
+      },
+      {
+        "source_line_spans": [
+          [
+            69,
+            89
+          ]
+        ],
+        "covered": "D01·D02: 현역과 같이/준하여 비교"
+      }
+    ],
+    "limitations": [],
+    "previous_draft_path": "military-service-act/parallel/results/C/MS-092/C-20261201T0041Z-recovery27/draft.json",
+    "previous_draft_git_blob_sha": "9dfa015eafc47bdb718b414c55ef66517d193d5c",
+    "remote_raster_receipt": "military-service-act/parallel/results/C/MS-092/C-20261201T0041Z-recovery27-raster/raster-receipt.json",
+    "remote_raster_receipt_git_blob_sha": "d5d77160e3f2f90efe61ef4c366d4d9cdfbf8222",
+    "remote_raster_commit": "7ff4717105c835fb06eae616016e31b0d9e47533",
+    "before_blob_verification": "current main existing diagrams and all selected target before blobs matched"
+  },
+  "outcome": "full_lecture_complete_recovered_rasters",
+  "file_changes": [
+    {
+      "staging_path": "military-service-act/parallel/results/C/MS-092/C-20261201T0144Z-seal28/MS-092-D02-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-092/diagrams/MS-092-D02-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "b7bca4b645088bab5998ce0c650efbe1fc04dc1e113ea1d1d2e4404568c2d757",
+      "bytes": 3612,
+      "git_blob_sha": "19ed4130df67f1bee5bdf5ba0b2f809abf0c26a5"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/C/MS-092/C-20261201T0144Z-seal28/MS-092-D02-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-092/diagrams/MS-092-D02-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "b4a4f3c90efef178935bb223a3c7a052e07f0ca6db020cda37b47b401411c169",
+      "bytes": 44514,
+      "git_blob_sha": "e120857536a317ff7655ee71282047fbc2f282a2"
+    }
+  ],
+  "editorial_fragment": [
+    {
+      "diagram_id": "MS-092-D02-editorial-v1",
+      "title": "군사교육소집의 치유기간과 처우",
+      "subtitle": "법 제56조제2항·제3항 · 원고의 비교 정리",
+      "columns": [
+        [
+          "제47조 준용과 치환",
+          [
+            "입영한 날부터 2일 이내 검사",
+            "병력동원소집 → 군사교육소집"
+          ],
+          [
+            "병력동원소집: 15일 이상 치유",
+            "군사교육소집: 7일 이상 치유",
+            "예: 10일 치유 → 군사교육은 귀가 가능"
+          ]
+        ],
+        [
+          "복무 표현 비교",
+          [
+            "현역과 같이: 병력동원소집",
+            "전시근로소집(제54조 준용)",
+            "군사교육소집"
+          ],
+          [
+            "현역에 준하여 복무:",
+            "병력동원훈련소집"
+          ]
+        ]
+      ],
+      "summary": "귀가의 치유기간 기준: 7일 이상 · 복무와 처우: 현역의 경우와 같이.",
+      "svg_path": "military-service-act/lesson-092/diagrams/MS-092-D02-editorial-v1.svg",
+      "webp_path": "military-service-act/lesson-092/diagrams/MS-092-D02-editorial-v1.webp",
+      "local_webp_sha256": "b4a4f3c90efef178935bb223a3c7a052e07f0ca6db020cda37b47b401411c169",
+      "local_webp_bytes": 44514
+    }
+  ],
+  "visual_qa": {
+    "status": "pass",
+    "method": "Actual returned WebPs and existing WebPs individually viewed. Independent SHA-256, byte lengths, VP8L dimensions verified; renderer receipt decoded pixel match confirmed.",
+    "pages": [
+      {
+        "id": "MS-092-D02-editorial-v1",
+        "artifacts": {
+          "svg": {
+            "sha256": "b7bca4b645088bab5998ce0c650efbe1fc04dc1e113ea1d1d2e4404568c2d757",
+            "git_blob_sha": "19ed4130df67f1bee5bdf5ba0b2f809abf0c26a5",
+            "bytes": 3612,
+            "source_path": "military-service-act/parallel/results/C/MS-092/C-20261201T0041Z-recovery27-raster/MS-092-D02-editorial-v1.svg"
+          },
+          "webp": {
+            "sha256": "b4a4f3c90efef178935bb223a3c7a052e07f0ca6db020cda37b47b401411c169",
+            "git_blob_sha": "e120857536a317ff7655ee71282047fbc2f282a2",
+            "bytes": 44514,
+            "source_path": "military-service-act/parallel/results/C/MS-092/C-20261201T0041Z-recovery27-raster/MS-092-D02-editorial-v1.webp"
+          }
+        },
+        "source_line_spans": [
+          [
+            21,
+            65
+          ],
+          [
+            69,
+            99
+          ]
+        ],
+        "rendered_visual": "pass: actual 1600×1120 WebP viewed; no clipping, overlap or broken Korean; clear two-column text"
+      }
+    ]
+  },
+  "ready_to_integrate": true
+}

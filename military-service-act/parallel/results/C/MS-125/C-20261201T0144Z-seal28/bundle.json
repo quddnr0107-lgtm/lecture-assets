@@ -1,0 +1,248 @@
+{
+  "schema_version": 1,
+  "worker_id": "C",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "lecture_id": "MS-125",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_77의3.txt",
+  "script_git_blob_sha": "6cb558ba63cf8e58cbcc01710ac149efa839182a",
+  "script_sha256": "cfd09118a7b610e6f3b26cfb58e175ff32f3f13c1e359a96e70dfff9b298e5ae",
+  "base_main_commit": "4ff2213930267dc90fcab3ef4edebb93a109ba59",
+  "lease_token": "C-20261201T0144Z-seal28-lease-7ff4717105c8",
+  "lease_claimed_at": "2026-12-01T01:44:46.664Z",
+  "lease_expires_at_at_seal": "2026-12-01T02:29:46.664Z",
+  "sealed_at": "2026-12-01T01:48:42.516Z",
+  "full_script_read": true,
+  "full_lecture_complete": true,
+  "coverage_evidence": {
+    "existing_diagrams": [
+      {
+        "id": "MS-125-D01-editorial-v1",
+        "svg_git_blob_sha": "474a8df1c13cf4edf63e8c809289544034c2c5e0",
+        "webp_git_blob_sha": "9444b83d758dc2996307ec4dae8d4f422d7daf22"
+      },
+      {
+        "id": "MS-125-D02-editorial-v1",
+        "svg_git_blob_sha": "f20d158450d3eb133b5a4b7eea6695cd7836aa8a",
+        "webp_git_blob_sha": "6758a0ab321afa5a3de7441c39c2b9397fe45cf3"
+      }
+    ],
+    "source_line_count": 133,
+    "mapping": [
+      {
+        "source_line_spans": [
+          [
+            19,
+            60
+          ],
+          [
+            104,
+            110
+          ]
+        ],
+        "covered": "D01: 대상·직장가입자 조건·보험료 명칭·지원기간·매월 지급/일시금 예외"
+      },
+      {
+        "source_line_spans": [
+          [
+            86,
+            98
+          ]
+        ],
+        "covered": "D02 교정: 2·3·1 제외기간 및 각 근거 조문"
+      },
+      {
+        "source_line_spans": [
+          [
+            64,
+            78
+          ],
+          [
+            112,
+            114
+          ]
+        ],
+        "covered": "D03: 지원 범위·정산·결정 주체·기획예산처장관 협의·세부 권한"
+      }
+    ],
+    "limitations": [],
+    "previous_draft_path": "military-service-act/parallel/results/C/MS-125/C-20261201T0041Z-recovery27/draft.json",
+    "previous_draft_git_blob_sha": "4090358fbafb42c9408f6ecfdaddc2edf5438ee0",
+    "remote_raster_receipt": "military-service-act/parallel/results/C/MS-125/C-20261201T0041Z-recovery27-raster/raster-receipt.json",
+    "remote_raster_receipt_git_blob_sha": "7e9bf312c9f34abc366d3653140e4818a9a0c25b",
+    "remote_raster_commit": "7ff4717105c835fb06eae616016e31b0d9e47533",
+    "before_blob_verification": "current main existing diagrams and all selected target before blobs matched"
+  },
+  "outcome": "full_lecture_complete_recovered_rasters",
+  "file_changes": [
+    {
+      "staging_path": "military-service-act/parallel/results/C/MS-125/C-20261201T0144Z-seal28/MS-125-D02-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-125/diagrams/MS-125-D02-editorial-v1.svg",
+      "before_git_blob_sha": "f20d158450d3eb133b5a4b7eea6695cd7836aa8a",
+      "after_sha256": "cfc14e16542de339d0e3c5a1acb8505a831389d152e7059817bc2539af5a1c80",
+      "bytes": 3368,
+      "git_blob_sha": "b70e02ca6416dda3f573ad692c7360474cf1fe18"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/C/MS-125/C-20261201T0144Z-seal28/MS-125-D02-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-125/diagrams/MS-125-D02-editorial-v1.webp",
+      "before_git_blob_sha": "6758a0ab321afa5a3de7441c39c2b9397fe45cf3",
+      "after_sha256": "77f71c879aa2b18eec71115ce6a0e47b1c9d1f9e59d8341e01f89b5fdaa06241",
+      "bytes": 40620,
+      "git_blob_sha": "ca0665118dc1071aea169a80fd9f69b81106dcd1"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/C/MS-125/C-20261201T0144Z-seal28/MS-125-D03-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-125/diagrams/MS-125-D03-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "46b976d8d05d57d0fb496fde2a1ad304a492a14ff298b9034665253531b5b64a",
+      "bytes": 3601,
+      "git_blob_sha": "e8ad73c4f423a8591d50650cf160b468a14fdba9"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/C/MS-125/C-20261201T0144Z-seal28/MS-125-D03-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-125/diagrams/MS-125-D03-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "507c79357dc6be22e55bb886b9cc165a73022c7a8c4b6e40d13a724789728252",
+      "bytes": 44876,
+      "git_blob_sha": "5c6cba69cf208ccebee963b58d783c88d12104d3"
+    }
+  ],
+  "editorial_fragment": [
+    {
+      "diagram_id": "MS-125-D02-editorial-v1",
+      "title": "보험료 지원에서 제외되는 기간",
+      "subtitle": "시행령 제155조의3제1항 · 복무형태별 비교",
+      "columns": [
+        [
+          "상근예비역 · 2가지",
+          [
+            "법 제21조제1항: 현역 복무기간",
+            "법 제23조제6항: 복무기간 미산입"
+          ],
+          [
+            "대체복무요원 · 1가지",
+            "대체역법 제18조제2항:",
+            "복무기간에 산입하지 않는 기간"
+          ]
+        ],
+        [
+          "사회복무요원 · 3가지",
+          [
+            "법 제29조제3항: 군사교육소집 기간",
+            "법 제30조제2항: 복무기간 미산입"
+          ],
+          [
+            "법 제31조의3: 복무중단기간"
+          ]
+        ]
+      ],
+      "summary": "상근 2 · 사회 3 · 대체 1. 복무중단기간은 사회복무요원.",
+      "svg_path": "military-service-act/lesson-125/diagrams/MS-125-D02-editorial-v1.svg",
+      "webp_path": "military-service-act/lesson-125/diagrams/MS-125-D02-editorial-v1.webp",
+      "local_webp_sha256": "77f71c879aa2b18eec71115ce6a0e47b1c9d1f9e59d8341e01f89b5fdaa06241",
+      "local_webp_bytes": 40620
+    },
+    {
+      "diagram_id": "MS-125-D03-editorial-v1",
+      "title": "건강보험료 지원의 결정 주체",
+      "subtitle": "법 제77조의3 · 시행령 제155조의3",
+      "columns": [
+        [
+          "지원 금액 결정",
+          [
+            "상근예비역: 국방부장관",
+            "사회복무요원: 병무청장",
+            "대체복무요원:",
+            "대체복무기관 소관 중앙행정기관장"
+          ],
+          [
+            "각각 기획예산처장관과 협의"
+          ]
+        ],
+        [
+          "지원과 정산",
+          [
+            "지원 주체: 국가",
+            "지원 범위·필요 사항: 대통령령"
+          ],
+          [
+            "연간 예상 지원비용 정산방법:",
+            "국민건강보험 관계 법령의 절차",
+            "지원 세부: 위 세 기관장이 각각 정함"
+          ]
+        ]
+      ],
+      "summary": "지원 금액의 협의 상대는 기획예산처장관 · 정산은 건강보험 관계 법령.",
+      "svg_path": "military-service-act/lesson-125/diagrams/MS-125-D03-editorial-v1.svg",
+      "webp_path": "military-service-act/lesson-125/diagrams/MS-125-D03-editorial-v1.webp",
+      "local_webp_sha256": "507c79357dc6be22e55bb886b9cc165a73022c7a8c4b6e40d13a724789728252",
+      "local_webp_bytes": 44876
+    }
+  ],
+  "visual_qa": {
+    "status": "pass",
+    "method": "Actual returned WebPs and existing WebPs individually viewed. Independent SHA-256, byte lengths, VP8L dimensions verified; renderer receipt decoded pixel match confirmed.",
+    "pages": [
+      {
+        "id": "MS-125-D02-editorial-v1",
+        "artifacts": {
+          "svg": {
+            "sha256": "cfc14e16542de339d0e3c5a1acb8505a831389d152e7059817bc2539af5a1c80",
+            "git_blob_sha": "b70e02ca6416dda3f573ad692c7360474cf1fe18",
+            "bytes": 3368,
+            "source_path": "military-service-act/parallel/results/C/MS-125/C-20261201T0041Z-recovery27-raster/MS-125-D02-editorial-v1.svg"
+          },
+          "webp": {
+            "sha256": "77f71c879aa2b18eec71115ce6a0e47b1c9d1f9e59d8341e01f89b5fdaa06241",
+            "git_blob_sha": "ca0665118dc1071aea169a80fd9f69b81106dcd1",
+            "bytes": 40620,
+            "source_path": "military-service-act/parallel/results/C/MS-125/C-20261201T0041Z-recovery27-raster/MS-125-D02-editorial-v1.webp"
+          }
+        },
+        "source_line_spans": [
+          [
+            84,
+            100
+          ]
+        ],
+        "rendered_visual": "pass: actual 1600×1120 WebP viewed; no clipping, overlap or broken Korean; clear two-column text"
+      },
+      {
+        "id": "MS-125-D03-editorial-v1",
+        "artifacts": {
+          "svg": {
+            "sha256": "46b976d8d05d57d0fb496fde2a1ad304a492a14ff298b9034665253531b5b64a",
+            "git_blob_sha": "e8ad73c4f423a8591d50650cf160b468a14fdba9",
+            "bytes": 3601,
+            "source_path": "military-service-act/parallel/results/C/MS-125/C-20261201T0041Z-recovery27-raster/MS-125-D03-editorial-v1.svg"
+          },
+          "webp": {
+            "sha256": "507c79357dc6be22e55bb886b9cc165a73022c7a8c4b6e40d13a724789728252",
+            "git_blob_sha": "5c6cba69cf208ccebee963b58d783c88d12104d3",
+            "bytes": 44876,
+            "source_path": "military-service-act/parallel/results/C/MS-125/C-20261201T0041Z-recovery27-raster/MS-125-D03-editorial-v1.webp"
+          }
+        },
+        "source_line_spans": [
+          [
+            19,
+            23
+          ],
+          [
+            64,
+            82
+          ],
+          [
+            104,
+            114
+          ]
+        ],
+        "rendered_visual": "pass: actual 1600×1120 WebP viewed; no clipping, overlap or broken Korean; clear two-column text"
+      }
+    ]
+  },
+  "ready_to_integrate": true
+}
