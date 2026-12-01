@@ -3,11 +3,11 @@
   "worker_id": "B",
   "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
   "status": "active",
-  "owner_run_id": "B-20261201T014914Z-recovery6",
-  "lease_token": "B-20261201T014914Z-recovery6-lease",
-  "claimed_at": "2026-12-01T01:49:14Z",
-  "heartbeat_at": "2026-12-01T01:49:14Z",
-  "expires_at": "2026-12-01T02:34:14Z",
+  "owner_run_id": "B-20261201T024646Z-seal7",
+  "lease_token": "B-20261201T024646Z-seal7-lease",
+  "claimed_at": "2026-12-01T02:46:46.000Z",
+  "heartbeat_at": "2026-12-01T02:46:46.000Z",
+  "expires_at": "2026-12-01T03:31:46.000Z",
   "claimed_lecture_ids": [
     "MS-058",
     "MS-060",
@@ -1280,19 +1280,19 @@
   ],
   "previous_raster_dispatch_request": {
     "schema_version": 1,
-    "request_id": "B-20261201T004607Z-preflight-raster-batch5",
+    "request_id": "B-20261201T014914Z-recovery6-raster",
     "worker_id": "B",
     "branch": "work/ms-exam80-b-20261129",
-    "lease_token": "B-20261201T004607Z-preflight-v1",
+    "lease_token": "B-20261201T014914Z-recovery6-lease",
     "epoch": "exam80-ms-parallel-v1-20261129",
     "generation": 2,
     "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
     "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
     "checkpoint_paths": [
-      "military-service-act/parallel/results/B/MS-058/B-20261201T004607Z-preflight/draft.json",
-      "military-service-act/parallel/results/B/MS-060/B-20261201T004607Z-preflight/draft.json",
-      "military-service-act/parallel/results/B/MS-062/B-20261201T004607Z-preflight/draft.json",
-      "military-service-act/parallel/results/B/MS-070/B-20261201T004607Z-preflight/draft.json"
+      "military-service-act/parallel/results/B/MS-058/B-20261201T014914Z-recovery6/draft.json",
+      "military-service-act/parallel/results/B/MS-060/B-20261201T014914Z-recovery6/draft.json",
+      "military-service-act/parallel/results/B/MS-062/B-20261201T014914Z-recovery6/draft.json",
+      "military-service-act/parallel/results/B/MS-070/B-20261201T014914Z-recovery6/draft.json"
     ]
   },
   "latest_preflight": {
@@ -1413,22 +1413,5 @@
       "status": "in_progress",
       "svg_count": 1
     }
-  ],
-  "raster_dispatch_request": {
-    "schema_version": 1,
-    "request_id": "B-20261201T014914Z-recovery6-raster",
-    "worker_id": "B",
-    "branch": "work/ms-exam80-b-20261129",
-    "lease_token": "B-20261201T014914Z-recovery6-lease",
-    "epoch": "exam80-ms-parallel-v1-20261129",
-    "generation": 2,
-    "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
-    "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
-    "checkpoint_paths": [
-      "military-service-act/parallel/results/B/MS-058/B-20261201T014914Z-recovery6/draft.json",
-      "military-service-act/parallel/results/B/MS-060/B-20261201T014914Z-recovery6/draft.json",
-      "military-service-act/parallel/results/B/MS-062/B-20261201T014914Z-recovery6/draft.json",
-      "military-service-act/parallel/results/B/MS-070/B-20261201T014914Z-recovery6/draft.json"
-    ]
-  }
+  ]
 }
