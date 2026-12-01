@@ -2,13 +2,18 @@
   "schema_version": 1,
   "worker_id": "B",
   "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
-  "status": "idle",
-  "owner_run_id": "B-20261201T024646Z-seal7",
-  "lease_token": "B-20261201T024646Z-seal7-lease",
-  "claimed_at": "2026-12-01T02:46:46.000Z",
-  "heartbeat_at": "2026-12-01T02:51:57.277Z",
-  "expires_at": "2026-12-01T02:51:57.277Z",
-  "claimed_lecture_ids": [],
+  "status": "active",
+  "owner_run_id": "B-20261201T025440Z-next-preflight",
+  "lease_token": "B-20261201T025440Z-next-preflight-lease",
+  "claimed_at": "2026-12-01T02:54:40.849Z",
+  "heartbeat_at": "2026-12-01T02:54:40.849Z",
+  "expires_at": "2026-12-01T03:39:40.849Z",
+  "claimed_lecture_ids": [
+    "MS-078",
+    "MS-079",
+    "MS-081",
+    "MS-082"
+  ],
   "ready_bundle_refs": [
     {
       "lecture_id": "MS-065",
@@ -1493,5 +1498,11 @@
       "MS-076",
       "MS-080"
     ]
+  },
+  "held_review": {
+    "lecture_id": "MS-084",
+    "diagram_id": "MS-084-D02-editorial-v1",
+    "reason": "원고 131~133행: 병무청장→지방병무청장 및 각 군 참모총장→입영부대장 모두 12월 10일까지. 147~149행의 12월 31일은 지방병무청장 보고·송부 기한. 기존 D02 날짜 묶음 오해 소지 교정 후 재검수.",
+    "reviewed_at": "2026-12-01T02:54:40.849Z"
   }
 }
