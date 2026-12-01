@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "lecture_id": "MS-092",
+  "worker_id": "C",
+  "generation": 2,
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "script_git_blob_sha": "c63e71626edefbb4ef31fd1644f307aa5da72c9b",
+  "consumed_bundle": {
+    "worker_id": "C",
+    "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+    "bundle_commit": "3610a8b454d18f15474fb5dcfebc301775deef07",
+    "bundle_path": "military-service-act/parallel/results/C/MS-092/C-20261201T0144Z-seal28/bundle.json",
+    "bundle_sha256": "5c38a828c10cd08e3caaee0b234c4dbc7d5fbaf97d33b4f9b6e73e893cb988f1",
+    "publication_commit": "eac2a8cfaebe0957b5bb42e452bbabad45f1a2d2"
+  },
+  "publication_commit": "eac2a8cfaebe0957b5bb42e452bbabad45f1a2d2",
+  "readback_commit": "eac2a8cfaebe0957b5bb42e452bbabad45f1a2d2",
+  "verified_at": "2026-12-01T02:54:39.902Z",
+  "publication_review": "military-service-act/production-evidence/exam80-generation-2/MS-092/001-parallel-C-publication-20261201.json",
+  "publication_review_git_blob_sha": "06dc1bef9e94ef7c05687840b42211bd5765d24e",
+  "verified_files": [
+    {
+      "path": "military-service-act/lesson-092/diagrams/MS-092-D02-editorial-v1.svg",
+      "git_blob_sha": "19ed4130df67f1bee5bdf5ba0b2f809abf0c26a5",
+      "sha256": "b7bca4b645088bab5998ce0c650efbe1fc04dc1e113ea1d1d2e4404568c2d757",
+      "bytes": 3612
+    },
+    {
+      "path": "military-service-act/lesson-092/diagrams/MS-092-D02-editorial-v1.webp",
+      "git_blob_sha": "e120857536a317ff7655ee71282047fbc2f282a2",
+      "sha256": "b4a4f3c90efef178935bb223a3c7a052e07f0ca6db020cda37b47b401411c169",
+      "bytes": 44514
+    }
+  ],
+  "verification_method": "Staged bytes independently hashed SHA-256; public main file readback exact Git blob identity, byte count and lesson/global manifest SHA-256 matched; owner visual QA and pinned script independently checked.",
+  "full_lecture_complete": true,
+  "publication_readback_pending": false
+}

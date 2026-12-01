@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "lecture_id": "MS-125",
+  "worker_id": "C",
+  "generation": 2,
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "script_git_blob_sha": "6cb558ba63cf8e58cbcc01710ac149efa839182a",
+  "consumed_bundle": {
+    "worker_id": "C",
+    "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+    "bundle_commit": "3610a8b454d18f15474fb5dcfebc301775deef07",
+    "bundle_path": "military-service-act/parallel/results/C/MS-125/C-20261201T0144Z-seal28/bundle.json",
+    "bundle_sha256": "cf15666e2641269e310f457e3b5a432b96f5f2d7a82db846e80913b2dd1bb636",
+    "publication_commit": "eac2a8cfaebe0957b5bb42e452bbabad45f1a2d2"
+  },
+  "publication_commit": "eac2a8cfaebe0957b5bb42e452bbabad45f1a2d2",
+  "readback_commit": "eac2a8cfaebe0957b5bb42e452bbabad45f1a2d2",
+  "verified_at": "2026-12-01T02:54:41.274Z",
+  "publication_review": "military-service-act/production-evidence/exam80-generation-2/MS-125/001-parallel-C-publication-20261201.json",
+  "publication_review_git_blob_sha": "c0ef3608956b3b188bdcb47e7078c16f9f7b1770",
+  "verified_files": [
+    {
+      "path": "military-service-act/lesson-125/diagrams/MS-125-D02-editorial-v1.svg",
+      "git_blob_sha": "b70e02ca6416dda3f573ad692c7360474cf1fe18",
+      "sha256": "cfc14e16542de339d0e3c5a1acb8505a831389d152e7059817bc2539af5a1c80",
+      "bytes": 3368
+    },
+    {
+      "path": "military-service-act/lesson-125/diagrams/MS-125-D02-editorial-v1.webp",
+      "git_blob_sha": "ca0665118dc1071aea169a80fd9f69b81106dcd1",
+      "sha256": "77f71c879aa2b18eec71115ce6a0e47b1c9d1f9e59d8341e01f89b5fdaa06241",
+      "bytes": 40620
+    },
+    {
+      "path": "military-service-act/lesson-125/diagrams/MS-125-D03-editorial-v1.svg",
+      "git_blob_sha": "e8ad73c4f423a8591d50650cf160b468a14fdba9",
+      "sha256": "46b976d8d05d57d0fb496fde2a1ad304a492a14ff298b9034665253531b5b64a",
+      "bytes": 3601
+    },
+    {
+      "path": "military-service-act/lesson-125/diagrams/MS-125-D03-editorial-v1.webp",
+      "git_blob_sha": "5c6cba69cf208ccebee963b58d783c88d12104d3",
+      "sha256": "507c79357dc6be22e55bb886b9cc165a73022c7a8c4b6e40d13a724789728252",
+      "bytes": 44876
+    }
+  ],
+  "verification_method": "Staged bytes independently hashed SHA-256; public main file readback exact Git blob identity, byte count and lesson/global manifest SHA-256 matched; owner visual QA and pinned script independently checked.",
+  "full_lecture_complete": true,
+  "publication_readback_pending": false
+}
