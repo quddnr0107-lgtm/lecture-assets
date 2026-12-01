@@ -3,11 +3,11 @@
   "worker_id": "C",
   "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
   "status": "active",
-  "owner_run_id": "C-20261201T0341Z-recovery30",
-  "lease_token": "C-20261201T0341Z-recovery30-fd518fe3b83f",
-  "claimed_at": "2026-12-01T03:43:40.244Z",
-  "heartbeat_at": "2026-12-01T03:43:40.244Z",
-  "expires_at": "2026-12-01T04:28:40.244Z",
+  "owner_run_id": "C-20261201T0447Z-seal31",
+  "lease_token": "C-20261201T0447Z-seal31-ba3a6ca5a3f3",
+  "claimed_at": "2026-12-01T04:47:46.773Z",
+  "heartbeat_at": "2026-12-01T04:47:46.773Z",
+  "expires_at": "2026-12-01T05:32:46.773Z",
   "claimed_lecture_ids": [
     "MS-105",
     "MS-108",
@@ -465,39 +465,9 @@
     }
   ],
   "last_run_summary": {
-    "run_id": "C-20261201T0341Z-recovery30",
-    "state": "waiting_for_coordinator_transport",
-    "verified_main": "8cf558b1da4d5b5c949fec88f26e6dc9970cda76",
-    "source_fulltext_retrieved_lines": 531,
-    "source_git_blob_verified": 4,
-    "staging_svg_git_blob_matches": 6,
-    "target_paths_checked": 12,
-    "prior_visual_qa_reused": true,
-    "new_visual_review": false,
-    "new_sealed_pages": 0,
-    "previous_request": "C-20261201T0244Z-preflight29-raster",
-    "previous_lease_expired": true,
-    "reason": "Previous C request was not dispatched; prior immutable reviewed drafts reused without rerender, verified pinned source and target paths; renderer supports draft reuse under current active control lease.",
-    "handoff_to": "A",
-    "approval_status": "existing approval reused",
-    "remaining_review": [
-      {
-        "lecture_id": "MS-105",
-        "note": "후순위 조정의 5대 대상·기준 주체·14일 통보·취소 및 지체 없는 알림 대조. 원고 137행 벌칙 관련 설명의 추가 대응은 별도 검토."
-      },
-      {
-        "lecture_id": "MS-108",
-        "note": "처분·입영·소집·편입·대체복무·전역·처분변경·면역·퇴역 및 매주 1회 이상 송부를 대조. 제69조와 반대 통보 방향의 비교는 별도 검토."
-      },
-      {
-        "lecture_id": "MS-115",
-        "note": "학교와 직장의 금지행위 및 불리한 처우 신고·처리 주체와 준용 근거 대조. 기존 D01의 소집·검사 명칭 및 적용조건 전체 범위 최종 검토 필요."
-      },
-      {
-        "lecture_id": "MS-116",
-        "note": "직장 보장 주체·대상·금지행위와 학교 및 예비군법 비교 대조. 기존 D01에 병력동원소집등 응소·의무이행 요건이 명시되며 D02는 비교용; 독립 도식의 조건 명확성은 최종 검토."
-      }
-    ]
+    "run_id": "C-20261201T0447Z-seal31",
+    "state": "validating_returned_remote_rasters",
+    "remote_raster_commit": "ba3a6ca5a3f377e92e1de5e8d7a8cdc811d60b01"
   },
   "raster_recovery_request_refs": [
     {
@@ -785,24 +755,6 @@
     "ready_to_integrate": false
   },
   "last_raster_dispatch_request": {
-    "schema_version": 1,
-    "request_id": "C-20261201T0244Z-preflight29-raster",
-    "worker_id": "C",
-    "branch": "work/ms-exam80-c-20261129",
-    "branch_head": null,
-    "lease_token": "C-20261201T0244Z-preflight29-lease-640c132e",
-    "epoch": "exam80-ms-parallel-v1-20261129",
-    "generation": 2,
-    "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
-    "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
-    "checkpoint_paths": [
-      "military-service-act/parallel/results/C/MS-105/C-20261201T0244Z-preflight29/draft.json",
-      "military-service-act/parallel/results/C/MS-108/C-20261201T0244Z-preflight29/draft.json",
-      "military-service-act/parallel/results/C/MS-115/C-20261201T0244Z-preflight29/draft.json",
-      "military-service-act/parallel/results/C/MS-116/C-20261201T0244Z-preflight29/draft.json"
-    ]
-  },
-  "raster_dispatch_request": {
     "schema_version": 1,
     "request_id": "C-20261201T0341Z-recovery30-raster",
     "worker_id": "C",
