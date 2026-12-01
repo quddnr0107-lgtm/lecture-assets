@@ -3,11 +3,11 @@
   "worker_id": "D",
   "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
   "status": "active",
-  "owner_run_id": "D-20261201T0150Z-correction26",
-  "lease_token": "D-20261201T0150Z-correction26-61a54ffd8a19",
-  "claimed_at": "2026-12-01T01:51:04.773Z",
-  "heartbeat_at": "2026-12-01T01:57:47.729Z",
-  "expires_at": "2026-12-01T02:42:47.729Z",
+  "owner_run_id": "D-20261201T0249Z-recovery27",
+  "lease_token": "D-20261201T0249Z-recovery27-44b0d5192262",
+  "claimed_at": "2026-12-01T02:49:46.587Z",
+  "heartbeat_at": "2026-12-01T02:49:46.587Z",
+  "expires_at": "2026-12-01T03:34:46.587Z",
   "claimed_lecture_ids": [
     "MS-136",
     "MS-142",
@@ -395,15 +395,14 @@
   ],
   "last_released_at": "2026-12-01T00:52:49.359Z",
   "last_run_checkpoint": {
-    "run_id": "D-20261201T0150Z-correction26",
-    "status": "local_correction_qa_passed_remote_raster_requested",
-    "timestamp": "2026-12-01T01:57:47.729Z",
-    "source_lectures": 3,
-    "source_lines": 404,
-    "corrected_svg": 4,
-    "local_webp_verified": 4,
-    "remote_webp_verified": 0,
-    "notes": "A 통합 전용. 기존 봉인 결과 재사용. 기존 D01 2장 교정 및 보완 D04 2장 교정, 원격 렌더 요청."
+    "run_id": "D-20261201T0249Z-recovery27",
+    "status": "lease_reacquired_for_verified_corrections",
+    "timestamp": "2026-12-01T02:49:46.587Z",
+    "previous_checkpoint_paths": [
+      "military-service-act/parallel/results/D/MS-136/D-20261201T0150Z-correction26/draft.json",
+      "military-service-act/parallel/results/D/MS-142/D-20261201T0150Z-correction26/draft.json",
+      "military-service-act/parallel/results/D/MS-164/D-20261201T0150Z-correction26/draft.json"
+    ]
   },
   "raster_transport_handoff": {
     "request_id": "D-20261130T1245Z-raster-pilot13",
@@ -440,25 +439,22 @@
   },
   "previous_raster_dispatch_request": {
     "schema_version": 1,
-    "request_id": "D-20261130T2345Z-recovery24-transport",
+    "request_id": "D-20261201T0150Z-correction26-transport",
     "worker_id": "D",
     "branch": "work/ms-exam80-d-20261129",
-    "lease_token": "D-20261130T2345Z-recovery24-798d2bae3ba7",
+    "lease_token": "D-20261201T0150Z-correction26-61a54ffd8a19",
     "epoch": "exam80-ms-parallel-v1-20261129",
     "generation": 2,
     "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
     "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
     "checkpoint_paths": [
-      "military-service-act/parallel/results/D/MS-136/D-20261130T2345Z-recovery24/draft.json",
-      "military-service-act/parallel/results/D/MS-142/D-20261130T2345Z-recovery24/draft.json",
-      "military-service-act/parallel/results/D/MS-146/D-20261130T2345Z-recovery24/draft.json",
-      "military-service-act/parallel/results/D/MS-162/D-20261130T2345Z-recovery24/draft.json"
+      "military-service-act/parallel/results/D/MS-136/D-20261201T0150Z-correction26/draft.json",
+      "military-service-act/parallel/results/D/MS-142/D-20261201T0150Z-correction26/draft.json",
+      "military-service-act/parallel/results/D/MS-164/D-20261201T0150Z-correction26/draft.json"
     ],
-    "status": "qa_reviewed_and_sealed",
-    "requested_at": "2026-11-30T23:57:24.023Z",
-    "approval_required": false,
-    "result_commit": "c366b7f1ccfe0e0fadb0666c41150e5c5d9b083b",
-    "seal_commit": "0aa44efdb3c7e52c687214e7c53884901102116a"
+    "status": "expired_before_dispatch",
+    "requested_at": "2026-12-01T01:57:47.729Z",
+    "approval_required": false
   },
   "latest_preflight": {
     "checked_at": "2026-12-01T01:57:47.729Z",
@@ -476,23 +472,5 @@
     "corrected_svg": 4,
     "remote_webp_verified": 0
   },
-  "raster_dispatch_request": {
-    "schema_version": 1,
-    "request_id": "D-20261201T0150Z-correction26-transport",
-    "worker_id": "D",
-    "branch": "work/ms-exam80-d-20261129",
-    "lease_token": "D-20261201T0150Z-correction26-61a54ffd8a19",
-    "epoch": "exam80-ms-parallel-v1-20261129",
-    "generation": 2,
-    "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
-    "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
-    "checkpoint_paths": [
-      "military-service-act/parallel/results/D/MS-136/D-20261201T0150Z-correction26/draft.json",
-      "military-service-act/parallel/results/D/MS-142/D-20261201T0150Z-correction26/draft.json",
-      "military-service-act/parallel/results/D/MS-164/D-20261201T0150Z-correction26/draft.json"
-    ],
-    "status": "awaiting_A_dispatch",
-    "requested_at": "2026-12-01T01:57:47.729Z",
-    "approval_required": false
-  }
+  "raster_dispatch_request": null
 }
