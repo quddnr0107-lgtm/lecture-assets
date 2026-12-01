@@ -3,11 +3,11 @@
   "worker_id": "B",
   "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
   "status": "active",
-  "owner_run_id": "B-20261201T025440Z-next-preflight",
-  "lease_token": "B-20261201T025440Z-next-preflight-lease",
-  "claimed_at": "2026-12-01T02:54:40.849Z",
-  "heartbeat_at": "2026-12-01T02:55:34.182Z",
-  "expires_at": "2026-12-01T03:40:34.182Z",
+  "owner_run_id": "B-20261201T0344Z-recovery78",
+  "lease_token": "B-20261201T0344Z-recovery78-lease",
+  "claimed_at": "2026-12-01T03:44:20.583Z",
+  "heartbeat_at": "2026-12-01T03:44:20.583Z",
+  "expires_at": "2026-12-01T04:29:20.583Z",
   "claimed_lecture_ids": [
     "MS-078",
     "MS-079",
@@ -1308,19 +1308,19 @@
   ],
   "previous_raster_dispatch_request": {
     "schema_version": 1,
-    "request_id": "B-20261201T014914Z-recovery6-raster",
+    "request_id": "B-20261201T025440Z-next-preflight-raster",
     "worker_id": "B",
     "branch": "work/ms-exam80-b-20261129",
-    "lease_token": "B-20261201T014914Z-recovery6-lease",
+    "lease_token": "B-20261201T025440Z-next-preflight-lease",
     "epoch": "exam80-ms-parallel-v1-20261129",
     "generation": 2,
     "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
     "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
     "checkpoint_paths": [
-      "military-service-act/parallel/results/B/MS-058/B-20261201T014914Z-recovery6/draft.json",
-      "military-service-act/parallel/results/B/MS-060/B-20261201T014914Z-recovery6/draft.json",
-      "military-service-act/parallel/results/B/MS-062/B-20261201T014914Z-recovery6/draft.json",
-      "military-service-act/parallel/results/B/MS-070/B-20261201T014914Z-recovery6/draft.json"
+      "military-service-act/parallel/results/B/MS-078/B-20261201T025440Z-next-preflight/draft.json",
+      "military-service-act/parallel/results/B/MS-079/B-20261201T025440Z-next-preflight/draft.json",
+      "military-service-act/parallel/results/B/MS-081/B-20261201T025440Z-next-preflight/draft.json",
+      "military-service-act/parallel/results/B/MS-082/B-20261201T025440Z-next-preflight/draft.json"
     ]
   },
   "latest_preflight": {
@@ -1532,22 +1532,5 @@
     "diagram_id": "MS-084-D02-editorial-v1",
     "reason": "원고 131~133행: 병무청장→지방병무청장 및 각 군 참모총장→입영부대장 모두 12월 10일까지. 147~149행의 12월 31일은 지방병무청장 보고·송부 기한. 기존 D02 날짜 묶음 오해 소지 교정 후 재검수.",
     "reviewed_at": "2026-12-01T02:54:40.849Z"
-  },
-  "raster_dispatch_request": {
-    "schema_version": 1,
-    "request_id": "B-20261201T025440Z-next-preflight-raster",
-    "worker_id": "B",
-    "branch": "work/ms-exam80-b-20261129",
-    "lease_token": "B-20261201T025440Z-next-preflight-lease",
-    "epoch": "exam80-ms-parallel-v1-20261129",
-    "generation": 2,
-    "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
-    "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
-    "checkpoint_paths": [
-      "military-service-act/parallel/results/B/MS-078/B-20261201T025440Z-next-preflight/draft.json",
-      "military-service-act/parallel/results/B/MS-079/B-20261201T025440Z-next-preflight/draft.json",
-      "military-service-act/parallel/results/B/MS-081/B-20261201T025440Z-next-preflight/draft.json",
-      "military-service-act/parallel/results/B/MS-082/B-20261201T025440Z-next-preflight/draft.json"
-    ]
   }
 }
