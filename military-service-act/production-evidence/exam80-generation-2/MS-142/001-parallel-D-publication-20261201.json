@@ -1,0 +1,147 @@
+{
+  "schema_version": 1,
+  "worker_id": "D",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "bundle_commit": "6e34270a4324dd534fd11b8da78e1d4e9a1d1b14",
+  "bundle_path": "military-service-act/parallel/results/D/MS-142/D-20261201T0350Z-seal28/bundle.json",
+  "bundle_sha256": "612669e156c631a4eafea5ff37a7bb1d7cea4a94bad36ed529c1ce076242bd5a",
+  "integrator": "A",
+  "lecture_id": "MS-142",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_83의2.txt",
+  "script_git_blob_sha": "48a096d442c091be100b4d443df4d9dcaca35f66",
+  "base_main_commit": "582a08c2fa9f2b2997ae9b75dcc7824686259d05",
+  "integrator_run_id": "A-20261201T044119Z-integration",
+  "reviewed_at": "2026-12-01T04:53:00Z",
+  "full_script_read": true,
+  "source_line_count": 133,
+  "coverage_evidence": {
+    "source_checkpoint_coverage": [
+      {
+        "source_lines": [
+          [
+            17,
+            29
+          ],
+          [
+            72,
+            86
+          ]
+        ],
+        "topic": "병무사범방지대책위원회",
+        "proposed_diagram_id": "MS-142-D01-editorial-v1",
+        "finding": "D01 적용 범죄 조문 및 심의 목적 보완, D04 위촉 필요성 조건 명시. D03·D05~D07 기존 봉인 결과 보존."
+      },
+      {
+        "source_lines": [
+          [
+            80,
+            100
+          ]
+        ],
+        "topic": "지방위원회의 구성",
+        "proposed_diagram_id": "MS-142-D04-editorial-v1",
+        "finding": "D01 적용 범죄 조문 및 심의 목적 보완, D04 위촉 필요성 조건 명시. D03·D05~D07 기존 봉인 결과 보존."
+      }
+    ],
+    "existing_review": "D01 대상 범죄 및 심의 목적, D04 위촉 조건 교정. D05 별도 지역별 예외를 포함한 이전 부분 봉인과 함께 대조·통합 필요.",
+    "accepted_diagram_ids": [
+      "MS-142-D01-editorial-v1",
+      "MS-142-D04-editorial-v1"
+    ]
+  },
+  "file_changes": [
+    {
+      "staging_path": "military-service-act/parallel/results/D/MS-142/D-20261201T0350Z-seal28/MS-142-D01-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-142/diagrams/MS-142-D01-editorial-v1.svg",
+      "before_git_blob_sha": "8a1fe6e2e96e9ca0ebd7f3e066f165feb191ab75",
+      "after_sha256": "52d05fda6c51ea9c33624dd4035652b4bd574a5405e096596389456932f95425",
+      "after_git_blob_sha": "acc4f9b4f6d3301205f3370ec8f8c32dcffb52d9",
+      "bytes": 4657,
+      "diagram_id": "MS-142-D01-editorial-v1"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/D/MS-142/D-20261201T0350Z-seal28/MS-142-D01-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-142/diagrams/MS-142-D01-editorial-v1.webp",
+      "before_git_blob_sha": "622dfb77a99ca7fbacb64ef619606c1c7d2d046b",
+      "after_sha256": "7ac8ef112f613446d8005d78622f0be007a983e6e77b64ac1686cdc01f6fab6f",
+      "after_git_blob_sha": "ed3bcc9367a6c595555e582a098da7ca9ff09fca",
+      "bytes": 52600,
+      "diagram_id": "MS-142-D01-editorial-v1"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/D/MS-142/D-20261201T0350Z-seal28/MS-142-D04-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-142/diagrams/MS-142-D04-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "b01e6649ce5de82627c1f00c339de434ae2a179d55603efe1f18da15585d5c88",
+      "after_git_blob_sha": "13b6ef64630f57ff4d388523b261e3f47609fab2",
+      "bytes": 4361,
+      "diagram_id": "MS-142-D04-editorial-v1"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/D/MS-142/D-20261201T0350Z-seal28/MS-142-D04-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-142/diagrams/MS-142-D04-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "6ee1b283af55144a9b5faff16896143e0d3ea5ff515530b65b20b0924b0e35b4",
+      "after_git_blob_sha": "992aa2b85152c198541bab5863129907519ee0be",
+      "bytes": 45410,
+      "diagram_id": "MS-142-D04-editorial-v1"
+    }
+  ],
+  "visual_qa": {
+    "status": "pass",
+    "dimensions": [
+      1600,
+      1120
+    ],
+    "webp_lossless": true,
+    "webp_pixel_equal": true,
+    "remote_file_hashes_verified": true,
+    "fresh_visual_inspection": true,
+    "inspection": "원격 WebP 직접 시각검수: 잘림·겹침·중간 단어 줄바꿈 없음. 원격 SVG/WebP 해시 독립 재계산 및 VP8L 치수 검증. 렌더 영수증의 PNG 픽셀 일치 근거 사용.",
+    "per_diagram": [
+      {
+        "diagram_id": "MS-142-D01-editorial-v1",
+        "actual_remote_visual_review": "pass",
+        "content_review": "pass",
+        "sha256_recomputed": true,
+        "dimensions": [
+          1600,
+          1120
+        ],
+        "webp_lossless": true,
+        "decoded_pixel_match_to_renderer_png": true,
+        "previous_local_bytes_differ": true
+      },
+      {
+        "diagram_id": "MS-142-D04-editorial-v1",
+        "actual_remote_visual_review": "pass",
+        "content_review": "pass",
+        "sha256_recomputed": true,
+        "dimensions": [
+          1600,
+          1120
+        ],
+        "webp_lossless": true,
+        "decoded_pixel_match_to_renderer_png": true,
+        "previous_local_bytes_differ": true
+      }
+    ]
+  },
+  "independent_checks": {
+    "source_full_blob_and_sha256": true,
+    "bundle_sha256": true,
+    "staged_svg_webp_sha256_and_sizes": true,
+    "before_target_blob_comparison": true,
+    "lossless_dimensions": true,
+    "script_fragment_and_svg_text_review": true
+  },
+  "outcome": "corrected_and_added",
+  "full_lecture_complete": false,
+  "remaining": [
+    "기존 도식과 이전 별도 봉인 보완 도식의 원고 전체 완결성은 별도 검수 및 통합 필요."
+  ],
+  "publication_readback_pending": true
+}

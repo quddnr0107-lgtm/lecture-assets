@@ -15,10 +15,9 @@
       "lesson_number": 136,
       "diagram_number": 1,
       "title": "병역면탈 조장정보의 게시 금지",
-      "layout": "compare",
+      "layout": "numbers",
       "source_keys": [
-        "병역법|본법|81의3",
-        "병역법|시행령|162"
+        "병역법|본법|81의3"
       ],
       "part": 1,
       "parts": 1,
@@ -26,56 +25,62 @@
       "files": {
         "svg": {
           "path": "military-service-act/lesson-136/diagrams/MS-136-D01-editorial-v1.svg",
-          "bytes": 6540,
-          "sha256": "b432298a5cca7245eadb8a352aa51e70caa0be174b2a7795da19d2d4dfabbf00"
+          "bytes": 4268,
+          "sha256": "22b384bd2ca9047cdd90c8cfb4d7ca1c15226392f89bcea558b585421ae9633b"
         },
         "webp": {
           "path": "military-service-act/lesson-136/diagrams/MS-136-D01-editorial-v1.webp",
-          "bytes": 51312,
-          "sha256": "0cb2716a048132ccfb33f7078a5ec29cf3798e6c89d99bbde2f8d06db18b959e"
+          "bytes": 40164,
+          "sha256": "9ddbbc40dedaca1faccbfefa5faa4680c9ce8e0cce624dfc2ec8918235e534f6"
         }
       },
       "content": {
         "lecture_id": "MS-136",
+        "diagram_id": "MS-136-D01-editorial-v1",
         "title": "병역면탈 조장정보의 게시 금지",
         "subtitle": "누구든지 정보통신망을 통한 게시·유통 금지",
-        "layout": "compare",
+        "layout": "numbers",
         "source_keys": [
-          "병역법|본법|81의3",
-          "병역법|시행령|162"
+          "병역법|본법|81의3"
         ],
         "sections": [
           {
-            "heading": "조장 대상 행위",
+            "heading": "핵심 조건",
             "items": [
               {
                 "label": "제86조",
-                "text": "병역의무 기피·감면 목적의 도망·은신·신체손상·속임수",
-                "ref": "법 제81조의3제1항"
+                "text": "병역의무 기피·감면 목적의 도망·은신 신체손상 또는 속임수",
+                "ref": "법 제81조의3 · 영 제162조"
               },
               {
                 "label": "제87조제1항",
-                "text": "다른 사람을 대신하여 법정 신체검사를 받는 행위",
-                "ref": "법 제81조의3제1항"
-              }
-            ]
-          },
-          {
-            "heading": "금지 정보의 종류",
-            "items": [
+                "text": "다른 사람을 대신하여 병역판정검사 또는 신체검사를 받는 행위",
+                "ref": "법 제81조의3 · 영 제162조"
+              },
               {
                 "label": "실행 방법",
                 "text": "해당 행위의 구체적인 실행 방법이 포함된 정보",
-                "ref": "영 제162조제1항제1호"
+                "ref": "법 제81조의3 · 영 제162조"
               },
               {
                 "label": "연락 수단·방법",
-                "text": "그 정보를 전달하거나 전달받기 위한 연락수단·연락방법 포함 정보",
-                "ref": "영 제162조제1항제2호"
+                "text": "그 정보를 전달하거나 전달받기 위한 연락수단이나 연락방법이 포함된 정보",
+                "ref": "법 제81조의3 · 영 제162조"
               }
             ]
           }
-        ]
+        ],
+        "script_line_spans": [
+          [
+            19,
+            37
+          ],
+          [
+            61,
+            91
+          ]
+        ],
+        "content_authority": "existing_exam80_lecture_script"
       },
       "lecture_title": "병역법 제81조의3, 병역의무 기피ㆍ감면 등 관련 정보의 게시ㆍ유통금지",
       "main_article": "병역법 제81조의3",
@@ -102,9 +107,9 @@
       },
       "script_alignment": {
         "status": "verified",
-        "scope": "published_diagram_claims_only",
-        "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-111-166.json",
-        "reviewed_date_kst": "2026-11-28",
+        "scope": "published_diagram_claims",
+        "audit": "military-service-act/production-evidence/exam80-generation-2/MS-136/001-parallel-D-publication-20261201.json",
+        "reviewed_date_kst": "2026-12-01",
         "full_script_coverage_certified_by_this_claim_review": false
       }
     }
@@ -121,6 +126,7 @@
     "published_diagram_claims_verified_pages": 1,
     "published_supplement_pages": 0,
     "full_lecture_complete": false,
-    "latest_claim_review": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-111-166.json"
+    "latest_claim_review": "military-service-act/production-evidence/exam80-generation-2/MS-136/001-parallel-D-publication-20261201.json",
+    "publication_readback_pending": true
   }
 }

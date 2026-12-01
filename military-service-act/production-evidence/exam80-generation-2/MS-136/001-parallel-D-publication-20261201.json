@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "worker_id": "D",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "bundle_commit": "a318646be20d914fa083b060dece535c5780641a",
+  "bundle_path": "military-service-act/parallel/results/D/MS-136/D-20261201T0350Z-seal28/bundle.json",
+  "bundle_sha256": "c0eede195dedd4ebadf87ab44acdf557e95fe3f440676b62631841668abb7d7c",
+  "integrator": "A",
+  "lecture_id": "MS-136",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_81의3.txt",
+  "script_git_blob_sha": "994349aca94ad968835f66ff6a1afd2649fba541",
+  "base_main_commit": "582a08c2fa9f2b2997ae9b75dcc7824686259d05",
+  "integrator_run_id": "A-20261201T044119Z-integration",
+  "reviewed_at": "2026-12-01T04:53:00Z",
+  "full_script_read": true,
+  "source_line_count": 129,
+  "coverage_evidence": {
+    "source_checkpoint_coverage": [
+      {
+        "source_lines": [
+          [
+            19,
+            37
+          ],
+          [
+            61,
+            91
+          ]
+        ],
+        "topic": "병역면탈 조장정보의 게시 금지",
+        "proposed_diagram_id": "MS-136-D01-editorial-v1",
+        "finding": "D01 검사 명칭을 병역판정검사 또는 신체검사로 특정. D02의 기존 봉인 결과는 재제작하지 않음."
+      }
+    ],
+    "existing_review": "교정 대상만 신규 봉인. 이전 부분 봉인과 함께 대조·통합 필요.",
+    "accepted_diagram_ids": [
+      "MS-136-D01-editorial-v1"
+    ]
+  },
+  "file_changes": [
+    {
+      "staging_path": "military-service-act/parallel/results/D/MS-136/D-20261201T0350Z-seal28/MS-136-D01-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-136/diagrams/MS-136-D01-editorial-v1.svg",
+      "before_git_blob_sha": "ccc7d30b4f52ab0b507c6afca75eaf4811b86fcc",
+      "after_sha256": "22b384bd2ca9047cdd90c8cfb4d7ca1c15226392f89bcea558b585421ae9633b",
+      "after_git_blob_sha": "cd2fe15fa1eeadf70ceadf4b741234975648fee7",
+      "bytes": 4268,
+      "diagram_id": "MS-136-D01-editorial-v1"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/D/MS-136/D-20261201T0350Z-seal28/MS-136-D01-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-136/diagrams/MS-136-D01-editorial-v1.webp",
+      "before_git_blob_sha": "0209d1cdd8695a1c40a72ff17cf5c3eab0ea5233",
+      "after_sha256": "9ddbbc40dedaca1faccbfefa5faa4680c9ce8e0cce624dfc2ec8918235e534f6",
+      "after_git_blob_sha": "ab10216d493ea52d197ceb961d5007760659b51b",
+      "bytes": 40164,
+      "diagram_id": "MS-136-D01-editorial-v1"
+    }
+  ],
+  "visual_qa": {
+    "status": "pass",
+    "dimensions": [
+      1600,
+      1120
+    ],
+    "webp_lossless": true,
+    "webp_pixel_equal": true,
+    "remote_file_hashes_verified": true,
+    "fresh_visual_inspection": true,
+    "inspection": "원격 WebP 직접 시각검수: 잘림·겹침·중간 단어 줄바꿈 없음. 원격 SVG/WebP 해시 독립 재계산 및 VP8L 치수 검증. 렌더 영수증의 PNG 픽셀 일치 근거 사용.",
+    "per_diagram": [
+      {
+        "diagram_id": "MS-136-D01-editorial-v1",
+        "actual_remote_visual_review": "pass",
+        "content_review": "pass",
+        "sha256_recomputed": true,
+        "dimensions": [
+          1600,
+          1120
+        ],
+        "webp_lossless": true,
+        "decoded_pixel_match_to_renderer_png": true,
+        "previous_local_bytes_differ": true
+      }
+    ]
+  },
+  "independent_checks": {
+    "source_full_blob_and_sha256": true,
+    "bundle_sha256": true,
+    "staged_svg_webp_sha256_and_sizes": true,
+    "before_target_blob_comparison": true,
+    "lossless_dimensions": true,
+    "script_fragment_and_svg_text_review": true
+  },
+  "outcome": "corrected_existing",
+  "full_lecture_complete": false,
+  "remaining": [
+    "기존 도식과 이전 별도 봉인 보완 도식의 원고 전체 완결성은 별도 검수 및 통합 필요."
+  ],
+  "publication_readback_pending": true
+}

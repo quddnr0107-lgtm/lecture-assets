@@ -3,7 +3,7 @@
   "subject": "military-service-act",
   "lecture_id": "MS-142",
   "lecture_title": "병역법 제83조의2, 병무사범방지대책위원회",
-  "diagram_count": 2,
+  "diagram_count": 3,
   "canvas": [
     1600,
     1120
@@ -15,10 +15,9 @@
       "lesson_number": 142,
       "diagram_number": 1,
       "title": "병무사범방지대책위원회",
-      "layout": "compare",
+      "layout": "numbers",
       "source_keys": [
-        "병역법|본법|83의2",
-        "병역법|시행령|169의2"
+        "병역법|본법|83의2"
       ],
       "part": 1,
       "parts": 1,
@@ -26,56 +25,62 @@
       "files": {
         "svg": {
           "path": "military-service-act/lesson-142/diagrams/MS-142-D01-editorial-v1.svg",
-          "bytes": 6042,
-          "sha256": "dc926c7185eec69c385b807f35949f68010d7a2a2c3c29cc96459735cc99790e"
+          "bytes": 4657,
+          "sha256": "52d05fda6c51ea9c33624dd4035652b4bd574a5405e096596389456932f95425"
         },
         "webp": {
           "path": "military-service-act/lesson-142/diagrams/MS-142-D01-editorial-v1.webp",
-          "bytes": 40770,
-          "sha256": "e9b4af4e49a6b03b170c40e169236797170365c39ceaf657f4ef4085071dc1d8"
+          "bytes": 52600,
+          "sha256": "7ac8ef112f613446d8005d78622f0be007a983e6e77b64ac1686cdc01f6fab6f"
         }
       },
       "content": {
         "lecture_id": "MS-142",
+        "diagram_id": "MS-142-D01-editorial-v1",
         "title": "병무사범방지대책위원회",
         "subtitle": "전시·사변 또는 동원령 선포 시 설치",
-        "layout": "compare",
+        "layout": "numbers",
         "source_keys": [
-          "병역법|본법|83의2",
-          "병역법|시행령|169의2"
+          "병역법|본법|83의2"
         ],
         "sections": [
           {
-            "heading": "중앙위원회",
+            "heading": "핵심 조건",
             "items": [
               {
-                "label": "병무청에 설치",
-                "text": "위원장 병무청장",
-                "ref": "법 제83조의2제1항·영 제169조의2제1항"
+                "label": "중앙위원회",
+                "text": "병무청에 설치 · 위원장: 병무청장 총 13명 = 위원장 1명 + 부위원장 2명 + 위원 10명",
+                "ref": "법 제83조의2제1항 · 영 제169조의2"
               },
               {
-                "label": "총 13명",
-                "text": "위원장 1명 + 부위원장 2명 + 위원 10명",
-                "ref": "영 제169조의2제1항"
-              }
-            ]
-          },
-          {
-            "heading": "지방위원회",
-            "items": [
-              {
-                "label": "특별시·광역시·도 등",
-                "text": "특별시·광역시·도·특별자치도에 설치. 위원장 시·도지사",
-                "ref": "법 제83조의2제1항·영 제169조의2제2항"
+                "label": "지방위원회",
+                "text": "특별시·광역시·도·특별자치도에 설치 · 위원장: 시·도지사 총 9명 = 위원장 1명 + 부위원장 2명 + 위원 6명",
+                "ref": "법 제83조의2제1항 · 영 제169조의2"
               },
               {
-                "label": "총 9명",
-                "text": "위원장 1명 + 부위원장 2명 + 위원 6명",
-                "ref": "영 제169조의2제2항"
+                "label": "대상 범죄 조문",
+                "text": "제84조~제89조, 제89조의2·제89조의3, 제90조~제92조, 제92조의2, 제93조 및 제94조",
+                "ref": "법 제83조의2제1항 · 영 제169조의2"
+              },
+              {
+                "label": "심의 목적",
+                "text": "위 죄를 지은 병역기피자·행방불명자·그 밖의 병무사범 발생예방과 단속 등에 관련된 사항 심의",
+                "ref": "법 제83조의2제1항 · 영 제169조의2"
               }
             ]
           }
-        ]
+        ],
+        "script_line_spans": [
+          [
+            17,
+            29
+          ],
+          [
+            72,
+            86
+          ]
+        ],
+        "content_authority": "existing_exam80_lecture_script"
       },
       "lecture_title": "병역법 제83조의2, 병무사범방지대책위원회",
       "main_article": "병역법 제83조의2",
@@ -102,9 +107,9 @@
       },
       "script_alignment": {
         "status": "verified",
-        "scope": "published_diagram_claims_only",
-        "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-111-166.json",
-        "reviewed_date_kst": "2026-11-28",
+        "scope": "published_diagram_claims",
+        "audit": "military-service-act/production-evidence/exam80-generation-2/MS-142/001-parallel-D-publication-20261201.json",
+        "reviewed_date_kst": "2026-12-01",
         "full_script_coverage_certified_by_this_claim_review": false
       }
     },
@@ -208,6 +213,106 @@
         "reviewed_date_kst": "2026-11-28",
         "full_script_coverage_certified_by_this_claim_review": false
       }
+    },
+    {
+      "id": "MS-142-D04-editorial-v1",
+      "lecture_id": "MS-142",
+      "lesson_number": 142,
+      "diagram_number": 4,
+      "title": "지방위원회의 구성",
+      "layout": "numbers",
+      "source_keys": [
+        "병역법|본법|83의2"
+      ],
+      "part": 1,
+      "parts": 1,
+      "content_index": 374,
+      "files": {
+        "svg": {
+          "path": "military-service-act/lesson-142/diagrams/MS-142-D04-editorial-v1.svg",
+          "bytes": 4361,
+          "sha256": "b01e6649ce5de82627c1f00c339de434ae2a179d55603efe1f18da15585d5c88"
+        },
+        "webp": {
+          "path": "military-service-act/lesson-142/diagrams/MS-142-D04-editorial-v1.webp",
+          "bytes": 45410,
+          "sha256": "6ee1b283af55144a9b5faff16896143e0d3ea5ff515530b65b20b0924b0e35b4"
+        }
+      },
+      "content": {
+        "lecture_id": "MS-142",
+        "diagram_id": "MS-142-D04-editorial-v1",
+        "title": "지방위원회의 구성",
+        "subtitle": "위원장 1명·부위원장 2명·위원 6명",
+        "layout": "numbers",
+        "source_keys": [
+          "병역법|본법|83의2"
+        ],
+        "sections": [
+          {
+            "heading": "핵심 조건",
+            "items": [
+              {
+                "label": "위원장",
+                "text": "시·도지사",
+                "ref": "영 제169조의2제2항"
+              },
+              {
+                "label": "부위원장 2명",
+                "text": "관할 지방병무청장 및 지방공소청 차장검사 차장검사가 2명 이상이면 제2차장검사",
+                "ref": "영 제169조의2제2항"
+              },
+              {
+                "label": "기관 지정 등 3명",
+                "text": "지방법원장 지정 공무원 · 시·도지사 지정 국장급 공무원 시·도경찰청 수사담당 부장 (지역별 예외는 별도 도식)",
+                "ref": "영 제169조의2제2항"
+              },
+              {
+                "label": "위원장 위촉 3명",
+                "text": "관할 지방공소청 검사 중 1명 병무사범 발생예방·단속을 위해 필요하다고 인정한 사람 2명",
+                "ref": "영 제169조의2제2항"
+              }
+            ]
+          }
+        ],
+        "script_line_spans": [
+          [
+            80,
+            100
+          ]
+        ],
+        "content_authority": "existing_exam80_lecture_script"
+      },
+      "lecture_title": "병역법 제83조의2, 병무사범방지대책위원회",
+      "main_article": "병역법 제83조의2",
+      "source_articles": [
+        {
+          "key": "병역법|본법|83의2",
+          "url": "https://www.law.go.kr/LSW/lsSideInfoP.do?docCls=jo&joBrNo=02&joNo=0083&lsiSeq=286755&urlMode=lsScJoRltInfoR",
+          "effective_date": "2026-12-10",
+          "promulgation": "법률 제21769호"
+        },
+        {
+          "key": "병역법|시행령|169의2",
+          "url": "https://www.law.go.kr/LSW/lsSideInfoP.do?docCls=jo&joBrNo=02&joNo=0169&lsiSeq=290421&urlMode=lsScJoRltInfoR",
+          "effective_date": "2026-10-02",
+          "promulgation": "대통령령 제36728호"
+        }
+      ],
+      "script_source": {
+        "index": "military-service-act/script-sources-exam80.json",
+        "lecture_id": "MS-142",
+        "path": "docs/merged-lectures/병역법/본법_83의2.txt",
+        "git_blob_sha": "48a096d442c091be100b4d443df4d9dcaca35f66",
+        "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f"
+      },
+      "script_alignment": {
+        "status": "verified",
+        "scope": "published_diagram_claims",
+        "audit": "military-service-act/production-evidence/exam80-generation-2/MS-142/001-parallel-D-publication-20261201.json",
+        "reviewed_date_kst": "2026-12-01",
+        "full_script_coverage_certified_by_this_claim_review": false
+      }
     }
   ],
   "content_authority": "existing_exam80_lecture_script",
@@ -220,8 +325,9 @@
     "pending_existing_pages": 0,
     "complete_script_coverage": "pending",
     "published_diagram_claims_verified_pages": 2,
-    "published_supplement_pages": 0,
+    "published_supplement_pages": 1,
     "full_lecture_complete": false,
-    "latest_claim_review": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-111-166.json"
+    "latest_claim_review": "military-service-act/production-evidence/exam80-generation-2/MS-142/001-parallel-D-publication-20261201.json",
+    "publication_readback_pending": true
   }
 }
