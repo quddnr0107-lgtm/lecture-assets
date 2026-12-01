@@ -1,0 +1,232 @@
+{
+  "schema_version": 1,
+  "worker_id": "B",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "lecture_id": "MS-082",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_46.txt",
+  "script_git_blob_sha": "7294d1d848f5fcadec7da9b3ecae9a4fca1d4988",
+  "base_main_commit": "8cf558b1da4d5b5c949fec88f26e6dc9970cda76",
+  "lease_token": "B-20261201T0344Z-recovery78-lease",
+  "lease_claimed_at": "2026-12-01T03:44:20.583Z",
+  "checkpoint_at": "2026-12-01T03:46:27.703Z",
+  "full_script_read": true,
+  "coverage_evidence": {
+    "script_line_count": 175,
+    "existing_assets_reused": [
+      "MS-082-D01-editorial-v1"
+    ],
+    "existing_svg_git_blob_sha": "006efc05102024f1dd1d2db0a430ea626a120d44",
+    "existing_webp_git_blob_sha": "02980b88708a557d8a19c164644c0d1781fa0c44",
+    "existing_source_line_spans": [
+      [
+        17,
+        31
+      ],
+      [
+        35,
+        43
+      ],
+      [
+        55,
+        85
+      ]
+    ],
+    "new_source_line_spans": [
+      [
+        35,
+        53
+      ],
+      [
+        71,
+        109
+      ],
+      [
+        111,
+        143
+      ]
+    ],
+    "remaining": "이웃 제47조의 반복 설명은 83강과 대조; 시의 정의·공고의 일시와 장소 구별 추가 검토",
+    "full_lecture_complete": false
+  },
+  "outcome": "in_progress",
+  "ready_to_integrate": false,
+  "full_lecture_complete": false,
+  "file_changes": [
+    {
+      "staging_path": "military-service-act/parallel/results/B/MS-082/B-20261201T0344Z-recovery78/MS-082-D02-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-082/diagrams/MS-082-D02-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "b38ca8825a0d019fa67e9a8d4fc97363d14bc5e5058a2735be5953c6fe252984",
+      "after_git_blob_sha": "ac1afc9c103323ae168e67b7842cfe4c8bcf45fe",
+      "bytes": 3407,
+      "remote_verified": true,
+      "storage_status": "remote_svg_reverified"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/B/MS-082/B-20261201T0344Z-recovery78/MS-082-D02-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-082/diagrams/MS-082-D02-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "2ad8582617edd1c154c6643ae538e44337a9d973a0c275adbf4ce7ef41ebb059",
+      "after_git_blob_sha": "8a9a738a4a7b0177850312ad2334dbb9ac0fd557",
+      "bytes": 56432,
+      "remote_verified": false,
+      "storage_status": "pending_remote_raster"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/B/MS-082/B-20261201T0344Z-recovery78/MS-082-D03-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-082/diagrams/MS-082-D03-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "99d963faab20172352bcb4e58c3cf39f709da247faed3403f062b8aa11a72c35",
+      "after_git_blob_sha": "e69e7a9e05f7dfdb08b12878c7cc172dd4385f04",
+      "bytes": 3274,
+      "remote_verified": true,
+      "storage_status": "remote_svg_reverified"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/B/MS-082/B-20261201T0344Z-recovery78/MS-082-D03-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-082/diagrams/MS-082-D03-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "7ffbb3519045df985093595018548fbea9344fa47ad91abf9287cc8943e8f8d1",
+      "after_git_blob_sha": "789b1b2170f2ac24668585f34d30e08f8c3cba5a",
+      "bytes": 53128,
+      "remote_verified": false,
+      "storage_status": "pending_remote_raster"
+    }
+  ],
+  "editorial_fragment": [
+    {
+      "diagram_id": "MS-082-D02-editorial-v1",
+      "operation": "insert",
+      "content": {
+        "lecture_id": "MS-082",
+        "title": "동원 통지와 공고의 숫자",
+        "subtitle": "시행령 제96·101조 · 시행규칙 제69·70조",
+        "layout": "compare",
+        "sections": [
+          {
+            "heading": "통지서 | 지방병무청장",
+            "items": [
+              {
+                "label": "병력동원소집 | 제81호서식",
+                "text": "본인에게 송달해야 함 / 영 제96조에는 7일 전 기한 없음",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "병력동원훈련소집",
+                "text": "입영일 7일 전까지 본인 송달 / 영 제101조①과 구별",
+                "ref": "제80회 강의 원고"
+              }
+            ]
+          },
+          {
+            "heading": "공고 | 병무청장",
+            "items": [
+              {
+                "label": "매체 1개 이상 | 두 차례 이상",
+                "text": "일간신문·텔레비전·라디오 / 동원령 선포일시·입영일시 / 그 밖에 필요한 사항",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "지역 안내 | 지방병무청장",
+                "text": "시·군·구 또는 출장소장과 협조 / 리·동별 게시판·유선방송·반상회 등",
+                "ref": "제80회 강의 원고"
+              }
+            ]
+          }
+        ],
+        "takeaway": "사전 송달을 받은 사람은 병무청장이 공고한 일시에 입영한다. / 훈련소집의 7일 전 기한을 동원소집에 섞지 않는다.",
+        "source_keys": [],
+        "content_authority": "existing_exam80_lecture_script",
+        "script_line_spans": [
+          [
+            35,
+            53
+          ],
+          [
+            71,
+            109
+          ]
+        ]
+      }
+    },
+    {
+      "diagram_id": "MS-082-D03-editorial-v1",
+      "operation": "insert",
+      "content": {
+        "lecture_id": "MS-082",
+        "title": "입영사무소와 우선 소집",
+        "subtitle": "시행령 제97조 · 시행규칙 제72조",
+        "layout": "compare",
+        "sections": [
+          {
+            "heading": "입영사무소 설치",
+            "items": [
+              {
+                "label": "원칙 | 입영부대의 장",
+                "text": "지방병무청장과 협의하여 / 인도·인접지 선정 및 사무소 설치",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "예외 | 지방병무청장",
+                "text": "인도·인접지가 입영부대가 아닌 / 경우 해당 지방병무청장이 설치",
+                "ref": "제80회 강의 원고"
+              }
+            ]
+          },
+          {
+            "heading": "절차 결정·우선 소집",
+            "items": [
+              {
+                "label": "인도·인접시간 및 절차",
+                "text": "각 군 참모총장과 협의하여 / 병무청장이 정함",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "우선 소집 | 제84호서식",
+                "text": "원서(전자문서 포함)는 지방병무청장 / 입영절차 등은 병무청장이 정함",
+                "ref": "제80회 강의 원고"
+              }
+            ]
+          }
+        ],
+        "takeaway": "원칙과 예외의 설치 주체를 구별한다. / 입영사무 처리기준 협의 상대는 각 군 참모총장이다.",
+        "source_keys": [],
+        "content_authority": "existing_exam80_lecture_script",
+        "script_line_spans": [
+          [
+            111,
+            143
+          ]
+        ]
+      }
+    }
+  ],
+  "visual_qa": {
+    "dimensions": [
+      1600,
+      1120
+    ],
+    "local_lossless_webp": true,
+    "pixel_match": true,
+    "contact_sheet_reviewed": true,
+    "normalization_basis": "Prior local raster QA only; current pinned full script and SVG text/blob identity checked. Actual remote WebP visual QA pending.",
+    "remote_webp": false,
+    "final_visual_review_pending": true
+  },
+  "notes": "SVG 원격 blob 확인 및 로컬 해시 대조, 무손실 WebP 로컬 렌더 검수. 원격 전송 미완료; 미봉인.",
+  "status": "in_progress",
+  "prior_checkpoint": "military-service-act/parallel/results/B/MS-082/B-20261201T025440Z-next-preflight/draft.json",
+  "transport_preflight": {
+    "verified_at": "2026-12-01T03:46:27.703Z",
+    "main": "8cf558b1da4d5b5c949fec88f26e6dc9970cda76",
+    "source_blob_verified": true,
+    "svg_git_blob_verified": true,
+    "target_paths_checked": 4,
+    "conflicts": 0,
+    "remote_visual_qa_pending": true,
+    "prior_svg_reused": true
+  }
+}
