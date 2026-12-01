@@ -2,12 +2,12 @@
   "schema_version": 1,
   "worker_id": "A",
   "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
-  "status": "active",
-  "owner_run_id": "A-20261201T044119Z-integration",
-  "lease_token": "A-20261201T044119Z-82bd4a4452c9de30",
-  "claimed_at": "2026-12-01T04:41:19.000Z",
-  "heartbeat_at": "2026-12-01T04:51:20Z",
-  "expires_at": "2026-12-01T05:36:20Z",
+  "status": "idle",
+  "owner_run_id": null,
+  "lease_token": null,
+  "claimed_at": null,
+  "heartbeat_at": null,
+  "expires_at": null,
   "claimed_lecture_ids": [],
   "ready_bundle_refs": [
     {
@@ -170,22 +170,24 @@
       "candidate_count": 1
     }
   ],
-  "last_released_at": "2026-12-01T03:53:08.985Z",
+  "last_released_at": "2026-12-01T04:55:45Z",
   "last_run_checkpoint": {
-    "at": "2026-12-01T04:51:20Z",
+    "at": "2026-12-01T04:55:45Z",
     "run_id": "A-20261201T044119Z-integration",
-    "status": "partial_publication_verified_and_D_raster_completed",
-    "main_head": "582a08c2fa9f2b2997ae9b75dcc7824686259d05",
+    "status": "three_D_partial_publications_verified_and_four_D_rasters_completed",
+    "main_head": "08a35539c3c803c6956b64ac85ff4d5119fd1beb",
     "completed_lecture_ids": [],
     "partial_publication_ids": [
+      "MS-136",
+      "MS-142",
       "MS-164"
     ],
     "completed_total": 57,
     "remaining_total": 109,
-    "published_new_pages": 1,
-    "published_corrected_pages": 0,
+    "published_new_pages": 2,
+    "published_corrected_pages": 2,
     "reused_existing_pages": 0,
-    "verified_published_files": 2,
+    "verified_published_files": 8,
     "consumed_bundle_refs": [
       {
         "lecture_id": "MS-164",
@@ -202,6 +204,38 @@
         "remaining": [
           "기존 D01~D03과 D04의 원고 전체 범위 완결성은 별도 확인 후 완료 처리."
         ]
+      },
+      {
+        "lecture_id": "MS-136",
+        "worker_id": "D",
+        "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+        "bundle_commit": "a318646be20d914fa083b060dece535c5780641a",
+        "bundle_path": "military-service-act/parallel/results/D/MS-136/D-20261201T0350Z-seal28/bundle.json",
+        "bundle_sha256": "c0eede195dedd4ebadf87ab44acdf557e95fe3f440676b62631841668abb7d7c",
+        "publication_commit": "87baf488ddf102f1a1e7259d2917063a9a284a0e",
+        "verification_commit": "08a35539c3c803c6956b64ac85ff4d5119fd1beb",
+        "publication_receipt": "military-service-act/production-evidence/exam80-generation-2/MS-136/002-parallel-D-publication-receipt-20261201.json",
+        "status": "partial_integrated_in_main",
+        "readback_pending": false,
+        "remaining": [
+          "기존 도식과 이전 별도 봉인 보완 도식의 원고 전체 완결성은 별도 검수 및 통합 필요."
+        ]
+      },
+      {
+        "lecture_id": "MS-142",
+        "worker_id": "D",
+        "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+        "bundle_commit": "6e34270a4324dd534fd11b8da78e1d4e9a1d1b14",
+        "bundle_path": "military-service-act/parallel/results/D/MS-142/D-20261201T0350Z-seal28/bundle.json",
+        "bundle_sha256": "612669e156c631a4eafea5ff37a7bb1d7cea4a94bad36ed529c1ce076242bd5a",
+        "publication_commit": "87baf488ddf102f1a1e7259d2917063a9a284a0e",
+        "verification_commit": "08a35539c3c803c6956b64ac85ff4d5119fd1beb",
+        "publication_receipt": "military-service-act/production-evidence/exam80-generation-2/MS-142/002-parallel-D-publication-receipt-20261201.json",
+        "status": "partial_integrated_in_main",
+        "readback_pending": false,
+        "remaining": [
+          "기존 도식과 이전 별도 봉인 보완 도식의 원고 전체 완결성은 별도 검수 및 통합 필요."
+        ]
       }
     ],
     "raster_dispatch": [
@@ -216,7 +250,83 @@
       }
     ],
     "new_approval_requests": 0,
-    "remaining_notes": "D 126/133/138/144 remote raster receipts verified, owner visual QA and seal pending. D 136/142 sealed correction preflight in progress; source verified but binary read requires base64. MS-148 blocked."
+    "remaining_notes": "D 126/133/138/144 remote raster receipts verified; owner final visual QA/seal required. MS-136/142/164 independent portions published; remaining coverage not certified. B/C previously rastered pages remain owner seal pending; expired requests must be renewed by owners. MS-148 remains blocked.",
+    "partition_counts": {
+      "A": {
+        "total": 42,
+        "completed": 10,
+        "pending": 32,
+        "blocked": []
+      },
+      "B": {
+        "total": 42,
+        "completed": 12,
+        "pending": 30,
+        "blocked": []
+      },
+      "C": {
+        "total": 41,
+        "completed": 6,
+        "pending": 35,
+        "blocked": []
+      },
+      "D": {
+        "total": 41,
+        "completed": 29,
+        "pending": 11,
+        "blocked": [
+          "MS-148"
+        ]
+      }
+    },
+    "pending_bundle_candidate_ids": {
+      "A": [],
+      "B": [
+        "MS-065",
+        "MS-068",
+        "MS-071",
+        "MS-073",
+        "MS-075",
+        "MS-046",
+        "MS-044",
+        "MS-045",
+        "MS-051",
+        "MS-060",
+        "MS-062",
+        "MS-070",
+        "MS-078",
+        "MS-081",
+        "MS-082"
+      ],
+      "C": [
+        "MS-094",
+        "MS-098",
+        "MS-103",
+        "MS-091",
+        "MS-097",
+        "MS-085",
+        "MS-089",
+        "MS-086",
+        "MS-087",
+        "MS-107",
+        "MS-118",
+        "MS-105",
+        "MS-108",
+        "MS-115",
+        "MS-116"
+      ],
+      "D": [
+        "MS-152",
+        "MS-126",
+        "MS-144",
+        "MS-133",
+        "MS-134",
+        "MS-138",
+        "MS-141",
+        "MS-136",
+        "MS-142"
+      ]
+    }
   },
   "consumed_bundle_refs": [
     {
@@ -693,6 +803,38 @@
       "readback_pending": false,
       "remaining": [
         "기존 D01~D03과 D04의 원고 전체 범위 완결성은 별도 확인 후 완료 처리."
+      ]
+    },
+    {
+      "lecture_id": "MS-136",
+      "worker_id": "D",
+      "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+      "bundle_commit": "a318646be20d914fa083b060dece535c5780641a",
+      "bundle_path": "military-service-act/parallel/results/D/MS-136/D-20261201T0350Z-seal28/bundle.json",
+      "bundle_sha256": "c0eede195dedd4ebadf87ab44acdf557e95fe3f440676b62631841668abb7d7c",
+      "publication_commit": "87baf488ddf102f1a1e7259d2917063a9a284a0e",
+      "verification_commit": "08a35539c3c803c6956b64ac85ff4d5119fd1beb",
+      "publication_receipt": "military-service-act/production-evidence/exam80-generation-2/MS-136/002-parallel-D-publication-receipt-20261201.json",
+      "status": "partial_integrated_in_main",
+      "readback_pending": false,
+      "remaining": [
+        "기존 도식과 이전 별도 봉인 보완 도식의 원고 전체 완결성은 별도 검수 및 통합 필요."
+      ]
+    },
+    {
+      "lecture_id": "MS-142",
+      "worker_id": "D",
+      "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+      "bundle_commit": "6e34270a4324dd534fd11b8da78e1d4e9a1d1b14",
+      "bundle_path": "military-service-act/parallel/results/D/MS-142/D-20261201T0350Z-seal28/bundle.json",
+      "bundle_sha256": "612669e156c631a4eafea5ff37a7bb1d7cea4a94bad36ed529c1ce076242bd5a",
+      "publication_commit": "87baf488ddf102f1a1e7259d2917063a9a284a0e",
+      "verification_commit": "08a35539c3c803c6956b64ac85ff4d5119fd1beb",
+      "publication_receipt": "military-service-act/production-evidence/exam80-generation-2/MS-142/002-parallel-D-publication-receipt-20261201.json",
+      "status": "partial_integrated_in_main",
+      "readback_pending": false,
+      "remaining": [
+        "기존 도식과 이전 별도 봉인 보완 도식의 원고 전체 완결성은 별도 검수 및 통합 필요."
       ]
     }
   ],
