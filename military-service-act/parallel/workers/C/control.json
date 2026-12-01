@@ -3,11 +3,11 @@
   "worker_id": "C",
   "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
   "status": "active",
-  "owner_run_id": "C-20261201T0041Z-recovery27",
-  "lease_token": "C-20261201T0041Z-recovery27-lease-733fb38ca44b",
-  "claimed_at": "2026-12-01T00:41:07Z",
-  "heartbeat_at": "2026-12-01T00:41:07Z",
-  "expires_at": "2026-12-01T01:26:07Z",
+  "owner_run_id": "C-20261201T0144Z-seal28",
+  "lease_token": "C-20261201T0144Z-seal28-lease-7ff4717105c8",
+  "claimed_at": "2026-12-01T01:44:46.664Z",
+  "heartbeat_at": "2026-12-01T01:44:46.664Z",
+  "expires_at": "2026-12-01T02:29:46.664Z",
   "claimed_lecture_ids": [
     "MS-092",
     "MS-107",
@@ -683,24 +683,6 @@
     "ready_to_integrate": false
   },
   "last_raster_dispatch_request": {
-    "schema_version": 1,
-    "request_id": "C-20261130T2346Z-preflight26-raster",
-    "worker_id": "C",
-    "branch": "work/ms-exam80-c-20261129",
-    "branch_head": null,
-    "lease_token": "C-20261130T2346Z-preflight26-lease-8c61e5b6",
-    "epoch": "exam80-ms-parallel-v1-20261129",
-    "generation": 2,
-    "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
-    "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
-    "checkpoint_paths": [
-      "military-service-act/parallel/results/C/MS-092/C-20261130T2245Z-seal25-preflight/draft.json",
-      "military-service-act/parallel/results/C/MS-107/C-20261130T2346Z-preflight26/draft.json",
-      "military-service-act/parallel/results/C/MS-118/C-20261130T2346Z-preflight26/draft.json",
-      "military-service-act/parallel/results/C/MS-125/C-20261130T2346Z-preflight26/draft.json"
-    ]
-  },
-  "raster_dispatch_request": {
     "schema_version": 1,
     "request_id": "C-20261201T0041Z-recovery27-raster",
     "worker_id": "C",
