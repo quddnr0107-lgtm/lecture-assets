@@ -3629,7 +3629,8 @@
       "lease": null,
       "checkpoint": 1,
       "evidence_refs": [
-        "military-service-act/production-evidence/exam80-generation-2/MS-090/001-parallel-C-publication-20261201.json"
+        "military-service-act/production-evidence/exam80-generation-2/MS-090/001-parallel-C-publication-20261201.json",
+        "military-service-act/production-evidence/exam80-generation-2/MS-090/002-parallel-C-publication-receipt-20261201.json"
       ],
       "outcome": "partial_publication_ready_recovered_rasters",
       "changed_diagram_ids": [],
@@ -3648,15 +3649,15 @@
       },
       "partition_id": "C",
       "script_fulltext_retrieved": true,
-      "publication_readback_pending": true,
+      "publication_readback_pending": false,
       "partial_publication": {
         "published_supplements": 1,
-        "review_ref": "military-service-act/production-evidence/exam80-generation-2/MS-090/001-parallel-C-publication-20261201.json",
+        "review_ref": "military-service-act/production-evidence/exam80-generation-2/MS-090/002-parallel-C-publication-receipt-20261201.json",
         "remaining": [
           "기존 D01 제54조제2항의 제53조제1항제2호의2 대상 명시 및 점검 연간 2일과 입영 후 검사 2일 대비(127행) 보완 필요."
         ],
         "full_lecture_complete": false,
-        "readback_pending": true
+        "readback_pending": false
       },
       "consumed_bundle": {
         "worker_id": "C",
@@ -3664,8 +3665,9 @@
         "bundle_commit": "416e3cff6a0848602ad759d08d7cf4980d2095bc",
         "bundle_path": "military-service-act/parallel/results/C/MS-090/C-20261130T2245Z-seal25/bundle.json",
         "bundle_sha256": "f786958980d8b589d569f0c369f52daf1ffa943e09cfe7425be54c77841fca58",
-        "publication_commit": null
-      }
+        "publication_commit": "a4c0e1b93c777e7448ce88681de039eb3ca74e5a"
+      },
+      "publication_commit": "a4c0e1b93c777e7448ce88681de039eb3ca74e5a"
     },
     {
       "lecture_id": "MS-091",
@@ -6967,9 +6969,10 @@
     "published_corrections": 0,
     "completed_lectures": [],
     "evidence_refs": [
-      "military-service-act/production-evidence/exam80-generation-2/MS-090/001-parallel-C-publication-20261201.json"
+      "military-service-act/production-evidence/exam80-generation-2/MS-090/002-parallel-C-publication-receipt-20261201.json"
     ],
-    "readback_pending": true
+    "readback_pending": false,
+    "publication_commit": "a4c0e1b93c777e7448ce88681de039eb3ca74e5a"
   },
   "last_coverage_checkpoint": {
     "date_kst": "2026-11-30",
