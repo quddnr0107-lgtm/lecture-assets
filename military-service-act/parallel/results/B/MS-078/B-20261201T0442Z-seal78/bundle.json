@@ -1,0 +1,231 @@
+{
+  "schema_version": 1,
+  "worker_id": "B",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "lecture_id": "MS-078",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_42.txt",
+  "script_git_blob_sha": "4a8daf1a94a4f42b16f0915b364ae06c6b766f08",
+  "base_main_commit": "d9b75ce78d372d376043b9ac36658d3a629231e2",
+  "lease_token": "B-20261201T0442Z-seal78-lease",
+  "lease_claimed_at": "2026-12-01T04:42:37.292Z",
+  "checkpoint_at": "2026-12-01T03:46:27.703Z",
+  "full_script_read": true,
+  "coverage_evidence": {
+    "script_line_count": 141,
+    "existing_assets_reused": [
+      "MS-078-D01-editorial-v1"
+    ],
+    "existing_svg_git_blob_sha": "852af15474b28c361c21b293e9b8ac52e1698d8a",
+    "existing_webp_git_blob_sha": "38698230b709388f595e1572042879a3d4890a4b",
+    "existing_source_line_spans": [
+      [
+        19,
+        23
+      ],
+      [
+        41,
+        75
+      ]
+    ],
+    "new_source_line_spans": [
+      [
+        19,
+        39
+      ],
+      [
+        41,
+        55
+      ],
+      [
+        117,
+        119
+      ],
+      [
+        81,
+        111
+      ],
+      [
+        135,
+        136
+      ]
+    ],
+    "review": "기존 D01의 요청·사유·사전 심의 승인 및 1년 범위 보존. 출신별 차등, 현역 6개월 비교, 복무 중 편입 대상과 시행령의 비율 계산 및 소수점 절사 보완.",
+    "full_lecture_complete": false,
+    "current_review": "고정 원고 전문 141행 대조: 조정 범위 6개월/1년, 출신별 차등, 편입별 잔여 비율 계산·소수점 절사 확인. 전체 완결성 미확정."
+  },
+  "outcome": "added_missing",
+  "ready_to_integrate": true,
+  "full_lecture_complete": false,
+  "file_changes": [
+    {
+      "staging_path": "military-service-act/parallel/results/B/MS-078/B-20261201T0442Z-seal78/MS-078-D02-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-078/diagrams/MS-078-D02-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "15af9b7f1efa4835bb77578feb93b4cdfb004e8ba8cc055d3e0c0257174c5579",
+      "after_git_blob_sha": "3b88bbb8776fc9a74ff436095076ab6979a387c9",
+      "bytes": 2894
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/B/MS-078/B-20261201T0442Z-seal78/MS-078-D02-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-078/diagrams/MS-078-D02-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "b221fb9257d0762cf68cc65f6677bb7ef5b745576f9f0876df491b31b7ecb70b",
+      "after_git_blob_sha": "1b2f26b9b3ff660ec35dc9500dd11d8ff738ed93",
+      "bytes": 45950
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/B/MS-078/B-20261201T0442Z-seal78/MS-078-D03-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-078/diagrams/MS-078-D03-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "f403f9f44426712a90022599e54d1d05620d4c2946c009033349868136ce3e4b",
+      "after_git_blob_sha": "ffb92c35b2d37d9c8cbb8b31a3b53a0a75752acc",
+      "bytes": 3340
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/B/MS-078/B-20261201T0442Z-seal78/MS-078-D03-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-078/diagrams/MS-078-D03-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "92e3d1ea7bd866dd85cb0b512d556a11f576943b54682e4c92a391d101cf36bb",
+      "after_git_blob_sha": "dcd9f350fb54249fdafd72227740764f3411989f",
+      "bytes": 45744
+    }
+  ],
+  "editorial_fragment": [
+    {
+      "diagram_id": "MS-078-D02-editorial-v1",
+      "operation": "insert",
+      "content": {
+        "lecture_id": "MS-078",
+        "title": "복무기간 조정의 범위",
+        "subtitle": "법 제19조와 제42조 제1항 · 출신 신분도 구분",
+        "layout": "compare",
+        "sections": [
+          {
+            "heading": "현역과 네 갈래",
+            "items": [
+              {
+                "label": "조건",
+                "text": "현역 복무기간 조정: 6개월 범위",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "처리",
+                "text": "제42조 네 갈래: 1년 범위 (사회복무요원·예술·체육요원·전문연구요원·산업기능요원)",
+                "ref": "제80회 강의 원고"
+              }
+            ]
+          },
+          {
+            "heading": "출신에 따른 차등",
+            "items": [
+              {
+                "label": "조건",
+                "text": "예술·체육·전문연구·산업기능요원 중 사회복무요원 소집 대상 보충역 출신",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "처리",
+                "text": "현역병 입영 대상자 출신과 조정 범위를 달리 정할 수 있음",
+                "ref": "제80회 강의 원고"
+              }
+            ]
+          }
+        ],
+        "takeaway": "근무조건·작업환경이 나쁜 경우는 단축 사유 / 조정 주체는 국방부장관",
+        "source_keys": [],
+        "content_authority": "existing_exam80_lecture_script",
+        "script_line_spans": [
+          [
+            19,
+            39
+          ],
+          [
+            41,
+            55
+          ],
+          [
+            117,
+            119
+          ]
+        ]
+      }
+    },
+    {
+      "diagram_id": "MS-078-D03-editorial-v1",
+      "operation": "insert",
+      "content": {
+        "lecture_id": "MS-078",
+        "title": "복무 중 편입자의 단축 계산",
+        "subtitle": "법 제42조 제3항 · 시행령 제92조의2",
+        "layout": "compare",
+        "sections": [
+          {
+            "heading": "예술·체육요원 편입",
+            "items": [
+              {
+                "label": "조건",
+                "text": "현역병·승선근무예비역·보충역 복무 중: 제33조의7 제1항 제2·3·5호",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "처리",
+                "text": "(종전 의무기간 − 이미 복무한 일수) ÷ 종전 의무기간 × 예술·체육요원 의무복무기간",
+                "ref": "제80회 강의 원고"
+              }
+            ]
+          },
+          {
+            "heading": "보충역 편입",
+            "items": [
+              {
+                "label": "조건",
+                "text": "현역병 복무 중 법 제65조 제1항에 따라 편입",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "처리",
+                "text": "(현역병 의무기간 − 이미 복무한 일수) ÷ 현역병 의무기간 × 보충역 의무복무기간",
+                "ref": "제80회 강의 원고"
+              }
+            ]
+          }
+        ],
+        "takeaway": "대통령령 기준에 따른 단축 / 두 계산 모두 소수점 이하 버림",
+        "source_keys": [],
+        "content_authority": "existing_exam80_lecture_script",
+        "script_line_spans": [
+          [
+            81,
+            111
+          ],
+          [
+            135,
+            136
+          ]
+        ]
+      }
+    }
+  ],
+  "visual_qa": {
+    "dimensions": [
+      1600,
+      1120
+    ],
+    "remote_webp": true,
+    "lossless": true,
+    "pixel_match": true,
+    "remote_raster_receipt": "military-service-act/parallel/results/B/MS-078/B-20261201T0344Z-recovery78-raster/raster-receipt.json",
+    "remote_raster_commit": "0bcee714fe1b7e42b942313c0d7111ac68da8c32",
+    "workflow_run_id": 46571328393,
+    "visual_review": "원격 WebP 직접 확인: 한글 깨짐·겹침·잘림 없음. 가로 가독성 레이아웃 평가, 실기기 미검증.",
+    "sha256_recomputed": true
+  },
+  "status": "ready_to_integrate",
+  "prior_checkpoint": "military-service-act/parallel/results/B/MS-078/B-20261201T025440Z-next-preflight/draft.json",
+  "lease_expires_at_at_seal": "2026-12-01T05:27:37.292Z",
+  "sealed_at": "2026-12-01T04:45:21.345Z",
+  "previous_checkpoint": "military-service-act/parallel/results/B/MS-078/B-20261201T0344Z-recovery78/draft.json"
+}
