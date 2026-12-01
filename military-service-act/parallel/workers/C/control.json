@@ -6,14 +6,9 @@
   "owner_run_id": "C-20261201T0447Z-seal31",
   "lease_token": "C-20261201T0447Z-seal31-ba3a6ca5a3f3",
   "claimed_at": "2026-12-01T04:47:46.773Z",
-  "heartbeat_at": "2026-12-01T04:47:46.773Z",
-  "expires_at": "2026-12-01T05:32:46.773Z",
-  "claimed_lecture_ids": [
-    "MS-105",
-    "MS-108",
-    "MS-115",
-    "MS-116"
-  ],
+  "heartbeat_at": "2026-12-01T04:52:41.811Z",
+  "expires_at": "2026-12-01T05:37:41.811Z",
+  "claimed_lecture_ids": [],
   "ready_bundle_refs": [
     {
       "lecture_id": "MS-094",
@@ -176,6 +171,42 @@
       "pages": 2,
       "bundle_commit": "3610a8b454d18f15474fb5dcfebc301775deef07",
       "bundle_git_blob_sha": "6a661a41d3ef0c60148ff1a801d1dfd3ab4c0773"
+    },
+    {
+      "lecture_id": "MS-105",
+      "path": "military-service-act/parallel/results/C/MS-105/C-20261201T0447Z-seal31/bundle.json",
+      "state": "ready_to_integrate",
+      "full_lecture_complete": false,
+      "pages": 2,
+      "bundle_commit": "6bb3edab132eb7b8e116c75da9861646d84c5366",
+      "bundle_git_blob_sha": "bacab661d41deaf8af6b58531507b146385fd03e"
+    },
+    {
+      "lecture_id": "MS-108",
+      "path": "military-service-act/parallel/results/C/MS-108/C-20261201T0447Z-seal31/bundle.json",
+      "state": "ready_to_integrate",
+      "full_lecture_complete": false,
+      "pages": 2,
+      "bundle_commit": "6bb3edab132eb7b8e116c75da9861646d84c5366",
+      "bundle_git_blob_sha": "d86ee3f6e0cbf4ad94df809908a24fc8a222f1b8"
+    },
+    {
+      "lecture_id": "MS-115",
+      "path": "military-service-act/parallel/results/C/MS-115/C-20261201T0447Z-seal31/bundle.json",
+      "state": "ready_to_integrate",
+      "full_lecture_complete": false,
+      "pages": 1,
+      "bundle_commit": "6bb3edab132eb7b8e116c75da9861646d84c5366",
+      "bundle_git_blob_sha": "e99ce51d481959ad47c8f098d8fafb6e77dca54f"
+    },
+    {
+      "lecture_id": "MS-116",
+      "path": "military-service-act/parallel/results/C/MS-116/C-20261201T0447Z-seal31/bundle.json",
+      "state": "ready_to_integrate",
+      "full_lecture_complete": false,
+      "pages": 1,
+      "bundle_commit": "6bb3edab132eb7b8e116c75da9861646d84c5366",
+      "bundle_git_blob_sha": "630f8092768d81f012e906f2ecd6762e9c427fc8"
     }
   ],
   "last_setup_at": "2026-11-29T09:10:05Z",
@@ -220,26 +251,30 @@
     {
       "lecture_id": "MS-116",
       "path": "military-service-act/parallel/results/C/MS-116/C-20261129-1948-02/bundle.json",
-      "state": "webp_pending",
-      "pages": 1
+      "state": "superseded_by_sealed_partial",
+      "pages": 1,
+      "sealed_bundle": "military-service-act/parallel/results/C/MS-116/C-20261201T0447Z-seal31/bundle.json"
     },
     {
       "lecture_id": "MS-105",
       "path": "military-service-act/parallel/results/C/MS-105/C-20261129-2043-03/bundle.json",
-      "state": "webp_pending",
-      "pages": 2
+      "state": "superseded_by_sealed_partial",
+      "pages": 2,
+      "sealed_bundle": "military-service-act/parallel/results/C/MS-105/C-20261201T0447Z-seal31/bundle.json"
     },
     {
       "lecture_id": "MS-108",
       "path": "military-service-act/parallel/results/C/MS-108/C-20261129-2043-03/bundle.json",
-      "state": "webp_pending",
-      "pages": 2
+      "state": "superseded_by_sealed_partial",
+      "pages": 2,
+      "sealed_bundle": "military-service-act/parallel/results/C/MS-108/C-20261201T0447Z-seal31/bundle.json"
     },
     {
       "lecture_id": "MS-115",
       "path": "military-service-act/parallel/results/C/MS-115/C-20261129-2043-03/bundle.json",
-      "state": "webp_pending",
-      "pages": 1
+      "state": "superseded_by_sealed_partial",
+      "pages": 1,
+      "sealed_bundle": "military-service-act/parallel/results/C/MS-115/C-20261201T0447Z-seal31/bundle.json"
     },
     {
       "lecture_id": "MS-114",
@@ -466,8 +501,18 @@
   ],
   "last_run_summary": {
     "run_id": "C-20261201T0447Z-seal31",
-    "state": "validating_returned_remote_rasters",
-    "remote_raster_commit": "ba3a6ca5a3f377e92e1de5e8d7a8cdc811d60b01"
+    "state": "sealed_partial_handoff_to_A",
+    "new_sealed_pages": 6,
+    "new_sealed_lectures": 4,
+    "remote_raster_commit": "ba3a6ca5a3f377e92e1de5e8d7a8cdc811d60b01",
+    "bundle_commit": "6bb3edab132eb7b8e116c75da9861646d84c5366",
+    "source_git_blob_verified": 4,
+    "remote_svg_webp_sha256_verified": 12,
+    "target_paths_checked": 12,
+    "visual_review_pages": 6,
+    "full_lecture_complete": false,
+    "approval_status": "existing approval reused",
+    "handoff_to": "A"
   },
   "raster_recovery_request_refs": [
     {
@@ -691,45 +736,49 @@
       "lecture_id": "MS-105",
       "path": "military-service-act/parallel/results/C/MS-105/C-20261201T0244Z-preflight29/draft.json",
       "pages": 2,
-      "state": "dispatch_input_ready",
+      "state": "sealed_partial",
       "previous_draft_path": "military-service-act/parallel/results/C/MS-105/C-20261129-2043-03/bundle.json",
       "previous_draft_git_blob_sha": "a4bf39af586d8a1e85be334b0ffcdfdef1d2a7f6",
       "remote_svg_verified": true,
-      "local_rerender_pixel_match": true
+      "local_rerender_pixel_match": true,
+      "sealed_bundle": "military-service-act/parallel/results/C/MS-105/C-20261201T0447Z-seal31/bundle.json"
     },
     {
       "lecture_id": "MS-108",
       "path": "military-service-act/parallel/results/C/MS-108/C-20261201T0244Z-preflight29/draft.json",
       "pages": 2,
-      "state": "dispatch_input_ready",
+      "state": "sealed_partial",
       "previous_draft_path": "military-service-act/parallel/results/C/MS-108/C-20261129-2043-03/bundle.json",
       "previous_draft_git_blob_sha": "b1d9f1e606f95890ebe4f4a51b07df268e7130bb",
       "remote_svg_verified": true,
-      "local_rerender_pixel_match": true
+      "local_rerender_pixel_match": true,
+      "sealed_bundle": "military-service-act/parallel/results/C/MS-108/C-20261201T0447Z-seal31/bundle.json"
     },
     {
       "lecture_id": "MS-115",
       "path": "military-service-act/parallel/results/C/MS-115/C-20261201T0244Z-preflight29/draft.json",
       "pages": 1,
-      "state": "dispatch_input_ready",
+      "state": "sealed_partial",
       "previous_draft_path": "military-service-act/parallel/results/C/MS-115/C-20261129-2043-03/bundle.json",
       "previous_draft_git_blob_sha": "72744e39502dbd22cf387f848a75238a4b9856e0",
       "remote_svg_verified": true,
-      "local_rerender_pixel_match": true
+      "local_rerender_pixel_match": true,
+      "sealed_bundle": "military-service-act/parallel/results/C/MS-115/C-20261201T0447Z-seal31/bundle.json"
     },
     {
       "lecture_id": "MS-116",
       "path": "military-service-act/parallel/results/C/MS-116/C-20261201T0244Z-preflight29/draft.json",
       "pages": 1,
-      "state": "dispatch_input_ready",
+      "state": "sealed_partial",
       "previous_draft_path": "military-service-act/parallel/results/C/MS-116/C-20261129-1948-02/bundle.json",
       "previous_draft_git_blob_sha": "42b72194ef5b0768d5af7d0b2e7cf660457c47ad",
       "remote_svg_verified": true,
-      "local_rerender_pixel_match": true
+      "local_rerender_pixel_match": true,
+      "sealed_bundle": "military-service-act/parallel/results/C/MS-116/C-20261201T0447Z-seal31/bundle.json"
     }
   ],
   "transport_dispatch_queue": {
-    "status": "waiting_for_coordinator_transport",
+    "status": "sealed_partial",
     "request_limit": {
       "lectures": 4,
       "pages": 20
@@ -752,7 +801,7 @@
         ]
       }
     ],
-    "ready_to_integrate": false
+    "ready_to_integrate": true
   },
   "last_raster_dispatch_request": {
     "schema_version": 1,
