@@ -1,0 +1,166 @@
+{
+  "schema_version": 1,
+  "worker_id": "C",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "lecture_id": "MS-110",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_71.txt",
+  "script_git_blob_sha": "af7f175002480e3bfb9d2b5969cd93e60eab4e52",
+  "base_main_commit": "87baf488ddf102f1a1e7259d2917063a9a284a0e",
+  "lease_token": "C-20261201T0447Z-seal31-ba3a6ca5a3f3",
+  "lease_claimed_at": "2026-12-01T04:47:46.773Z",
+  "lease_expires_at_at_seal": null,
+  "sealed_at": null,
+  "full_script_read": true,
+  "coverage_evidence": {
+    "existing_reviewed": [
+      {
+        "diagram_id": "MS-110-D01-editorial-v1",
+        "git_blob_sha": "443ef25544ba88d275aa162375c7b12186ce0490",
+        "source_line_spans": [
+          [
+            17,
+            59
+          ],
+          [
+            179,
+            207
+          ]
+        ],
+        "action": "reuse",
+        "summary": "36·38세 및 전시근로역 예외, 제2·3항 기본 구조 유지, 제1항 단서 각 호와 숫자 함정 보완"
+      }
+    ],
+    "new": [
+      {
+        "diagram_id": "MS-110-D02-editorial-v1",
+        "source_line_spans": [
+          [
+            69,
+            109
+          ],
+          [
+            193,
+            207
+          ]
+        ],
+        "summary": "38세 면제 대상: 편입취소·제적",
+        "action": "add"
+      },
+      {
+        "diagram_id": "MS-110-D03-editorial-v1",
+        "source_line_spans": [
+          [
+            111,
+            139
+          ]
+        ],
+        "summary": "38세 면제 대상: 국외·소집처분",
+        "action": "add"
+      },
+      {
+        "diagram_id": "MS-110-D04-editorial-v1",
+        "source_line_spans": [
+          [
+            63,
+            67
+          ],
+          [
+            141,
+            175
+          ],
+          [
+            209,
+            209
+          ]
+        ],
+        "summary": "38세 면제 대상: 기피·부정·소송",
+        "action": "add"
+      }
+    ],
+    "limitations": [
+      "D02: 편입취소 및 후보생 제적 38세 면제 대상 대조. D03 제9호 3개 독립 요건, D04 제1호 정당한 사유 조건과 행방불명 분리 및 검사 명칭 교정 필요.",
+      "실제 반환 WebP 시각검수 및 최종 봉인 전 통합 불가"
+    ],
+    "previous_draft_path": "military-service-act/parallel/results/C/MS-110/C-20261130-1342-07/bundle.json",
+    "previous_draft_git_blob_sha": "e6561f68c52f4bf41ad600c20f7c6f464e8d52bd",
+    "current_source_and_existing_svg_review": "D02: 편입취소 및 후보생 제적 38세 면제 대상 대조. D03 제9호 3개 독립 요건, D04 제1호 정당한 사유 조건과 행방불명 분리 및 검사 명칭 교정 필요."
+  },
+  "outcome": "prior_local_visual_evidence_reused_remote_transport_pending",
+  "file_changes": [
+    {
+      "staging_path": "military-service-act/parallel/results/C/MS-110/C-20261201T0453Z-preflight32/MS-110-D02-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-110/diagrams/MS-110-D02-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "b976f36b843703f7cc1e0b68fc2923d737a37ae0138e6b9e9d59bc4c4d1b4781",
+      "bytes": 3409,
+      "git_blob_sha": "2ec279269fd7d77383f223ce479e4d07c04a4072",
+      "diagram_id": "MS-110-D02-editorial-v1",
+      "remote_verified": true,
+      "local_render_verified": true
+    },
+    {
+      "diagram_id": "MS-110-D02-editorial-v1",
+      "staging_path": "military-service-act/parallel/results/C/MS-110/C-20261201T0453Z-preflight32/MS-110-D02-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-110/diagrams/MS-110-D02-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "6e2f02c4d2574d1f1871e122bcec5bdaa8bad914bf888c4a77a0601c3ec4b185",
+      "bytes": 49962,
+      "expected_git_blob_sha": "b57b9ce48bebefc94a5613cc585ae86cb032ef4a",
+      "remote_verified": false,
+      "local_render_verified": true
+    }
+  ],
+  "editorial_fragment": [
+    {
+      "diagram_id": "MS-110-D02-editorial-v1",
+      "title": "38세 면제 대상: 편입취소·제적",
+      "subtitle": "법 제71조제1항 단서 · 제1호의2~제5호",
+      "columns": [
+        [
+          "편입취소 대상",
+          [
+            "1의2  승선근무예비역 (제23조의4①)",
+            "2  예술·체육요원 (제33조의10④",
+            "    제3호~제7호 사유)",
+            "3  공중보건의사·병역판정검사전담의사",
+            "    공익법무관·공중방역수의사"
+          ]
+        ],
+        [
+          "편입취소와 후보생 제적",
+          [
+            "4  전문연구요원·산업기능요원",
+            "    (제41조①)",
+            "4의2  대체역 (대체역법 제25조①)",
+            "5  의무·법무·군종·수의사관후보생",
+            "    병적 제적 (제58조③)"
+          ]
+        ]
+      ],
+      "summary": "예술·체육요원 제33조의10④ 제1·2호 취소는 제71조① 자체 미적용",
+      "svg_path": "military-service-act/lesson-110/diagrams/MS-110-D02-editorial-v1.svg",
+      "webp_path": "military-service-act/lesson-110/diagrams/MS-110-D02-editorial-v1.webp",
+      "local_webp_sha256": "6e2f02c4d2574d1f1871e122bcec5bdaa8bad914bf888c4a77a0601c3ec4b185",
+      "local_webp_bytes": 49962
+    }
+  ],
+  "visual_qa": {
+    "status": "prior_local_raster_review_reused_remote_visual_review_pending",
+    "contact_sheet_reviewed": true,
+    "dimensions": [
+      1600,
+      1120
+    ],
+    "local_lossless_webp": true,
+    "pixel_match": true,
+    "contact_sheet_review": "800×560 축소 미리보기, 글자 잘림·겹침·줄바꿈 검토",
+    "prior_visual_evidence_ref": "military-service-act/parallel/results/C/MS-110/C-20261130-1342-07/bundle.json",
+    "new_visual_review": false,
+    "remote_webp_verified": false
+  },
+  "ready_to_integrate": false,
+  "full_lecture_complete": false
+}

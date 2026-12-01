@@ -1,0 +1,205 @@
+{
+  "schema_version": 1,
+  "worker_id": "C",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "lecture_id": "MS-106",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_68.txt",
+  "script_git_blob_sha": "512051f346077405571bc80d7acdfe30cb14313c",
+  "base_main_commit": "87baf488ddf102f1a1e7259d2917063a9a284a0e",
+  "lease_token": "C-20261201T0447Z-seal31-ba3a6ca5a3f3",
+  "lease_claimed_at": "2026-12-01T04:47:46.773Z",
+  "lease_expires_at_at_seal": null,
+  "sealed_at": null,
+  "full_script_read": true,
+  "coverage_evidence": {
+    "existing_reviewed": [
+      {
+        "diagram_id": "MS-106-D01-editorial-v1",
+        "git_blob_sha": "eff9dadd8a92c624b865507d728d5fa6b0f1ab54",
+        "source_line_spans": [
+          [
+            17,
+            51
+          ],
+          [
+            53,
+            79
+          ]
+        ],
+        "action": "reuse",
+        "summary": "제한 대상·처분의 기본 구조와 생계 예외 유지, 구체 절차 및 처분 세부사항 추가"
+      }
+    ],
+    "new": [
+      {
+        "diagram_id": "MS-106-D02-editorial-v1",
+        "source_line_spans": [
+          [
+            39,
+            51
+          ],
+          [
+            83,
+            103
+          ]
+        ],
+        "summary": "가족 생계 예외와 이탈 확인",
+        "action": "add"
+      },
+      {
+        "diagram_id": "MS-106-D03-editorial-v1",
+        "source_line_spans": [
+          [
+            53,
+            79
+          ],
+          [
+            114,
+            115
+          ]
+        ],
+        "summary": "제한되는 다섯 가지 처분",
+        "action": "add"
+      }
+    ],
+    "limitations": [
+      "D02·D03: 생계 예외·고의 발생 제한, 군복무 이탈 확인, 5가지 제한처분 대조. 전체 강의 완결성 별도 검토.",
+      "실제 반환 WebP 시각검수 및 최종 봉인 전 통합 불가"
+    ],
+    "previous_draft_path": "military-service-act/parallel/results/C/MS-106/C-20261130-1342-07/bundle.json",
+    "previous_draft_git_blob_sha": "6feaa23603597f079020d93691a587d6f34b7009",
+    "current_source_and_existing_svg_review": "D02·D03: 생계 예외·고의 발생 제한, 군복무 이탈 확인, 5가지 제한처분 대조. 전체 강의 완결성 별도 검토."
+  },
+  "outcome": "prior_local_visual_evidence_reused_remote_transport_pending",
+  "file_changes": [
+    {
+      "staging_path": "military-service-act/parallel/results/C/MS-106/C-20261201T0453Z-preflight32/MS-106-D02-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-106/diagrams/MS-106-D02-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "f5f71944a8e621d2677cee4f82a6fbb344cc0fac611b6ff0841d8dc06d259e66",
+      "bytes": 3415,
+      "git_blob_sha": "9dd70bbd01e1b91d3d150b4367167521218b4885",
+      "diagram_id": "MS-106-D02-editorial-v1",
+      "remote_verified": true,
+      "local_render_verified": true
+    },
+    {
+      "diagram_id": "MS-106-D02-editorial-v1",
+      "staging_path": "military-service-act/parallel/results/C/MS-106/C-20261201T0453Z-preflight32/MS-106-D02-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-106/diagrams/MS-106-D02-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "67efb98126dd68d5ddca8a92bba61ff0de3edf8e89c8d2cfcc03f2e19d371b70",
+      "bytes": 44890,
+      "expected_git_blob_sha": "ab3c2d566ec6d56f4205029acff82936e3907b7a",
+      "remote_verified": false,
+      "local_render_verified": true
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/C/MS-106/C-20261201T0453Z-preflight32/MS-106-D03-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-106/diagrams/MS-106-D03-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "4593f5c50ed653fa06f1263b4490141857ec51ee8e888f4eb7c367cad813daf9",
+      "bytes": 3393,
+      "git_blob_sha": "818cdbb90a37cd1fe277185150967ff4d92778cb",
+      "diagram_id": "MS-106-D03-editorial-v1",
+      "remote_verified": true,
+      "local_render_verified": true
+    },
+    {
+      "diagram_id": "MS-106-D03-editorial-v1",
+      "staging_path": "military-service-act/parallel/results/C/MS-106/C-20261201T0453Z-preflight32/MS-106-D03-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-106/diagrams/MS-106-D03-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "87c9a623c8cfd0a02d54409513f3fb0b609d21aea4f01ba2ae75d432ccc25fa1",
+      "bytes": 45066,
+      "expected_git_blob_sha": "a05da19b0c1d61a9fe787feddd2a3cc1378c5634",
+      "remote_verified": false,
+      "local_render_verified": true
+    }
+  ],
+  "editorial_fragment": [
+    {
+      "diagram_id": "MS-106-D02-editorial-v1",
+      "title": "가족 생계 예외와 이탈 확인",
+      "subtitle": "법 제68조 단서 · 시행규칙 제91조",
+      "columns": [
+        [
+          "제68조 단서",
+          [
+            "본인이 아니면 가족 생계 유지 불가",
+            "→ 연기·감면 제한의 예외",
+            "단, 그 사유를 고의로 발생시킨",
+            "사람은 다시 제한 대상"
+          ]
+        ],
+        [
+          "군복무 이탈 확인·통지",
+          [
+            "지방병무청장 → 군에 의뢰",
+            "복무단축·보충역·전시근로역 편입",
+            "각 군 참모총장 / 소속 군부대의 장",
+            "→ 이탈 확인: 이탈 시 처분하지 않음",
+            "→ 해당 지방병무청장에 통보",
+            "지방병무청장 → 지체 없이 본인 통지"
+          ]
+        ]
+      ],
+      "summary": "단서 해당자의 전시근로역 편입 의뢰는 이탈 확인에서 제외",
+      "svg_path": "military-service-act/lesson-106/diagrams/MS-106-D02-editorial-v1.svg",
+      "webp_path": "military-service-act/lesson-106/diagrams/MS-106-D02-editorial-v1.webp",
+      "local_webp_sha256": "67efb98126dd68d5ddca8a92bba61ff0de3edf8e89c8d2cfcc03f2e19d371b70",
+      "local_webp_bytes": 44890
+    },
+    {
+      "diagram_id": "MS-106-D03-editorial-v1",
+      "title": "제한되는 다섯 가지 처분",
+      "subtitle": "법 제68조제1호~제5호 · 처분 대상과 근거",
+      "columns": [
+        [
+          "편입과 연기",
+          [
+            "① 승선근무예비역 · 예술·체육요원",
+            "    전문연구요원 · 산업기능요원 편입",
+            "② 제60조제1항제1·2호 및 제2항",
+            "    병역판정·재병역판정검사 연기",
+            "    징집 또는 소집 연기"
+          ]
+        ],
+        [
+          "가사사정 및 대체역",
+          [
+            "③ 제62조: 전시근로역·보충역 편입",
+            "④ 제63조: 현역병·사회복무요원",
+            "    복무기간 단축",
+            "⑤ 제63조의2: 대체역 소집면제",
+            "    소집해제 또는 복무기간 단축"
+          ]
+        ]
+      ],
+      "summary": "① 편입 대상에 사회복무요원·상근예비역은 없음",
+      "svg_path": "military-service-act/lesson-106/diagrams/MS-106-D03-editorial-v1.svg",
+      "webp_path": "military-service-act/lesson-106/diagrams/MS-106-D03-editorial-v1.webp",
+      "local_webp_sha256": "87c9a623c8cfd0a02d54409513f3fb0b609d21aea4f01ba2ae75d432ccc25fa1",
+      "local_webp_bytes": 45066
+    }
+  ],
+  "visual_qa": {
+    "status": "prior_local_raster_review_reused_remote_visual_review_pending",
+    "contact_sheet_reviewed": true,
+    "dimensions": [
+      1600,
+      1120
+    ],
+    "local_lossless_webp": true,
+    "pixel_match": true,
+    "contact_sheet_review": "800×560 축소 미리보기, 글자 잘림·겹침·줄바꿈 검토",
+    "prior_visual_evidence_ref": "military-service-act/parallel/results/C/MS-106/C-20261130-1342-07/bundle.json",
+    "new_visual_review": false,
+    "remote_webp_verified": false
+  },
+  "ready_to_integrate": false,
+  "full_lecture_complete": false
+}
