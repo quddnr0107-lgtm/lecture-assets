@@ -1,0 +1,173 @@
+{
+  "schema_version": 1,
+  "worker_id": "D",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "lecture_id": "MS-164",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_95.txt",
+  "script_git_blob_sha": "be400424b3ebc61aa203d50f7ee477efada9217c",
+  "script_sha256": "42f4946e941dac2f06b54e7dcf1096cebb2a27c3713aa6ee44002906e967c95e",
+  "base_main_commit": "7a06973dffb9be3b6734226b689a33678a9d872f",
+  "lease_token": "D-20261201T0350Z-seal28-a0c1856bce41",
+  "lease_claimed_at": "2026-12-01T03:50:40.180Z",
+  "lease_expires_at_at_seal": "2026-12-01T04:35:40.180Z",
+  "sealed_at": "2026-12-01T03:55:02.634Z",
+  "full_script_read": true,
+  "script_line_count": 142,
+  "coverage_evidence": {
+    "source_checkpoint_coverage": [
+      {
+        "source_lines": [
+          [
+            17,
+            31
+          ],
+          [
+            45,
+            57
+          ],
+          [
+            69,
+            73
+          ],
+          [
+            91,
+            119
+          ]
+        ],
+        "topic": "과태료에서 놓치기 쉬운 조건",
+        "proposed_diagram_id": "MS-164-D04-editorial-v1",
+        "finding": "D04 과태료 주체, 조문, 행위, 정당한 사유, 통지서 전달 대상, 위탁·서식 조건 구체화."
+      }
+    ],
+    "existing_review": "D04 과태료 주체·행위·조건 및 위탁·서식 보완. 기존 D01~D03과의 전체 정합 대조는 별도 통합 검수에서 확인.",
+    "accepted_diagram_ids": [
+      "MS-164-D04-editorial-v1"
+    ]
+  },
+  "outcome": "added_missing",
+  "reused_diagram_ids": [],
+  "new_diagram_ids": [
+    "MS-164-D04-editorial-v1"
+  ],
+  "changed_diagram_ids": [],
+  "file_changes": [
+    {
+      "staging_path": "military-service-act/parallel/results/D/MS-164/D-20261201T0350Z-seal28/MS-164-D04-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-164/diagrams/MS-164-D04-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "8f8dd78ecc458fbaacb7288eac30c834c20bf84ba822e97f598d33af4191a600",
+      "after_git_blob_sha": "ca901b5c803f4b66b946c458128cbfb2d8911ea0",
+      "bytes": 6452,
+      "diagram_id": "MS-164-D04-editorial-v1"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/D/MS-164/D-20261201T0350Z-seal28/MS-164-D04-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-164/diagrams/MS-164-D04-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "52044f11399bce226356cd3741b20d8bb1f125b92fcdbd96c9b2fb3728d9abc0",
+      "after_git_blob_sha": "40b5ff02b2026706f5094fe64d8cc1b21611a921",
+      "bytes": 78974,
+      "diagram_id": "MS-164-D04-editorial-v1"
+    }
+  ],
+  "editorial_fragment": [
+    {
+      "lecture_id": "MS-164",
+      "diagram_id": "MS-164-D04-editorial-v1",
+      "total": 4,
+      "title": "과태료에서 놓치기 쉬운 조건",
+      "subtitle": "법 제95조제1·3·5·7항 · 시행규칙 제123조",
+      "layout": "numbers",
+      "source_keys": [
+        "병역법|본법|95"
+      ],
+      "sections": [
+        {
+          "heading": "핵심 조건",
+          "items": [
+            {
+              "label": "2천만원 이하",
+              "text": "제37조제1항제2·3호 전문연구요원 관리 병역지정업체장(고용주 제외) 제39조제3항 해당 분야에 복무하게 하지 않은 경우, 또는 정당한 사유 없이 제40조 신상변동 미통보·거짓 통보",
+              "ref": "법 제95조 · 규칙 제123조"
+            },
+            {
+              "label": "500만원 이하 (1)",
+              "text": "제31조의6 제2·5·6·7·9항을 위반한 자 조사·피해자 보호·조치·징계·비밀유지 의무 위반",
+              "ref": "법 제95조 · 규칙 제123조"
+            },
+            {
+              "label": "500만원 이하 (2)",
+              "text": "제77조의4 제2항 또는 제3항을 위반한 자 정당한 사유 없이 자료제공 거부 또는 기한까지 변동사항 미통보",
+              "ref": "법 제95조 · 규칙 제123조"
+            },
+            {
+              "label": "100만원 이하",
+              "text": "세대주등(세대주·성년 가족·고용주·본인 지정자) 제6조제7항 위반: 정당한 사유 없는 병역의무부과 통지서 병역의무자에게 미전달 또는 전달 지체",
+              "ref": "법 제95조 · 규칙 제123조"
+            },
+            {
+              "label": "위탁·기록",
+              "text": "이의 미제기와 미납 모두 충족 → 병무청장이 관할 세무서장에 위탁 부과 또는 징수 시 별지 제154호서식 대장에 기재·정리 위탁 징수 시 병무청장이 사실관계 서류를 관할 세무서장에 송부",
+              "ref": "법 제95조 · 규칙 제123조"
+            }
+          ]
+        }
+      ],
+      "script_line_spans": [
+        [
+          17,
+          31
+        ],
+        [
+          45,
+          57
+        ],
+        [
+          69,
+          73
+        ],
+        [
+          91,
+          119
+        ]
+      ]
+    }
+  ],
+  "visual_qa": {
+    "status": "pass",
+    "dimensions": [
+      1600,
+      1120
+    ],
+    "webp_lossless": true,
+    "webp_pixel_equal": true,
+    "remote_file_hashes_verified": true,
+    "fresh_visual_inspection": true,
+    "inspection": "원격 WebP 직접 시각검수: 잘림·겹침·중간 단어 줄바꿈 없음. 원격 SVG/WebP 해시 독립 재계산 및 VP8L 치수 검증. 렌더 영수증의 PNG 픽셀 일치 근거 사용.",
+    "per_diagram": [
+      {
+        "diagram_id": "MS-164-D04-editorial-v1",
+        "actual_remote_visual_review": "pass",
+        "content_review": "pass",
+        "sha256_recomputed": true,
+        "dimensions": [
+          1600,
+          1120
+        ],
+        "webp_lossless": true,
+        "decoded_pixel_match_to_renderer_png": true,
+        "previous_local_bytes_differ": true
+      }
+    ]
+  },
+  "previous_draft": "military-service-act/parallel/results/D/MS-164/D-20261201T0249Z-recovery27/draft.json",
+  "previous_qa_review": "military-service-act/parallel/results/D/MS-164/D-20261130T2250Z-seal23/qa-review.json",
+  "raster_receipt_path": "military-service-act/parallel/results/D/MS-164/D-20261201T0249Z-recovery27-transport/raster-receipt.json",
+  "raster_receipt_commit": "a0c1856bce41aac967f35d314844b8b633972318",
+  "remaining": [],
+  "full_lecture_complete": false,
+  "ready_to_integrate": true
+}
