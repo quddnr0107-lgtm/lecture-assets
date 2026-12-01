@@ -1,0 +1,266 @@
+{
+  "schema_version": 1,
+  "worker_id": "C",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "lecture_id": "MS-105",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_67.txt",
+  "script_git_blob_sha": "d64070ddf00e47836613cb009e52497e62b0c65c",
+  "script_sha256": "69b422350b4b15b346598e75ac3e4dc29710de84a75df5d96d429b65ac5d62fa",
+  "base_main_commit": "582a08c2fa9f2b2997ae9b75dcc7824686259d05",
+  "lease_token": "C-20261201T0447Z-seal31-ba3a6ca5a3f3",
+  "lease_claimed_at": "2026-12-01T04:47:46.773Z",
+  "lease_expires_at_at_seal": "2026-12-01T05:32:46.773Z",
+  "sealed_at": "2026-12-01T04:51:45.772Z",
+  "full_script_read": true,
+  "full_lecture_complete": false,
+  "coverage_evidence": {
+    "source_line_count": 155,
+    "existing_reviewed": [
+      {
+        "diagram_id": "MS-105-D01-editorial-v1",
+        "git_blob_sha": "5eb849781b7cf72aa4e6106b111ff6b3bd5e3c95"
+      }
+    ],
+    "source_spans": [
+      {
+        "target_path": "military-service-act/lesson-105/diagrams/MS-105-D02-editorial-v1.svg",
+        "source_line_spans": [
+          [
+            41,
+            75
+          ],
+          [
+            145,
+            146
+          ]
+        ]
+      },
+      {
+        "target_path": "military-service-act/lesson-105/diagrams/MS-105-D03-editorial-v1.svg",
+        "source_line_spans": [
+          [
+            79,
+            133
+          ],
+          [
+            147,
+            152
+          ]
+        ]
+      }
+    ],
+    "current_source_and_existing_svg_review": "후순위 조정의 5대 대상·기준 주체·14일 통보·취소 및 지체 없는 알림 대조. 원고 137행 벌칙 관련 설명의 추가 대응은 별도 검토.",
+    "previous_draft_path": "military-service-act/parallel/results/C/MS-105/C-20261201T0244Z-preflight29/draft.json",
+    "previous_draft_git_blob_sha": "d9446c2fb75769986e408798ed57ea734a1b950f",
+    "limitations": [
+      "D01 및 D02·D03의 주체, 5개 대상, 14일, 취소 재량 및 통보 방향 일치. 원고 137행 제92조 부정행위 벌 종류 비교는 미포함."
+    ],
+    "existing_diagrams": [
+      {
+        "id": "MS-105-D01-editorial-v1",
+        "svg_git_blob_sha": "5eb849781b7cf72aa4e6106b111ff6b3bd5e3c95"
+      }
+    ],
+    "remote_raster_receipt": "military-service-act/parallel/results/C/MS-105/C-20261201T0341Z-recovery30-raster/raster-receipt.json",
+    "remote_raster_receipt_git_blob_sha": "c2d9d862a6bc88491eee0b2f395072294a8dd284",
+    "remote_raster_commit": "ba3a6ca5a3f377e92e1de5e8d7a8cdc811d60b01",
+    "before_blob_verification": "all target before blobs matched pinned main d9b75ce; subsequent main diff checked no affected lecture paths; independently calculated SHA256 matches receipt and draft"
+  },
+  "outcome": "partial_coverage_recovered_rasters",
+  "file_changes": [
+    {
+      "staging_path": "military-service-act/parallel/results/C/MS-105/C-20261201T0447Z-seal31/MS-105-D02-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-105/diagrams/MS-105-D02-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "98c870f2664fe62bd5d42736b6d3a34b7da8de7adf56cf5f0d2891beda14c778",
+      "bytes": 4976,
+      "git_blob_sha": "5b2505929e1ec98656babe3983876cd71d78b1ff"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/C/MS-105/C-20261201T0447Z-seal31/MS-105-D02-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-105/diagrams/MS-105-D02-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "716ee1f9c07747ba7ce0855fa62f9ccdf77b160733154b1a87a3149044ae66c0",
+      "bytes": 39118,
+      "git_blob_sha": "3b80d17c5f49a4b7deeaf86bae89d556a444cabe"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/C/MS-105/C-20261201T0447Z-seal31/MS-105-D03-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-105/diagrams/MS-105-D03-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "b936f171a4230763dc189df52b8a8398ea00f23b527d32b9f3e2a64d537996c3",
+      "bytes": 5532,
+      "git_blob_sha": "dc0c0fd4733ed531dc82d9e60bb0ccf844bdd98c"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/C/MS-105/C-20261201T0447Z-seal31/MS-105-D03-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-105/diagrams/MS-105-D03-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "23bd6c24c2436bd9e40a85fb643db591fb3ffab8d6b13eab784a01f1784de0cd",
+      "bytes": 46512,
+      "git_blob_sha": "6d102e1214d010194c5a86dd1cd505c3cd03f197"
+    }
+  ],
+  "editorial_fragment": [
+    {
+      "id": "MS-105-D02-editorial-v1",
+      "lecture_id": "MS-105",
+      "title": "후순위 조정 대상의 다섯 갈래",
+      "subtitle": "시행령 제142조 제1항·제4항",
+      "layout": "compare",
+      "source_keys": [],
+      "sections": [
+        {
+          "heading": "직무·신분",
+          "items": [
+            {
+              "label": "1. 공무원",
+              "text": "전시동원업무 관련 분야에 복무",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "2. 군무원",
+              "text": "군무원",
+              "ref": "제80회 강의 원고"
+            }
+          ]
+        },
+        {
+          "heading": "필수요원",
+          "items": [
+            {
+              "label": "3. 주한 외국공관",
+              "text": "재직자 중 필수요원",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "4. 방위산업체·동원업체",
+              "text": "필수요원",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "5. 그 밖의 관련 기관·업체",
+              "text": "국가기관·공공기관 및 전쟁수행\n또는 지원 관련 업체의 필수요원",
+              "ref": "제80회 강의 원고"
+            }
+          ]
+        }
+      ],
+      "takeaway": "공무원·필수요원 범위와 신청 등 필요한 사항은 병무청장이 정한다.",
+      "content_authority": "existing_exam80_lecture_script",
+      "script_line_spans": [
+        [
+          41,
+          75
+        ],
+        [
+          145,
+          146
+        ]
+      ]
+    },
+    {
+      "id": "MS-105-D03-editorial-v1",
+      "lecture_id": "MS-105",
+      "title": "후순위 조정 후 통보와 취소",
+      "subtitle": "신상변동 통보와 취소 통보의 방향",
+      "layout": "compare",
+      "source_keys": [],
+      "sections": [
+        {
+          "heading": "고용주 → 관할 지방병무청장",
+          "items": [
+            {
+              "label": "대상 제외",
+              "text": "퇴직·보직변경 등으로\n후순위 조정 대상에서 제외",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "14일 이내",
+              "text": "고용주(인사관리 담당자 포함)\n통보 의무",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "신상변동자 명부",
+              "text": "기관·업체의 장이 날짜·사유를\n명시하여 제출",
+              "ref": "제80회 강의 원고"
+            }
+          ]
+        },
+        {
+          "heading": "지방병무청장 → 기관·업체의 장",
+          "items": [
+            {
+              "label": "취소할 수 있는 경우",
+              "text": "군 필요인원 충원에 지장",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "취소한 경우",
+              "text": "지체 없이 해당 기관 또는\n업체의 장에게 통보",
+              "ref": "제80회 강의 원고"
+            }
+          ]
+        }
+      ],
+      "takeaway": "후순위 조정은 병역의무 면제가 아니다.",
+      "content_authority": "existing_exam80_lecture_script",
+      "script_line_spans": [
+        [
+          79,
+          133
+        ],
+        [
+          147,
+          152
+        ]
+      ]
+    }
+  ],
+  "visual_qa": {
+    "status": "pass",
+    "method": "Actual six returned WebPs individually viewed; SHA256 and byte length recomputed independently from base64; VP8L header dimensions and receipt pixel match verified.",
+    "pages": [
+      {
+        "id": "MS-105-D02-editorial-v1",
+        "artifacts": {
+          "svg": {
+            "sha256": "98c870f2664fe62bd5d42736b6d3a34b7da8de7adf56cf5f0d2891beda14c778",
+            "git_blob_sha": "5b2505929e1ec98656babe3983876cd71d78b1ff",
+            "bytes": 4976,
+            "source_path": "military-service-act/parallel/results/C/MS-105/C-20261201T0341Z-recovery30-raster/MS-105-D02-editorial-v1.svg"
+          },
+          "webp": {
+            "sha256": "716ee1f9c07747ba7ce0855fa62f9ccdf77b160733154b1a87a3149044ae66c0",
+            "git_blob_sha": "3b80d17c5f49a4b7deeaf86bae89d556a444cabe",
+            "bytes": 39118,
+            "source_path": "military-service-act/parallel/results/C/MS-105/C-20261201T0341Z-recovery30-raster/MS-105-D02-editorial-v1.webp"
+          }
+        },
+        "rendered_visual": "pass: actual returned 1600×1120 WebP individually viewed; title, column boundaries, Korean line breaks, no overlap or clipping; clear layout. Content scope remains partial."
+      },
+      {
+        "id": "MS-105-D03-editorial-v1",
+        "artifacts": {
+          "svg": {
+            "sha256": "b936f171a4230763dc189df52b8a8398ea00f23b527d32b9f3e2a64d537996c3",
+            "git_blob_sha": "dc0c0fd4733ed531dc82d9e60bb0ccf844bdd98c",
+            "bytes": 5532,
+            "source_path": "military-service-act/parallel/results/C/MS-105/C-20261201T0341Z-recovery30-raster/MS-105-D03-editorial-v1.svg"
+          },
+          "webp": {
+            "sha256": "23bd6c24c2436bd9e40a85fb643db591fb3ffab8d6b13eab784a01f1784de0cd",
+            "git_blob_sha": "6d102e1214d010194c5a86dd1cd505c3cd03f197",
+            "bytes": 46512,
+            "source_path": "military-service-act/parallel/results/C/MS-105/C-20261201T0341Z-recovery30-raster/MS-105-D03-editorial-v1.webp"
+          }
+        },
+        "rendered_visual": "pass: actual returned 1600×1120 WebP individually viewed; title, column boundaries, Korean line breaks, no overlap or clipping; clear layout. Content scope remains partial."
+      }
+    ]
+  },
+  "ready_to_integrate": true
+}

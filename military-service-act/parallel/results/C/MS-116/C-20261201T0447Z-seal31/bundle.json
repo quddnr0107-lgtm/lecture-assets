@@ -1,0 +1,161 @@
+{
+  "schema_version": 1,
+  "worker_id": "C",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "lecture_id": "MS-116",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_74의4.txt",
+  "script_git_blob_sha": "e2ea83535b7474f52dfb5b202d166bcbe4d034af",
+  "script_sha256": "529b7065eeb66bbcaa583fe0444c218aa3b82d51e7254cf5a046b26e16ef0d6c",
+  "base_main_commit": "582a08c2fa9f2b2997ae9b75dcc7824686259d05",
+  "lease_token": "C-20261201T0447Z-seal31-ba3a6ca5a3f3",
+  "lease_claimed_at": "2026-12-01T04:47:46.773Z",
+  "lease_expires_at_at_seal": "2026-12-01T05:32:46.773Z",
+  "sealed_at": "2026-12-01T04:51:47.118Z",
+  "full_script_read": true,
+  "full_lecture_complete": false,
+  "coverage_evidence": {
+    "source_line_count": 100,
+    "existing_reviewed": [
+      {
+        "diagram_id": "MS-116-D01-editorial-v1",
+        "git_blob_sha": "15f747f0383f002dba6f459ef6b4f7723c3b8647"
+      }
+    ],
+    "source_spans": [
+      {
+        "target_path": "military-service-act/lesson-116/diagrams/MS-116-D02-editorial-v1.svg",
+        "source_line_spans": [
+          [
+            67,
+            95
+          ]
+        ]
+      }
+    ],
+    "current_source_and_existing_svg_review": "직장 보장 주체·대상·금지행위와 학교 및 예비군법 비교 대조. 기존 D01에 병력동원소집등 응소·의무이행 요건이 명시되며 D02는 비교용; 독립 도식의 조건 명확성은 최종 검토.",
+    "previous_draft_path": "military-service-act/parallel/results/C/MS-116/C-20261201T0244Z-preflight29/draft.json",
+    "previous_draft_git_blob_sha": "48c3617533a25031dce9be19e7776c893d39fcae",
+    "limitations": [
+      "D01에 응소·의무이행 조건, 대상·의무 주체와 금지행위 명시. D02의 학교/직장 비교 및 예비군법 제10조 대응 일치. 비교 도식 자체에도 응소·의무이행 조건을 명시하는 교정 검토."
+    ],
+    "existing_diagrams": [
+      {
+        "id": "MS-116-D01-editorial-v1",
+        "svg_git_blob_sha": "15f747f0383f002dba6f459ef6b4f7723c3b8647"
+      }
+    ],
+    "remote_raster_receipt": "military-service-act/parallel/results/C/MS-116/C-20261201T0341Z-recovery30-raster/raster-receipt.json",
+    "remote_raster_receipt_git_blob_sha": "1ecd0007fe686203c54176e2f68231b516216d60",
+    "remote_raster_commit": "ba3a6ca5a3f377e92e1de5e8d7a8cdc811d60b01",
+    "before_blob_verification": "all target before blobs matched pinned main d9b75ce; subsequent main diff checked no affected lecture paths; independently calculated SHA256 matches receipt and draft"
+  },
+  "outcome": "partial_coverage_recovered_rasters",
+  "file_changes": [
+    {
+      "staging_path": "military-service-act/parallel/results/C/MS-116/C-20261201T0447Z-seal31/MS-116-D02-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-116/diagrams/MS-116-D02-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "578053f2cbfc800e2d83996272545c00295a8e49caffe9d9ad40140770233a76",
+      "bytes": 5797,
+      "git_blob_sha": "30fa7fd22e291c13150d76d825517a246f05e0f4"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/C/MS-116/C-20261201T0447Z-seal31/MS-116-D02-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-116/diagrams/MS-116-D02-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "f4a611de3fdc41860055271e37a73a0143c05876244c6ffc9f49d9aa42348d5c",
+      "bytes": 47510,
+      "git_blob_sha": "075cf40b55627bde79cd102d02c99bbc4a0dc3e8"
+    }
+  ],
+  "editorial_fragment": [
+    {
+      "id": "MS-116-D02-editorial-v1",
+      "lecture_id": "MS-116",
+      "title": "학교와 직장 보장 비교",
+      "subtitle": "병역법 제74조의3·제74조의4",
+      "layout": "compare",
+      "source_keys": [
+        "병역법|본법|74의4"
+      ],
+      "sections": [
+        {
+          "heading": "학교 · 제74조의3",
+          "items": [
+            {
+              "label": "의무 주체",
+              "text": "고등학교 이상의 학교의 장",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "대상",
+              "text": "의무를 이행하는 학생",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "금지",
+              "text": "소집된 기간 또는 검사일을\n결석으로 처리하거나 불리한 처우",
+              "ref": "제80회 강의 원고"
+            }
+          ]
+        },
+        {
+          "heading": "직장 · 제74조의4",
+          "items": [
+            {
+              "label": "의무 주체",
+              "text": "국가기관·지자체의 장 또는 고용주",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "대상",
+              "text": "소속 공무원·소속 임직원",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "금지",
+              "text": "소집된 기간 또는 검사일을\n휴무로 처리하거나 불리한 처우",
+              "ref": "제80회 강의 원고"
+            }
+          ]
+        }
+      ],
+      "takeaway": "예비군법 제10조도 동원·훈련 기간 휴무 처리 및 불리한 처우 금지",
+      "script_line_spans": [
+        [
+          67,
+          95
+        ]
+      ],
+      "content_authority": "existing_exam80_lecture_script"
+    }
+  ],
+  "visual_qa": {
+    "status": "pass",
+    "method": "Actual six returned WebPs individually viewed; SHA256 and byte length recomputed independently from base64; VP8L header dimensions and receipt pixel match verified.",
+    "pages": [
+      {
+        "id": "MS-116-D02-editorial-v1",
+        "artifacts": {
+          "svg": {
+            "sha256": "578053f2cbfc800e2d83996272545c00295a8e49caffe9d9ad40140770233a76",
+            "git_blob_sha": "30fa7fd22e291c13150d76d825517a246f05e0f4",
+            "bytes": 5797,
+            "source_path": "military-service-act/parallel/results/C/MS-116/C-20261201T0341Z-recovery30-raster/MS-116-D02-editorial-v1.svg"
+          },
+          "webp": {
+            "sha256": "f4a611de3fdc41860055271e37a73a0143c05876244c6ffc9f49d9aa42348d5c",
+            "git_blob_sha": "075cf40b55627bde79cd102d02c99bbc4a0dc3e8",
+            "bytes": 47510,
+            "source_path": "military-service-act/parallel/results/C/MS-116/C-20261201T0341Z-recovery30-raster/MS-116-D02-editorial-v1.webp"
+          }
+        },
+        "rendered_visual": "pass: actual returned 1600×1120 WebP individually viewed; title, column boundaries, Korean line breaks, no overlap or clipping; clear layout. Content scope remains partial."
+      }
+    ]
+  },
+  "ready_to_integrate": true
+}
