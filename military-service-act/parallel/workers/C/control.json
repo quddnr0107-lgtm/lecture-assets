@@ -3,11 +3,11 @@
   "worker_id": "C",
   "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
   "status": "active",
-  "owner_run_id": "C-20261201T0244Z-preflight29",
-  "lease_token": "C-20261201T0244Z-preflight29-lease-640c132e",
-  "claimed_at": "2026-12-01T02:44:34Z",
-  "heartbeat_at": "2026-12-01T02:49:00Z",
-  "expires_at": "2026-12-01T03:34:00Z",
+  "owner_run_id": "C-20261201T0341Z-recovery30",
+  "lease_token": "C-20261201T0341Z-recovery30-fd518fe3b83f",
+  "claimed_at": "2026-12-01T03:43:40.244Z",
+  "heartbeat_at": "2026-12-01T03:43:40.244Z",
+  "expires_at": "2026-12-01T04:28:40.244Z",
   "claimed_lecture_ids": [
     "MS-105",
     "MS-108",
@@ -465,21 +465,21 @@
     }
   ],
   "last_run_summary": {
-    "run_id": "C-20261201T0244Z-preflight29",
-    "main_completed": 4,
-    "overall_main_completed": 55,
-    "verified_main": "36a791c0a9aac17c3aa4d3ebb642cd9ad3708e32",
+    "run_id": "C-20261201T0341Z-recovery30",
+    "state": "waiting_for_coordinator_transport",
+    "verified_main": "8cf558b1da4d5b5c949fec88f26e6dc9970cda76",
     "source_fulltext_retrieved_lines": 531,
-    "new_visual_review": true,
-    "local_rerender_pages": 6,
-    "svg_exact_git_blob_matches": 6,
-    "lossless_pixel_matches": 6,
-    "prior_webp_hash_matches": 6,
+    "source_git_blob_verified": 4,
+    "staging_svg_git_blob_matches": 6,
     "target_paths_checked": 12,
+    "prior_visual_qa_reused": true,
+    "new_visual_review": false,
     "new_sealed_pages": 0,
+    "previous_request": "C-20261201T0244Z-preflight29-raster",
+    "previous_lease_expired": true,
+    "reason": "Previous C request was not dispatched; prior immutable reviewed drafts reused without rerender, verified pinned source and target paths; renderer supports draft reuse under current active control lease.",
     "handoff_to": "A",
     "approval_status": "existing approval reused",
-    "state": "waiting_for_coordinator_transport",
     "remaining_review": [
       {
         "lecture_id": "MS-105",
@@ -766,7 +766,7 @@
     },
     "batches": [
       {
-        "request_id": "C-20261201T0244Z-preflight29-raster",
+        "request_id": "C-20261201T0341Z-recovery30-raster",
         "lecture_ids": [
           "MS-105",
           "MS-108",
@@ -786,29 +786,29 @@
   },
   "last_raster_dispatch_request": {
     "schema_version": 1,
-    "request_id": "C-20261201T0041Z-recovery27-raster",
-    "worker_id": "C",
-    "branch": "work/ms-exam80-c-20261129",
-    "branch_head": null,
-    "lease_token": "C-20261201T0041Z-recovery27-lease-733fb38ca44b",
-    "epoch": "exam80-ms-parallel-v1-20261129",
-    "generation": 2,
-    "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
-    "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
-    "checkpoint_paths": [
-      "military-service-act/parallel/results/C/MS-092/C-20261201T0041Z-recovery27/draft.json",
-      "military-service-act/parallel/results/C/MS-107/C-20261201T0041Z-recovery27/draft.json",
-      "military-service-act/parallel/results/C/MS-118/C-20261201T0041Z-recovery27/draft.json",
-      "military-service-act/parallel/results/C/MS-125/C-20261201T0041Z-recovery27/draft.json"
-    ]
-  },
-  "raster_dispatch_request": {
-    "schema_version": 1,
     "request_id": "C-20261201T0244Z-preflight29-raster",
     "worker_id": "C",
     "branch": "work/ms-exam80-c-20261129",
     "branch_head": null,
     "lease_token": "C-20261201T0244Z-preflight29-lease-640c132e",
+    "epoch": "exam80-ms-parallel-v1-20261129",
+    "generation": 2,
+    "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+    "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+    "checkpoint_paths": [
+      "military-service-act/parallel/results/C/MS-105/C-20261201T0244Z-preflight29/draft.json",
+      "military-service-act/parallel/results/C/MS-108/C-20261201T0244Z-preflight29/draft.json",
+      "military-service-act/parallel/results/C/MS-115/C-20261201T0244Z-preflight29/draft.json",
+      "military-service-act/parallel/results/C/MS-116/C-20261201T0244Z-preflight29/draft.json"
+    ]
+  },
+  "raster_dispatch_request": {
+    "schema_version": 1,
+    "request_id": "C-20261201T0341Z-recovery30-raster",
+    "worker_id": "C",
+    "branch": "work/ms-exam80-c-20261129",
+    "branch_head": null,
+    "lease_token": "C-20261201T0341Z-recovery30-fd518fe3b83f",
     "epoch": "exam80-ms-parallel-v1-20261129",
     "generation": 2,
     "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
