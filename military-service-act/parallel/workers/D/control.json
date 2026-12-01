@@ -2,13 +2,17 @@
   "schema_version": 1,
   "worker_id": "D",
   "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
-  "status": "released",
-  "owner_run_id": null,
-  "lease_token": null,
-  "claimed_at": "2026-12-01T00:45:44.879Z",
-  "heartbeat_at": "2026-12-01T00:52:49.359Z",
-  "expires_at": "2026-12-01T00:52:49.359Z",
-  "claimed_lecture_ids": [],
+  "status": "active",
+  "owner_run_id": "D-20261201T0150Z-correction26",
+  "lease_token": "D-20261201T0150Z-correction26-61a54ffd8a19",
+  "claimed_at": "2026-12-01T01:51:04.773Z",
+  "heartbeat_at": "2026-12-01T01:51:04.773Z",
+  "expires_at": "2026-12-01T02:36:04.773Z",
+  "claimed_lecture_ids": [
+    "MS-136",
+    "MS-142",
+    "MS-164"
+  ],
   "ready_bundle_refs": [
     {
       "lecture_id": "MS-165",
