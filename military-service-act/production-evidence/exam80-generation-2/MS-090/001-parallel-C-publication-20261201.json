@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "worker_id": "C",
+  "integrator": "A",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "lecture_id": "MS-090",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_54.txt",
+  "script_git_blob_sha": "e589161de701b98de12ddc9e0711e2750d0d593f",
+  "full_script_read": true,
+  "base_main_commit": "c68626cadd9fea3381d42e9015ec9b841fbf9914",
+  "bundle_commit": "416e3cff6a0848602ad759d08d7cf4980d2095bc",
+  "bundle_path": "military-service-act/parallel/results/C/MS-090/C-20261130T2245Z-seal25/bundle.json",
+  "bundle_sha256": "f786958980d8b589d569f0c369f52daf1ffa943e09cfe7425be54c77841fca58",
+  "bundle_git_blob_sha": "20b22d0db0cde476897b8d7b748187eb26416f52",
+  "worker_lease_verified_at_seal": true,
+  "coverage_evidence": {
+    "existing_diagrams": [
+      {
+        "id": "MS-090-D01-editorial-v1",
+        "svg_git_blob_sha": "8602c65ee6c61b89f9f394f91e4e791be8fbc9f7",
+        "webp_git_blob_sha": "bfbf8314945f54be89d79eaaf8e7992c59c59c54"
+      }
+    ],
+    "source_line_count": 144,
+    "mapping": [
+      {
+        "source_line_spans": [
+          [
+            19,
+            77
+          ]
+        ],
+        "covered": "D02: 법과 시행규칙의 준용 범위, 검사·귀가 수치와 서식"
+      }
+    ],
+    "remaining_review": "기존 D01 제54조제2항의 제53조제1항제2호의2 대상 명시 및 점검 연간 2일과 입영 후 검사 2일 대비(127행) 보완 필요.",
+    "previous_draft_path": "military-service-act/parallel/results/C/MS-090/C-20261130T2050Z-preflight23/draft.json",
+    "previous_draft_git_blob_sha": "a59981bc6cf7e0ce3877494a573e59df5cab283f",
+    "remote_raster_receipt": "military-service-act/parallel/results/C/MS-090/C-20261130T2149Z-recover24-raster/raster-receipt.json",
+    "remote_raster_receipt_git_blob_sha": "9473a014949777bd6eeec9776f0290bd5692bfdf",
+    "remote_raster_commit": "f489aa45e0b32c4c5c86c28f8cdcb802c5616613",
+    "before_blob_verification": "current main directory and existing SVG matched; selected target before blobs matched"
+  },
+  "visual_qa": {
+    "status": "pass",
+    "method": "Actual returned WebP and existing WebP individually viewed; independent SHA-256, byte lengths, VP8L dimensions verified for returned pair; receipt decoded pixel match confirmed.",
+    "pages": [
+      {
+        "id": "MS-090-D02-editorial-v1",
+        "artifacts": {
+          "svg": {
+            "sha256": "9016c20b2bf3c26974b17a90fc4b61493ced8ad04048b6b04eb4bb033763a6db",
+            "git_blob_sha": "917c8f1bf58c9c1d893e72412bc19fa1f1efcb3b",
+            "bytes": 3902,
+            "source_path": "military-service-act/parallel/results/C/MS-090/C-20261130T2149Z-recover24-raster/MS-090-D02-editorial-v1.svg"
+          },
+          "webp": {
+            "sha256": "c2bd1f42aeb7f8ce9d7f9e1927e4c589d9d2550a065f709f126868411146e545",
+            "git_blob_sha": "275e5ca5300d2246ac815e013536741f960a9891",
+            "bytes": 46024,
+            "source_path": "military-service-act/parallel/results/C/MS-090/C-20261130T2149Z-recover24-raster/MS-090-D02-editorial-v1.webp"
+          }
+        },
+        "source_line_spans": [
+          [
+            19,
+            77
+          ]
+        ],
+        "rendered_visual": "pass: no clipping, overlap or broken Korean; readable layout"
+      }
+    ]
+  },
+  "verified_files": [
+    {
+      "staging_path": "military-service-act/parallel/results/C/MS-090/C-20261130T2245Z-seal25/MS-090-D02-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-090/diagrams/MS-090-D02-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "9016c20b2bf3c26974b17a90fc4b61493ced8ad04048b6b04eb4bb033763a6db",
+      "bytes": 3902,
+      "git_blob_sha": "917c8f1bf58c9c1d893e72412bc19fa1f1efcb3b",
+      "verified_git_blob_sha": "917c8f1bf58c9c1d893e72412bc19fa1f1efcb3b"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/C/MS-090/C-20261130T2245Z-seal25/MS-090-D02-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-090/diagrams/MS-090-D02-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "c2bd1f42aeb7f8ce9d7f9e1927e4c589d9d2550a065f709f126868411146e545",
+      "bytes": 46024,
+      "git_blob_sha": "275e5ca5300d2246ac815e013536741f960a9891",
+      "verified_git_blob_sha": "275e5ca5300d2246ac815e013536741f960a9891"
+    }
+  ],
+  "full_lecture_complete": false,
+  "publication_readback_pending": true,
+  "checked_at": "2026-12-01T00:47:37.451Z"
+}
