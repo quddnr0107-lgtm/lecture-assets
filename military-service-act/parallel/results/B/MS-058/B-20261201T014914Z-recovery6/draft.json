@@ -1,0 +1,162 @@
+{
+  "schema_version": 1,
+  "worker_id": "B",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "lecture_id": "MS-058",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_33의9.txt",
+  "script_git_blob_sha": "da76b55868277dc3931fdb6a5779a75248c022a7",
+  "base_main_commit": "3efaebbddf740f1cf3c17f4d48beb55cbe3d54e5",
+  "lease_token": "B-20261201T014914Z-recovery6-lease",
+  "lease_claimed_at": "2026-12-01T01:49:14Z",
+  "checkpoint_at": "2026-12-01T01:49:14Z",
+  "full_script_read": true,
+  "coverage_evidence": {
+    "script_line_count": 126,
+    "existing_assets_reused": [
+      "MS-058-D01-editorial-v1"
+    ],
+    "existing_source_line_spans": [
+      [
+        19,
+        39
+      ],
+      [
+        65,
+        85
+      ]
+    ],
+    "new_source_line_spans": [
+      [
+        41,
+        63
+      ],
+      [
+        87,
+        107
+      ]
+    ],
+    "existing_svg_git_blob_sha": "d83ffe0552275e08bd79f34043d89949739ef201",
+    "existing_webp_git_blob_sha": "5812ef300a5e18a69f8bbb42c3b6004ea844c161",
+    "review": "기존 D01은 해당 분야 미복무 14일·병무청장과 편입취소 사유 지체 없이·지방병무청장을 정확히 비교함. 신규 D02는 장부 3종의 주체와 기록 내용, 별지 39·40·41의2·44·45호, 잔여 자원관리 주체를 보완.",
+    "full_lecture_complete": false
+  },
+  "outcome": "in_progress",
+  "ready_to_integrate": false,
+  "full_lecture_complete": false,
+  "file_changes": [
+    {
+      "staging_path": "military-service-act/parallel/results/B/MS-058/B-20261201T014914Z-recovery6/MS-058-D02-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-058/diagrams/MS-058-D02-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "0a327d2df14bba836fbdccdfc0446b1d6e6a8d0dba6ea5de0acdac9aa7fc82ab",
+      "after_git_blob_sha": "e57adc2c259df204d910b80d39dba7a7da6b3a77",
+      "bytes": 4020,
+      "remote_verified": true,
+      "storage_status": "remote_svg_reverified"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/B/MS-058/B-20261201T014914Z-recovery6/MS-058-D02-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-058/diagrams/MS-058-D02-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "4eedf7ff7faadf12ae3a8680688c9d9b2b8dd0c78b0914a7ab81627cce0a99d4",
+      "after_git_blob_sha": "6bac9f821fb32424977617523dc3952ce1f72543",
+      "bytes": 41366,
+      "remote_verified": false,
+      "storage_status": "pending_remote_raster"
+    }
+  ],
+  "editorial_fragment": [
+    {
+      "diagram_id": "MS-058-D02-editorial-v1",
+      "operation": "insert",
+      "content": {
+        "lecture_id": "MS-058",
+        "title": "예술·체육요원 관리 장부",
+        "subtitle": "시행령 제68조의17 · 시행규칙 제46조의4·5",
+        "layout": "compare",
+        "sections": [
+          {
+            "heading": "장부 3종 · 비치 및 관리",
+            "items": [
+              {
+                "label": "예술·체육요원 명부",
+                "text": "별지 제39호서식",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "보충역 복무기록표",
+                "text": "별지 제40호서식 / 신상변동 통보·분야·형태·근무지 변경 / 군사교육소집·직무교육 실시 여부 등",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "공익복무 실적부",
+                "text": "별지 제41호의2서식 / 실시 일자·인정시간·대상기관",
+                "ref": "제80회 강의 원고"
+              }
+            ]
+          },
+          {
+            "heading": "통보·명단 및 자원관리",
+            "items": [
+              {
+                "label": "신상변동 통보",
+                "text": "별지 제44호서식",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "의무복무 만료 예정자 명단",
+                "text": "별지 제45호서식",
+                "ref": "제80회 강의 원고"
+              },
+              {
+                "label": "남은 자원관리 사항",
+                "text": "병무청장이 정함",
+                "ref": "제80회 강의 원고"
+              }
+            ]
+          }
+        ],
+        "takeaway": "장부 비치·관리 주체: 문화체육관광부장관",
+        "source_keys": [],
+        "content_authority": "existing_exam80_lecture_script",
+        "script_line_spans": [
+          [
+            41,
+            63
+          ],
+          [
+            87,
+            107
+          ]
+        ]
+      }
+    }
+  ],
+  "visual_qa": {
+    "dimensions": [
+      1600,
+      1120
+    ],
+    "local_lossless_webp": true,
+    "pixel_match": true,
+    "contact_sheet_reviewed": true,
+    "normalization_basis": "Prior local raster QA; current full pinned source and SVG text review, remote SVG Git blob/byte identity rechecked. Actual remote WebP visual QA pending.",
+    "remote_webp": false,
+    "final_visual_review_pending": true
+  },
+  "notes": "기존 미봉인 체크포인트와 SVG를 재사용. 고정 원고 blob 및 전문 수신, 공개 대상 경로와 SVG blob 재검증. 이전 시각검수는 입력 근거로만 재사용하며 원격 WebP 시각검수와 새 봉인은 미완료.",
+  "prior_checkpoint": "military-service-act/parallel/results/B/MS-058/B-20261201T004607Z-preflight/draft.json",
+  "status": "in_progress",
+  "transport_preflight": {
+    "main": "3efaebbddf740f1cf3c17f4d48beb55cbe3d54e5",
+    "source_blob_reverified": "da76b55868277dc3931fdb6a5779a75248c022a7",
+    "fulltext_retrieved": true,
+    "target_paths_checked": 2,
+    "remote_webp_absent": 1,
+    "prior_checkpoint_git_blob_sha": "94a91c8bce165f53b83a8780fcb302d46f85189b",
+    "prior_review_reused": true
+  }
+}
