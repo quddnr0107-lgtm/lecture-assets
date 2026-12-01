@@ -2,13 +2,18 @@
   "schema_version": 1,
   "worker_id": "C",
   "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
-  "status": "released",
-  "owner_run_id": "C-20261201T0144Z-seal28",
-  "lease_token": "C-20261201T0144Z-seal28-lease-7ff4717105c8",
-  "claimed_at": "2026-12-01T01:44:46.664Z",
-  "heartbeat_at": "2026-12-01T01:49:20.150Z",
-  "expires_at": "2026-12-01T02:29:46.664Z",
-  "claimed_lecture_ids": [],
+  "status": "active",
+  "owner_run_id": "C-20261201T0244Z-preflight29",
+  "lease_token": "C-20261201T0244Z-preflight29-lease-640c132e",
+  "claimed_at": "2026-12-01T02:44:34Z",
+  "heartbeat_at": "2026-12-01T02:44:34Z",
+  "expires_at": "2026-12-01T03:29:34Z",
+  "claimed_lecture_ids": [
+    "MS-105",
+    "MS-108",
+    "MS-115",
+    "MS-116"
+  ],
   "ready_bundle_refs": [
     {
       "lecture_id": "MS-094",
@@ -748,6 +753,5 @@
       "military-service-act/parallel/results/C/MS-118/C-20261201T0041Z-recovery27/draft.json",
       "military-service-act/parallel/results/C/MS-125/C-20261201T0041Z-recovery27/draft.json"
     ]
-  },
-  "released_at": "2026-12-01T01:49:20.150Z"
+  }
 }
