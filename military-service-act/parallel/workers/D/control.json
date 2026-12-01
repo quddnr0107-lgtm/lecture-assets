@@ -6,8 +6,8 @@
   "owner_run_id": "D-20261201T0249Z-recovery27",
   "lease_token": "D-20261201T0249Z-recovery27-44b0d5192262",
   "claimed_at": "2026-12-01T02:49:46.587Z",
-  "heartbeat_at": "2026-12-01T02:49:46.587Z",
-  "expires_at": "2026-12-01T03:34:46.587Z",
+  "heartbeat_at": "2026-12-01T02:50:30.262Z",
+  "expires_at": "2026-12-01T03:35:30.262Z",
   "claimed_lecture_ids": [
     "MS-136",
     "MS-142",
@@ -350,9 +350,9 @@
     },
     {
       "lecture_id": "MS-136",
-      "path": "military-service-act/parallel/results/D/MS-136/D-20261201T0150Z-correction26/draft.json",
+      "path": "military-service-act/parallel/results/D/MS-136/D-20261201T0249Z-recovery27/draft.json",
       "state": "verified_input_waiting_for_coordinator_transport",
-      "previous_path": "military-service-act/parallel/results/D/MS-136/D-20261130T2345Z-recovery24/draft.json",
+      "previous_path": "military-service-act/parallel/results/D/MS-136/D-20261201T0150Z-correction26/draft.json",
       "sealed_bundle_path": "military-service-act/parallel/results/D/MS-136/D-20261201T0045Z-seal25/bundle.json",
       "commit_sha": "0aa44efdb3c7e52c687214e7c53884901102116a",
       "remaining": [
@@ -365,9 +365,9 @@
     },
     {
       "lecture_id": "MS-142",
-      "path": "military-service-act/parallel/results/D/MS-142/D-20261201T0150Z-correction26/draft.json",
+      "path": "military-service-act/parallel/results/D/MS-142/D-20261201T0249Z-recovery27/draft.json",
       "state": "verified_input_waiting_for_coordinator_transport",
-      "previous_path": "military-service-act/parallel/results/D/MS-142/D-20261130T2345Z-recovery24/draft.json",
+      "previous_path": "military-service-act/parallel/results/D/MS-142/D-20261201T0150Z-correction26/draft.json",
       "sealed_bundle_path": "military-service-act/parallel/results/D/MS-142/D-20261201T0045Z-seal25/bundle.json",
       "commit_sha": "0aa44efdb3c7e52c687214e7c53884901102116a",
       "remaining": [
@@ -384,10 +384,10 @@
     },
     {
       "lecture_id": "MS-164",
-      "path": "military-service-act/parallel/results/D/MS-164/D-20261201T0150Z-correction26/draft.json",
+      "path": "military-service-act/parallel/results/D/MS-164/D-20261201T0249Z-recovery27/draft.json",
       "state": "verified_input_waiting_for_coordinator_transport",
       "commit_sha": "087f20b9b6b2747f65190ebe280e39efe7d9b90a",
-      "previous_path": "military-service-act/parallel/results/D/MS-164/D-20261130T2045Z-next21/draft.json",
+      "previous_path": "military-service-act/parallel/results/D/MS-164/D-20261201T0150Z-correction26/draft.json",
       "qa_review_path": "military-service-act/parallel/results/D/MS-164/D-20261130T2250Z-seal23/qa-review.json",
       "qa_review_commit": "2938b77fb736a0eefad41f786152b2c463e08bd7",
       "correction_note": "D04 과태료 주체, 조문, 행위, 정당한 사유, 통지서 전달 대상, 위탁·서식 조건 구체화."
@@ -396,13 +396,13 @@
   "last_released_at": "2026-12-01T00:52:49.359Z",
   "last_run_checkpoint": {
     "run_id": "D-20261201T0249Z-recovery27",
-    "status": "lease_reacquired_for_verified_corrections",
-    "timestamp": "2026-12-01T02:49:46.587Z",
-    "previous_checkpoint_paths": [
-      "military-service-act/parallel/results/D/MS-136/D-20261201T0150Z-correction26/draft.json",
-      "military-service-act/parallel/results/D/MS-142/D-20261201T0150Z-correction26/draft.json",
-      "military-service-act/parallel/results/D/MS-164/D-20261201T0150Z-correction26/draft.json"
-    ]
+    "status": "expired_lease_recovered_existing_svg_revalidated_and_requeued",
+    "timestamp": "2026-12-01T02:50:30.262Z",
+    "source_lectures": 3,
+    "source_lines": 404,
+    "existing_svg_reused": 4,
+    "remote_webp_verified": 0,
+    "notes": "A only dispatch; prior local pixel and visual QA reused; no new raster claimed."
   },
   "raster_transport_handoff": {
     "request_id": "D-20261130T1245Z-raster-pilot13",
@@ -457,7 +457,7 @@
     "approval_required": false
   },
   "latest_preflight": {
-    "checked_at": "2026-12-01T01:57:47.729Z",
+    "checked_at": "2026-12-01T02:50:30.262Z",
     "lecture_ids": [
       "MS-136",
       "MS-142",
@@ -465,12 +465,30 @@
     ],
     "images": 4,
     "status": "waiting_for_A_coordinator_single_slot",
-    "base_main_commit": "111c5289deef8cc9e999aee2bc35c841dac64b7e",
+    "base_main_commit": "36a791c0a9aac17c3aa4d3ebb642cd9ad3708e32",
     "source_blobs_verified": 3,
     "target_before_blobs_verified": 8,
-    "local_pixel_match_verified": 4,
-    "corrected_svg": 4,
+    "existing_svg_blobs_verified": 4,
+    "local_pixel_match_evidence_reused": 4,
     "remote_webp_verified": 0
   },
-  "raster_dispatch_request": null
+  "raster_dispatch_request": {
+    "schema_version": 1,
+    "request_id": "D-20261201T0249Z-recovery27-transport",
+    "worker_id": "D",
+    "branch": "work/ms-exam80-d-20261129",
+    "lease_token": "D-20261201T0249Z-recovery27-44b0d5192262",
+    "epoch": "exam80-ms-parallel-v1-20261129",
+    "generation": 2,
+    "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+    "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+    "checkpoint_paths": [
+      "military-service-act/parallel/results/D/MS-136/D-20261201T0249Z-recovery27/draft.json",
+      "military-service-act/parallel/results/D/MS-142/D-20261201T0249Z-recovery27/draft.json",
+      "military-service-act/parallel/results/D/MS-164/D-20261201T0249Z-recovery27/draft.json"
+    ],
+    "status": "awaiting_A_dispatch",
+    "requested_at": "2026-12-01T02:50:30.262Z",
+    "approval_required": false
+  }
 }
