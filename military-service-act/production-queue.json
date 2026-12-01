@@ -3707,7 +3707,7 @@
       "priority": 2,
       "generation": 2,
       "status": "pending",
-      "script_alignment_status": "script_alignment_pending",
+      "script_alignment_status": "script_alignment_pending_publication_readback",
       "source": {
         "path": "docs/merged-lectures/병역법/본법_56.txt",
         "script_git_blob_sha": "c63e71626edefbb4ef31fd1644f307aa5da72c9b"
@@ -3715,14 +3715,20 @@
       "existing_diagram_ids": [
         "MS-092-D01-editorial-v1"
       ],
-      "full_script_read": false,
+      "full_script_read": true,
       "lease": null,
-      "checkpoint": 0,
-      "evidence_refs": [],
-      "outcome": null,
+      "checkpoint": 1,
+      "evidence_refs": [
+        "military-service-act/production-evidence/exam80-generation-2/MS-092/001-parallel-C-publication-20261201.json"
+      ],
+      "outcome": "added_missing",
       "changed_diagram_ids": [],
-      "new_diagram_ids": [],
-      "previously_verified_existing_diagram_ids": [],
+      "new_diagram_ids": [
+        "MS-092-D02-editorial-v1"
+      ],
+      "previously_verified_existing_diagram_ids": [
+        "MS-092-D01-editorial-v1"
+      ],
       "published_diagram_claim_review": {
         "status": "verified",
         "reviewed_date_kst": "2026-11-28",
@@ -3730,7 +3736,16 @@
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-056-110.json",
         "full_script_coverage_completed_by_this_review": false
       },
-      "partition_id": "C"
+      "partition_id": "C",
+      "script_fulltext_retrieved": true,
+      "publication_readback_pending": true,
+      "partial_publication": {
+        "published_supplements": 1,
+        "review_ref": "military-service-act/production-evidence/exam80-generation-2/MS-092/001-parallel-C-publication-20261201.json",
+        "remaining": [],
+        "full_lecture_complete": false,
+        "readback_pending": true
+      }
     },
     {
       "lecture_id": "MS-093",
@@ -5040,7 +5055,7 @@
       "priority": 2,
       "generation": 2,
       "status": "pending",
-      "script_alignment_status": "script_alignment_pending",
+      "script_alignment_status": "script_alignment_pending_publication_readback",
       "source": {
         "path": "docs/merged-lectures/병역법/본법_77의3.txt",
         "script_git_blob_sha": "6cb558ba63cf8e58cbcc01710ac149efa839182a"
@@ -5049,14 +5064,22 @@
         "MS-125-D01-editorial-v1",
         "MS-125-D02-editorial-v1"
       ],
-      "full_script_read": false,
+      "full_script_read": true,
       "lease": null,
-      "checkpoint": 0,
-      "evidence_refs": [],
-      "outcome": null,
-      "changed_diagram_ids": [],
-      "new_diagram_ids": [],
-      "previously_verified_existing_diagram_ids": [],
+      "checkpoint": 1,
+      "evidence_refs": [
+        "military-service-act/production-evidence/exam80-generation-2/MS-125/001-parallel-C-publication-20261201.json"
+      ],
+      "outcome": "added_missing",
+      "changed_diagram_ids": [
+        "MS-125-D02-editorial-v1"
+      ],
+      "new_diagram_ids": [
+        "MS-125-D03-editorial-v1"
+      ],
+      "previously_verified_existing_diagram_ids": [
+        "MS-125-D01-editorial-v1"
+      ],
       "published_diagram_claim_review": {
         "status": "verified",
         "reviewed_date_kst": "2026-11-28",
@@ -5064,7 +5087,16 @@
         "audit": "military-service-act/production-evidence/exam80-generation-2/full-audit-20261128/content-111-166.json",
         "full_script_coverage_completed_by_this_review": false
       },
-      "partition_id": "C"
+      "partition_id": "C",
+      "script_fulltext_retrieved": true,
+      "publication_readback_pending": true,
+      "partial_publication": {
+        "published_supplements": 1,
+        "review_ref": "military-service-act/production-evidence/exam80-generation-2/MS-125/001-parallel-C-publication-20261201.json",
+        "remaining": [],
+        "full_lecture_complete": false,
+        "readback_pending": true
+      }
     },
     {
       "lecture_id": "MS-126",
@@ -7013,21 +7045,17 @@
   "last_publication_checkpoint": {
     "date_kst": "2026-12-01",
     "lecture_ids": [
-      "MS-146",
-      "MS-162"
+      "MS-092",
+      "MS-125"
     ],
-    "published_new": 6,
-    "published_corrections": 0,
-    "completed_lectures": [
-      "MS-146",
-      "MS-162"
-    ],
+    "published_new": 2,
+    "published_corrections": 1,
+    "completed_lectures": [],
     "evidence_refs": [
-      "military-service-act/production-evidence/exam80-generation-2/MS-146/003-parallel-D-publication-receipt-20261201.json",
-      "military-service-act/production-evidence/exam80-generation-2/MS-162/003-parallel-D-publication-receipt-20261201.json"
+      "military-service-act/production-evidence/exam80-generation-2/MS-092/001-parallel-C-publication-20261201.json",
+      "military-service-act/production-evidence/exam80-generation-2/MS-125/001-parallel-C-publication-20261201.json"
     ],
-    "readback_pending": false,
-    "publication_commit": "3efaebbddf740f1cf3c17f4d48beb55cbe3d54e5"
+    "readback_pending": true
   },
   "last_coverage_checkpoint": {
     "date_kst": "2026-11-30",
