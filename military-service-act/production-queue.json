@@ -5960,8 +5960,8 @@
       "title": "병역법 제86조, 도망·신체손상 등",
       "priority": 2,
       "generation": 2,
-      "status": "pending",
-      "script_alignment_status": "script_alignment_pending",
+      "status": "completed",
+      "script_alignment_status": "script_alignment_verified",
       "source": {
         "path": "docs/merged-lectures/병역법/본법_86.txt",
         "script_git_blob_sha": "197fbcd8439ad6e876d35b41a9edd17574dc1b0c"
@@ -5971,10 +5971,11 @@
       ],
       "full_script_read": true,
       "lease": null,
-      "checkpoint": 1,
+      "checkpoint": 2,
       "evidence_refs": [
         "military-service-act/production-evidence/exam80-generation-2/MS-146/001-coverage-review-20261129.json",
-        "military-service-act/production-evidence/exam80-generation-2/MS-146/002-parallel-D-publication-20261201.json"
+        "military-service-act/production-evidence/exam80-generation-2/MS-146/002-parallel-D-publication-20261201.json",
+        "military-service-act/production-evidence/exam80-generation-2/MS-146/003-parallel-D-publication-receipt-20261201.json"
       ],
       "outcome": "added_missing",
       "changed_diagram_ids": [],
@@ -5996,14 +5997,23 @@
       "script_fulltext_retrieved": true,
       "coverage_review_ref": "military-service-act/production-evidence/exam80-generation-2/MS-146/001-coverage-review-20261129.json",
       "partition_id": "D",
-      "publication_readback_pending": true,
+      "publication_readback_pending": false,
       "partial_publication": {
         "published_supplements": 3,
-        "review_ref": "military-service-act/production-evidence/exam80-generation-2/MS-146/002-parallel-D-publication-20261201.json",
+        "review_ref": "military-service-act/production-evidence/exam80-generation-2/MS-146/003-parallel-D-publication-receipt-20261201.json",
         "remaining": [],
-        "full_lecture_complete": false,
-        "readback_pending": true
-      }
+        "full_lecture_complete": true,
+        "readback_pending": false
+      },
+      "consumed_bundle": {
+        "worker_id": "D",
+        "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+        "bundle_commit": "0aa44efdb3c7e52c687214e7c53884901102116a",
+        "bundle_path": "military-service-act/parallel/results/D/MS-146/D-20261201T0045Z-seal25/bundle.json",
+        "bundle_sha256": "2ff7774d5575d4e5f7c3ca3484111e87314ef7a5d9395b16a4e94690fcdc323c",
+        "publication_commit": "3efaebbddf740f1cf3c17f4d48beb55cbe3d54e5"
+      },
+      "publication_commit": "3efaebbddf740f1cf3c17f4d48beb55cbe3d54e5"
     },
     {
       "lecture_id": "MS-147",
@@ -6678,8 +6688,8 @@
       "title": "병역법 제93조의2, 병력동원소집등 관련 학업 및 직장 보장의 위반",
       "priority": 2,
       "generation": 2,
-      "status": "pending",
-      "script_alignment_status": "script_alignment_pending",
+      "status": "completed",
+      "script_alignment_status": "script_alignment_verified",
       "source": {
         "path": "docs/merged-lectures/병역법/본법_93의2.txt",
         "script_git_blob_sha": "0b2e07a85ef09edc02338d0c3f5713c9167700ad"
@@ -6689,10 +6699,11 @@
       ],
       "full_script_read": true,
       "lease": null,
-      "checkpoint": 1,
+      "checkpoint": 2,
       "evidence_refs": [
         "military-service-act/production-evidence/exam80-generation-2/MS-162/001-453e5b667a58ef4e8a197065dc2de05ea8bccab9508d7052b9d500f5a5813e68.json",
-        "military-service-act/production-evidence/exam80-generation-2/MS-162/002-parallel-D-publication-20261201.json"
+        "military-service-act/production-evidence/exam80-generation-2/MS-162/002-parallel-D-publication-20261201.json",
+        "military-service-act/production-evidence/exam80-generation-2/MS-162/003-parallel-D-publication-receipt-20261201.json"
       ],
       "outcome": "added_missing",
       "changed_diagram_ids": [],
@@ -6715,14 +6726,23 @@
       "evidence_sha256": "453e5b667a58ef4e8a197065dc2de05ea8bccab9508d7052b9d500f5a5813e68",
       "coverage_review_ref": "military-service-act/production-evidence/exam80-generation-2/MS-162/001-453e5b667a58ef4e8a197065dc2de05ea8bccab9508d7052b9d500f5a5813e68.json",
       "partition_id": "D",
-      "publication_readback_pending": true,
+      "publication_readback_pending": false,
       "partial_publication": {
         "published_supplements": 3,
-        "review_ref": "military-service-act/production-evidence/exam80-generation-2/MS-162/002-parallel-D-publication-20261201.json",
+        "review_ref": "military-service-act/production-evidence/exam80-generation-2/MS-162/003-parallel-D-publication-receipt-20261201.json",
         "remaining": [],
-        "full_lecture_complete": false,
-        "readback_pending": true
-      }
+        "full_lecture_complete": true,
+        "readback_pending": false
+      },
+      "consumed_bundle": {
+        "worker_id": "D",
+        "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+        "bundle_commit": "0aa44efdb3c7e52c687214e7c53884901102116a",
+        "bundle_path": "military-service-act/parallel/results/D/MS-162/D-20261201T0045Z-seal25/bundle.json",
+        "bundle_sha256": "1afe4ffab779be223a08b2cf14dcc653d2cbe89d81f52130a3332915297a12ad",
+        "publication_commit": "3efaebbddf740f1cf3c17f4d48beb55cbe3d54e5"
+      },
+      "publication_commit": "3efaebbddf740f1cf3c17f4d48beb55cbe3d54e5"
     },
     {
       "lecture_id": "MS-163",
@@ -6998,12 +7018,16 @@
     ],
     "published_new": 6,
     "published_corrections": 0,
-    "completed_lectures": [],
-    "evidence_refs": [
-      "military-service-act/production-evidence/exam80-generation-2/MS-146/002-parallel-D-publication-20261201.json",
-      "military-service-act/production-evidence/exam80-generation-2/MS-162/002-parallel-D-publication-20261201.json"
+    "completed_lectures": [
+      "MS-146",
+      "MS-162"
     ],
-    "readback_pending": true
+    "evidence_refs": [
+      "military-service-act/production-evidence/exam80-generation-2/MS-146/003-parallel-D-publication-receipt-20261201.json",
+      "military-service-act/production-evidence/exam80-generation-2/MS-162/003-parallel-D-publication-receipt-20261201.json"
+    ],
+    "readback_pending": false,
+    "publication_commit": "3efaebbddf740f1cf3c17f4d48beb55cbe3d54e5"
   },
   "last_coverage_checkpoint": {
     "date_kst": "2026-11-30",
