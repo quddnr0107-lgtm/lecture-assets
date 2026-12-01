@@ -6,8 +6,8 @@
   "owner_run_id": "D-20261201T0350Z-seal28",
   "lease_token": "D-20261201T0350Z-seal28-a0c1856bce41",
   "claimed_at": "2026-12-01T03:50:40.180Z",
-  "heartbeat_at": "2026-12-01T03:57:07.090Z",
-  "expires_at": "2026-12-01T04:42:07.090Z",
+  "heartbeat_at": "2026-12-01T04:03:03.469Z",
+  "expires_at": "2026-12-01T04:48:03.469Z",
   "claimed_lecture_ids": [
     "MS-126",
     "MS-133",
@@ -234,11 +234,12 @@
     },
     {
       "lecture_id": "MS-144",
-      "path": "military-service-act/parallel/results/D/MS-144/D-20261130T1746Z-next18/draft.json",
-      "state": "sealed_partial_ready_to_integrate",
-      "previous_path": "military-service-act/parallel/results/D/MS-144/D-20261130T0748Z-render08/draft.json",
+      "path": "military-service-act/parallel/results/D/MS-144/D-20261201T0357Z-correction28/draft.json",
+      "state": "verified_input_waiting_for_coordinator_transport",
+      "previous_path": "military-service-act/parallel/results/D/MS-144/D-20261130T1746Z-next18/draft.json",
       "commit_sha": "3e4c96400561e4b4056fd4b96dc335b059b171f7",
-      "sealed_bundle_path": "military-service-act/parallel/results/D/MS-144/D-20261130T1842Z-seal19/bundle.json"
+      "sealed_bundle_path": "military-service-act/parallel/results/D/MS-144/D-20261130T1842Z-seal19/bundle.json",
+      "correction_note": "D04 제6호·제7호 미복무 결합조건 명확화, 제8·9호 벌금 이상 선고 및 확정, 추천권자 30일 통보 보존. 기존 D02~03 봉인 보존."
     },
     {
       "lecture_id": "MS-151",
@@ -305,11 +306,12 @@
     },
     {
       "lecture_id": "MS-126",
-      "path": "military-service-act/parallel/results/D/MS-126/D-20261130T1746Z-next18/draft.json",
-      "state": "sealed_partial_ready_to_integrate",
+      "path": "military-service-act/parallel/results/D/MS-126/D-20261201T0357Z-correction28/draft.json",
+      "state": "verified_input_waiting_for_coordinator_transport",
       "commit_sha": "3e4c96400561e4b4056fd4b96dc335b059b171f7",
-      "previous_path": "military-service-act/parallel/results/D/MS-126/D-20261130T0350Z-run04/draft.json",
-      "sealed_bundle_path": "military-service-act/parallel/results/D/MS-126/D-20261130T1842Z-seal19/bundle.json"
+      "previous_path": "military-service-act/parallel/results/D/MS-126/D-20261130T1746Z-next18/draft.json",
+      "sealed_bundle_path": "military-service-act/parallel/results/D/MS-126/D-20261130T1842Z-seal19/bundle.json",
+      "correction_note": "D07의 추가 관리 대상·치료기록 확인·해제 기준·병적 및 관련자료·DB 운영 보완. 이전 D04~06 봉인 보존."
     },
     {
       "lecture_id": "MS-135",
@@ -321,11 +323,12 @@
     },
     {
       "lecture_id": "MS-138",
-      "path": "military-service-act/parallel/results/D/MS-138/D-20261130T2045Z-next21/draft.json",
-      "state": "sealed_partial_ready_to_integrate",
+      "path": "military-service-act/parallel/results/D/MS-138/D-20261201T0357Z-correction28/draft.json",
+      "state": "verified_input_waiting_for_coordinator_transport",
       "commit_sha": "2dcdf7a67a2de9abab12b911983170b2b435897b",
-      "previous_path": "military-service-act/parallel/results/D/MS-138/D-20261130T0446Z-run05/draft.json",
-      "sealed_bundle_path": "military-service-act/parallel/results/D/MS-138/D-20261130T2250Z-seal23/bundle.json"
+      "previous_path": "military-service-act/parallel/results/D/MS-138/D-20261130T2045Z-next21/draft.json",
+      "sealed_bundle_path": "military-service-act/parallel/results/D/MS-138/D-20261130T2250Z-seal23/bundle.json",
+      "correction_note": "D03 위촉 자격을 병무행정 학식·경험이 풍부한 사람으로 특정하고 위원회 설치·의결·간사·존속·운영 명시. 기존 D04~06 봉인 보존."
     },
     {
       "lecture_id": "MS-141",
@@ -353,11 +356,12 @@
     },
     {
       "lecture_id": "MS-133",
-      "path": "military-service-act/parallel/results/D/MS-133/D-20261130T1842Z-next19/draft.json",
-      "previous_path": "military-service-act/parallel/results/D/MS-133/D-20261129T094228Z/revision-02/draft.json",
-      "state": "sealed_partial_ready_to_integrate",
+      "path": "military-service-act/parallel/results/D/MS-133/D-20261201T0357Z-correction28/draft.json",
+      "previous_path": "military-service-act/parallel/results/D/MS-133/D-20261130T1842Z-next19/draft.json",
+      "state": "verified_input_waiting_for_coordinator_transport",
       "commit_sha": "d0f15ae9db170db2dc33cd21fb1f95bf958c880e",
-      "sealed_bundle_path": "military-service-act/parallel/results/D/MS-133/D-20261130T1946Z-seal20/bundle.json"
+      "sealed_bundle_path": "military-service-act/parallel/results/D/MS-133/D-20261130T1946Z-seal20/bundle.json",
+      "correction_note": "D01에서 13개 사무 번호 및 대상 명시, 특히 가사사정 전시근로역 편입·병역준비역 면제 구체화. D02 기존 봉인 보존."
     },
     {
       "lecture_id": "MS-139",
@@ -408,19 +412,28 @@
   ],
   "last_released_at": "2026-12-01T00:52:49.359Z",
   "last_run_checkpoint": {
-    "run_id": "D-20261201T0350Z-seal28",
-    "status": "sealed_remote_rasters_ready_for_A",
-    "timestamp": "2026-12-01T03:55:38.819Z",
+    "at": "2026-12-01T04:03:03.469Z",
+    "status": "four_correction_svgs_local_lossless_qa_remote_transport_pending",
     "lecture_ids": [
+      "MS-126",
+      "MS-133",
+      "MS-138",
+      "MS-144"
+    ],
+    "checkpoint_paths": [
+      "military-service-act/parallel/results/D/MS-126/D-20261201T0357Z-correction28/draft.json",
+      "military-service-act/parallel/results/D/MS-133/D-20261201T0357Z-correction28/draft.json",
+      "military-service-act/parallel/results/D/MS-138/D-20261201T0357Z-correction28/draft.json",
+      "military-service-act/parallel/results/D/MS-144/D-20261201T0357Z-correction28/draft.json"
+    ],
+    "remote_svg_verified": 4,
+    "local_webp_verified": 4,
+    "remote_webp_verified": 0,
+    "previous_sealed_lectures": [
       "MS-136",
       "MS-142",
       "MS-164"
-    ],
-    "sealed_diagrams": 4,
-    "remote_files_readback": 8,
-    "source_lectures": 3,
-    "source_lines": 404,
-    "notes": "이전 부분 봉인과 합산 검증 필요. 렌더링 재요청 없음."
+    ]
   },
   "raster_transport_handoff": {
     "request_id": "D-20261130T1245Z-raster-pilot13",
@@ -490,5 +503,25 @@
     "existing_svg_blobs_verified": 4,
     "local_pixel_match_evidence_reused": 4,
     "remote_webp_verified": 0
+  },
+  "raster_dispatch_request": {
+    "schema_version": 1,
+    "request_id": "D-20261201T0357Z-correction28-transport",
+    "worker_id": "D",
+    "branch": "work/ms-exam80-d-20261129",
+    "lease_token": "D-20261201T0350Z-seal28-a0c1856bce41",
+    "epoch": "exam80-ms-parallel-v1-20261129",
+    "generation": 2,
+    "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+    "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+    "checkpoint_paths": [
+      "military-service-act/parallel/results/D/MS-126/D-20261201T0357Z-correction28/draft.json",
+      "military-service-act/parallel/results/D/MS-133/D-20261201T0357Z-correction28/draft.json",
+      "military-service-act/parallel/results/D/MS-138/D-20261201T0357Z-correction28/draft.json",
+      "military-service-act/parallel/results/D/MS-144/D-20261201T0357Z-correction28/draft.json"
+    ],
+    "status": "awaiting_A_dispatch",
+    "requested_at": "2026-12-01T04:03:03.469Z",
+    "approval_required": false
   }
 }

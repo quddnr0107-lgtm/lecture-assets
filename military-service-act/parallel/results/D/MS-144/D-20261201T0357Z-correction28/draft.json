@@ -1,0 +1,139 @@
+{
+  "schema_version": 1,
+  "worker_id": "D",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "lecture_id": "MS-144",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_84.txt",
+  "script_git_blob_sha": "810f2a08477ca6c50ee4fd7fa29c71773b18edd2",
+  "script_sha256": "c9a368dfc13ecae544a04abb8c6d3f5164bb84db03e9ce163f37a6eea88df27c",
+  "base_main_commit": "7a06973dffb9be3b6734226b689a33678a9d872f",
+  "lease_token": "D-20261201T0350Z-seal28-a0c1856bce41",
+  "lease_claimed_at": "2026-12-01T03:50:40.180Z",
+  "lease_expires_at_at_checkpoint": "2026-12-01T04:48:03.469Z",
+  "checkpoint_at": "2026-12-01T04:03:03.469Z",
+  "full_script_read": true,
+  "full_script_fetched": true,
+  "script_line_count": 163,
+  "existing_diagram_ids": [
+    "MS-144-D01-editorial-v1"
+  ],
+  "previous_draft_path": "military-service-act/parallel/results/D/MS-144/D-20261130T1746Z-next18/draft.json",
+  "previous_sealed_bundle_path": "military-service-act/parallel/results/D/MS-144/D-20261130T1842Z-seal19/bundle.json",
+  "coverage_evidence": [
+    {
+      "source_lines": [
+        [
+          119,
+          145
+        ]
+      ],
+      "topic": "병역지정업체 선정취소 ②",
+      "proposed_diagram_id": "MS-144-D04-editorial-v1",
+      "finding": "D04 제6호·제7호 미복무 결합조건 명확화, 제8·9호 벌금 이상 선고 및 확정, 추천권자 30일 통보 보존. 기존 D02~03 봉인 보존."
+    }
+  ],
+  "outcome": "local_raster_reviewed_remote_webp_pending",
+  "file_changes": [
+    {
+      "staging_path": "military-service-act/parallel/results/D/MS-144/D-20261201T0357Z-correction28/MS-144-D04-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-144/diagrams/MS-144-D04-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "420a04f57732354fa2a001ef4c47d9f15b83ec7877f8a6c8867e4c969b034953",
+      "bytes": 5077,
+      "git_blob_sha": "6a280ebe28b66759b9f7d3346b17aab92a3b2af0",
+      "remote_verified": true,
+      "local_render_verified": true
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/D/MS-144/D-20261201T0357Z-correction28/MS-144-D04-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-144/diagrams/MS-144-D04-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "88a201eba3467a4443119997c8a07b83a9b5110ad2a6c7bb264154b780a4b807",
+      "bytes": 64200,
+      "git_blob_sha": "2c2925159397a9a6524249a9149a5ea97959b1cb",
+      "remote_verified": false,
+      "local_render_verified": true
+    }
+  ],
+  "editorial_fragment": [
+    {
+      "lecture_id": "MS-144",
+      "diagram_id": "MS-144-D04-editorial-v1",
+      "total": 4,
+      "title": "병역지정업체 선정취소 ②",
+      "subtitle": "시행령 제76조 · 제6호부터 제9호 및 통보",
+      "layout": "numbers",
+      "source_keys": [
+        "병역법|본법|84"
+      ],
+      "sections": [
+        {
+          "heading": "핵심 조건",
+          "items": [
+            {
+              "label": "제6호",
+              "text": "제72조제1항 또는 제2항 병역지정업체 / 2년 이상 계속 배정을 받지 못하거나 채용하지 않아 / 전문연구요원 또는 산업기능요원이 복무하지 않는 경우",
+              "ref": "영 제76조 제1항 제6~9호·제2항"
+            },
+            {
+              "label": "제7호",
+              "text": "제72조 선정기준 미달 후 1년이 지나도록 기준 미충족 / 그리고 전문연구요원 또는 산업기능요원 미복무",
+              "ref": "영 제76조 제1항 제6~9호·제2항"
+            },
+            {
+              "label": "제8호",
+              "text": "업체 또는 업체의 장: 법 제84조제1항제1호·제85조 / 제92조제1~3항·제93조제3항 또는 제96조제1호 / 벌금 이상 형의 선고 및 확정",
+              "ref": "영 제76조 제1항 제6~9호·제2항"
+            },
+            {
+              "label": "제9호",
+              "text": "업체의 장(대신 복무관리 담당자 포함)이 / 전문연구요원·산업기능요원에게 근로기준법 위반 / 벌금 이상 형의 선고 및 확정",
+              "ref": "영 제76조 제1항 제6~9호·제2항"
+            },
+            {
+              "label": "추천권자 통보",
+              "text": "폐업 또는 제72조 선정기준 미달 사실 / 사유 발생일부터 30일 이내 병무청장에게 통보",
+              "ref": "영 제76조 제1항 제6~9호·제2항"
+            }
+          ]
+        }
+      ],
+      "script_line_spans": [
+        [
+          119,
+          145
+        ]
+      ]
+    }
+  ],
+  "visual_qa": {
+    "status": "local_raster_reviewed_remote_webp_pending",
+    "reviewed_at": "2026-12-01T04:03:03.469Z",
+    "tool": "Inkscape + Pillow VP8L; 800x560 decoded previews inspected in contact sheet",
+    "dimensions": [
+      1600,
+      1120
+    ],
+    "local_lossless_webp": true,
+    "pixel_match": true,
+    "contact_sheet_reviewed": true,
+    "files": [
+      {
+        "diagram_id": "MS-144-D04-editorial-v1",
+        "svg_sha256": "420a04f57732354fa2a001ef4c47d9f15b83ec7877f8a6c8867e4c969b034953",
+        "svg_git_blob_sha": "6a280ebe28b66759b9f7d3346b17aab92a3b2af0",
+        "local_webp_sha256": "88a201eba3467a4443119997c8a07b83a9b5110ad2a6c7bb264154b780a4b807",
+        "local_webp_bytes": 64200,
+        "lossless_vp8l": true,
+        "decoded_pixels_match_render": true,
+        "visual_check": "800x560 decoded preview: no clipping, overlap or mid-word split; legible",
+        "remote_webp_staged": false
+      }
+    ]
+  },
+  "ready_to_integrate": false,
+  "state": "verified_input_waiting_for_coordinator_transport"
+}
