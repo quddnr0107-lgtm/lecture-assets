@@ -1,0 +1,153 @@
+{
+  "schema_version": 1,
+  "worker_id": "C",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "lecture_id": "MS-116",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_74의4.txt",
+  "script_git_blob_sha": "e2ea83535b7474f52dfb5b202d166bcbe4d034af",
+  "script_sha256": "529b7065eeb66bbcaa583fe0444c218aa3b82d51e7254cf5a046b26e16ef0d6c",
+  "base_main_commit": "36a791c0a9aac17c3aa4d3ebb642cd9ad3708e32",
+  "lease_token": "C-20261201T0244Z-preflight29-lease-640c132e",
+  "lease_claimed_at": "2026-12-01T02:44:34Z",
+  "lease_expires_at_at_seal": null,
+  "sealed_at": null,
+  "full_script_read": true,
+  "full_lecture_complete": false,
+  "coverage_evidence": {
+    "source_line_count": 100,
+    "existing_reviewed": [
+      {
+        "diagram_id": "MS-116-D01-editorial-v1",
+        "git_blob_sha": "15f747f0383f002dba6f459ef6b4f7723c3b8647"
+      }
+    ],
+    "source_spans": [
+      {
+        "target_path": "military-service-act/lesson-116/diagrams/MS-116-D02-editorial-v1.svg",
+        "source_line_spans": [
+          [
+            67,
+            95
+          ]
+        ]
+      }
+    ],
+    "current_source_and_existing_svg_review": "직장 보장 주체·대상·금지행위와 학교 및 예비군법 비교 대조. 기존 D01에 병력동원소집등 응소·의무이행 요건이 명시되며 D02는 비교용; 독립 도식의 조건 명확성은 최종 검토.",
+    "previous_draft_path": "military-service-act/parallel/results/C/MS-116/C-20261129-1948-02/bundle.json",
+    "previous_draft_git_blob_sha": "42b72194ef5b0768d5af7d0b2e7cf660457c47ad",
+    "limitations": [
+      "원격 WebP 미저장 및 최종 원격 시각검수 전 봉인 금지",
+      "전체 강의 완료를 주장하지 않음"
+    ]
+  },
+  "outcome": "existing_svg_exact_git_blob_local_rerender_verified_remote_transport_pending",
+  "file_changes": [
+    {
+      "diagram_id": "MS-116-D02-editorial-v1",
+      "staging_path": "military-service-act/parallel/results/C/MS-116/C-20261201T0244Z-preflight29/MS-116-D02-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-116/diagrams/MS-116-D02-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "578053f2cbfc800e2d83996272545c00295a8e49caffe9d9ad40140770233a76",
+      "bytes": 5797,
+      "git_blob_sha": "30fa7fd22e291c13150d76d825517a246f05e0f4",
+      "source_line_spans": [
+        [
+          67,
+          95
+        ]
+      ],
+      "remote_verified": true,
+      "local_render_verified": true
+    },
+    {
+      "diagram_id": "MS-116-D02-editorial-v1",
+      "staging_path": "military-service-act/parallel/results/C/MS-116/C-20261201T0244Z-preflight29/MS-116-D02-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-116/diagrams/MS-116-D02-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "f4a611de3fdc41860055271e37a73a0143c05876244c6ffc9f49d9aa42348d5c",
+      "bytes": 47510,
+      "remote_verified": false,
+      "local_render_verified": true
+    }
+  ],
+  "editorial_fragment": [
+    {
+      "id": "MS-116-D02-editorial-v1",
+      "lecture_id": "MS-116",
+      "title": "학교와 직장 보장 비교",
+      "subtitle": "병역법 제74조의3·제74조의4",
+      "layout": "compare",
+      "source_keys": [
+        "병역법|본법|74의4"
+      ],
+      "sections": [
+        {
+          "heading": "학교 · 제74조의3",
+          "items": [
+            {
+              "label": "의무 주체",
+              "text": "고등학교 이상의 학교의 장",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "대상",
+              "text": "의무를 이행하는 학생",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "금지",
+              "text": "소집된 기간 또는 검사일을\n결석으로 처리하거나 불리한 처우",
+              "ref": "제80회 강의 원고"
+            }
+          ]
+        },
+        {
+          "heading": "직장 · 제74조의4",
+          "items": [
+            {
+              "label": "의무 주체",
+              "text": "국가기관·지자체의 장 또는 고용주",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "대상",
+              "text": "소속 공무원·소속 임직원",
+              "ref": "제80회 강의 원고"
+            },
+            {
+              "label": "금지",
+              "text": "소집된 기간 또는 검사일을\n휴무로 처리하거나 불리한 처우",
+              "ref": "제80회 강의 원고"
+            }
+          ]
+        }
+      ],
+      "takeaway": "예비군법 제10조도 동원·훈련 기간 휴무 처리 및 불리한 처우 금지",
+      "script_line_spans": [
+        [
+          67,
+          95
+        ]
+      ],
+      "content_authority": "existing_exam80_lecture_script"
+    }
+  ],
+  "visual_qa": {
+    "status": "fresh_local_raster_review_pass_remote_visual_review_pending",
+    "contact_sheet_reviewed": true,
+    "dimensions": [
+      1600,
+      1120
+    ],
+    "local_lossless_webp": true,
+    "pixel_match": true,
+    "renderer": "Inkscape + Pillow method=6",
+    "contact_sheet_review": "원격 SVG Git blob SHA와 일치하는 6장 재현. 실제 800×560 축소 화면에서 잘림·겹침·한글 단어 줄바꿈 및 열 경계 확인. 모든 WebP는 원본 PNG와 RGBA 픽셀 일치, 이전 로컬 WebP SHA-256과도 일치.",
+    "new_visual_review": true,
+    "remote_webp_verified": false
+  },
+  "ready_to_integrate": false
+}
