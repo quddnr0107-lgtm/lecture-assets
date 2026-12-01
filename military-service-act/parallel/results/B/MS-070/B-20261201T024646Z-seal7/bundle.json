@@ -1,0 +1,196 @@
+{
+  "schema_version": 1,
+  "worker_id": "B",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "lecture_id": "MS-070",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_35의3.txt",
+  "script_git_blob_sha": "43e9eb1176be5b2c9d70fdc9c65e23d538da854e",
+  "base_main_commit": "36a791c0a9aac17c3aa4d3ebb642cd9ad3708e32",
+  "lease_token": "B-20261201T024646Z-seal7-lease",
+  "lease_claimed_at": "2026-12-01T02:46:46.000Z",
+  "full_script_read": true,
+  "script_line_count": 146,
+  "coverage_evidence": {
+    "existing_diagram_ids": [
+      "MS-070-D01-editorial-v1"
+    ],
+    "retained": [
+      "MS-070-D01-editorial-v1"
+    ],
+    "existing_support": [
+      {
+        "id": "MS-070-D01-editorial-v1",
+        "git_blob_sha": "4bf74a77c1c65086e3d36c0a6faff2d95b063479",
+        "spans": [
+          [
+            21,
+            77
+          ],
+          [
+            83,
+            85
+          ],
+          [
+            117,
+            119
+          ]
+        ]
+      }
+    ],
+    "supplements": [
+      {
+        "diagram_id": "MS-070-D02-editorial-v1",
+        "source_line_spans": [
+          [
+            21,
+            43
+          ],
+          [
+            45,
+            77
+          ],
+          [
+            83,
+            85
+          ],
+          [
+            117,
+            119
+          ]
+        ]
+      },
+      {
+        "diagram_id": "MS-070-D03-editorial-v1",
+        "source_line_spans": [
+          [
+            21,
+            43
+          ],
+          [
+            83,
+            113
+          ],
+          [
+            117,
+            127
+          ]
+        ]
+      }
+    ],
+    "remaining_review": "Remote WebP delivery and final manifest verification required; not sealed.",
+    "script_line_count": 146,
+    "current_review": "원고 21~43,83~127행: 취소 1~5호, 6~7호 연장 5배, 6개월 미만 예외 및 소관 장관 비교. D02 교정은 보류.",
+    "full_lecture_complete": false,
+    "remaining": "전체 강의 완결성 및 기존 도식 세부 재검토는 별도. 이 번들은 검증한 보완 도식만 부분 통합."
+  },
+  "outcome": "added_missing",
+  "file_changes": [
+    {
+      "staging_path": "military-service-act/parallel/results/B/MS-070/B-20261201T024646Z-seal7/MS-070-D03-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-070/diagrams/MS-070-D03-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "ff2678fccce9e28700102f9e7c3a7ab96ac3cf84f6b19334da7c723177bfe2e4",
+      "after_git_blob_sha": "df98b2223314467f04ad6a01a230e0e30bc72db3",
+      "bytes": 4170
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/B/MS-070/B-20261201T024646Z-seal7/MS-070-D03-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-070/diagrams/MS-070-D03-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "5d0866e9b6eaf5aa9f365a1b40e6a076d2f934c2cc49f81e87ae84f08fae3322",
+      "after_git_blob_sha": "d500c459ceaf8de90d37ffec19e1f66863a807df",
+      "bytes": 63480
+    }
+  ],
+  "editorial_fragment": [
+    {
+      "diagram_id": "MS-070-D03-editorial-v1",
+      "title": "편입취소와 연장 근무 비교",
+      "subtitle": "병역법 제35조의3제2항·제3항",
+      "groups": [
+        [
+          "제1호~제5호: 편입취소",
+          [
+            "병무청장이 편입을 취소",
+            "편입되기 전의 신분으로 복귀",
+            "남은 기간 현역병 입영 또는",
+            "사회복무요원 소집"
+          ]
+        ],
+        [
+          "남은 복무기간의 기준",
+          [
+            "대통령령으로 정하는 기준 적용",
+            "현역병 입영 대상 중 남은 기간이",
+            "6개월 미만이면 사회복무요원으로",
+            "소집하여 복무하게 할 수 있음"
+          ]
+        ],
+        [
+          "제6호·제7호: 연장 근무",
+          [
+            "병무청장이 이탈 또는 미복무 일수의",
+            "5배의 기간을 연장하여 근무하게 함",
+            "예: 3일 이탈 → 15일 연장"
+          ]
+        ],
+        [
+          "통보 주체의 비교",
+          [
+            "공중보건의사·병역판정검사전담의사",
+            "→ 보건복지부장관",
+            "공익법무관 → 법무부장관",
+            "공중방역수의사 → 농림축산식품부장관"
+          ]
+        ]
+      ],
+      "takeaway": "통보는 14일 이내, 편입취소·연장 근무의 처리 주체는 병무청장.",
+      "source_line_spans": [
+        [
+          21,
+          43
+        ],
+        [
+          83,
+          113
+        ],
+        [
+          117,
+          127
+        ]
+      ]
+    }
+  ],
+  "visual_qa": {
+    "dimensions": [
+      1600,
+      1120
+    ],
+    "remote_webp": true,
+    "lossless": true,
+    "pixel_match": true,
+    "remote_raster_receipt": "military-service-act/parallel/results/B/MS-070/B-20261201T014914Z-recovery6-raster/raster-receipt.json",
+    "remote_raster_commit": "0673b7065ae30e14570d549ead43080e5cc8845c",
+    "workflow_run_id": 46556561035,
+    "visual_review": "원격 WebP 직접 열람, 한글 글리프·줄바꿈·잘림·겹침 검토. 가로 축소 가독성은 레이아웃 평가, 실기기 미검증.",
+    "sha256_recomputed": true
+  },
+  "status": "ready_to_integrate",
+  "ready_to_integrate": true,
+  "approval": {
+    "request_id": null,
+    "additional_approval_required": false,
+    "reason": "Authorized B scope; binary transfer is technical."
+  },
+  "prior_checkpoint": "military-service-act/parallel/results/B/MS-070/B-20261201T004607Z-preflight/draft.json",
+  "full_lecture_complete": false,
+  "lease_expires_at_at_seal": "2026-12-01T03:31:46.000Z",
+  "sealed_at": "2026-12-01T02:51:14.694Z",
+  "previous_checkpoint": "military-service-act/parallel/results/B/MS-070/B-20261201T014914Z-recovery6/draft.json",
+  "held_diagram_ids": [
+    "MS-070-D02-editorial-v1"
+  ]
+}
