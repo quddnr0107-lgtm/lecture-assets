@@ -1,0 +1,366 @@
+{
+  "schema_version": 1,
+  "worker_id": "D",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "lecture_id": "MS-146",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_86.txt",
+  "script_git_blob_sha": "197fbcd8439ad6e876d35b41a9edd17574dc1b0c",
+  "script_sha256": "27ee91bd4873c3ca96f7e0b55369a18a877809b11769effaf15f49980d9dc59f",
+  "base_main_commit": "225d890f47b4def9b157d15842c387bf0812185e",
+  "lease_token": "D-20261201T0045Z-seal25-c366b7f1ccfe",
+  "lease_claimed_at": "2026-12-01T00:45:44.879Z",
+  "lease_expires_at_at_seal": "2026-12-01T01:30:44.879Z",
+  "sealed_at": "2026-12-01T00:51:47.062Z",
+  "full_script_read": true,
+  "script_line_count": 90,
+  "coverage_evidence": {
+    "source_checkpoint_coverage": [
+      {
+        "source_lines": [
+          [
+            31,
+            41
+          ],
+          [
+            79,
+            82
+          ]
+        ],
+        "topic": "징역형의 숫자 비교",
+        "proposed_diagram_id": "MS-146-D02-editorial-v1"
+      },
+      {
+        "source_lines": [
+          [
+            45,
+            55
+          ],
+          [
+            83,
+            85
+          ]
+        ],
+        "topic": "포상금 지급 대상",
+        "proposed_diagram_id": "MS-146-D03-editorial-v1"
+      },
+      {
+        "source_lines": [
+          [
+            57,
+            73
+          ],
+          [
+            83,
+            85
+          ]
+        ],
+        "topic": "포상금 지급의 예외와 기준",
+        "proposed_diagram_id": "MS-146-D04-editorial-v1"
+      }
+    ],
+    "existing_review": "D01 목적·행위·형량(17~29행); D02 비교(31~41행); D03 포상금 지급 대상·재량(45~55행); D04 예외 및 지급기준(57~73행).",
+    "existing_svg_blobs": [
+      {
+        "id": "MS-146-D01-editorial-v1",
+        "svg_git_blob_sha": "add89b0d7cef26e70c4bb9135f7c3d73676cc83f",
+        "webp_git_blob_sha": "beabff226e2398841fedf7c93a84d0fe4f6be5bc"
+      }
+    ],
+    "accepted_diagram_ids": [
+      "MS-146-D02-editorial-v1",
+      "MS-146-D03-editorial-v1",
+      "MS-146-D04-editorial-v1"
+    ]
+  },
+  "outcome": "added_missing",
+  "reused_diagram_ids": [
+    "MS-146-D01-editorial-v1"
+  ],
+  "new_diagram_ids": [
+    "MS-146-D02-editorial-v1",
+    "MS-146-D03-editorial-v1",
+    "MS-146-D04-editorial-v1"
+  ],
+  "changed_diagram_ids": [],
+  "file_changes": [
+    {
+      "staging_path": "military-service-act/parallel/results/D/MS-146/D-20261201T0045Z-seal25/MS-146-D02-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-146/diagrams/MS-146-D02-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "e1d961838f677efd1602333f64b29a910143959d0437fde8d96f5c991be9843c",
+      "after_git_blob_sha": "e90b9af17dca13f56e34fa72ca2556bb1a5668c8",
+      "bytes": 5584,
+      "diagram_id": "MS-146-D02-editorial-v1"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/D/MS-146/D-20261201T0045Z-seal25/MS-146-D02-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-146/diagrams/MS-146-D02-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "0ee9a97179baa9370702dc851b37b37eaaee0c1e246abbe2052aeaf0dcf51657",
+      "after_git_blob_sha": "85dca4e7fdb39f2775d97bd26b4ebedbe4056833",
+      "bytes": 33954,
+      "diagram_id": "MS-146-D02-editorial-v1"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/D/MS-146/D-20261201T0045Z-seal25/MS-146-D03-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-146/diagrams/MS-146-D03-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "f3c0b9d4875532adc3c9314576852ef1ed481c8d11a44e91b9e0f76867608a3d",
+      "after_git_blob_sha": "85d8eb168c8d45145435f239ec54e785a93f79d3",
+      "bytes": 6508,
+      "diagram_id": "MS-146-D03-editorial-v1"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/D/MS-146/D-20261201T0045Z-seal25/MS-146-D03-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-146/diagrams/MS-146-D03-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "05383dee6536ffda8cf95bb4bd2aaa12c808160021fc6c9de41d3f61153febdc",
+      "after_git_blob_sha": "b8d105f3fd75479395667528bdcf1a64afc3024e",
+      "bytes": 48154,
+      "diagram_id": "MS-146-D03-editorial-v1"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/D/MS-146/D-20261201T0045Z-seal25/MS-146-D04-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-146/diagrams/MS-146-D04-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "93f779ecd403073ea493d13a57f15d0f01c8dcb1756b38e274ed8137858a2889",
+      "after_git_blob_sha": "c431548ce13d026806290d665fb77ca8d6142378",
+      "bytes": 5765,
+      "diagram_id": "MS-146-D04-editorial-v1"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/D/MS-146/D-20261201T0045Z-seal25/MS-146-D04-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-146/diagrams/MS-146-D04-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "488070ded1f2f0bacd8aaa1ad6aab43b7be6bd20952667a935e7442196d212a3",
+      "after_git_blob_sha": "3a33cc1cf250eaa0053f547da646363579b9ba52",
+      "bytes": 40494,
+      "diagram_id": "MS-146-D04-editorial-v1"
+    }
+  ],
+  "editorial_fragment": [
+    {
+      "lecture_id": "MS-146",
+      "diagram_id": "MS-146-D02-editorial-v1",
+      "total": 4,
+      "title": "징역형의 숫자 비교",
+      "subtitle": "입영 기피·대리·면탈행위를 구별",
+      "layout": "compare",
+      "source_keys": [
+        "병역법|본법|86"
+      ],
+      "sections": [
+        {
+          "heading": "입영 기피와 대리",
+          "items": [
+            {
+              "label": "입영 기피",
+              "text": "3년 이하의 징역",
+              "ref": "원고 비교"
+            },
+            {
+              "label": "대리검사·대리입영(소집)·대리복무",
+              "text": "1년 이상 3년 이하의 징역",
+              "ref": "원고 비교"
+            }
+          ]
+        },
+        {
+          "heading": "도망·신체손상 등",
+          "items": [
+            {
+              "label": "법 제86조",
+              "text": "1년 이상 5년 이하의 징역",
+              "ref": "법 제86조"
+            },
+            {
+              "label": "숫자 구별",
+              "text": "대리와 하한은 같고 상한은 5년",
+              "ref": "원고 비교"
+            }
+          ]
+        }
+      ],
+      "script_line_spans": [
+        [
+          31,
+          41
+        ],
+        [
+          79,
+          82
+        ]
+      ]
+    },
+    {
+      "lecture_id": "MS-146",
+      "diagram_id": "MS-146-D03-editorial-v1",
+      "total": 4,
+      "title": "포상금 지급 대상",
+      "subtitle": "세 부류의 신고·협조와 예산 한계",
+      "layout": "compare",
+      "source_keys": [
+        "병역법|본법|86"
+      ],
+      "sections": [
+        {
+          "heading": "범죄 신고·검거 협조",
+          "items": [
+            {
+              "label": "대상",
+              "text": "법 제86조~제88조, 제88조의2, 제89조·제89조의2·제89조의3 및 제90조의 죄",
+              "ref": "영 제166조제1항"
+            },
+            {
+              "label": "행위",
+              "text": "범죄자 신고 또는 검거 협조",
+              "ref": "영 제166조제1항"
+            }
+          ]
+        },
+        {
+          "heading": "처분·정보 신고",
+          "items": [
+            {
+              "label": "처분",
+              "text": "위법·부당한 병역처분 사실 신고",
+              "ref": "영 제166조제1항"
+            },
+            {
+              "label": "정보",
+              "text": "병역면탈 조장 정보 신고",
+              "ref": "영 제166조제1항"
+            },
+            {
+              "label": "한계",
+              "text": "예산의 범위에서 지급할 수 있음",
+              "ref": "영 제166조제1항"
+            }
+          ]
+        }
+      ],
+      "script_line_spans": [
+        [
+          45,
+          55
+        ],
+        [
+          83,
+          85
+        ]
+      ]
+    },
+    {
+      "lecture_id": "MS-146",
+      "diagram_id": "MS-146-D04-editorial-v1",
+      "total": 4,
+      "title": "포상금 지급의 예외와 기준",
+      "subtitle": "공무원 신분 자체가 아니라 직무 관련 여부",
+      "layout": "compare",
+      "source_keys": [
+        "병역법|본법|86"
+      ],
+      "sections": [
+        {
+          "heading": "공무원 예외",
+          "items": [
+            {
+              "label": "직무 관련",
+              "text": "신고하거나 검거에 협조한 경우 지급하지 않음",
+              "ref": "영 제166조제1항 단서"
+            },
+            {
+              "label": "직무 무관",
+              "text": "단서로 일률 제외되지 않음",
+              "ref": "원고 설명"
+            }
+          ]
+        },
+        {
+          "heading": "지급기준·방법",
+          "items": [
+            {
+              "label": "결정 주체",
+              "text": "병무청장이 정함",
+              "ref": "영 제166조제2항"
+            },
+            {
+              "label": "지급 성격",
+              "text": "예산의 범위에서 지급할 수 있음",
+              "ref": "영 제166조제1항"
+            }
+          ]
+        }
+      ],
+      "script_line_spans": [
+        [
+          57,
+          73
+        ],
+        [
+          83,
+          85
+        ]
+      ]
+    }
+  ],
+  "visual_qa": {
+    "status": "pass",
+    "dimensions": [
+      1600,
+      1120
+    ],
+    "webp_lossless": true,
+    "webp_pixel_equal": true,
+    "remote_file_hashes_verified": true,
+    "fresh_visual_inspection": true,
+    "inspection": "원고 전문 Git blob 및 실제 신규·기존 WebP 시각 대조. 신규 SVG·WebP SHA-256을 원격 바이트에서 독립 재계산, VP8L 크기·영수증 픽셀 일치와 이전 로컬 바이트 일치를 확인. 승인 파일은 잘림·겹침·단어 중간 줄바꿈 없음. 최종 경로 before blob 확인.",
+    "per_diagram": [
+      {
+        "diagram_id": "MS-146-D02-editorial-v1",
+        "actual_remote_visual_review": "pass",
+        "content_review": "pass",
+        "sha256_recomputed": true,
+        "dimensions": [
+          1600,
+          1120
+        ],
+        "webp_lossless": true,
+        "decoded_pixel_match_to_renderer_png": true
+      },
+      {
+        "diagram_id": "MS-146-D03-editorial-v1",
+        "actual_remote_visual_review": "pass",
+        "content_review": "pass",
+        "sha256_recomputed": true,
+        "dimensions": [
+          1600,
+          1120
+        ],
+        "webp_lossless": true,
+        "decoded_pixel_match_to_renderer_png": true
+      },
+      {
+        "diagram_id": "MS-146-D04-editorial-v1",
+        "actual_remote_visual_review": "pass",
+        "content_review": "pass",
+        "sha256_recomputed": true,
+        "dimensions": [
+          1600,
+          1120
+        ],
+        "webp_lossless": true,
+        "decoded_pixel_match_to_renderer_png": true
+      }
+    ]
+  },
+  "previous_draft": "military-service-act/parallel/results/D/MS-146/D-20261130T2345Z-recovery24/draft.json",
+  "raster_receipt_path": "military-service-act/parallel/results/D/MS-146/D-20261130T2345Z-recovery24-transport/raster-receipt.json",
+  "raster_receipt_commit": "c366b7f1ccfe0e0fadb0666c41150e5c5d9b083b",
+  "remaining": [],
+  "full_lecture_complete": true,
+  "ready_to_integrate": true
+}

@@ -1,0 +1,353 @@
+{
+  "schema_version": 1,
+  "worker_id": "D",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "lecture_id": "MS-162",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_93의2.txt",
+  "script_git_blob_sha": "0b2e07a85ef09edc02338d0c3f5713c9167700ad",
+  "script_sha256": "1a5e1c453f9c6c5c9c4eac0eead8d14d2f24913c435531902df3c12fbc61da85",
+  "base_main_commit": "225d890f47b4def9b157d15842c387bf0812185e",
+  "lease_token": "D-20261201T0045Z-seal25-c366b7f1ccfe",
+  "lease_claimed_at": "2026-12-01T00:45:44.879Z",
+  "lease_expires_at_at_seal": "2026-12-01T01:30:44.879Z",
+  "sealed_at": "2026-12-01T00:51:47.496Z",
+  "full_script_read": true,
+  "script_line_count": 90,
+  "coverage_evidence": {
+    "source_checkpoint_coverage": [
+      {
+        "source_lines": [
+          [
+            39,
+            51
+          ],
+          [
+            81,
+            83
+          ]
+        ],
+        "topic": "학업과 직장 보장의 구별",
+        "proposed_diagram_id": "MS-162-D02-editorial-v1"
+      },
+      {
+        "source_lines": [
+          [
+            53,
+            75
+          ],
+          [
+            81,
+            85
+          ]
+        ],
+        "topic": "입영 기피와 불리한 처우의 형량",
+        "proposed_diagram_id": "MS-162-D03-editorial-v1"
+      },
+      {
+        "source_lines": [
+          [
+            45,
+            47
+          ]
+        ],
+        "topic": "병력동원소집등의 종류",
+        "proposed_diagram_id": "MS-162-D04-editorial-v1"
+      }
+    ],
+    "existing_review": "D01 위반 주체·요건·형량(15~35,53~67행); D02·D04 학업·직장 보장 및 소집·검사 범위(39~51행); D03 비교(53~85행).",
+    "existing_svg_blobs": [
+      {
+        "id": "MS-162-D01-editorial-v1",
+        "svg_git_blob_sha": "58eec1a6c1b565e04a1a38bbb5d82ba4711b5ea9",
+        "webp_git_blob_sha": "4acffdfd118a92d43a9bd8b5ab2d60ebece0c84f"
+      }
+    ],
+    "accepted_diagram_ids": [
+      "MS-162-D02-editorial-v1",
+      "MS-162-D03-editorial-v1",
+      "MS-162-D04-editorial-v1"
+    ]
+  },
+  "outcome": "added_missing",
+  "reused_diagram_ids": [
+    "MS-162-D01-editorial-v1"
+  ],
+  "new_diagram_ids": [
+    "MS-162-D02-editorial-v1",
+    "MS-162-D03-editorial-v1",
+    "MS-162-D04-editorial-v1"
+  ],
+  "changed_diagram_ids": [],
+  "file_changes": [
+    {
+      "staging_path": "military-service-act/parallel/results/D/MS-162/D-20261201T0045Z-seal25/MS-162-D02-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-162/diagrams/MS-162-D02-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "f71f6422c89ca614dd870115028ceeaf8b451649d844edee4ae7e2663b6571be",
+      "after_git_blob_sha": "097ed03888978223f8a5776a5bfaaa3391973aa9",
+      "bytes": 6627,
+      "diagram_id": "MS-162-D02-editorial-v1"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/D/MS-162/D-20261201T0045Z-seal25/MS-162-D02-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-162/diagrams/MS-162-D02-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "b00268ef6e8b7f0436108a2f4e47370b9bb92a4050c125c1a9e900448bf7d297",
+      "after_git_blob_sha": "64c6f0c02625aa1fcc6523202c310009c6da514a",
+      "bytes": 46522,
+      "diagram_id": "MS-162-D02-editorial-v1"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/D/MS-162/D-20261201T0045Z-seal25/MS-162-D03-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-162/diagrams/MS-162-D03-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "9c6119f8600aaac7e50011de39706cc9b8360e798114af5928ec342c2fb6d9c5",
+      "after_git_blob_sha": "50bea10817b3ff33ae1d3d6a80fb63bffe9dba08",
+      "bytes": 5858,
+      "diagram_id": "MS-162-D03-editorial-v1"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/D/MS-162/D-20261201T0045Z-seal25/MS-162-D03-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-162/diagrams/MS-162-D03-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "af780d032d580b495b2787f3895456b3cefae8be0538fb0241add301315ba6d1",
+      "after_git_blob_sha": "480fbbc7aa8015ad03f8e5a9ab1f19beb1bd2ca4",
+      "bytes": 36964,
+      "diagram_id": "MS-162-D03-editorial-v1"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/D/MS-162/D-20261201T0045Z-seal25/MS-162-D04-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-162/diagrams/MS-162-D04-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "4b970dc7bd1d43e867ac85cc08066edac68419c7d4ce8557a9169e5813a3210d",
+      "after_git_blob_sha": "ec9113a4e7b35f0fff5dbfdb540601d5ba26b8d4",
+      "bytes": 6160,
+      "diagram_id": "MS-162-D04-editorial-v1"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/D/MS-162/D-20261201T0045Z-seal25/MS-162-D04-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-162/diagrams/MS-162-D04-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "8483380087edd37b2f70f4e71a0e2571ea1d5d2d7629bcebc89625e2d229b9e4",
+      "after_git_blob_sha": "af13346ef8b486376aff965ef32af66f1750d3cb",
+      "bytes": 41388,
+      "diagram_id": "MS-162-D04-editorial-v1"
+    }
+  ],
+  "editorial_fragment": [
+    {
+      "lecture_id": "MS-162",
+      "diagram_id": "MS-162-D02-editorial-v1",
+      "total": 4,
+      "title": "학업과 직장 보장의 구별",
+      "subtitle": "병력동원소집등에 응한 경우 / 결석·휴무 처리 금지",
+      "layout": "compare",
+      "source_keys": [
+        "병역법|본법|93의2"
+      ],
+      "sections": [
+        {
+          "heading": "학업 보장",
+          "items": [
+            {
+              "label": "주체",
+              "text": "고등학교 이상의 학교의 장",
+              "ref": "법 제74조의3"
+            },
+            {
+              "label": "금지",
+              "text": "병력동원소집등에 응한 학생의 소집 기간·검사일을 결석 처리하거나 그 이유로 불리하게 대우",
+              "ref": "법 제74조의3"
+            }
+          ]
+        },
+        {
+          "heading": "직장 보장",
+          "items": [
+            {
+              "label": "주체",
+              "text": "국가기관·지방자치단체의 장 및 고용주",
+              "ref": "법 제74조의4"
+            },
+            {
+              "label": "금지",
+              "text": "병력동원소집등에 응한 소속 공무원·임직원의 해당 기간을 휴무 처리하거나 그 이유로 불리하게 대우",
+              "ref": "법 제74조의4"
+            }
+          ]
+        }
+      ],
+      "script_line_spans": [
+        [
+          39,
+          51
+        ],
+        [
+          81,
+          83
+        ]
+      ]
+    },
+    {
+      "lecture_id": "MS-162",
+      "diagram_id": "MS-162-D03-editorial-v1",
+      "total": 4,
+      "title": "입영 기피와 불리한 처우의 형량",
+      "subtitle": "정당한 사유 없이 위반한 경우의 비교",
+      "layout": "compare",
+      "source_keys": [
+        "병역법|본법|93의2"
+      ],
+      "sections": [
+        {
+          "heading": "입영 기피",
+          "items": [
+            {
+              "label": "주체",
+              "text": "현역입영 또는 소집 통지서를 받은 사람",
+              "ref": "법 제88조제1항"
+            },
+            {
+              "label": "법정형",
+              "text": "3년 이하의 징역",
+              "ref": "법 제88조제1항"
+            }
+          ]
+        },
+        {
+          "heading": "보장 위반",
+          "items": [
+            {
+              "label": "주체",
+              "text": "학교의 장 또는 고용주 등",
+              "ref": "법 제93조의2"
+            },
+            {
+              "label": "법정형",
+              "text": "2년 이하의 징역 또는 2천만원 이하의 벌금",
+              "ref": "법 제93조의2"
+            }
+          ]
+        }
+      ],
+      "script_line_spans": [
+        [
+          53,
+          75
+        ],
+        [
+          81,
+          85
+        ]
+      ]
+    },
+    {
+      "lecture_id": "MS-162",
+      "diagram_id": "MS-162-D04-editorial-v1",
+      "total": 4,
+      "title": "병력동원소집등의 종류",
+      "subtitle": "소집·점검과 검사 종류",
+      "layout": "compare",
+      "source_keys": [
+        "병역법|본법|93의2"
+      ],
+      "sections": [
+        {
+          "heading": "소집·점검",
+          "items": [
+            {
+              "label": "동원·훈련",
+              "text": "병력동원소집·병력동원훈련소집",
+              "ref": "원고 설명"
+            },
+            {
+              "label": "전시·대체복무",
+              "text": "전시근로소집·전시근로소집점검·예비군대체복무 소집",
+              "ref": "원고 설명"
+            }
+          ]
+        },
+        {
+          "heading": "검사",
+          "items": [
+            {
+              "label": "판정검사",
+              "text": "병역판정검사·재병역판정검사·입영판정검사",
+              "ref": "원고 설명"
+            },
+            {
+              "label": "신체검사",
+              "text": "현역병지원 신체검사·확인신체검사·재신체검사",
+              "ref": "원고 설명"
+            }
+          ]
+        }
+      ],
+      "script_line_spans": [
+        [
+          45,
+          47
+        ]
+      ]
+    }
+  ],
+  "visual_qa": {
+    "status": "pass",
+    "dimensions": [
+      1600,
+      1120
+    ],
+    "webp_lossless": true,
+    "webp_pixel_equal": true,
+    "remote_file_hashes_verified": true,
+    "fresh_visual_inspection": true,
+    "inspection": "원고 전문 Git blob 및 실제 신규·기존 WebP 시각 대조. 신규 SVG·WebP SHA-256을 원격 바이트에서 독립 재계산, VP8L 크기·영수증 픽셀 일치와 이전 로컬 바이트 일치를 확인. 승인 파일은 잘림·겹침·단어 중간 줄바꿈 없음. 최종 경로 before blob 확인.",
+    "per_diagram": [
+      {
+        "diagram_id": "MS-162-D02-editorial-v1",
+        "actual_remote_visual_review": "pass",
+        "content_review": "pass",
+        "sha256_recomputed": true,
+        "dimensions": [
+          1600,
+          1120
+        ],
+        "webp_lossless": true,
+        "decoded_pixel_match_to_renderer_png": true
+      },
+      {
+        "diagram_id": "MS-162-D03-editorial-v1",
+        "actual_remote_visual_review": "pass",
+        "content_review": "pass",
+        "sha256_recomputed": true,
+        "dimensions": [
+          1600,
+          1120
+        ],
+        "webp_lossless": true,
+        "decoded_pixel_match_to_renderer_png": true
+      },
+      {
+        "diagram_id": "MS-162-D04-editorial-v1",
+        "actual_remote_visual_review": "pass",
+        "content_review": "pass",
+        "sha256_recomputed": true,
+        "dimensions": [
+          1600,
+          1120
+        ],
+        "webp_lossless": true,
+        "decoded_pixel_match_to_renderer_png": true
+      }
+    ]
+  },
+  "previous_draft": "military-service-act/parallel/results/D/MS-162/D-20261130T2345Z-recovery24/draft.json",
+  "raster_receipt_path": "military-service-act/parallel/results/D/MS-162/D-20261130T2345Z-recovery24-transport/raster-receipt.json",
+  "raster_receipt_commit": "c366b7f1ccfe0e0fadb0666c41150e5c5d9b083b",
+  "remaining": [],
+  "full_lecture_complete": true,
+  "ready_to_integrate": true
+}

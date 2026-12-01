@@ -1,0 +1,468 @@
+{
+  "schema_version": 1,
+  "worker_id": "D",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "lecture_id": "MS-142",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_83의2.txt",
+  "script_git_blob_sha": "48a096d442c091be100b4d443df4d9dcaca35f66",
+  "script_sha256": "5f454e3ae5eec1a0ff8f295f326869ffb87a27285aa5bcd90c9e1162b8abee86",
+  "base_main_commit": "225d890f47b4def9b157d15842c387bf0812185e",
+  "lease_token": "D-20261201T0045Z-seal25-c366b7f1ccfe",
+  "lease_claimed_at": "2026-12-01T00:45:44.879Z",
+  "lease_expires_at_at_seal": "2026-12-01T01:30:44.879Z",
+  "sealed_at": "2026-12-01T00:51:46.564Z",
+  "full_script_read": true,
+  "script_line_count": 133,
+  "coverage_evidence": {
+    "source_checkpoint_coverage": [
+      {
+        "source_lines": [
+          [
+            72,
+            78
+          ]
+        ],
+        "topic": "중앙위원회의 구성",
+        "proposed_diagram_id": "MS-142-D03-editorial-v1"
+      },
+      {
+        "source_lines": [
+          [
+            80,
+            98
+          ]
+        ],
+        "topic": "지방위원회의 구성",
+        "proposed_diagram_id": "MS-142-D04-editorial-v1"
+      },
+      {
+        "source_lines": [
+          [
+            92,
+            100
+          ]
+        ],
+        "topic": "지방위원회 지역별 예외",
+        "proposed_diagram_id": "MS-142-D05-editorial-v1"
+      },
+      {
+        "source_lines": [
+          [
+            64,
+            68
+          ],
+          [
+            102,
+            104
+          ]
+        ],
+        "topic": "위원회 운영과 의결",
+        "proposed_diagram_id": "MS-142-D06-editorial-v1"
+      },
+      {
+        "source_lines": [
+          [
+            106,
+            108
+          ],
+          [
+            127,
+            128
+          ]
+        ],
+        "topic": "병무사범단속반의 편성과 역할",
+        "proposed_diagram_id": "MS-142-D07-editorial-v1"
+      }
+    ],
+    "existing_review": "D01 설치 조건 및 중앙·지방 구성 수; D02 6개 심의사항·협조. D03 중앙 구성, D05 지역별 예외, D06 운영 및 대통령령 위임, D07 단속반. D04 및 대상 범위는 보류.",
+    "existing_svg_blobs": [
+      {
+        "id": "MS-142-D01-editorial-v1",
+        "svg_git_blob_sha": "8a1fe6e2e96e9ca0ebd7f3e066f165feb191ab75",
+        "webp_git_blob_sha": "622dfb77a99ca7fbacb64ef619606c1c7d2d046b"
+      },
+      {
+        "id": "MS-142-D02-editorial-v1",
+        "svg_git_blob_sha": "c723509e57a7574651c0bfd42f89d05aaa28b1b2",
+        "webp_git_blob_sha": "ba0eab203085e8ebb4cf36432fc61502a1fa8210"
+      }
+    ],
+    "accepted_diagram_ids": [
+      "MS-142-D03-editorial-v1",
+      "MS-142-D05-editorial-v1",
+      "MS-142-D06-editorial-v1",
+      "MS-142-D07-editorial-v1"
+    ]
+  },
+  "outcome": "added_missing",
+  "reused_diagram_ids": [
+    "MS-142-D02-editorial-v1"
+  ],
+  "new_diagram_ids": [
+    "MS-142-D03-editorial-v1",
+    "MS-142-D05-editorial-v1",
+    "MS-142-D06-editorial-v1",
+    "MS-142-D07-editorial-v1"
+  ],
+  "changed_diagram_ids": [],
+  "file_changes": [
+    {
+      "staging_path": "military-service-act/parallel/results/D/MS-142/D-20261201T0045Z-seal25/MS-142-D03-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-142/diagrams/MS-142-D03-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "1b566e8844fea624319f976f5aeace3d009c862338f2fa6e6b50d2566d86006f",
+      "after_git_blob_sha": "ee775d7d2d5cfdcc59b6d6d12fd7b209c16c003c",
+      "bytes": 6802,
+      "diagram_id": "MS-142-D03-editorial-v1"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/D/MS-142/D-20261201T0045Z-seal25/MS-142-D03-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-142/diagrams/MS-142-D03-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "1d3bf062e427b6f767f7d0819904cfb65b647f1de8aa31e981b92014605c9e75",
+      "after_git_blob_sha": "08fc1ae5ad9bf3a9c85a578afa36168d71976a3e",
+      "bytes": 52910,
+      "diagram_id": "MS-142-D03-editorial-v1"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/D/MS-142/D-20261201T0045Z-seal25/MS-142-D05-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-142/diagrams/MS-142-D05-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "83a8918a06c11f47ba803bed507b99d3eaddbcd258f95c646e1d399e8deba487",
+      "after_git_blob_sha": "52e95b5b6158c19a9620475a7d4886e7b7d35688",
+      "bytes": 6069,
+      "diagram_id": "MS-142-D05-editorial-v1"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/D/MS-142/D-20261201T0045Z-seal25/MS-142-D05-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-142/diagrams/MS-142-D05-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "a655f72c7746970f0ad321733fd35fdcc8501ab91cc57dc0b17e48e48a11b2dd",
+      "after_git_blob_sha": "8ebf5dfe8be10e787a8d950532814b7c8aa428ee",
+      "bytes": 49972,
+      "diagram_id": "MS-142-D05-editorial-v1"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/D/MS-142/D-20261201T0045Z-seal25/MS-142-D06-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-142/diagrams/MS-142-D06-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "aeef2b6dc4848572c3eaa4714ccebd94100ed28164a4fc615177a98d67f8589a",
+      "after_git_blob_sha": "86bbd425970e2a9817dbd9c4d21fdac859d0a8c2",
+      "bytes": 6284,
+      "diagram_id": "MS-142-D06-editorial-v1"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/D/MS-142/D-20261201T0045Z-seal25/MS-142-D06-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-142/diagrams/MS-142-D06-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "bcb2136e055d34a30c72d667e3ebfe39dc2be4af31b6788d03bc5f0b202a1089",
+      "after_git_blob_sha": "5371c083eb8e11b911278e27de9be94b77b9964b",
+      "bytes": 50652,
+      "diagram_id": "MS-142-D06-editorial-v1"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/D/MS-142/D-20261201T0045Z-seal25/MS-142-D07-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-142/diagrams/MS-142-D07-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "a450cab366ee3d505c63669cd7f515862ecef48c24cba96df8f5d65ef9e6b440",
+      "after_git_blob_sha": "b1a0ca526e40c47b080cb7d277f6638302273a76",
+      "bytes": 6451,
+      "diagram_id": "MS-142-D07-editorial-v1"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/D/MS-142/D-20261201T0045Z-seal25/MS-142-D07-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-142/diagrams/MS-142-D07-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "2b45ca94180cf096c1c8ba7270aa044431f3480b4788df0f849c7656b9f1c8eb",
+      "after_git_blob_sha": "967e7025d3b7eea6550bb3715ddcf9b6a0517c75",
+      "bytes": 51916,
+      "diagram_id": "MS-142-D07-editorial-v1"
+    }
+  ],
+  "editorial_fragment": [
+    {
+      "lecture_id": "MS-142",
+      "diagram_id": "MS-142-D03-editorial-v1",
+      "total": 7,
+      "title": "중앙위원회의 구성",
+      "subtitle": "위원장 1명·부위원장 2명·위원 10명",
+      "layout": "compare",
+      "source_keys": [
+        "병역법|본법|83의2"
+      ],
+      "sections": [
+        {
+          "heading": "위원장·부위원장",
+          "items": [
+            {
+              "label": "위원장",
+              "text": "병무청장",
+              "ref": "영 제169조의2제1항"
+            },
+            {
+              "label": "부위원장 2명",
+              "text": "병무청 차장 및 공소청 형사부장",
+              "ref": "영 제169조의2제1항"
+            }
+          ]
+        },
+        {
+          "heading": "위원 10명",
+          "items": [
+            {
+              "label": "9개 기관 각 1명",
+              "text": "국회사무처·법원행정처·외교부·행정안전부·보건복지부·고용노동부·경찰청·국세청·병무청",
+              "ref": "영 제169조의2제1항"
+            },
+            {
+              "label": "소속기관장 지정·위원장 위촉",
+              "text": "3급 공무원 또는 고위공무원단 일반직 (상응 특정직·별정직 포함) 9명 + 위원장 위촉 1명(병무사범 발생예방·단속에 필요하다고 인정)",
+              "ref": "영 제169조의2제1항"
+            }
+          ]
+        }
+      ],
+      "script_line_spans": [
+        [
+          72,
+          78
+        ]
+      ]
+    },
+    {
+      "lecture_id": "MS-142",
+      "diagram_id": "MS-142-D05-editorial-v1",
+      "total": 7,
+      "title": "지방위원회 지역별 예외",
+      "subtitle": "법원 지정·경찰 직위 및 위촉 인원",
+      "layout": "compare",
+      "source_keys": [
+        "병역법|본법|83의2"
+      ],
+      "sections": [
+        {
+          "heading": "법원 지정 공무원",
+          "items": [
+            {
+              "label": "원칙",
+              "text": "지방법원장이 지정하는 2급 또는 3급",
+              "ref": "영 제169조의2제2항1호"
+            },
+            {
+              "label": "지역 예외",
+              "text": "서울: 서울가정법원장 지정 / 제주: 3급 또는 4급",
+              "ref": "영 제169조의2제2항1호"
+            }
+          ]
+        },
+        {
+          "heading": "경찰·위원장 위촉",
+          "items": [
+            {
+              "label": "경찰 원칙과 예외",
+              "text": "시·도경찰청 수사담당 부장 / 서울: 서울특별시경찰청 2차장",
+              "ref": "영 제169조의2제2항3호"
+            },
+            {
+              "label": "필요 인정 위촉",
+              "text": "중앙 1명, 지방 2명",
+              "ref": "영 제169조의2"
+            }
+          ]
+        }
+      ],
+      "script_line_spans": [
+        [
+          92,
+          100
+        ]
+      ]
+    },
+    {
+      "lecture_id": "MS-142",
+      "diagram_id": "MS-142-D06-editorial-v1",
+      "total": 7,
+      "title": "위원회 운영과 의결",
+      "subtitle": "구성·운영은 대통령령 / 재적·출석 과반수 구별",
+      "layout": "compare",
+      "source_keys": [
+        "병역법|본법|83의2"
+      ],
+      "sections": [
+        {
+          "heading": "위원장과 부위원장",
+          "items": [
+            {
+              "label": "위원장",
+              "text": "사무 총괄·대표·회의 소집·의장",
+              "ref": "영 제169조의3"
+            },
+            {
+              "label": "부위원장",
+              "text": "위원장 보좌, 위원장이 부득이한 사유로 직무 불가 시 위원장이 지명한 부위원장이 대행",
+              "ref": "영 제169조의3"
+            }
+          ]
+        },
+        {
+          "heading": "회의 규칙",
+          "items": [
+            {
+              "label": "개회와 의결",
+              "text": "재적위원 과반수 출석 / 출석위원 과반수 찬성",
+              "ref": "영 제169조의3"
+            },
+            {
+              "label": "그 밖의 운영",
+              "text": "각 위원회 의결을 거쳐 위원장이 정함",
+              "ref": "영 제169조의3"
+            }
+          ]
+        }
+      ],
+      "script_line_spans": [
+        [
+          64,
+          68
+        ],
+        [
+          102,
+          104
+        ]
+      ]
+    },
+    {
+      "lecture_id": "MS-142",
+      "diagram_id": "MS-142-D07-editorial-v1",
+      "total": 7,
+      "title": "병무사범단속반의 편성과 역할",
+      "subtitle": "지방위원회에 설치·검사는 지도와 조언",
+      "layout": "compare",
+      "source_keys": [
+        "병역법|본법|83의2"
+      ],
+      "sections": [
+        {
+          "heading": "편성 단위",
+          "items": [
+            {
+              "label": "설치",
+              "text": "지방병무사범방지대책위원회",
+              "ref": "영 제169조의4"
+            },
+            {
+              "label": "단위",
+              "text": "지방공소청 및 지방공소청 지청",
+              "ref": "영 제169조의4"
+            }
+          ]
+        },
+        {
+          "heading": "합동 편성과 운영",
+          "items": [
+            {
+              "label": "구성",
+              "text": "지방병무청장·병무지청장 지정 담당 공무원, 시도경찰청장 지정 경찰공무원, 지방공소청장·지청장 추천 검사",
+              "ref": "영 제169조의4"
+            },
+            {
+              "label": "역할·세부",
+              "text": "검사는 지도·조언, 구체 사항은 병무청장이 정함",
+              "ref": "영 제169조의4"
+            }
+          ]
+        }
+      ],
+      "script_line_spans": [
+        [
+          106,
+          108
+        ],
+        [
+          127,
+          128
+        ]
+      ]
+    }
+  ],
+  "visual_qa": {
+    "status": "pass",
+    "dimensions": [
+      1600,
+      1120
+    ],
+    "webp_lossless": true,
+    "webp_pixel_equal": true,
+    "remote_file_hashes_verified": true,
+    "fresh_visual_inspection": true,
+    "inspection": "원고 전문 Git blob 및 실제 신규·기존 WebP 시각 대조. 신규 SVG·WebP SHA-256을 원격 바이트에서 독립 재계산, VP8L 크기·영수증 픽셀 일치와 이전 로컬 바이트 일치를 확인. 승인 파일은 잘림·겹침·단어 중간 줄바꿈 없음. 최종 경로 before blob 확인.",
+    "per_diagram": [
+      {
+        "diagram_id": "MS-142-D03-editorial-v1",
+        "actual_remote_visual_review": "pass",
+        "content_review": "pass",
+        "sha256_recomputed": true,
+        "dimensions": [
+          1600,
+          1120
+        ],
+        "webp_lossless": true,
+        "decoded_pixel_match_to_renderer_png": true
+      },
+      {
+        "diagram_id": "MS-142-D05-editorial-v1",
+        "actual_remote_visual_review": "pass",
+        "content_review": "pass",
+        "sha256_recomputed": true,
+        "dimensions": [
+          1600,
+          1120
+        ],
+        "webp_lossless": true,
+        "decoded_pixel_match_to_renderer_png": true
+      },
+      {
+        "diagram_id": "MS-142-D06-editorial-v1",
+        "actual_remote_visual_review": "pass",
+        "content_review": "pass",
+        "sha256_recomputed": true,
+        "dimensions": [
+          1600,
+          1120
+        ],
+        "webp_lossless": true,
+        "decoded_pixel_match_to_renderer_png": true
+      },
+      {
+        "diagram_id": "MS-142-D07-editorial-v1",
+        "actual_remote_visual_review": "pass",
+        "content_review": "pass",
+        "sha256_recomputed": true,
+        "dimensions": [
+          1600,
+          1120
+        ],
+        "webp_lossless": true,
+        "decoded_pixel_match_to_renderer_png": true
+      }
+    ]
+  },
+  "previous_draft": "military-service-act/parallel/results/D/MS-142/D-20261130T2345Z-recovery24/draft.json",
+  "raster_receipt_path": "military-service-act/parallel/results/D/MS-142/D-20261130T2345Z-recovery24-transport/raster-receipt.json",
+  "raster_receipt_commit": "c366b7f1ccfe0e0fadb0666c41150e5c5d9b083b",
+  "remaining": [
+    {
+      "diagram_id": "MS-142-D04-editorial-v1",
+      "reason": "지방위원장 위촉 2명의 병무사범 발생예방·단속 필요 인정 조건 명시 필요."
+    },
+    {
+      "diagram_id": "MS-142-D01-editorial-v1",
+      "reason": "제83조의2제1항 대상 범죄 조문 범위·병무사범 범위 보완 필요."
+    }
+  ],
+  "full_lecture_complete": false,
+  "ready_to_integrate": true
+}

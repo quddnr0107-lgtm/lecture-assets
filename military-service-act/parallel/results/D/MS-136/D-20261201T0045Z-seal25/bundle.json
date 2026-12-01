@@ -1,0 +1,166 @@
+{
+  "schema_version": 1,
+  "worker_id": "D",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "lecture_id": "MS-136",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_81의3.txt",
+  "script_git_blob_sha": "994349aca94ad968835f66ff6a1afd2649fba541",
+  "script_sha256": "ab62d96bdbf3cff0c901631ceabb4d4f73b2e444e3262f7f0d6a0f49b675b61c",
+  "base_main_commit": "225d890f47b4def9b157d15842c387bf0812185e",
+  "lease_token": "D-20261201T0045Z-seal25-c366b7f1ccfe",
+  "lease_claimed_at": "2026-12-01T00:45:44.879Z",
+  "lease_expires_at_at_seal": "2026-12-01T01:30:44.879Z",
+  "sealed_at": "2026-12-01T00:51:45.937Z",
+  "full_script_read": true,
+  "script_line_count": 129,
+  "coverage_evidence": {
+    "source_checkpoint_coverage": [
+      {
+        "source_lines": [
+          [
+            39,
+            57
+          ],
+          [
+            95,
+            124
+          ]
+        ],
+        "topic": "금지 정보의 결정과 제보 처리",
+        "proposed_diagram_id": "MS-136-D02-editorial-v1"
+      }
+    ],
+    "existing_review": "기존 D01은 금지 주체·조장 대상·정보 두 종류를 다루나 검사 명칭 교정 필요. D02는 대통령령 및 제보처리 결정 주체 비교.",
+    "existing_svg_blobs": [
+      {
+        "id": "MS-136-D01-editorial-v1",
+        "svg_git_blob_sha": "ccc7d30b4f52ab0b507c6afca75eaf4811b86fcc",
+        "webp_git_blob_sha": "0209d1cdd8695a1c40a72ff17cf5c3eab0ea5233"
+      }
+    ],
+    "accepted_diagram_ids": [
+      "MS-136-D02-editorial-v1"
+    ]
+  },
+  "outcome": "added_missing",
+  "reused_diagram_ids": [],
+  "new_diagram_ids": [
+    "MS-136-D02-editorial-v1"
+  ],
+  "changed_diagram_ids": [],
+  "file_changes": [
+    {
+      "staging_path": "military-service-act/parallel/results/D/MS-136/D-20261201T0045Z-seal25/MS-136-D02-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-136/diagrams/MS-136-D02-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "da034ed9114bf766c0f5ff90d5350837c06874494c30799ac8adf6a5abd128c2",
+      "after_git_blob_sha": "ef956c4784c28ba7cb19b44b6034c354b9e9d10d",
+      "bytes": 5919,
+      "diagram_id": "MS-136-D02-editorial-v1"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/D/MS-136/D-20261201T0045Z-seal25/MS-136-D02-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-136/diagrams/MS-136-D02-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "c035822578099ea21af88b18bdbe7ce289c165c958d19b54b8e80b7517927227",
+      "after_git_blob_sha": "0ec1f673ec2ed72108a45701f686a1d6aed6a27c",
+      "bytes": 41460,
+      "diagram_id": "MS-136-D02-editorial-v1"
+    }
+  ],
+  "editorial_fragment": [
+    {
+      "lecture_id": "MS-136",
+      "diagram_id": "MS-136-D02-editorial-v1",
+      "total": 2,
+      "title": "금지 정보의 결정과 제보 처리",
+      "subtitle": "본법과 시행령의 제2항을 구별",
+      "layout": "compare",
+      "source_keys": [
+        "병역법|본법|81의3"
+      ],
+      "sections": [
+        {
+          "heading": "금지 정보 종류",
+          "items": [
+            {
+              "label": "결정 기준",
+              "text": "대통령령으로 정함",
+              "ref": "법 제81조의3제2항"
+            },
+            {
+              "label": "시험 구별",
+              "text": "국방부령 또는 병무청장이 정하는 것이 아님",
+              "ref": "원고 비교"
+            }
+          ]
+        },
+        {
+          "heading": "제보와 처리",
+          "items": [
+            {
+              "label": "결정 주체",
+              "text": "병무청장이 정함",
+              "ref": "영 제162조제2항"
+            },
+            {
+              "label": "대상",
+              "text": "시행령 제162조제1항의 금지 정보에 관한 제보와 처리",
+              "ref": "영 제162조제2항"
+            }
+          ]
+        }
+      ],
+      "script_line_spans": [
+        [
+          39,
+          57
+        ],
+        [
+          95,
+          124
+        ]
+      ]
+    }
+  ],
+  "visual_qa": {
+    "status": "pass",
+    "dimensions": [
+      1600,
+      1120
+    ],
+    "webp_lossless": true,
+    "webp_pixel_equal": true,
+    "remote_file_hashes_verified": true,
+    "fresh_visual_inspection": true,
+    "inspection": "원고 전문 Git blob 및 실제 신규·기존 WebP 시각 대조. 신규 SVG·WebP SHA-256을 원격 바이트에서 독립 재계산, VP8L 크기·영수증 픽셀 일치와 이전 로컬 바이트 일치를 확인. 승인 파일은 잘림·겹침·단어 중간 줄바꿈 없음. 최종 경로 before blob 확인.",
+    "per_diagram": [
+      {
+        "diagram_id": "MS-136-D02-editorial-v1",
+        "actual_remote_visual_review": "pass",
+        "content_review": "pass",
+        "sha256_recomputed": true,
+        "dimensions": [
+          1600,
+          1120
+        ],
+        "webp_lossless": true,
+        "decoded_pixel_match_to_renderer_png": true
+      }
+    ]
+  },
+  "previous_draft": "military-service-act/parallel/results/D/MS-136/D-20261130T2345Z-recovery24/draft.json",
+  "raster_receipt_path": "military-service-act/parallel/results/D/MS-136/D-20261130T2345Z-recovery24-transport/raster-receipt.json",
+  "raster_receipt_commit": "c366b7f1ccfe0e0fadb0666c41150e5c5d9b083b",
+  "remaining": [
+    {
+      "diagram_id": "MS-136-D01-editorial-v1",
+      "reason": "원고 27~37행에 명시된 병역판정검사 또는 신체검사를 기존 '법정 신체검사'에 명시해야 함."
+    }
+  ],
+  "full_lecture_complete": false,
+  "ready_to_integrate": true
+}
