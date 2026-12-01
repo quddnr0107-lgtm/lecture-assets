@@ -2,18 +2,13 @@
   "schema_version": 1,
   "worker_id": "B",
   "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
-  "status": "active",
+  "status": "released",
   "owner_run_id": "B-20261201T0442Z-seal78",
   "lease_token": "B-20261201T0442Z-seal78-lease",
   "claimed_at": "2026-12-01T04:42:37.292Z",
-  "heartbeat_at": "2026-12-01T04:42:37.292Z",
-  "expires_at": "2026-12-01T05:27:37.292Z",
-  "claimed_lecture_ids": [
-    "MS-078",
-    "MS-079",
-    "MS-081",
-    "MS-082"
-  ],
+  "heartbeat_at": "2026-12-01T04:46:40.104Z",
+  "expires_at": "2026-12-01T04:46:40.104Z",
+  "claimed_lecture_ids": [],
   "ready_bundle_refs": [
     {
       "lecture_id": "MS-065",
@@ -159,6 +154,27 @@
       "path": "military-service-act/parallel/results/B/MS-070/B-20261201T024646Z-seal7/bundle.json",
       "bundle_sha256": "ff05387df92973621da856a6414545f1805e5b2d19b98be09af670249b56b16b",
       "bundle_commit": "f04a6704180204f6140ec7fdccc29e12545102c0",
+      "full_lecture_complete": false
+    },
+    {
+      "lecture_id": "MS-078",
+      "path": "military-service-act/parallel/results/B/MS-078/B-20261201T0442Z-seal78/bundle.json",
+      "bundle_sha256": "8f8a23de2f3354625204b0f6ae9a70addd7871b12bd7a5092baa8f63619e4797",
+      "bundle_commit": "2ad3b14b768aace548db70b2518325abcea9511b",
+      "full_lecture_complete": false
+    },
+    {
+      "lecture_id": "MS-081",
+      "path": "military-service-act/parallel/results/B/MS-081/B-20261201T0442Z-seal78/bundle.json",
+      "bundle_sha256": "68a6857fa2a49a563af8a5da57211232a6475b97dc2eb9d02efeaf8705de48e1",
+      "bundle_commit": "888610c68752c8696f2f87dcedd837f5d1eafdb3",
+      "full_lecture_complete": false
+    },
+    {
+      "lecture_id": "MS-082",
+      "path": "military-service-act/parallel/results/B/MS-082/B-20261201T0442Z-seal78/bundle.json",
+      "bundle_sha256": "c15706db6e408bb953ad04ab8b65e220a7a9bce2086e54215d1159803466113e",
+      "bundle_commit": "888610c68752c8696f2f87dcedd837f5d1eafdb3",
       "full_lecture_complete": false
     }
   ],
@@ -1498,7 +1514,7 @@
       "svg_count": 2
     }
   ],
-  "released_at": "2026-12-01T02:51:57.277Z",
+  "released_at": "2026-12-01T04:46:40.104Z",
   "last_seal_review": {
     "at": "2026-12-01T02:51:57.277Z",
     "refs": [
@@ -1561,5 +1577,68 @@
     "reason": "원고 131~133행: 병무청장→지방병무청장 및 각 군 참모총장→입영부대장 모두 12월 10일까지. 147~149행의 12월 31일은 지방병무청장 보고·송부 기한. 기존 D02 날짜 묶음 오해 소지 교정 후 재검수.",
     "reviewed_at": "2026-12-01T02:54:40.849Z"
   },
-  "recovery_parent": "0bcee714fe1b7e42b942313c0d7111ac68da8c32"
+  "recovery_parent": "0bcee714fe1b7e42b942313c0d7111ac68da8c32",
+  "latest_seal_review": {
+    "at": "2026-12-01T04:46:40.104Z",
+    "refs": [
+      {
+        "lecture_id": "MS-078",
+        "path": "military-service-act/parallel/results/B/MS-078/B-20261201T0442Z-seal78/bundle.json",
+        "bundle_sha256": "8f8a23de2f3354625204b0f6ae9a70addd7871b12bd7a5092baa8f63619e4797",
+        "bundle_commit": "2ad3b14b768aace548db70b2518325abcea9511b",
+        "full_lecture_complete": false
+      },
+      {
+        "lecture_id": "MS-081",
+        "path": "military-service-act/parallel/results/B/MS-081/B-20261201T0442Z-seal78/bundle.json",
+        "bundle_sha256": "68a6857fa2a49a563af8a5da57211232a6475b97dc2eb9d02efeaf8705de48e1",
+        "bundle_commit": "888610c68752c8696f2f87dcedd837f5d1eafdb3",
+        "full_lecture_complete": false
+      },
+      {
+        "lecture_id": "MS-082",
+        "path": "military-service-act/parallel/results/B/MS-082/B-20261201T0442Z-seal78/bundle.json",
+        "bundle_sha256": "c15706db6e408bb953ad04ab8b65e220a7a9bce2086e54215d1159803466113e",
+        "bundle_commit": "888610c68752c8696f2f87dcedd837f5d1eafdb3",
+        "full_lecture_complete": false
+      }
+    ],
+    "source_files": 4,
+    "source_lines": 665,
+    "remote_diagrams_reviewed": 6,
+    "diagrams_sealed": 4,
+    "sha256_verified_sealed_files": 8,
+    "held_diagrams": [
+      {
+        "lecture_id": "MS-079",
+        "diagram_id": "MS-079-D02-editorial-v1",
+        "reason": "원고 111행의 불응 주체는 전문연구요원이 파견근무 중인 업체·연구소의 장. 현재 하단 문장은 자료제출 요구의 주체가 업체처럼 읽힐 수 있어 명시 교정 필요.",
+        "source_checkpoint": "military-service-act/parallel/results/B/MS-079/B-20261201T0344Z-recovery78/draft.json"
+      },
+      {
+        "lecture_id": "MS-082",
+        "diagram_id": "MS-082-D02-editorial-v1",
+        "reason": "원고 107행의 협조 상대인 시·군·구 또는 그 출장소의 장 및 시(구가 설치되지 아니한 시)의 범위를 정확히 명시하는 교정 필요.",
+        "source_checkpoint": "military-service-act/parallel/results/B/MS-082/B-20261201T0344Z-recovery78/draft.json"
+      }
+    ],
+    "main_completed_B": 12,
+    "main_completed_total": 57,
+    "ready_for_coordinator": true,
+    "additional_approval_required": false
+  },
+  "held_reviews": [
+    {
+      "lecture_id": "MS-079",
+      "diagram_id": "MS-079-D02-editorial-v1",
+      "reason": "원고 111행의 불응 주체는 전문연구요원이 파견근무 중인 업체·연구소의 장. 현재 하단 문장은 자료제출 요구의 주체가 업체처럼 읽힐 수 있어 명시 교정 필요.",
+      "source_checkpoint": "military-service-act/parallel/results/B/MS-079/B-20261201T0344Z-recovery78/draft.json"
+    },
+    {
+      "lecture_id": "MS-082",
+      "diagram_id": "MS-082-D02-editorial-v1",
+      "reason": "원고 107행의 협조 상대인 시·군·구 또는 그 출장소의 장 및 시(구가 설치되지 아니한 시)의 범위를 정확히 명시하는 교정 필요.",
+      "source_checkpoint": "military-service-act/parallel/results/B/MS-082/B-20261201T0344Z-recovery78/draft.json"
+    }
+  ]
 }
