@@ -1,0 +1,170 @@
+{
+  "schema_version": 1,
+  "worker_id": "D",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "lecture_id": "MS-126",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_77의4.txt",
+  "script_git_blob_sha": "eaaba762be8b06699e24bfb12dc0a7d834f36f1e",
+  "script_sha256": "a1ffc534931158de7cb6058408a1a29059f70b1ccde0ad3c46224c821aa2c9e1",
+  "base_main_commit": "87baf488ddf102f1a1e7259d2917063a9a284a0e",
+  "lease_token": "D-20261201T0450Z-seal29-9362c8144b8a",
+  "lease_claimed_at": "2026-12-01T04:51:18.298Z",
+  "lease_expires_at_at_seal": "2026-12-01T05:36:18.298Z",
+  "sealed_at": "2026-12-01T04:54:05.060Z",
+  "full_script_read": true,
+  "script_line_count": 167,
+  "coverage_evidence": {
+    "source_checkpoint_coverage": [
+      {
+        "source_lines": [
+          [
+            19,
+            25
+          ],
+          [
+            100,
+            128
+          ],
+          [
+            140,
+            140
+          ]
+        ],
+        "topic": "추가 관리 해제와 관리 주체",
+        "proposed_diagram_id": "MS-126-D07-editorial-v1",
+        "finding": "D07의 추가 관리 대상·치료기록 확인·해제 기준·병적 및 관련자료·DB 운영 보완. 이전 D04~06 봉인 보존."
+      }
+    ],
+    "existing_review": "이전 원고 전문 검수 및 부분 봉인 보존. 고정 원고 전문 재확보·blob 일치 및 이번 도식 관련 원문 구간 의미 대조. 이전 부분 결과와 합산 확인 필요.",
+    "accepted_diagram_ids": [
+      "MS-126-D07-editorial-v1"
+    ]
+  },
+  "outcome": "added_missing",
+  "reused_diagram_ids": [],
+  "new_diagram_ids": [
+    "MS-126-D07-editorial-v1"
+  ],
+  "changed_diagram_ids": [],
+  "file_changes": [
+    {
+      "staging_path": "military-service-act/parallel/results/D/MS-126/D-20261201T0450Z-seal29/MS-126-D07-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-126/diagrams/MS-126-D07-editorial-v1.svg",
+      "before_git_blob_sha": null,
+      "after_sha256": "a5d2808a0532a78b02bd990f897aeede0f672d82e020115aece21c096762f6c8",
+      "after_git_blob_sha": "f79273b56bd549db056e83931f4e8e5de728ea1a",
+      "bytes": 6012,
+      "diagram_id": "MS-126-D07-editorial-v1"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/D/MS-126/D-20261201T0450Z-seal29/MS-126-D07-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-126/diagrams/MS-126-D07-editorial-v1.webp",
+      "before_git_blob_sha": null,
+      "after_sha256": "fe8c4a2b90dcf2d034f28c95f890a7df43e7dfbda901a56572689a41b90c902b",
+      "after_git_blob_sha": "fb4c3ff5cf076a383f2b1d74dcf8e0c953ba90cc",
+      "bytes": 80948,
+      "diagram_id": "MS-126-D07-editorial-v1"
+    }
+  ],
+  "editorial_fragment": [
+    {
+      "lecture_id": "MS-126",
+      "diagram_id": "MS-126-D07-editorial-v1",
+      "total": 7,
+      "title": "추가 관리 해제와 관리 주체",
+      "subtitle": "처분일부터 3년 관리 가능 · 대통령령 기준에 따라 해제 가능",
+      "layout": "numbers",
+      "source_keys": [
+        "병역법|본법|77의4"
+      ],
+      "sections": [
+        {
+          "heading": "핵심 조건",
+          "items": [
+            {
+              "label": "추가 관리 대상",
+              "text": "제1항 각 호 대상자가 전시근로역 편입 또는 병역면제 / 제14조·제14조의2·제14조의3·제64조제1항제1호 / 제65조제1항제1호·제65조제11항·제65조의2제1항",
+              "ref": "법 제77조의4 제1·5·8항 · 영 제155조의4·5"
+            },
+            {
+              "label": "기간·요건",
+              "text": "질병·심신장애 등의 치료기록을 지속 확인할 필요가 있을 때 / 병역처분된 날부터 3년간 관리 가능",
+              "ref": "법 제77조의4 제1·5·8항 · 영 제155조의4·5"
+            },
+            {
+              "label": "관리 해제 ①",
+              "text": "대통령령 기준: 왜소증·코 또는 양쪽 귀 결손 / 사지 마비·단축에 따른 심한 운동장애 / 보건소 한센병 환자·HIV 감염인 등록",
+              "ref": "법 제77조의4 제1·5·8항 · 영 제155조의4·5"
+            },
+            {
+              "label": "관리 해제 ②",
+              "text": "손가락 또는 발가락 중 3개 이상 결손 / 정해진 악성 혈액질환·선천성 면역결핍질환 등 확진",
+              "ref": "법 제77조의4 제1·5·8항 · 영 제155조의4·5"
+            },
+            {
+              "label": "관리·자료",
+              "text": "병무청장 또는 지방병무청장(병무지청장 포함) / 입영 후 제65조 처분 변경: 해당 병적 관리 기관의 장으로부터 / 병적 및 관련 자료를 송부받아 관리 가능",
+              "ref": "법 제77조의4 제1·5·8항 · 영 제155조의4·5"
+            },
+            {
+              "label": "위임·운영",
+              "text": "병무청장은 병적 관리 DB 구축·운영 가능 / 병적 관리·자료 제출 방법 등 대통령령으로 정함 / 공정병역심의위원회는 필요 시 전문가 자문단 운영 가능",
+              "ref": "법 제77조의4 제1·5·8항 · 영 제155조의4·5"
+            }
+          ]
+        }
+      ],
+      "script_line_spans": [
+        [
+          19,
+          25
+        ],
+        [
+          100,
+          128
+        ],
+        [
+          140,
+          140
+        ]
+      ]
+    }
+  ],
+  "visual_qa": {
+    "status": "pass",
+    "dimensions": [
+      1600,
+      1120
+    ],
+    "webp_lossless": true,
+    "webp_pixel_equal": true,
+    "remote_file_hashes_verified": true,
+    "fresh_visual_inspection": true,
+    "inspection": "실제 원격 WebP 직접 확인: 잘림·겹침·한글 단어 중간 줄바꿈 없음. SVG/WebP SHA-256 독립 계산 및 VP8L 치수 확인. 렌더러 PNG 픽셀 일치 영수증 사용.",
+    "per_diagram": [
+      {
+        "diagram_id": "MS-126-D07-editorial-v1",
+        "actual_remote_visual_review": "pass",
+        "content_review": "pass",
+        "sha256_recomputed": true,
+        "dimensions": [
+          1600,
+          1120
+        ],
+        "webp_lossless": true,
+        "decoded_pixel_match_to_renderer_png": true,
+        "previous_local_bytes_differ": true
+      }
+    ]
+  },
+  "previous_draft": "military-service-act/parallel/results/D/MS-126/D-20261201T0357Z-correction28/draft.json",
+  "previous_sealed_bundle_path": "military-service-act/parallel/results/D/MS-126/D-20261130T1842Z-seal19/bundle.json",
+  "raster_receipt_path": "military-service-act/parallel/results/D/MS-126/D-20261201T0357Z-correction28-transport/raster-receipt.json",
+  "raster_receipt_commit": "9362c8144b8abff7fc84ea12e36702bc18e4ecc3",
+  "remaining": [],
+  "full_lecture_complete": false,
+  "ready_to_integrate": true
+}

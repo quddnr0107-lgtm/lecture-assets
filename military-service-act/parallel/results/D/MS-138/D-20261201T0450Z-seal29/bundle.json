@@ -1,0 +1,149 @@
+{
+  "schema_version": 1,
+  "worker_id": "D",
+  "orchestration_epoch": "exam80-ms-parallel-v1-20261129",
+  "generation": 2,
+  "source_basis_sha256": "bf68691d04f95eff7dd32466abd15c49a68fd5ba1bca938f99d1032ac59dd6ee",
+  "lecture_id": "MS-138",
+  "source_commit": "ca55be300f0280bb52e874eb93c540ca76c5c16f",
+  "script_path": "docs/merged-lectures/병역법/본법_82의3.txt",
+  "script_git_blob_sha": "3db3a898f975614f4057a3ce51eb05a16160cde0",
+  "script_sha256": "396c66a32d8e97bb9f4a91e167caf4027e57eb87f648de736571d93aa6d5aa38",
+  "base_main_commit": "87baf488ddf102f1a1e7259d2917063a9a284a0e",
+  "lease_token": "D-20261201T0450Z-seal29-9362c8144b8a",
+  "lease_claimed_at": "2026-12-01T04:51:18.298Z",
+  "lease_expires_at_at_seal": "2026-12-01T05:36:18.298Z",
+  "sealed_at": "2026-12-01T04:54:05.061Z",
+  "full_script_read": true,
+  "script_line_count": 207,
+  "coverage_evidence": {
+    "source_checkpoint_coverage": [
+      {
+        "source_lines": [
+          [
+            161,
+            179
+          ]
+        ],
+        "topic": "병역명문가 심사위원회",
+        "proposed_diagram_id": "MS-138-D03-editorial-v1",
+        "finding": "D03 위촉 자격을 병무행정 학식·경험이 풍부한 사람으로 특정하고 위원회 설치·의결·간사·존속·운영 명시. 기존 D04~06 봉인 보존."
+      }
+    ],
+    "existing_review": "이전 원고 전문 검수 및 부분 봉인 보존. 고정 원고 전문 재확보·blob 일치 및 이번 도식 관련 원문 구간 의미 대조. 이전 부분 결과와 합산 확인 필요.",
+    "accepted_diagram_ids": [
+      "MS-138-D03-editorial-v1"
+    ]
+  },
+  "outcome": "corrected_existing",
+  "reused_diagram_ids": [],
+  "new_diagram_ids": [],
+  "changed_diagram_ids": [
+    "MS-138-D03-editorial-v1"
+  ],
+  "file_changes": [
+    {
+      "staging_path": "military-service-act/parallel/results/D/MS-138/D-20261201T0450Z-seal29/MS-138-D03-editorial-v1.svg",
+      "target_path": "military-service-act/lesson-138/diagrams/MS-138-D03-editorial-v1.svg",
+      "before_git_blob_sha": "c48e33480e492b74303abc184d2c6c058f17e6ad",
+      "after_sha256": "47a0ed1a7833e91a850b02928b075791e206bd0b13b51fa1c5cc68befb1fe44d",
+      "after_git_blob_sha": "088672290513e49707f69a4b3b125a57085cb5c9",
+      "bytes": 4672,
+      "diagram_id": "MS-138-D03-editorial-v1"
+    },
+    {
+      "staging_path": "military-service-act/parallel/results/D/MS-138/D-20261201T0450Z-seal29/MS-138-D03-editorial-v1.webp",
+      "target_path": "military-service-act/lesson-138/diagrams/MS-138-D03-editorial-v1.webp",
+      "before_git_blob_sha": "aea2da7cf042a285e9d8fe90cd3eeee2092888c6",
+      "after_sha256": "f797c497c18ef24436a127f869a172398098ee6870e488b4439078a23153d345",
+      "after_git_blob_sha": "055ea865447011a10d0c3b1aba0ddd4f8b407883",
+      "bytes": 55792,
+      "diagram_id": "MS-138-D03-editorial-v1"
+    }
+  ],
+  "editorial_fragment": [
+    {
+      "lecture_id": "MS-138",
+      "diagram_id": "MS-138-D03-editorial-v1",
+      "total": 6,
+      "title": "병역명문가 심사위원회",
+      "subtitle": "시행령 제163조의4 · 구성과 운영",
+      "layout": "numbers",
+      "source_keys": [
+        "병역법|본법|82의3"
+      ],
+      "sections": [
+        {
+          "heading": "핵심 조건",
+          "items": [
+            {
+              "label": "설치·심의",
+              "text": "병무청에 설치: 선정·선정 제외·선정 취소 / 병역명문가 포상 및 예우에 관한 사항 심의",
+              "ref": "영 제163조의4"
+            },
+            {
+              "label": "위원 구성",
+              "text": "위원장 1명 포함 5명 이상 7명 이내 / 위원장은 위원 중에서 호선",
+              "ref": "영 제163조의4"
+            },
+            {
+              "label": "위촉·임기",
+              "text": "병무청장이 병무행정에 관한 학식과 경험이 / 풍부한 사람 중에서 위촉 / 임기 2년, 한 차례만 연임 가능",
+              "ref": "영 제163조의4"
+            },
+            {
+              "label": "회의·간사",
+              "text": "재적위원 과반수 출석으로 개의, 출석위원 과반수 찬성으로 의결 / 간사 1명: 병무청장이 소속 공무원 중 지명",
+              "ref": "영 제163조의4"
+            },
+            {
+              "label": "존속·운영",
+              "text": "2029년 4월 30일까지 존속 / 그 밖의 운영에 필요한 사항은 병무청장이 정함",
+              "ref": "영 제163조의4"
+            }
+          ]
+        }
+      ],
+      "script_line_spans": [
+        [
+          161,
+          179
+        ]
+      ]
+    }
+  ],
+  "visual_qa": {
+    "status": "pass",
+    "dimensions": [
+      1600,
+      1120
+    ],
+    "webp_lossless": true,
+    "webp_pixel_equal": true,
+    "remote_file_hashes_verified": true,
+    "fresh_visual_inspection": true,
+    "inspection": "실제 원격 WebP 직접 확인: 잘림·겹침·한글 단어 중간 줄바꿈 없음. SVG/WebP SHA-256 독립 계산 및 VP8L 치수 확인. 렌더러 PNG 픽셀 일치 영수증 사용.",
+    "per_diagram": [
+      {
+        "diagram_id": "MS-138-D03-editorial-v1",
+        "actual_remote_visual_review": "pass",
+        "content_review": "pass",
+        "sha256_recomputed": true,
+        "dimensions": [
+          1600,
+          1120
+        ],
+        "webp_lossless": true,
+        "decoded_pixel_match_to_renderer_png": true,
+        "previous_local_bytes_differ": true
+      }
+    ]
+  },
+  "previous_draft": "military-service-act/parallel/results/D/MS-138/D-20261201T0357Z-correction28/draft.json",
+  "previous_sealed_bundle_path": "military-service-act/parallel/results/D/MS-138/D-20261130T2250Z-seal23/bundle.json",
+  "raster_receipt_path": "military-service-act/parallel/results/D/MS-138/D-20261201T0357Z-correction28-transport/raster-receipt.json",
+  "raster_receipt_commit": "9362c8144b8abff7fc84ea12e36702bc18e4ecc3",
+  "remaining": [],
+  "full_lecture_complete": false,
+  "ready_to_integrate": true
+}
